@@ -1,0 +1,56 @@
+{
+  "id": "RAW_bf5d11c367",
+  "title": "Google 升级开源 MaxText 训练框架，支持长上下文训练",
+  "url": "https://www.infoq.com/news/2026/11/google-long-context-training/",
+  "date": "2026-11-29 00:00:00",
+  "author": "Sergio De Simone",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>To address the computational, memory, and communication bottlenecks of long-context training, <a href=\"https://developers.googleblog.com/announcing-long-context-training-on-tpus-with-maxtext-context-parallelism/\">Google has integrated four context-parallelism strategies into MaxText</a>, its open-source JAX training framework, enabling LLM training with context lengths up to 14 million tokens on <a href=\"https://cloud.google.com/tpu\">Cloud TPUs</a>.</p>\n   <p>Google engineers highlight the growing trend towards larger context windows, noting that they enable applications such as processing entire code repositories or ingesting hours of video:</p>\n   <blockquote>\n    <p>In three years, context windows have grown from 128K-200K tokens to 1M-2M, and models trained toward 10M tokens are arriving. Training at those lengths, not just serving them, is where the system limits show up.</p>\n   </blockquote>\n   <p>Training large language models at such sequence lengths introduces two major bottlenecks: the quadratic growth of <em>attention</em> and the linear growth of activations and key-value (KV) caches. To address these challenges, Google uses <em>context parallelism</em>, which distributes sequences across multiple chips and streams keys and values between them, rather than materializing the entire sequence on every chip.</p>\n   <p>Google has implemented four context-parallelism strategies in MaxText are: All-Gather, All-to-All (Ulysses), P2P (Ring Attention), and A2A + P2P (USP). They differ in their high-bandwidth memory (HBM) requirements, their ability to overlap communication with computation, and their scalability beyond the number of KV heads.</p>\n   <blockquote>\n    <p>P2P (Ring Attention) is the primary workhorse for very long-context training, whereas All-Gather is the standard baseline for most other cases where the KV can fit. These are the primary CP strategies to use in practice.</p>\n   </blockquote>\n   <p>Using these new strategies, Google reported significant results with Llama 3.1 8b and its Cloud TPU infrastructure. These include achieving 70% Model FLOPs Utilization (MFU) for sequence lengths up to 4 million tokens on TPU 5p, supporting context lengths of up to 14 million tokens on both TPU 5p and TPU 7, and maintaining approximately 50% MFU for sequence lengths below 6 million tokens. Additionally, P2P achieved 48.7% MFU on TPU 7, compared with 37.1% on TPU 5p.</p>\n   <p>Google identified two areas of future development. The first is adding support for more architectures, including those combining sliding-window and global attention layers, as well as linear attention mechanisms such as Gated Delta Net (GDN) and Kimi Delta Attention (KDA). The second is improving performance through further optimization of <a href=\"https://github.com/openxla/tokamax\">Tokamax kernels</a>, enhancements to the P2P backward pass, and the development of \"recipes by model and context length\" for distinct TPU architectures.</p>\n   <p>Commenting on the announcement, Google director <a href=\"https://lnkd.in/p/e-b5yDGY\">Nathan Beach observed that</a>:</p>\n   <blockquote>\n    <p>If you are training models on Google TPUs with multi-million-token context, attention memory -- not compute -- is usually the first wall you hit.</p>\n   </blockquote>\n   <p>MaxText 0.2.4 is <a href=\"https://maxtext.readthedocs.io/en/maxtext-v0.2.4/install_maxtext.html\">available through PyPi</a>, <a href=\"https://maxtext.readthedocs.io/en/latest/tutorials/build_maxtext.html#pre-built-maxtext-docker-images\">DockerHub</a>, and <a href=\"https://github.com/AI-Hypercomputer/maxtext\">GitHub</a>.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"Google Enhances its Open-Source MaxText Training Framework for Long-Context Training\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Sergio De Simone\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/11/google-long-context-training/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1795881600000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"4523\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "Google 将四种上下文并行策略集成到开源 MaxText 框架中，使其能够在 Cloud TPU 上训练上下文长度高达 14 million tokens 的 LLM，同时解决注意力机制和 KV 缓存瓶颈。",
+  "oneSentenceSummary": "Google 将四种上下文并行策略集成到开源 MaxText 框架中，使其能够在 Cloud TPU 上训练上下文长度高达 14 million tokens 的 LLM，同时解决注意力机制和 KV 缓存瓶颈。",
+  "summary": "Google 升级了开源 MaxText 训练框架，集成 All-Gather、All-to-All（Ulysses）、P2P（Ring Attention）和 A2A + P2P（USP）四种上下文并行策略，以突破长上下文训练中的计算、内存和通信瓶颈。这些策略将序列分布到不同芯片上，并在芯片之间流式传输键和值，而不是在每个芯片上完整存储整个序列。该实现支持在 Cloud TPU 上训练上下文长度高达 14 million tokens 的 LLM；在 TPU 5p 上处理长度不超过 4 million tokens 的序列时，模型 FLOPs 利用率（MFU）达到 70%，而对于长度低于 6 million tokens 的序列，MFU 仍约为 50%。P2P（Ring Attention）是超长上下文训练的主要方案，All-Gather 则是其他场景的标准基线。Google 表示，已使用 Llama 3.1 8b 取得成功，并指出未来将支持更多架构，进一步优化 Tokamax 内核。",
+  "mainPoints": [
+    {
+      "point": "MaxText 集成四种上下文并行策略，以解决长上下文训练瓶颈",
+      "explanation": "All-Gather、All-to-All（Ulysses）、P2P（Ring Attention）和 A2A + P2P（USP）将序列分布到不同芯片上，并在芯片间流式传输键和值，从而应对注意力计算的二次增长，以及激活值和 KV 缓存的线性增长。"
+    },
+    {
+      "point": "P2P（Ring Attention）是超长上下文训练的主要方案，All-Gather 则充当基线",
+      "explanation": "这些策略在 HBM 需求、通信与计算的重叠能力，以及超越 KV 头数量的扩展能力方面各不相同。P2P 适用于极长上下文，而当 KV 缓存能够容纳时，All-Gather 更为合适。"
+    },
+    {
+      "point": "MaxText 在最多 4 million tokens 的上下文下实现 70% MFU，并支持在 TPU 5p 和 TPU 7 上处理 14 million token 的上下文",
+      "explanation": "在 Cloud TPU 基础设施上使用 Llama 3.1 8b 时，该框架对长度低于 6 million tokens 的序列仍能维持约 50% MFU，展现出实际的扩展能力。"
+    },
+    {
+      "point": "未来开发将聚焦于支持更多架构和优化内核",
+      "explanation": "Google 计划支持滑动窗口注意力与全局注意力的组合，以及 GDN 和 KDA 等线性注意力机制，同时优化 Tokamax 内核，并为 TPU 架构开发针对特定模型的配置方案。"
+    }
+  ],
+  "keyQuotes": [
+    "三年来，上下文窗口已从 128K-200K tokens 增长到 1M-2M，面向 10M tokens 训练的模型也即将出现。真正显现系统限制的，是以这些长度进行训练，而不只是提供服务。",
+    "P2P（Ring Attention）是超长上下文训练的主要方案，而对于大多数 KV 缓存能够容纳的其他场景，All-Gather 是标准基线。",
+    "如果你在 Google TPU 上训练具有数百万 token 上下文的模型，通常最先遇到的瓶颈是注意力机制的内存占用，而不是计算能力。"
+  ],
+  "tags": [
+    "编程与工程",
+    "系统设计",
+    "云原生 / DevOps",
+    "AI 硬件与芯片",
+    "性能优化"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 84,
+  "wordCount": 428,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1795881600000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-11-29 00:00:00"
+}

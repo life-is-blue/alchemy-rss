@@ -1,0 +1,56 @@
+{
+  "id": "RAW_d68d9e04ba",
+  "title": "Anthropic 推出 Claude Ship：按策略审查、修复并批准 Pull Request",
+  "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/",
+  "date": "2026-11-28 18:08:00",
+  "author": "Daniel Dominguez",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>Anthropic has introduced <a href=\"https://claude.com/resources/articles/introducing-claude-ship\">Claude Ship</a>, a set of agents that can review GitHub pull requests, push fixes, and approve the changes a team's policy allows, on Claude Team and Enterprise plans. Code Review is generally available; <a href=\"https://code.claude.com/docs/en/pr-steward\">PR Steward</a> and <a href=\"https://code.claude.com/docs/en/approvals\">Claude Approvals</a> are in beta.</p>\n   <p><a href=\"https://code.claude.com/docs/en/code-review\">Code Review</a> inspects a pull request, verifies findings, and posts them; administrators pick Quick, Standard, or Deep per repository. PR Steward is designed not to approve or merge. It works on failing CI, merge conflicts, and review feedback. Anthropic recommends <a href=\"https://code.claude.com/docs/en/pr-steward-setup\">Manual mode</a> first, where it runs only after someone with write access comments <code>@claude steward</code>. Developers can also run <a href=\"https://code.claude.com/docs/en/ship-command\">/ship</a> in Claude Code to open a pull request, review it, and work through failing checks. What merges still depends on permissions and branch rules.</p>\n   <p>Claude Approvals starts when a connected repository has <a href=\"https://code.claude.com/docs/en/approvals-policy\">.claude/approvals.yml</a>, with <code>version: 1</code>, on its default branch. Each rule sets path patterns and a verdict: how many human seats the change needs, and whether Claude <code>approves, comments,</code> or <code>blocks</code>. Anthropic recommends <a href=\"https://code.claude.com/docs/en/approvals-setup\">mode: observe</a> first, where the check reports what the policy would decide and normally passes. It blocks a merge only when GitHub requires it. Omitting the mode line enforces the policy.</p>\n   <p>The author can fill a seat, so <code>seats: 1</code> can mean nobody else has to look, and <code>seats: 0</code> can let a bot-authored pull request merge with no person involved. Claude's approving review can satisfy a <a href=\"https://code.claude.com/docs/en/approvals-github-rules\">GitHub rule that requires one approval</a>. A rule with <code>claude: approves</code> does not start Code Review by itself. Approvals reads the policy from the default branch, so a pull request that edits the file is judged by the rules already merged. Anthropic's starter policy asks for two people on paths under .<code>claude/</code>, and does not let Claude approve them. Usage is billed on tokens. It is unavailable with Zero Data Retention, a HIPAA configuration, or customer-managed encryption keys.</p>\n   <p>On the <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1y42xuf/anthropic_launched_claude_ship_on_nov_23_three/\">r/ClaudeCode thread</a>, <a href=\"https://www.reddit.com/r/ClaudeCode/comments/1y42xuf/anthropic_launched_claude_ship_on_nov_23_three/19t4g0oumvnuo/\">u/redtear1115</a> wrote that they would start with Manual mode, especially for PR Steward:</p>\n   <blockquote>\n    <p>An agent chasing a green CI check can quietly weaken a test or patch the symptom just to make the failure go away, they said. Background pushes can also race a human review: if Steward pushes after the review, I'm no longer merging what I actually checked.&nbsp;They suggested locking merges to an exact head SHA.</p>\n   </blockquote>\n   <p>On X, <a href=\"https://x.com/NamAniket/status/2125207678385623151\">@NamAniket</a> argued that Anthropic's figures do not show results on any repository the company does not own, posting:</p>\n   <blockquote>\n    <p>What happens when the model that wrote the code is the one approving it, and bet that within 30 days someone shows a PR that edits the policy file getting auto-approved.</p>\n   </blockquote>\n   <p><a href=\"https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review\">GitHub Copilot code review</a>, <a href=\"https://graphite.com/docs/ai-reviews-setup\">Graphite's AI reviews</a>, and <a href=\"https://learn.chatgpt.com/docs/third-party/github\">OpenAI's Codex reviews</a> comment on pull requests without replacing an approval policy. <a href=\"https://docs.coderabbit.ai/pr-reviews/approval-policies\">CodeRabbit</a> can post an approving review when Automatic Approvals is on, still subject to GitHub branch rules. Teams have long used <a href=\"https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners\">GitHub CODEOWNERS</a> and <a href=\"https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets\">branch rulesets</a> for path-based human reviews. Anthropic describes Approvals as working like a smarter CODEOWNERS file.</p>\n   <p>PR Steward and Approvals remain in beta. Teams already on Code Review can add Steward and an observe-mode policy; setup is in the <a href=\"https://code.claude.com/docs/en/claude-ship\">documentation</a>.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Daniel Dominguez\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/11/anthropic-claude-ship/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1795860480000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"4523\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "Anthropic 推出 Claude Ship，这是一套用于 GitHub PR 审查、自动修复和策略驱动审批的 AI 智能体，并提供可配置的安全控制。",
+  "oneSentenceSummary": "Anthropic 推出 Claude Ship，这是一套用于 GitHub PR 审查、自动修复和策略驱动审批的 AI 智能体，并提供可配置的安全控制。",
+  "summary": "Anthropic 推出 Claude Ship，这是一套面向 Claude Team 和 Enterprise 计划用户的 AI 智能体，可审查 GitHub Pull Request、推送自动修复，并根据团队制定的策略批准变更。该套件包括 Code Review（已正式发布）、PR Steward（测试版，可处理 CI 失败、合并冲突和审查反馈）以及 Claude Approvals（测试版，可执行 .claude/approvals.yml 中的策略）。管理员可以为每个代码库配置审查深度（Quick、Standard、Deep）；Approvals 则通过策略文件确定所需的人工审批席位，以及 Claude 应批准、评论还是阻止变更。系统初期以观察模式运行，只报告策略判断结果而不强制执行，并按令牌用量计费。该服务不适用于启用 Zero Data Retention、HIPAA 配置或客户管理加密密钥的环境。",
+  "mainPoints": [
+    {
+      "point": "Claude Ship 为 PR 生命周期的不同阶段提供了 3 种专用智能体",
+      "explanation": "Code Review 会检查 PR 并发布发现的问题，且支持配置审查深度；PR Steward 会处理 CI 失败、合并冲突和审查反馈，但不会合并代码；Claude Approvals 则执行 .claude/approvals.yml 中定义的策略审批规则。"
+    },
+    {
+      "point": "Approvals 使用声明式 YAML 策略控制哪些人必须审查，以及 Claude 是否可以批准",
+      "explanation": "每条规则都会指定路径模式、所需的人工审批席位，以及 Claude 的处理方式（批准、评论或阻止）。系统可以满足 GitHub 的必需审批规则；对于修改策略文件本身的 PR，则依据默认分支上的策略进行判断。"
+    },
+    {
+      "point": "社区反馈指出了自行审批和操纵 CI 的安全隐患",
+      "explanation": "用户担心智能体可能削弱测试，或与人工审查流程发生竞速，因此建议在合并时锁定 SHA。批评者则质疑，能够编写代码的模型是否能安全地批准自己做出的变更，尤其是策略文件的变更。"
+    },
+    {
+      "point": "Claude Ship 与 GitHub Copilot、Graphite、CodeRabbit 和 OpenAI Codex 等 AI 代码审查工具竞争",
+      "explanation": "与这些竞品不同，Claude Ship 集成了策略驱动的审批，并通过 .claude/approvals.yml 配置提供更有条理的管理方式，因此定位为一套全面的工作流自动化工具。"
+    }
+  ],
+  "keyQuotes": [
+    "「Claude Ship 是一组智能体，可以审查 GitHub Pull Request、推送修复，并根据团队策略批准变更。」",
+    "「PR Steward 的设计目标是不批准也不合并。它会处理 CI 失败、合并冲突和审查反馈。」",
+    "「当已连接的代码库默认分支中包含带有 version: 1 的 .claude/approvals.yml 时，Claude Approvals 就会启动。」"
+  ],
+  "tags": [
+    "编程与工程",
+    "代码质量",
+    "开发者工具",
+    "测试与质量",
+    "系统设计"
+  ],
+  "topicTag": "other",
+  "readTime": 3,
+  "score": 85,
+  "wordCount": 521,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1795860480000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-11-28 18:08:00"
+}
