@@ -1,4 +1,4 @@
-> **更新时间**: 2026-11-29 12:32:02 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-11-29 22:45:40 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## DevOps
 
@@ -692,17 +692,13 @@
 
 ### [潜伏-12-年，Linux-NFS-曝严重漏洞，无需认证可远程获取-root-权限](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351889&idx=1&sn=0245a7cce51657f2db6f38781ff047f1)
 
-2026-11-28 18:42:00 | 标签: 编程与工程, 安全, 后端开发, Linux, 数字游民
-
-> 研究人员在 Linux 内核的 NFS 文件共享服务中发现 CVE-2026-99362 漏洞，别名 NFS2ROOT，该漏洞潜伏自 2014 年随 Linux 3.16 版本引入，直至 2026 年 11 月 19 日才正式公开并分配 CVE 编号。该漏洞影响启用 NFSv4.1 或 NFSv4.2 版本协议的系统，攻击者只要能访问服务器的 2049 端口，就可破坏 nfsd 进程内存，获取 root shell，CVSS 严重评分为 9.8。法国 ANSSI 研究员 Jérémy Jean 和 OpenSec Intelligence 团队分别独立发现并提交修复，目前已有 8 个稳定内核分...
+2026-11-28 18:42:00
 
 
 
 ### [AWS-推出跨账户-IAM-角色的集中式员工访问管理](https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/)
 
-2026-11-28 15:57:00 | 标签: 编程与工程, 安全, 云原生 / DevOps, 后端开发, 系统设计
-
-> AWS 推出了 Account Access Manager，这项新服务旨在解决直接进行 IAM 角色联合身份验证与使用 IAM Identity Center 之间长期存在的取舍问题。组织可通过该工具集中为员工用户和群组分配跨多个账户的现有 IAM 角色，同时保留自定义信任策略、基于属性的访问控制（ABAC）配置和角色路径。该服务会将每位用户的身份传递到角色会话中，并通过专用的 CloudTrail 事件和新的账户访问 API 命名空间，实现精准审计。此外，AWS 还提供开源 AAM Migration Tool，帮助组织从 IAM Identity Center 权限集或基于 SAML 的...
+2026-11-28 15:57:00
 
 
 
