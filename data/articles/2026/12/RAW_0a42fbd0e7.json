@@ -1,0 +1,55 @@
+{
+  "id": "RAW_0a42fbd0e7",
+  "title": "本周 Spring 动态 - 2026 年 12 月 1 日",
+  "url": "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
+  "date": "2026-12-01 08:00:00",
+  "author": "joshlong",
+  "siteName": "Spring Blog",
+  "content": "<html>\n <head></head>\n <body>\n  <p>Hi, Spring fans! As I write this, I am in amazing Australia for the YOW! conference! I got here from San Francisco, landed in Sydney, and then beat feet all the way to Melbourne, the first stop on the tour. It's summertime down here, even though we've all just entered December, the final month of the year(!!), so I'm elated to have the opportunity to connect with amazing people and have amazing conversations in amazing weather! While I was on the 15-hour journey from San Francisco, I read a lot of interesting stuff and am elated to be able to share it with y'all today! So, here we go..</p>\n  <ul>\n   <li><a href=\"https://lnkd.in/p/gVh-S6WU\">Spring AI 2.1 Brings AI to Java Developers</a> - The post says Spring AI 2.1 lets Java developers build AI-powered apps directly in the Spring ecosystem, not just Python developers. It highlights features like ChatClient, RAG, tool calling, session memory, MCP support, and observability. The author frames the release as opening up AI assistants, intelligent search, document Q&amp;A, and agent workflows for Spring Boot developers.</li>\n   <li><a href=\"https://lnkd.in/p/gutuKPMY\">Compiled JVM Libraries Weren’t the Main Cost</a> - David Parry reports on 99 coding-agent runs testing whether compiled JVM libraries make agents inefficient. He found that agents usually read bytecode cheaply with javap rather than decompiling, and that token usage rose mainly when missing information forced extra turns. He says source absence did increase turns and tokens for one model, and notes a separate issue where one agent repeatedly called a deprecated Commons Codec method.</li>\n   <li><a href=\"https://hakdogan.medium.com/an-introduction-to-openid-authzen-and-authzen-enforcer-a-java-sdk-933f2122bdd9\">An Introduction to OpenID AuthZEN and authzen-enforcer, a Java SDK | by Hüseyin Akdoğan | Nov, 2026 | Medium</a></li>\n   <li><a href=\"https://www.infoq.com/news/2026/11/rust-1-100-never-types/\">Rust 1.100 Ships the Never Type After Ten Years and Five Failed Attempts - InfoQ</a> - Interesting to see that other languages are catching up. You can see this in Kotlin's <code>Nothing</code> type.</li>\n   <li><a href=\"https://lnkd.in/p/gZN3sigE\">Spring AI Voice I/O with Qxotic</a> - Craig Walls shares a Spring AI recipe showing how a JVM-based application can listen and speak using Qxotic, without depending on cloud-hosted AI services. He describes adding text-to-speech and speech-to-text capabilities to Spring AI and Spring Boot apps for local AI workflows.</li>\n   <li><a href=\"https://lnkd.in/p/guRHkBuf\">Spring AI 2.1 DecisionModel API Announcement</a> - Christian Tzolov announces Spring AI 2.1’s DecisionModel API, which lets developers ask typed yes/no, choice, or score questions and get probabilities back in a single call. He argues this is useful for branching application logic, guardrails, model-as-a-judge, and self-refinement, while chat models remain better for open-ended knowledge and explanations. He also notes support for Ollama, OpenAI, and System One, and highlights a fast local demo running in 29 ms.</li>\n   <li><a href=\"https://lnkd.in/p/gCEWxZyn\">AI and the Future of IDEs</a> - JetBrains shared a post promoting a recorded live discussion between yours truly and JetBrains CEO Kirill Skrygan about AI, JetBrains IDEs, and the future of development tools. The comments highlight interest in whether IDEs still matter in the AI era and mention ideas like headless IDEs, CLI support, polyglot IDEs, and agentic enterprise development. I think you'd enjoy the discussion. It's <em>very</em> interesting!</li>\n   <li><a href=\"https://lnkd.in/p/gEuH7A8m\">Living Software and Safe Vibe Coding</a> - The post highlights a blog about “personal software” or “living software,” where applications adapt to each user’s needs and preferences. It argues that vibe coding can be safe if built on a solid architecture, with UI code treated as disposable but the underlying system kept robust. The overall point is that people should have far more customized interfaces than developers can manually build and review.</li>\n   <li><a href=\"https://lnkd.in/p/gE9yfP_K\">BootUI 2.6.0 Release Highlights</a> - Julien Dubois announces BootUI 2.6.0, a local-only developer console for Spring Boot that helps inspect apps, debug slow or failed requests, and provide runtime context to AI coding agents. The release improves recorded-request investigation, advisor accuracy, GitHub views, and CLI upgrade safety. He also asks users to share anonymous feedback because BootUI collects no usage telemetry.</li>\n   <li><a href=\"https://lnkd.in/p/g7YHWGkP\">Building a HelpDesk App with Spring Boot</a> - This is a LinkedIn post where Siva Prasad Reddy K says he built a HelpDesk app using Spring Boot, Thymeleaf, and Shadleaf. He credits Shadleaf’s layouts and components as especially helpful and praises Wim Deblauwe for the work. The post is tagged with Java, Spring Boot, and Spring AI.</li>\n  </ul>\n </body>\n</html>",
+  "aiSummary": "本周 Spring 动态汇总了近期生态更新与行业文章，涵盖 Spring AI 2.1 新功能、本地语音输入输出集成、BootUI 2.6.0，以及 Rust 1.100 和 AI 开发趋势等更广泛的科技资讯。",
+  "oneSentenceSummary": "本周 Spring 动态汇总了近期生态更新与行业文章，涵盖 Spring AI 2.1 新功能、本地语音输入输出集成、BootUI 2.6.0，以及 Rust 1.100 和 AI 开发趋势等更广泛的科技资讯。",
+  "summary": "2026 年 12 月 1 日这一期《本周 Spring 动态》聚焦 Spring 生态和更广泛软件开发领域的多项重要更新。Josh Long 分享了澳大利亚社区动态，随后精选了一系列文章。重点内容包括面向 Java 开发者的 Spring AI 2.1 功能、使用 Qxotic 实现本地语音转文本和文本转语音的 Spring AI Voice I/O 配方（无需云服务），以及 Christian Tzolov 发布的 DecisionModel API。此外，汇总还介绍了 David Parry 对使用 JVM 库运行编码智能体的研究发现、Hüseyin Akdoğan 对 Java 中 OpenID AuthZEN 的介绍、Rust 1.100 正式推出 never 类型、JetBrains 对 AI 与 IDE 未来的探讨、安全氛围编程理念，以及 BootUI 2.6.0 的发布。BootUI 2.6.0 可用于本地 Spring Boot 调试并为 AI 提供上下文。",
+  "mainPoints": [
+    {
+      "point": "Spring AI 2.1 与语音输入输出集成拓展了 Java 开发者使用本地和云端 AI 的能力",
+      "explanation": "Spring AI 2.1 引入了 ChatClient、RAG 和 DecisionModel API 等全面功能；新的 Qxotic 集成配方则支持本地语音转文本和文本转语音工作流，无需依赖外部云服务。"
+    },
+    {
+      "point": "编码智能体通过字节码检查，高效使用已编译的 JVM 库",
+      "explanation": "对 99 次编码智能体运行的分析显示，智能体会使用 javap 低成本地检查字节码，而非反编译；不过，缺少源代码有时会增加 token 用量和交互轮数。"
+    },
+    {
+      "point": "BootUI 2.6.0 改进了仅限本地的开发者诊断功能，并为 AI 编码智能体提供上下文",
+      "explanation": "此版本改进了请求调查、Advisor 准确性、GitHub 视图和 CLI 升级安全性，同时坚持仅在本地运行且不收集遥测数据的设计。"
+    },
+    {
+      "point": "更广泛的生态进展展现了编程语言的演进以及 AI 对开发工具的影响",
+      "explanation": "经过多年迭代，Rust 1.100 正式推出 never 类型；JetBrains 与社区领袖的讨论则探讨了 AI 如何重塑 IDE 架构和开发工作流。"
+    }
+  ],
+  "keyQuotes": [
+    "Spring AI 2.1 让 Java 开发者也能直接在 Spring 生态中构建 AI 应用，而不再只是 Python 开发者的专利。",
+    "Craig Walls 分享了一份 Spring AI 配方，展示 JVM 应用如何借助 Qxotic 实现语音输入和语音播报，而不依赖托管在云端的 AI 服务。"
+  ],
+  "tags": [
+    "编程与工程",
+    "后端开发",
+    "开发者工具",
+    "微服务架构",
+    "开源项目"
+  ],
+  "topicTag": "other",
+  "readTime": 3,
+  "score": 80,
+  "wordCount": 686,
+  "domain": "spring.io",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_d52b32",
+  "sourceName": "Spring Blog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796083200000,
+  "publishDateStr": "12-01",
+  "publishDateTimeStr": "2026-12-01 08:00:00"
+}

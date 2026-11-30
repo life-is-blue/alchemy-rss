@@ -1,0 +1,58 @@
+{
+  "id": "RAW_60b6d66706",
+  "title": "生活在后 LLM 时代",
+  "url": "https://k1024.org/posts/2026/2026-11-28-living-post-llm-era/",
+  "date": "2026-11-29 17:15:40",
+  "author": "edward",
+  "siteName": "Hacker News - Newest: \"LLM\"",
+  "content": "<html>\n <head></head>\n <body>\n  <section class=\"header\">\n   <p class=\"text-muted font-italic\">Posted on November 28, 2026 with tags <a title=\"All pages tagged 'ai'.\" href=\"https://k1024.org/tags/ai.html\" rel=\"tag\">ai</a>, <a title=\"All pages tagged 'tech'.\" href=\"https://k1024.org/tags/tech.html\" rel=\"tag\">tech</a>. See <a href=\"https://k1024.org/posts/2026/2026-09-06-ai-agents-aha\">previous</a> post.</p>\n   <p class=\"lead\">The future came, passed us by, and we have to run to catch up</p>\n  </section>\n  <section>\n   <p>My last post on the topic of AI was probably a couple of weeks before things changed, irreversibly. Maybe they had already changed, just that the tools I use were not up to date.</p>\n   <p>I’m sitting here at the end of 3 weeks code review marathon in fixing, by AI count, 32 security-related issues in Corydalis. Many of them only relate to untrusted picture libraries (which is not really how I deploy it), or to the public site (that is, <a href=\"https://demo.corydalis.io/\" class=\"uri\">https://demo.corydalis.io/</a>), which is also not the main use case.</p>\n   <p>However, even that aside, there were real security issues, from XSS and CSRF to simpler ones. Bugs in upstream libraries, some security bugs even, all reported, with details. Long discussions with the LLM on how to redesign things.</p>\n   <p>Myself, I have only written 5%? 2%? of the code submitted between “Hey Claude, can you an analysis of this git repository” and “Tagging version v2026.48.0”. I have read thousands of lines of code, pushed back on designs, suggested new designs, asked for more details, reviewed real (if short) design documents, basically doing TL work and not IC work, but at the same time, I’m making more progress than in years, if ever at this speed.</p>\n   <p>Between the first commit with Claude Code - <code>5d31f90 - Prevent argument injection into exiftool via file names</code>, and <code>v2026.48.0</code>, there were:</p>\n   <ul>\n    <li>17 days - from November 6th to November 23rd</li>\n    <li>237 commits, vast majority Claude (Opus 5.5 and Fable 5.2), most of them cross-reviewed by GitHub Copilot, and about half? of them cross-reviewed by Gemini Neon</li>\n    <li>179 files changed, 16750 insertions(+), 2547 deletions(-)</li>\n   </ul>\n   <p>Do I understand all code that was added? The production code yes, probably as good as the code I wrote &gt;10 years ago, which I don’t always understand. The tests, not so much.</p>\n   <p>Would I have been able to do all this, in less than 3 weeks? Not unless working full time, and even then, unlikely. I did pull long weekends, though, for sure!</p>\n   <p>Is my personal photo tool better now? Definitely yes. Do I feel “less like a coder”? No way. I probably will loose the skill of writing myself, without any help, complex code, but I’ve read so much code, and learned new patterns, that I feel like my skills are actually improving.</p>\n   <p>Reviewing code is however tiring, especially LLM generated code, which can get more verbose than a human would write (hard to write leads to economy). But tests are free, and code is more tested. I had zero coverage for the TypeScript frontend, now it’s at &gt;96%, slightly higher than the Haskell backend. All it took was “Claude, can you split/refactor the viewer module so that it can be tested”? And I had a quite large commit to review. Maybe some new bugs were added, but more were fixed.</p>\n   <p>One interesting aspect is that no LLM is clearly better than other:</p>\n   <ul>\n    <li>write code with Claude, create pull request, ask Gemini to review, N issues (usually medium or lower)</li>\n    <li>write code with Gemini, create pull request, ask Claude to review, N issues (same)</li>\n    <li>GitHub Copilot at first had good comments, but then my budget run out, so it switched to a smaller model, and in the last week, basically it felt like 2025-era LLM, i.e.&nbsp;mostly wrong; it did find a good number of issues, before I started using Gemini for cross-reviews</li>\n   </ul>\n   <p>The difference is in style, and what kind of issues they find. After running N (4? 5?) security-review skills with Claude, and nothing else was found, I threw Gemini at it, and found <em>different but real</em> security issues (but not high severity, those were all found).</p>\n   <p>Where from, now? After that release, I asked Claude “is it possible to add this feature?”, and 10 minutes, later it was there. It took me half an hour to review, but the bottleneck now is clearly a) ideas on what to do, and b) review energy. But not coding…</p>\n   <p>One clear problem is that not everybody is on the same timeline. I’m sure the tooling was roughly on this level 2 months ago (not sure before), but I had no idea we’re there already. And this week, I still get pushback on a GitHub issue from someone who said, in crude words, they think AI is useless. So if this continues, there will be large gaps between people, which is not good.</p>\n   <p>Ten minutes ago, I wanted to ask Claude with ideas on how to redesign one aspect — the folder view, which is kind of old school (which I like), i.e.&nbsp;tabular. I used a wrong prompt, I asked the coordinator on “do you need special skills for UI, or can we just iterate on ideas in a sub-thread?” and it spawned a thread that did the following: spin up Corydalis, looked at all the pages, took screenshots, and said: “this page is quite bland” (this was the page I wanted to highlight), “this other can be improved like this and this”. Basically, it did almost a full UI review of my web app. In 17 minutes, 15 of which were the bootstrapping the project.</p>\n   <p>The amount I pay per month is laughable, for what I get. Not only I get a team of SWEs, basically, but I also get UI people? Now I understand why people are re-creating full apps. At this rate, Corydalis will be as polished as real photo apps, in a few months, all because I pay a Claude and Gemini subscription, and I spend time to review code.</p>\n   <p>It is mind-blowing where we are, given that in January this year, the tools were still making mistakes left and right. Next year is scary, but also exciting - me personally, I haven’t been this excited since I first met Haskell, to be honest, from the point of view of what it unlocked.</p>\n   <p>Who knows, maybe the future is scary with capitals, not scary as in joking… I’ve read enough Science Fiction as a kid, that I don’t think everything will be just rosy. But, the tools are very powerful, and it’s amazing what people can do nowadays, for not so high monthly prices. Once local models catch up, for electricity price.</p>\n   <p>Post fully written by hand, and I have not even asked LLMs to review (I will, after publishing, for fun). Which is why, at the end of another day of new feature work, it’s more of a rambling than a well thought out post. My point is, if you think AI is slop, take another look, use frontier models, because <em>today</em>, they are <em>definitely not slop anymore</em>. They write better code than me, at least!</p>\n  </section>\n </body>\n</html>",
+  "aiSummary": "作者回顾了 AI 辅助开发如何改变自己的工作流程：通过与 Claude 和 Gemini 协作编程，开发进度得以迅速推进，同时也凸显出后 LLM 时代早期采用者与怀疑者之间日益扩大的分歧。",
+  "oneSentenceSummary": "作者回顾了 AI 辅助开发如何改变自己的工作流程：通过与 Claude 和 Gemini 协作编程，开发进度得以迅速推进，同时也凸显出后 LLM 时代早期采用者与怀疑者之间日益扩大的分歧。",
+  "summary": "文章介绍了作者使用 AI 编程助手 Claude Code、Gemini 和 Copilot 开发个人照片工具 Corydalis 的经历。在 3 周内，AI 生成了 237 次提交中的绝大部分内容，新增 16，750 行代码；作者则专注于代码审查和高层设计。文章指出，没有哪个 LLM 明显胜过其他模型：它们各自能发现不同问题，其中 Claude 擅长生成代码，Gemini 则擅长安全审查。作者强调，编程速度已大幅提升，测试覆盖率达到 >96%，并注意到 AI 采用者与怀疑者之间的社会分歧。文章最后总结道，现代前沿模型已不再是「垃圾」，而是代表着软件开发领域的一场变革。",
+  "mainPoints": [
+    {
+      "point": "AI 编程助手如今承担了大部分代码生成工作，人类则专注于审查与设计",
+      "explanation": "在 17 天内完成的 237 次提交中，Claude（Opus 5.5、Fable 5.2）和 Gemini 生成了大部分代码。作者实际编写的代码仅占 5-2%，但通过设计决策和代码审查推动了项目进展。"
+    },
+    {
+      "point": "不同 LLM 各有所长，也会发现不同问题，因此需要多模型交叉审查",
+      "explanation": "Claude 擅长生成代码，Gemini 能发现不同的安全漏洞；当预算限制迫使 Copilot 切换到较小的模型时，其输出质量有所下降。这表明，相比依赖单一模型，让多个模型交叉审查能发现更多问题。"
+    },
+    {
+      "point": "AI 大幅提升了开发速度，也改善了代码质量指标",
+      "explanation": "作者将 TypeScript 前端的测试覆盖率从零提升至 >96%，在 17 天内新增 16，750 行代码；大量阅读代码也让作者感觉自己的技能有所提升，并认为这些代码的质量堪比自己 10 年前编写的代码。"
+    },
+    {
+      "point": "后 LLM 时代拉大了采用者与怀疑者之间的社会分歧",
+      "explanation": "作者切身感受到生产力的变革性提升，却也遇到一些人认为 AI 毫无用处并对此持抵触态度。这表明，早期采用者与后进者之间的时间差，可能会造成能力和机会上的显著差距。"
+    }
+  ],
+  "keyQuotes": [
+    "从「嘿，Claude，你能分析一下这个 Git 仓库吗」到「标记版本 v2026.48.0」之间提交的代码里，我只写了 5%？2%？",
+    "没有哪个 LLM 明显胜过其他模型：用 Claude 写代码，创建拉取请求，再让 Gemini 审查，发现 N 个问题（通常是中等或更低级别）；用 Gemini 写代码，创建拉取请求，再让 Claude 审查，也发现 N 个问题（情况相同）。",
+    "差异在于风格，也在于它们能发现哪类问题。",
+    "我的个人照片工具现在更好用了吗？当然。那我会觉得自己「不那么像个程序员」吗？绝对不会。",
+    "如果你觉得 AI 是垃圾，不妨重新看看，用用前沿模型，因为如今它们绝对不再是垃圾了。至少，它们写的代码比我好！"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "安全",
+    "代码质量",
+    "AI 编程",
+    "开发者工具"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 5,
+  "score": 85,
+  "wordCount": 1136,
+  "domain": "k1024.org",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_f689751c9e",
+  "sourceName": "Hacker News - Newest: \"LLM\"",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1795943740000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-11-29 17:15:40"
+}

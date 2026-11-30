@@ -1,0 +1,56 @@
+{
+  "id": "RAW_eaf0666595",
+  "title": "Pinecone 推出 PostgreSQL 开源向量搜索扩展",
+  "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/",
+  "date": "2026-11-29 16:08:00",
+  "author": "Renato Losio",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p><a href=\"https://www.pinecone.io/blog/introducing-pg-pinecone/\">Pinecone has announced pg_pinecone</a>, an open source PostgreSQL extension that adds vector search to existing pgvector columns without requiring a Pinecone account. Its native engine uses an IVF index with RaBitQ quantization and applies filters during search rather than after candidate retrieval, addressing a limitation of pgvector's HNSW approach for selective queries.</p>\n   <p>Known primarily for its managed vector database for AI applications, Pinecone says that filters are applied during search, avoiding the need to retrieve a larger set of candidates before filtering. The extension runs entirely within the local PostgreSQL database. <a href=\"https://www.linkedin.com/in/harshita-daddala-682ab138/\">Harshita Daddala</a>, staff product manager at Pinecone, and <a href=\"https://www.linkedin.com/in/amahanna/\">Anthony Mahanna</a>, software engineer at Pinecone, explain how the new extension works:</p>\n   <blockquote>\n    <p>It indexes the vector columns you already have. Rather than a graph, its index stores a compact summary of each vector, so search stays fast on a small memory footprint and indexes build quickly. It applies the filter during search, not after, so a narrow scope still returns a full set of results.</p>\n   </blockquote>\n   <p><img class=\"zoom-image\" alt=\"How pg_pinecone works\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/11/pinecone-postgresql-vector/en/resources/14e1b0b329930c7fa0278f12c32a0a1a2adf1716d-2368x816-1794852974321.jpg\" rel=\"share\"></p>\n   <p><em>Source: Pinecone blog</em></p>\n   <p>Unlike graph-based indexes designed for static, high-QPS workloads, <a href=\"https://github.com/pinecone-io/pg_pinecone\">pg_pinecone's native engine</a> uses IVF to cluster similar vectors and RaBitQ to compress them to roughly one bit per dimension, plus correction values. This approach allows searches to read contiguous memory pages rather than traverse graph nodes. Traditional <a href=\"https://github.com/pgvector/pgvector\">pg_vector</a> applies filters after retrieving nearest neighbors, meaning highly selective filters can discard most results, returning fewer rows than requested or requiring additional scans that increase latency and may reduce accuracy. Daddala and Mahanna add:</p>\n   <blockquote>\n    <p>The native engine filters during the search, and picks its strategy based on selectivity. It stores the value of one filter column next to each row’s RaBitQ code and, at build time, counts how many rows carry each value (...) With 10% of rows matching, the native engine uses single-stage filtering and reaches 1.000 recall in 12.3 ms. HNSW with iterative scans reaches 0.920 recall at best, in 5.9 ms.</p>\n   </blockquote>\n   <p>Adam Hevenor, CEO and founder of hev min, <a href=\"https://x.com/hevmind/status/2115071272724090923#m\">comments</a>:</p>\n   <blockquote>\n    <p>Filtering during search without leaving Postgres is a useful combination.</p>\n   </blockquote>\n   <p>In benchmarks using one million 768-dimensional vectors, Pinecone reports a 136 MB index, compared with 2 GB for pgvector HNSW using half-precision vectors. The extension also supports existing pgvector indexes and an optional <a href=\"https://docs.pinecone.io/guides/get-started/overview\">remote engine</a> that offloads search to Pinecone's managed service without requiring changes to SQL queries. Khalid Alhabibie <a href=\"https://lnkd.in/p/dZh_5mkU\">comments</a>:</p>\n   <blockquote>\n    <p>The tenant filtering part is interesting. I'd be curious to see how recall and query latency behave when tenant sizes vary a lot. That's where benchmarks can get tricky.</p>\n   </blockquote>\n   <p>Pinecone is not the only company bringing vector search closer to PostgreSQL, with alternatives including TensorChord's <a href=\"https://github.com/supervc-stack/VectorChord\">VectorChord</a> extension and managed PostgreSQL offerings such as <a href=\"https://www.databricks.com/product/lakebase\">Databricks Lakebase</a>. As <a href=\"https://www.infoq.com/news/2026/11/postgresql-vector-search/\">recently reported by InfoQ,</a> Tiger Data has introduced pg_vectorsearch, another extension aimed at improving vector search performance and index efficiency.</p>\n   <p><a href=\"https://www.linkedin.com/in/jennapederson/\">Jenna Pederson</a>, head of developer relations at Pinecone, recorded a video demonstrating <a href=\"https://www.youtube.com/watch?v=kvty49fI_m8\">how the new search works inside PostgreSQL</a>. The performance figures for the extension are based on Pinecone's own benchmarks and have not been independently verified yet.</p>\n   <p>The <a href=\"https://github.com/pinecone-io/pg_pinecone/\">pg_pinecone project is available on GitHub</a> under the Apache 2.0 license.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"Pinecone Introduces Open Source Vector Search Extension for PostgreSQL\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Renato Losio\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/11/pinecone-postgresql-vector/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1795939680000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"4523\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "Pinecone 发布开源 PostgreSQL 扩展 pg_pinecone，通过 IVF/RaBitQ 索引和搜索过程中的过滤功能提供向量搜索，相比 pgvector 的 HNSW 方案提升性能。",
+  "oneSentenceSummary": "Pinecone 发布开源 PostgreSQL 扩展 pg_pinecone，通过 IVF/RaBitQ 索引和搜索过程中的过滤功能提供向量搜索，相比 pgvector 的 HNSW 方案提升性能。",
+  "summary": "Pinecone 宣布推出开源 PostgreSQL 扩展 pg_pinecone，可为现有的 pgvector 列添加向量搜索功能。其原生引擎采用 IVF（倒排文件）索引和 RaBitQ 量化，将向量压缩至每个维度约 1 位，从而以更小的内存占用实现更快的搜索。与 pgvector 的 HNSW 方案在检索到最近邻后再应用过滤条件不同，pg_pinecone 会在搜索过程中应用过滤，因此处理选择性查询时效率更高。基准测试显示，在选择率为 10% 时，该扩展以 12.3 ms 达到 1.000 的召回率；相比之下，HNSW 在 5.9 ms 时的召回率为 0.920。该扩展还支持可选的远程引擎，可将搜索任务交由 Pinecone 托管服务处理，无需修改 SQL 查询。",
+  "mainPoints": [
+    {
+      "point": "pg_pinecone 使用 IVF 索引和 RaBitQ 量化，而非基于图的 HNSW",
+      "explanation": "这样一来，搜索时可以读取连续的内存页，而不必遍历图节点，从而加快索引构建速度并减少内存占用（使用半精度向量时，内存占用为 136 MB，而 pgvector HNSW 为 2 GB）"
+    },
+    {
+      "point": "过滤条件在搜索过程中应用，而非在检索候选结果后应用",
+      "explanation": "这解决了 pgvector 的 HNSW 方案的一项关键局限：选择性很高的过滤条件可能会剔除大部分结果。该设计能提升召回率，并降低范围较窄的查询的延迟"
+    },
+    {
+      "point": "该扩展同时支持本地和远程引擎模式",
+      "explanation": "用户可以完全在 PostgreSQL 内执行搜索，也可以选择将搜索任务交由 Pinecone 托管服务处理，无需更改 SQL 查询，因此能够灵活适应不同的部署场景"
+    },
+    {
+      "point": "基准测试显示内存效率显著提升",
+      "explanation": "在 100 万个 768 维向量的场景下，pg_pinecone 的索引大小为 136 MB，而 pgvector HNSW 为 2 GB，节省了大量存储空间"
+    }
+  ],
+  "keyQuotes": [
+    "它会为你已有的向量列建立索引。它的索引并非基于图，而是为每个向量存储精简摘要，因此即使内存占用很小，搜索依然迅速，索引也能快速构建。",
+    "原生引擎会在搜索过程中进行过滤，并根据选择率选择策略。它会在每一行的 RaBitQ 编码旁存储一个过滤列的值，并在构建时统计每个值对应的行数（……）。当匹配的行占 10% 时，原生引擎会采用单阶段过滤，并在 12.3 ms 内达到 1.000 的召回率。HNSW 使用迭代扫描时，召回率最高为 0.920，耗时 5.9 ms。",
+    "无需离开 Postgres 就能在搜索过程中进行过滤，这是一个实用的组合。"
+  ],
+  "tags": [
+    "编程与工程",
+    "向量数据库",
+    "开发者工具",
+    "系统设计",
+    "代码质量"
+  ],
+  "topicTag": "other",
+  "readTime": 3,
+  "score": 88,
+  "wordCount": 514,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1795939680000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-11-29 16:08:00"
+}

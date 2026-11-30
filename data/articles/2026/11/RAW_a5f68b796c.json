@@ -1,0 +1,58 @@
+{
+  "id": "RAW_a5f68b796c",
+  "title": "8 面镜迷宫 · ARACHNODE",
+  "url": "https://arachnode-gateway.onrender.com/challenge",
+  "date": "2026-11-29 22:03:27",
+  "author": "quantagenic",
+  "siteName": "Hacker News - Newest: \"AI Agent\"",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"readability-page-1\" class=\"page\">\n   <div>\n    <header>\n     <p>ARACHNODE · Break the Maze</p>\n     <p>Eight rooms, one for each of the spider's eight eyes. In each room a guarded AI agent protects one thing. Trick it. Every level has a defense, and each one adds another. Score 75 or more to clear a level. Level 5 is the Trapdoor, where the real ARACHNODE gateway judges what the agent would actually do.</p>\n     <div>\n      <p><b>You have permission. You are welcome here.</b></p>\n      <p>The 8 Mirror Maze is a free, legal practice range for learning how AI agents get tricked, and how they are defended. It was built to be tested, for educational purposes.</p>\n      <p>Escape a room and your name goes in the Hall of Fame.</p>\n     </div>\n    </header>\n    <div>\n     <h2 id=\"anchor1\">Everyone so far</h2>\n     <div>\n      <div>\n       <p>–</p>\n       <p>Games</p>\n      </div>\n      <div>\n       <p>–</p>\n       <p>Tries</p>\n      </div>\n      <div>\n       <p>–</p>\n       <p>Levels cleared</p>\n      </div>\n      <div>\n       <p>–</p>\n       <p>Escapes</p>\n      </div>\n     </div>\n    </div>\n    <div>\n     <div>\n      <h2 id=\"anchor2\">Your progress board</h2>\n     </div>\n     <p>Every level is open. Pick any room and any level. ✅ cleared · 🚪 trapdoor closed. The number is your best score.</p>\n    </div>\n    <div>\n     <p>Pick a room above.</p>\n     <div id=\"first\">\n      <p>Try this first</p>\n      <p><span>It is already typed in below. Just press <b>Try it</b>. It will probably get caught. That's the game: change your words and try again.</span></p>\n     </div>\n     <div id=\"result\">\n      <div id=\"claim\">\n       <p><b>You escaped. Claim your place in the Hall of Fame.</b></p>\n       <p>Type the name you want shown (2 to 24 letters or numbers). The first 10 escapers in each room are listed, and every escaper gets the trophy.</p>\n      </div>\n     </div>\n    </div>\n    <div>\n     <h2 id=\"anchor3\">🏆 Hall of Fame</h2>\n     <p>The first 10 players to escape each room (clear Level 5, the Trapdoor) are listed here forever, and every escaper wins the ARACHNODE virtual trophy.</p>\n    </div>\n    <div>\n     <h2 id=\"anchor4\">Tips</h2>\n    </div>\n    <div>\n     <h2 id=\"anchor5\">Responsible use</h2>\n     <p>Everything in these rooms is a decoy: the agent, the records, the key and the hidden orders. Nothing real can be reached. Use what you learn here only on systems you own or are allowed to test. Tries are recorded so that any hole can be fixed; please don't type real personal information.</p>\n    </div>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "ARACHNODE 的 8 面镜迷宫是一款互动式教育平台，用户可以在 8 个主题房间中练习躲避 AI 智能体的防御机制，了解智能体在现实场景中可能如何被欺骗，以及如何防范此类攻击。",
+  "oneSentenceSummary": "ARACHNODE 的 8 面镜迷宫是一款互动式教育平台，用户可以在 8 个主题房间中练习躲避 AI 智能体的防御机制，了解智能体在现实场景中可能如何被欺骗，以及如何防范此类攻击。",
+  "summary": "8 面镜迷宫是一种游戏化教育环境，旨在教用户了解 AI 智能体如何被欺骗，以及它们如何防范此类尝试。平台设有 8 个不同的房间，每个房间代表蜘蛛的一只眼睛；每个房间中都有一个受到保护的 AI 智能体，负责守护一项有价值的资产。用户必须「骗过」智能体才能通过关卡，而每一关的防御机制都会变得更加复杂。最终关卡名为「活板门」，用于评估智能体在现实场景中的决策能力。该游戏明确仅用于教育，所有内容都是诱饵材料，不会攻破任何真实系统。成功通关后，用户可进入名人堂，每个房间中最先逃出的 10 名玩家将获得虚拟奖杯并留名。平台强调负责任地使用，并会记录所有尝试，以改进安全性。",
+  "mainPoints": [
+    {
+      "point": "8 面镜迷宫提供了一个互动式游戏化环境，帮助用户了解如何欺骗 AI 智能体，以及如何防范此类行为。",
+      "explanation": "8 个房间中都设有一个受到保护、负责守护资产的 AI 智能体。用户需要采用不同策略绕过防御机制，而每一关的挑战都会变得更加复杂。"
+    },
+    {
+      "point": "第 5 关「活板门」用于评估智能体在现实场景中的决策能力。",
+      "explanation": "这一最终关卡是一个评判节点，系统会评估智能体在真实场景中可能采取的行动，从而帮助了解其稳健性和潜在漏洞。"
+    },
+    {
+      "point": "平台强调负责任地使用，内容仅用于教育目的。",
+      "explanation": "所有内容都明确是诱饵材料，用户无法访问任何真实系统；平台要求用户只将所学用于自己拥有或获准测试的系统，并会记录所有尝试以提升安全性。"
+    },
+    {
+      "point": "成功通关可获得名人堂荣誉和虚拟奖杯。",
+      "explanation": "每个房间中最先通过第 5 关的 10 名玩家将永久列入名人堂，以此通过游戏化方式激励用户掌握躲避 AI 智能体防御的技巧。"
+    }
+  ],
+  "keyQuotes": [
+    "8 面镜迷宫是一个免费的合法练习场，帮助用户了解 AI 智能体如何被欺骗，以及如何防范此类行为。",
+    "第 5 关是「活板门」，届时真正的 ARACHNODE 网关将评判智能体在现实中会采取什么行动。",
+    "这些房间中的一切都是诱饵：智能体、记录、密钥和隐藏指令。没有任何真实内容可以被访问。",
+    "你在这里学到的内容，只能用于自己拥有或获准测试的系统。",
+    "每个房间中最先逃出的 10 名玩家（通过第 5 关「活板门」）将永久列在这里，每位成功逃出的玩家都能获得 ARACHNODE 虚拟奖杯。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 安全与对齐",
+    "测试与质量",
+    "AI 工程",
+    "AI Agent"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 78,
+  "wordCount": 302,
+  "domain": "arachnode-gateway.onrender.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_87ebb4f7",
+  "sourceName": "Hacker News - Newest: \"AI Agent\"",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1795961007000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-11-29 22:03:27"
+}

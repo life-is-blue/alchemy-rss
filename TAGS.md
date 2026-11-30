@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-11-30 06:22:42 | [返回首页](/README.md)
+**更新时间**: 2026-11-30 13:01:53 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (17948)
+- [AI & 大模型](#ai-llm) (17973)
 - [软件架构](#architecture) (27)
 - [前端与全栈](#frontend-fullstack) (1041)
 - [DevOps](#devops) (883)
 - [产品与商业](#product-business) (51)
-- [其他](#other) (7305)
+- [其他](#other) (7333)
 
 
 ---
@@ -43,7 +43,7 @@
 - [研究加速：参差不齐的前沿](https://openai.com/index/research-acceleration-jagged-frontier) - AI 精选
 - [管理前沿-AI-风险：从训练到部署](https://openai.com/index/managing-frontier-ai-risk) - AI 精选
 
-- [查看全部 17948 篇...](/details/tags/ai-llm.md)
+- [查看全部 17973 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7305 篇...](/details/tags/other.md)
+- [查看全部 7333 篇...](/details/tags/other.md)
 
 

@@ -1,0 +1,52 @@
+{
+  "id": "RAW_299a79b9f3",
+  "title": "Lenny 的播客：编程问题已解决——接下来该做什么？——Simon Willison",
+  "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "date": "2026-11-30 07:58:09",
+  "author": "Simon Willison",
+  "siteName": "Simon Willison's Weblog",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"entry entryPage\">\n   <p class=\"mobile-date-eyebrow\">29th November 2026 - Link Blog</p>\n   <div data-permalink-context=\"/2026/Nov/29/lennys-podcast/\">\n    <p><strong><a href=\"https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do\">Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison</a></strong>. I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to <a href=\"https://simonwillison.net/2026/Apr/2/lennys-podcast/\">our conversation back in April</a>. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.</p>\n    <p>At one point Lenny asked me if I think we will continue to need experienced engineers, and I said:</p>\n    <blockquote>\n     <p>There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]</p>\n     <p>But the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well.</p>\n    </blockquote>\n    <p>We covered a whole lot of ground in the episode. Here's <a href=\"https://www.youtube.com/watch?v=izuAcwXLDso\">the YouTube version</a>:</p>\n    <p><lite-youtube videoid=\"izuAcwXLDso\" js-api=\"js-api\" title=\"Coding is solved: Now what do we do?\" playlabel=\"Play: Coding is solved: Now what do we do?\"> </lite-youtube></p>\n    <p>Here's a Claude-assisted index of other interesting topics we covered:</p>\n    <ul>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=437s\">7:17</a> AI mania</li>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=660s\">11:00</a> The game that got fun overnight</li>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=873s\">14:33</a> Maybe robots don't need world models</li>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=1035s\">17:15</a> Finding the beep in the box</li>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=1694s\">28:14</a> The default moat is gone</li>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2058s\">34:18</a> Deep Blue: it doesn't get easier, you just get faster</li>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2230s\">37:10</a> The job is management now</li>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2426s\">40:26</a> Has any career been upended this quickly?</li>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2673s\">44:33</a> OpenAI accidentally hacking Hugging Face</li>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=2965s\">49:25</a> The million fridges problem</li>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3179s\">52:59</a> The Challenger disaster that didn't happen: prompt injection</li>\n     <li><a href=\"https://www.youtube.com/watch?v=izuAcwXLDso&amp;t=3889s\">1:04:49</a> Agents don't have agency</li>\n    </ul>\n    <p></p>\n   </div>\n   <p class=\"edit-page-link\" data-admin-url=\"/admin/blog/blogmark/9765/\" style=\"display: none;\"></p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Simon Willison 在 Lenny 的播客中探讨了编程智能体时代软件工程师角色的变化，并指出，尽管手动编写代码的重要性正在减弱，工程判断力依然至关重要。",
+  "oneSentenceSummary": "Simon Willison 在 Lenny 的播客中探讨了编程智能体时代软件工程师角色的变化，并指出，尽管手动编写代码的重要性正在减弱，工程判断力依然至关重要。",
+  "summary": "在这篇文章中，Simon Willison 分享了自己第二次做客 Lenny Rachitsky 播客时的精彩内容。对话聚焦于过去一年中，编程智能体的广泛应用如何改变软件工程。Willison 探讨了经验丰富的工程师是否仍有必要这一问题，并指出，尽管敲代码正变得不再那么核心，但判断项目是否可行、权衡不同方案、保障性能与安全等职责比以往更加重要。他强调，正是技术专长让工程师能够有效运用 AI 智能体，为他人构建可靠的软件。文章还附有节目内容的时间戳索引，涉及 AI 热潮、机器人技术、提示词注入以及 AI 智能体的本质等丰富话题。",
+  "mainPoints": [
+    {
+      "point": "软件工程的核心职责正从手动实现转向高层次判断。",
+      "explanation": "尽管手动编写代码的能力不再像过去那样重要，工程师仍不可或缺：他们需要判断哪些东西可以构建、评估各种取舍、保障性能并维护安全。"
+    },
+    {
+      "point": "技术专长能显著提升运用 AI 编程智能体的能力。",
+      "explanation": "Willison 认为，正是他的工程背景，让他能够如此迅速且有效地使用这些工具，也让专业软件开发有别于仅供个人使用的简单应用。"
+    },
+    {
+      "point": "播客涵盖了 AI 行业变革与哲学问题的广泛议题。",
+      "explanation": "讨论内容包括传统竞争壁垒的消失、新型工程岗位偏重管理的特点，以及 AI 智能体与真正自主性的区别。"
+    }
+  ],
+  "keyQuotes": [
+    "唯一正在逐渐消失的，大概就是坐下来把代码一行行敲出来的能力。",
+    "但我之所以能如此迅速地操作这些工具，正是因为我具备工程技能。",
+    "我很难想象这样一种未来：一个不了解技术进展、也不是专业人士的人，能够创造出不仅适合自己使用、也适合他人使用的软件。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 编程",
+    "AI Agent",
+    "职业成长",
+    "安全"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 82,
+  "wordCount": 348,
+  "domain": "simonwillison.net",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_7808b7",
+  "sourceName": "Simon Willison's Weblog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1795996689000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-11-30 07:58:09"
+}
