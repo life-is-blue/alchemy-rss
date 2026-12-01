@@ -1,0 +1,62 @@
+{
+  "id": "RAW_06982f1a2b",
+  "title": "Java 新闻综述：Quarkus 4.0、Hibernate Reactive 5、Apache Juneau 10、Vector API、Lottie4J",
+  "url": "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/",
+  "date": "2026-12-01 01:00:00",
+  "author": "Michael Redlich",
+  "siteName": "InfoQ",
+  "content": null,
+  "aiSummary": "本周 Java 新闻综述涵盖面向 JDK 28 提出的 Vector API、Quarkus 4.0、Hibernate Reactive 5.0 和 Apache Juneau 10.0 正式发布、Lottie4J 性能提升更新，以及 Kotlin Security Newsletter 的推出。",
+  "oneSentenceSummary": "本周 Java 新闻综述涵盖面向 JDK 28 提出的 Vector API、Quarkus 4.0、Hibernate Reactive 5.0 和 Apache Juneau 10.0 正式发布、Lottie4J 性能提升更新，以及 Kotlin Security Newsletter 的推出。",
+  "summary": "本期综述聚焦 Java 生态的多项重要进展：Vector API 被提议纳入 JDK 28，并新增对 16-bit 浮点向量的支持。Quarkus 4.0 支持 HTTP/3，并更新至 Jakarta CDI 5.0；Hibernate Reactive 5.0 扩展了 JBang 模板，并与 ORM 的时区处理方式保持一致。Apache Juneau 10.0 新增基于视图的投影和对多种新格式的支持，Lottie4J 1.5.0 则显著提升了动画播放性能。此外，Kotlin Security Newsletter 正式推出，用于追踪 Kotlin 生态中的安全修复。",
+  "mainPoints": [
+    {
+      "point": "Vector API 被提议纳入 JDK 28",
+      "explanation": "JEP 548 已提升至「提议纳入」JDK 28 的阶段，并新增对 Vector<Float16> 向量的支持。在 Project Valhalla 的相关特性可供集成之前，该 API 将继续处于孵化阶段。"
+    },
+    {
+      "point": "Quarkus 4.0 正式发布",
+      "explanation": "Quarkus 4.0 新增 HTTP/3 扩展，更新至 Jakarta CDI 5.0，并默认在 REST 端点启用虚拟线程。这是两年来的一次重大更新。"
+    },
+    {
+      "point": "Hibernate Reactive 5.0 和 5.1.0.CR3",
+      "explanation": "5.0.0.Final 已发布，此外还有 5.1.0.CR3。后者扩展了面向 Oracle 和 SQL Server 的 JBang 模板，并使 time_zone 属性与 Hibernate ORM 标准保持一致。"
+    },
+    {
+      "point": "Apache Juneau 10.0.0",
+      "explanation": "此版本在对整个代码库进行大幅清理后，新增基于视图的投影、对 CBOR 和 Hjson 等新格式的支持，以及新的 @ConfigProperties 注解。"
+    },
+    {
+      "point": "Lottie4J 1.5.0 提升性能",
+      "explanation": "此次更新显著改善动画播放性能，在 Apple M2 Max 硬件上的帧率从 3 FPS 提升至 60 FPS。"
+    },
+    {
+      "point": "Kotlin Security Newsletter 推出",
+      "explanation": "由于 2026 年 CVE 数量较多，JetBrains 推出了月刊，用于追踪 Kotlin 生态中的安全修复。"
+    }
+  ],
+  "keyQuotes": [
+    "「该 JEP 提议进行第 13 轮孵化，并带来一项值得关注的变化；此前 12 轮孵化分别在 JDK 16 至 JDK 27 中完成。」 「Quarkus 4.0 新增 Quarkus HTTP/3 扩展，用户可选择启用 HTTP/3，以支持 HTTP 服务器和 REST Client。」 「5.0.0.Final 是最后一个版本，现已宣布停止维护。」 「此版本使用 SonarQube 和 SonarLint 对整个代码库进行了大规模清理。」 「此次更新显著改善动画播放性能，在 Apple M2 Max 硬件上的帧率从 3 FPS 提升至 60 FPS。」 「由于 2026 年发布的 CVE 数量异常之多，JetBrains 推出了首期 Kotlin Security Newsletter。」"
+  ],
+  "tags": [
+    "编程与工程",
+    "安全",
+    "性能优化",
+    "开源项目",
+    "后端开发"
+  ],
+  "topicTag": "other",
+  "readTime": 3,
+  "score": 88,
+  "wordCount": 681,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796058000000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-01 01:00:00"
+}

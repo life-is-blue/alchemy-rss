@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-01 01:44:31 | [返回首页](/README.md)
+**更新时间**: 2026-12-01 16:04:46 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (17973)
+- [AI & 大模型](#ai-llm) (18017)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1041)
-- [DevOps](#devops) (883)
+- [前端与全栈](#frontend-fullstack) (1043)
+- [DevOps](#devops) (884)
 - [产品与商业](#product-business) (51)
-- [其他](#other) (7333)
+- [其他](#other) (7336)
 
 
 ---
@@ -22,6 +22,11 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [Hugging-Face-开源现状：2026-年秋季](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) - AI 精选
+- [发现并修复服务器固件中一个存在-18-年的漏洞](https://www.anthropic.com/research/server-firmware-vulnerability) - AI 精选
+- [在-Qwen-的半年研究:走向模型原生的视觉-Token-压缩](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247521711&idx=1&sn=771ed6a2dfadc4de5ffa948dc8ce48fc) - AI 精选
+- [AutoFA：迈向有针对性的-AI-改进](https://huggingface.co/blog/nvidia/autofa) - AI 精选
+- [从音频创作走向专业生产｜Seed-Audio-1.5-正式发布](https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&mid=2247494880&idx=1&sn=122dbb1505df4bcdbdfc6aae371c3982) - AI 精选
 - [代码驱动的-AI-插画比专用图像模型生成的图片更实用](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) - AI 精选
 - [MiniMax-Research：重新思考软件保护的新范式](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489332&idx=1&sn=e12ee76871439190e92ae2a7232ba809) - AI 精选
 - [Manus-联创张涛北大复盘：为何-Agent-时代免费补贴必死？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247669822&idx=1&sn=016076ac10a9a95b30ab500a364354ab) - AI 精选
@@ -37,13 +42,8 @@
 - [应对对抗性蒸馏](https://openai.com/index/combatting-adversarial-distillation) - AI 精选
 - [Hy4-正式版开源：多模态-MoE，770B-激活-49B，首次新增视觉能力！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247515963&idx=1&sn=d82e7d4f23e0719fbd137e2072eec688) - AI 精选
 - [将-Linear-的-GTM-扩展至-$100M-ARR——Cristina-Cordova，COO——Latent-Space](https://latent.space/p/linear-scaling/) - AI 精选
-- [驯服临床幻觉：我们如何借助-AWS-Bedrock-和向量消歧，将患者口语表达映射到-350，000+-个-SNOMED-CT-概念](https://dev.to/saif_urrahman/taming-clinical-hallucinations-how-we-mapped-colloquial-patient-slang-to-350000-snomed-ct-22pk) - AI 精选
-- [构建-Sashiko：智能体代码审查系统的经验](https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system/) - AI 精选
-- [Gemini-4-Neon-正式发布](https://deepmind.google/blog/introducing-gemini-4-neon/) - AI 精选
-- [研究加速：参差不齐的前沿](https://openai.com/index/research-acceleration-jagged-frontier) - AI 精选
-- [管理前沿-AI-风险：从训练到部署](https://openai.com/index/managing-frontier-ai-risk) - AI 精选
 
-- [查看全部 17973 篇...](/details/tags/ai-llm.md)
+- [查看全部 18017 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【第-3606-期】vivo-前端三剑客发展历程及原理揭秘](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277798&idx=1&sn=f595cc4365c163ce75cfc2c7572f2989) - 编程 精选
 - [从-58MB-到-2.6MB：我是如何将-React-官网性能提升-95%-的](https://juejin.cn/post/7566820121459294214) - 编程 精选
 
-- [查看全部 1041 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1043 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -130,7 +130,7 @@
 - [介绍-EmDash-——-WordPress-的精神继任者，解决插件安全问题](https://blog.cloudflare.com/emdash-wordpress/) - 编程 精选
 - [如何自建邮件服务器](https://blog.miguelgrinberg.com/post/how-to-host-your-own-email-server) - 编程 精选
 
-- [查看全部 883 篇...](/details/tags/devops.md)
+- [查看全部 884 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7333 篇...](/details/tags/other.md)
+- [查看全部 7336 篇...](/details/tags/other.md)
 
 
