@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-01 16:04:46 | [返回首页](/README.md)
+**更新时间**: 2026-12-02 15:24:24 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18017)
+- [AI & 大模型](#ai-llm) (18039)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1043)
-- [DevOps](#devops) (884)
+- [前端与全栈](#frontend-fullstack) (1044)
+- [DevOps](#devops) (885)
 - [产品与商业](#product-business) (51)
-- [其他](#other) (7336)
+- [其他](#other) (7342)
 
 
 ---
@@ -22,6 +22,12 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [CellGemma：预测细胞响应，助力加速癌症研究](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) - AI 精选
+- [推出-DR-Tulu-2：在多样化模拟环境中训练的开放式深度研究智能体](https://huggingface.co/blog/allenai/dr-tulu2) - AI 精选
+- [通过配置进行-Harness-工程：VAKRA-给-CUGA-带来的启示](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) - AI 精选
+- [投-500-万美元换-1000-万-ARR，联创却说“工具产品绝对不赚钱”?](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247523492&idx=2&sn=c9da3ed1d30421eb7ccd1ec0ffa66c72) - AI 精选
+- [HyBioBench-发布：面向真实生命科学研究的智能体评测基准](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499173&idx=1&sn=e5da207dace717f1419b34eb7eea7e0d) - AI 精选
+- [“大多数在岗机器人都是负资产！”从美国终身副教授到具身创业者，张巍直面三大终极拷问](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247669886&idx=1&sn=dd4dcf74049f06fb78dece2be05a037d) - AI 精选
 - [Hugging-Face-开源现状：2026-年秋季](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) - AI 精选
 - [发现并修复服务器固件中一个存在-18-年的漏洞](https://www.anthropic.com/research/server-firmware-vulnerability) - AI 精选
 - [在-Qwen-的半年研究:走向模型原生的视觉-Token-压缩](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247521711&idx=1&sn=771ed6a2dfadc4de5ffa948dc8ce48fc) - AI 精选
@@ -36,14 +42,8 @@
 - [让-Hy4-flash-吐字提速-4.2-倍，混元-DFly2-开源](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499116&idx=1&sn=5e8af49c48d4b3c1d7e06b98d6114160) - AI 精选
 - [用-Mass-Spec-Skills-为-Antigravity-识别分子](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/) - AI 精选
 - [Hy4-flash-本地部署：让大模型跑在个人设备上](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499086&idx=1&sn=2621d76c5d058dc9b5b0236f602c4895) - AI 精选
-- [继黎曼猜想后，Claude-给出-VP≠VNP-证明！通过-Lean-4-形式化验证](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075852&idx=2&sn=b43990c90fd68a8fbf4fbe9d6d16f15b) - AI 精选
-- [GLM-5.4：瞄向泛-Coding，首个-Loop-Transformer-带来的惊喜](https://mp.weixin.qq.com/s?__biz=MzkyMzI3NzQ0Mg==&mid=2247494345&idx=1&sn=0ea26a769f134fefec42e33d59558c73) - AI 精选
-- [大模型开始「自己改写自己」了：不用训练，越改越强](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724047&idx=1&sn=0f7d52679594b122f1f23b720546bde7) - AI 精选
-- [应对对抗性蒸馏](https://openai.com/index/combatting-adversarial-distillation) - AI 精选
-- [Hy4-正式版开源：多模态-MoE，770B-激活-49B，首次新增视觉能力！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247515963&idx=1&sn=d82e7d4f23e0719fbd137e2072eec688) - AI 精选
-- [将-Linear-的-GTM-扩展至-$100M-ARR——Cristina-Cordova，COO——Latent-Space](https://latent.space/p/linear-scaling/) - AI 精选
 
-- [查看全部 18017 篇...](/details/tags/ai-llm.md)
+- [查看全部 18039 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【第-3606-期】vivo-前端三剑客发展历程及原理揭秘](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277798&idx=1&sn=f595cc4365c163ce75cfc2c7572f2989) - 编程 精选
 - [从-58MB-到-2.6MB：我是如何将-React-官网性能提升-95%-的](https://juejin.cn/post/7566820121459294214) - 编程 精选
 
-- [查看全部 1043 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1044 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -130,7 +130,7 @@
 - [介绍-EmDash-——-WordPress-的精神继任者，解决插件安全问题](https://blog.cloudflare.com/emdash-wordpress/) - 编程 精选
 - [如何自建邮件服务器](https://blog.miguelgrinberg.com/post/how-to-host-your-own-email-server) - 编程 精选
 
-- [查看全部 884 篇...](/details/tags/devops.md)
+- [查看全部 885 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7336 篇...](/details/tags/other.md)
+- [查看全部 7342 篇...](/details/tags/other.md)
 
 

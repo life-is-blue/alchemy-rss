@@ -1,0 +1,60 @@
+{
+  "id": "RAW_db1b9bb7cd",
+  "title": "Hugging Face 推出 Harness 适配器，让开源模型适配智能体运行时",
+  "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/",
+  "date": "2026-12-01 18:08:00",
+  "author": "Daniel Dominguez",
+  "siteName": "InfoQ",
+  "content": null,
+  "aiSummary": "Hugging Face 发布 Harness 适配器——在特定智能体运行时中通过 RL 训练的 LoRA 微调适配器，可让 Qwen3.8-27B 专门适配编程智能体，在 SWE-bench Pro 上实现最高 64.7% 的 pass@1，同时减少 Token 用量。",
+  "oneSentenceSummary": "Hugging Face 发布 Harness 适配器——在特定智能体运行时中通过 RL 训练的 LoRA 微调适配器，可让 Qwen3.8-27B 专门适配编程智能体，在 SWE-bench Pro 上实现最高 64.7% 的 pass@1，同时减少 Token 用量。",
+  "summary": "Hugging Face 推出 Harness 适配器：在特定智能体 Harness 中通过强化学习训练的小型 LoRA 适配器，同时冻结基础模型。该方法针对通用模型与智能体专属性能之间的差距，在 Pi、OpenCode 和 Hermes Agent 运行时中为 Qwen3.8-27B 训练适配器。结果显示性能显著提升：Terminal-Bench 2.1 上的 pass@1 从 39% 提高到 55%，Token 用量减少 40%；在 Pi 环境下，SWE-bench Pro hard-51 的成绩则从 39.2% 提升至 64.7%。训练使用 TRL 的 AsyncGRPOTrainer 和 OpenEnv 的 Harbor，并将适配器串接成 rank-96 超级适配器。团队强调，由于各 Harness 的上下文处理方式不同，不应跨 Harness 比较适配器；如果只使用一种 Harness，专用适配器通常比合并版本表现更好。",
+  "mainPoints": [
+    {
+      "point": "Harness 适配器是在特定智能体 Harness 中通过 RL 训练的 LoRA 微调适配器，训练时基础模型保持冻结",
+      "explanation": "这种专门化方法能让模型针对各个 Harness 的具体工具调用模式和上下文处理方式进行优化，而不是只学习通用的智能体接口。"
+    },
+    {
+      "point": "Pi Harness 适配器在 SWE-bench Pro hard-51 上实现 64.7% 的 pass@1，高于此前的 39.2%；每项任务的 Token 用量也从 2.9K 降至 1.5K",
+      "explanation": "该适配器通过内化 Pi Harness 的上下文压缩行为和工具交互模式，减少工具调用次数，并提高首次尝试成功的概率。"
+    },
+    {
+      "point": "由三个专用 LoRA 串接而成的 rank-96 超级适配器，表现不如单独的 Harness 适配器",
+      "explanation": "社区反馈显示，如果只使用一种 Harness，专用适配器仍然更优；串接可能导致回答过于简短，并泄露推理过程。"
+    },
+    {
+      "point": "训练使用 TRL 的 AsyncGRPOTrainer 和 OpenEnv 的 Harbor，在实际交付版本的 Harness 中运行，并基于记录的 Token 进行训练",
+      "explanation": "与重新实现智能体循环的其他 RL 技术栈不同，这种方法直接针对未经修改的实际运行时进行训练，确保适配器学到真实场景中的行为。"
+    },
+    {
+      "point": "由于各 Harness 的上下文处理机制不同，适配器之间无法直接比较",
+      "explanation": "Pi 默认会压缩上下文，而 OpenCode 和 Hermes 不会，因此跨 Harness 比较性能会产生误导，也可能导致合并后的适配器权重不再有效。"
+    }
+  ],
+  "keyQuotes": [
+    "通用模型在特定编程智能体中运行时，准确率和 Token 效率都还有提升空间。",
+    "RADAR 并不试图广泛取代代码审查，而是针对符合保守安全标准的代码差异实现自动化。",
+    "串接是个很有意思的实验，但并不能让不同 Harness 之间的适配变得毫不费力。"
+  ],
+  "tags": [
+    "编程与工程",
+    "强化学习",
+    "开发者工具",
+    "AI Agent",
+    "开源项目"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 3,
+  "score": 86,
+  "wordCount": 582,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796119680000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-01 18:08:00"
+}

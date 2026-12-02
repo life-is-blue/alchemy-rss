@@ -1,0 +1,61 @@
+{
+  "id": "RAW_624fed53a3",
+  "title": "AWS Strands 团队开源 Factory 智能体，用于自主执行工程工作",
+  "url": "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/",
+  "date": "2026-12-02 03:50:00",
+  "author": "Robert Krzaczyński",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>AWS’s Strands team has open-sourced <a href=\"https://strandsagents.com/blog/introducing-strands-factory/\">Strands Factory</a>, a reference architecture for a software factory built on the Strands Harness and Harness SDK. Arron Bailiss and Murat Kaan Meral describe it as an autonomous agent system for day-to-day engineering work such as triaging issues, reproducing bugs, writing fixes, reviewing pull requests, and scheduled codebase hygiene.</p>\n   <p>Strands Factory deploys into a customer AWS account on Amazon Bedrock AgentCore Runtime. Engineers reach it from GitHub mentions and Actions, Slack, a web UI, a CLI client, and editors over ACP and MCP. Sessions are durable per issue, pull request, Slack thread, or chat. Team and personal memory live in Amazon Bedrock AgentCore Memory. That AgentCore path is how the factory runs, not a hard limit on the <a href=\"https://strandsagents.com/blog/strands-agents-rust-harness-sdk/\">Rust Harness and SDK</a> that Strandly, the team’s own deployment, shipped. Rajdeep Sengupta <a href=\"https://x.com/RajdeepS019/status/2127639705655365901\">asked</a> on X whether those crates work with tooling such as cargo-lambda, or only on AgentCore. Morgan Willis, a principal developer advocate at AWS, <a href=\"https://x.com/MorgantWillis/status/2127738871547072775?a=1hFq0ahG4cVLFYgN-5c&amp;s=20\">replied</a>:</p>\n   <blockquote>\n    <p>It’s an SDK/library, so you can package up your code and run it wherever makes sense for you, including Lambda!</p>\n   </blockquote>\n   <p>Security splits the agent runtime from the sandbox. Credentials, sessions, and memory stay in the agent runtime, which has no shell. Model-written commands run in a sandbox with shell, git, and a persistent workspace, with 40 GiB volumes in the Strands deployment. Without a sandbox, the agent refuses to start. On GitHub, Strandly acts like an outside contributor, with fork-based pull requests, human approval before merge, and factory allow-lists on writes.</p>\n   <p>In practice that covers more than one-off chat tasks. On Strands, the factory reviews pull requests, reproduces bug reports, turns issues into pull requests with tests, ports changes between SDK languages, checks dependency bumps, and drafts release notes. Some of that work runs on a schedule. Reviews are not limited to reading diffs. When the agent suspects a problem, it can run the same experiment against the base and head commits before it posts a finding. Subagents start with a fresh context and a short brief, so a reviewer role does not inherit the author’s full reasoning by default. The orchestrator is expected to synthesize those reports rather than relay them, and to verify the riskiest claims itself.</p>\n   <p>There is no fixed workflow graph. An orchestrator chooses when to spawn subagents, on which model tier, and with which role. Skills carry procedures, roles, and a <code>GOALS.md</code> of acceptance criteria. When the agent stops, a critic with the same tools rechecks claims and can send the work back for up to three attempts.</p>\n   <p>The project is experimental. Protection depends on a dedicated AWS account, a narrowly scoped GitHub identity and branch protection with human approval. Source and CDK stacks are in the Strands <a href=\"https://github.com/strands-agents/devtools\">devtools</a> repository.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"AWS Strands Team Open Sources Factory Agents for Autonomously Driven Engineering Work\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Robert Krzaczyński\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/aws-strands-rust-preview/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796154600000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"4523\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "AWS Strands 团队开源了 Strands Factory，这是一种自主智能体系统参考架构，可通过 Amazon Bedrock AgentCore 上安全、沙箱化的运行环境处理问题分流、Bug 复现、PR 审查和代码库维护等工程任务。",
+  "oneSentenceSummary": "AWS Strands 团队开源了 Strands Factory，这是一种自主智能体系统参考架构，可通过 Amazon Bedrock AgentCore 上安全、沙箱化的运行环境处理问题分流、Bug 复现、PR 审查和代码库维护等工程任务。",
+  "summary": "AWS 的 Strands 团队开源了 Strands Factory，这是一种旨在处理日常工程工作的自主智能体系统参考架构。该系统通过 Amazon Bedrock AgentCore Runtime 部署到客户的 AWS 账户中，并可通过 GitHub、Slack、Web UI、CLI 以及使用 ACP 和 MCP 协议的编辑器访问。它具备持久化会话、团队与个人记忆，以及将智能体运行时与沙箱环境隔离的安全模型。在实际应用中，Strands Factory 可执行问题分流、Bug 复现、编写修复方案、审查拉取请求、在不同 SDK 语言之间移植更改、检查依赖项更新，以及按计划起草发行说明等任务。",
+  "mainPoints": [
+    {
+      "point": "Strands Factory 提供了用于处理工程工作流的自主智能体系统参考架构",
+      "explanation": "该系统通过 Strands Harness 和 SDK 自动执行问题分流、Bug 复现、PR 审查和代码库维护等任务，并部署在客户 AWS 账户的 Amazon Bedrock AgentCore Runtime 上。"
+    },
+    {
+      "point": "通过运行时与沙箱隔离来保障安全，智能体运行时无法访问 Shell",
+      "explanation": "由模型编写的命令会在沙箱中执行，沙箱提供 Shell、Git 和持久化工作区（40 GiB 卷）；凭证、会话和记忆则留在与之隔离的智能体运行时中，而该运行时无法访问 Shell。"
+    },
+    {
+      "point": "编排器会为专业任务动态创建具有独立上下文和角色的子智能体",
+      "explanation": "子智能体会以独立的上下文和任务说明启动，使审查员等角色无需继承作者的推理过程即可开展工作；编排器负责整合报告并核实关键论断。"
+    },
+    {
+      "point": "评论系统会重新核查论断，并可将工作退回进行最多 3 轮迭代",
+      "explanation": "智能体停止工作后，配备相同工具的评论智能体会验证其输出，通过迭代完善形成反馈闭环，提高结果的可靠性。"
+    },
+    {
+      "point": "该项目仍处于实验阶段，防护措施依赖专用 AWS 账户和人工审批流程",
+      "explanation": "投入生产使用需要采用权限范围严格受限的 GitHub 身份、分支保护和人工审批；源代码与 CDK 堆栈由 Strands devtools 代码库维护。"
+    }
+  ],
+  "keyQuotes": [
+    "Strands Factory 会部署到客户 AWS 账户中的 Amazon Bedrock AgentCore Runtime 上",
+    "安全模型将智能体运行时与沙箱隔离。凭证、会话和记忆保留在智能体运行时中，而该运行时无法访问 Shell",
+    "当智能体怀疑存在问题时，可以在发布发现结果前，针对基准提交和当前提交运行相同的实验",
+    "系统没有固定的工作流图。编排器会决定何时创建子智能体、采用哪个模型层级，以及为其分配什么角色"
+  ],
+  "tags": [
+    "编程与工程",
+    "系统设计",
+    "开发者工具",
+    "安全",
+    "测试与质量"
+  ],
+  "topicTag": "other",
+  "readTime": 2,
+  "score": 84,
+  "wordCount": 456,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796154600000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-02 03:50:00"
+}

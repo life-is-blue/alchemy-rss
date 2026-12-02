@@ -1,0 +1,52 @@
+{
+  "id": "RAW_38d9bffb23",
+  "title": "Draftmux：在智能体发出内容前先润色",
+  "url": "https://draftmux.raine.dev/",
+  "date": "2026-12-01 19:29:50",
+  "author": "Hacker News",
+  "siteName": "Hacker News",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"readability-page-1\" class=\"page\">\n   <div>\n    <div>\n     <p><img src=\"https://draftmux.raine.dev/img/app-light.webp\" loading=\"lazy\" alt=\"Draftmux with a pull request description open: Markdown on the left, its GitHub preview in the middle and the agent chat on the right\"> <img src=\"https://draftmux.raine.dev/img/app-dark.webp\" loading=\"lazy\" alt=\"Draftmux with a pull request description open: Markdown on the left, its GitHub preview in the middle and the agent chat on the right\"></p>\n    </div>\n    <section>\n     <div>\n      <div id=\"cta\">\n       <div id=\"cta-download\">\n        <a data-asset=\"mac\" href=\"https://github.com/raine/draftmux/releases/latest\"> Download for macOS </a>\n        <p><span data-version></span>Apple silicon, macOS 11 or later · <a data-asset=\"linux-x86_64\" href=\"https://github.com/raine/draftmux/releases/latest\">Linux</a> · <a data-asset=\"windows\" href=\"https://github.com/raine/draftmux/releases/latest\">Windows</a></p>\n        <p>On macOS, after installing the download, choose Draftmux › Install Command Line Tool… so Pi and Claude Code can run <code>draftmux</code>.</p>\n       </div>\n       <div id=\"install\">\n        <p><span>or from the terminal</span></p>\n        <p><code><span>$</span><span id=\"install-cmd\">curl -fsSL https://raw.githubusercontent.com/raine/draftmux/main/install.sh | sh</span></code></p>\n       </div>\n      </div>\n     </div>\n     <div>\n      <p>Your agent has the context, so it should write the PR description, the issue or the Slack update. However, refining that message with standard agent harness chat UI sucks.</p>\n      <p>Draftmux is an editor for iterating on a message with an agent, next to a live preview of how it will look where it's going.</p>\n     </div>\n    </section>\n    <section>\n     <div>\n      <h2 id=\"anchor1\">Hand-off from your session</h2>\n      <p><code>/draftmux Slack update for the team</code> forks the conversation, and the fork writes the first draft from what you've already discussed.</p>\n     </div>\n     <div>\n      <h2 id=\"anchor2\">Edit beside a preview</h2>\n      <p>Write Markdown and see it as GitHub, Slack, rich text or plain text, the way it will look where it's going.</p>\n     </div>\n     <div>\n      <h2 id=\"anchor3\">Selection actions</h2>\n      <p>Select text to get alternatives, Shorten or Tighten. With text selected, a chat message changes only that part.</p>\n     </div>\n     <div>\n      <h2 id=\"anchor4\">Chat with the draft's agent</h2>\n      <p>Ask for changes in plain words. The agent knows the session the draft came from.</p>\n     </div>\n     <div>\n      <h2 id=\"anchor5\">Copy or hand back</h2>\n      <p>Copy formatted for the target with ⌘⇧C, or tell your agent \"done, file the issue\".</p>\n     </div>\n     <div>\n      <h2 id=\"anchor6\">Edit files</h2>\n      <p><code>draftmux README.md</code> opens a file as a draft, with its own agent session in the file's directory.</p>\n     </div>\n    </section>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Draftmux 是一款适用于 macOS/Linux/Windows 的工具，开发者可以通过实时预览来润色 AI 生成的内容，例如 PR 描述和 Slack 更新，并与生成原文的智能体协作迭代编辑。",
+  "oneSentenceSummary": "Draftmux 是一款适用于 macOS/Linux/Windows 的工具，开发者可以通过实时预览来润色 AI 生成的内容，例如 PR 描述和 Slack 更新，并与生成原文的智能体协作迭代编辑。",
+  "summary": "Draftmux 是一款跨平台编辑器，专为润色 AI 生成的消息而设计，例如拉取请求描述、问题摘要和 Slack 更新。它提供分栏界面，用户可以编辑 Markdown，并实时预览内容在 GitHub、Slack 或纯文本中的呈现效果。该工具集成了 Pi 和 Claude Code，智能体可以根据现有对话生成初稿。用户可以基于当前会话创建分支草稿，选中文本以请求替代表述、缩短或精简内容，也可以针对具体修改与智能体交流。Draftmux 还支持直接打开文件并将其作为草稿，每份草稿都有独立的智能体会话，从而简化 AI 辅助文档和沟通内容的润色流程。",
+  "mainPoints": [
+    {
+      "point": "Draftmux 提供实时预览编辑器，方便润色 AI 生成的内容",
+      "explanation": "用户可以编辑 Markdown，并即时查看内容在 GitHub、Slack 或纯文本中的呈现效果，无需在聊天界面和目标平台之间来回切换。"
+    },
+    {
+      "point": "集成 Pi 和 Claude Code，支持智能体辅助起草",
+      "explanation": "安装命令行工具后，智能体可以根据现有对话生成初稿，用户随后可在 Draftmux 界面中反复润色。"
+    },
+    {
+      "point": "通过选区操作精准编辑特定文本",
+      "explanation": "用户可以选中文本，请求替代表述、缩短或精简内容；修改只会应用于选中的部分，而不会重写整条消息。"
+    }
+  ],
+  "keyQuotes": [
+    "Draftmux 是一款编辑器，让你可以与智能体一起迭代修改消息，同时在旁边实时预览消息最终呈现的效果。",
+    "编写 Markdown，并查看它在 GitHub、Slack、富文本或纯文本中的呈现效果，也就是它最终发布后的样子。",
+    "选中文本，即可获取替代表述、缩短内容或精简措辞。"
+  ],
+  "tags": [
+    "编程与工程",
+    "开发者工具",
+    "AI 编程",
+    "命令行与终端",
+    "开源项目"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 1,
+  "score": 85,
+  "wordCount": 225,
+  "domain": "draftmux.raine.dev",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_318e45",
+  "sourceName": "Hacker News",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796124590000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-01 19:29:50"
+}
