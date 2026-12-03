@@ -1,0 +1,61 @@
+{
+  "id": "RAW_490f6430ee",
+  "title": "Datadog Java 现状报告",
+  "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/",
+  "date": "2026-12-03 00:00:00",
+  "author": "Ben Evans",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>Datadog, a leading observability company, have released a <a href=\"https://www.datadoghq.com/state-of-java/\">detailed report on the state of the Java ecosystem</a>. In some ways, the report is similar to the New Relic reports that were previously published, although those reports have not been produced <a href=\"https://www.infoq.com/news/2024/05/new-relic-java-2024/\">since 2024</a>.</p>\n   <p>The Datadog report, like the New Relic reports before it, is based on directly observed data about how Java is actually being used. This makes it far more accurate than self-reported data, and allows us to have higher confidence in some very interesting trends -- although it must be stressed that because the data is only drawn from Datadog's customers there will be some inevitable underlying selection bias.</p>\n   <p>One of the biggest takeaways from the report is the distribution of Java versions:</p>\n   <ul>\n    <li>Java 8: 7%</li>\n    <li>Java 11: 9%</li>\n    <li>Java 17: 31%</li>\n    <li>Java 21: 40%</li>\n    <li>Java 25: 9%</li>\n   </ul>\n   <p>In context, this shows 80% of services are now running on Java 17 or later, and that Java 8 and 11 are very much legacy versions at this point. Surprisingly, there is more Java 25 out there than there is Java 8 (again, among Datadog customers, at least).</p>\n   <p>We also see an overall trend towards containerization instead of virtual hosts - with over 80% of Java services now running in containers. Services running on more modern Java versions also show more up-to-date patching (i.e. upgrading to recent patch releases of the overall Java version).</p>\n   <p>Taking a step back, these findings tend to support each other -- more up-to-date patching could be expected to be correlated to better overall practices, which would include more up-to-date Java versions.</p>\n   <p>Another major quantitative finding is how 99th-percentile (p99) latency changes between Java 8 to 21. On average, this tail latency indicator falls sharply, as we can see:</p>\n   <ul>\n    <li>Java 8: 230 ms</li>\n    <li>Java 11: 145 ms</li>\n    <li>Java 17: 83 ms</li>\n    <li>Java 21: 64 ms</li>\n   </ul>\n   <p>One possible reason for this could be garbage collection (GC). Java mandates use of GC and this has historically contributed to higher tail latency when compared to manually-managed environments (which tend to have lower throughput and increased bug counts and code fragility as compared to modern automatic runtimes).</p>\n   <p>In this context, it's noteworthy that the default Java GC algorithm changed between Java 8 and 11 -- with the multi-threaded and highly efficient (but Stop-The-World) Parallel&nbsp;algorithm being replaced with the G1&nbsp;(\"Garbage First\") regional collector, which trades off extra algorithm complexity and lower throughput for better tail latency behaviour.</p>\n   <p>Not only that, but the version of G1 present in Java 11 is very different to the form present in Java 17. Overall, this matches the pattern of marked improvement from 8 to 11 and then a further dramatic reduction from 11 to 17 followed by a less pronounced improvement from 21 to 25.</p>\n   <p>Turning to the vendors that supply JDKs, we can see a clear difference between free and paid JDK options: While Amazon Corretto and Eclipse Temurin form 2/3rds of the overall market, Red Hat and Oracle JDKs are the most popular options for teams requiring paid support and so will be a much larger share of the paid JDK market.</p>\n   <p>Notably absent from the Datadog numbers are: a) Microsoft's build of OpenJDK and b) Java workloads running on the IBM J9 virtual machine (as opposed to the standard Hotspot VM used in OpenJDK-derived distributions).</p>\n   <p>AOT-compiled workloads derived from the GraalVM Native project do appear in the data set, but only at a small level (~1% of workloads).</p>\n   <p>The Datadog product which reports the data used for the survey contains an execution profiler -- which allows inferences based on executing code paths. For example, the usage of Large Language Models (LLMs) has tripled since Jan 2025 among Datadog customers, implying that Java teams continue to modernize and adopt genAI techniques within their applications, and at a faster rate, relatively speaking, than developers using other platforms.</p>\n   <p>The other aspect of the code path analysis is that the data supports the idea of library clustering -- that architectural decisions (such as choice of architectural style or cloud provider) result in a group of libraries that are likely to occur together in a workload that makes that choice.</p>\n   <p>Spring remains the dominant framework with over 75% market share between its Boot and non-Boot variants (the latter tends to be more common on virtual machines rather than in containers). Bare servlets are also seen within the Datadog data, and the second-placed modern framework is the <a href=\"https://quarkus.io/\">Quarkus framework</a> created by Red Hat, but now run as an independent project within the <a href=\"https://www.commonhaus.org/\">Commonhaus Foundation</a>.</p>\n   <p>Interestingly, Quarkus seems to be more common among higher-throughput and more efficiency-conscious applications, with over half of Quarkus services handling 100k+ requests per day on average.</p>\n   <p>Taken together, the picture that the Datadog report paints is one of a modern ecosystem that has adapted to the cloud and containerisation and is actively integrating LLM-based technologies into their stacks. Rumours of Java's imminent demise appear, once again, to have been overstated.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"Datadog State of Java Report\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Ben Evans\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/datadog-java-report-2026/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796227200000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"1\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "Datadog Java 现状报告显示，如今 80% 的 Java 服务运行在 Java 17 或更高版本上，其中 Java 21 占 40%；报告还指出，p99 延迟显著改善，容器化应用日益普及，同时 LLM 集成不断增长，Spring 仍占据主导地位。",
+  "oneSentenceSummary": "Datadog Java 现状报告显示，如今 80% 的 Java 服务运行在 Java 17 或更高版本上，其中 Java 21 占 40%；报告还指出，p99 延迟显著改善，容器化应用日益普及，同时 LLM 集成不断增长，Spring 仍占据主导地位。",
+  "summary": "这份报告基于 Datadog 客户的直接观测数据，显示如今 80% 的 Java 服务运行在 Java 17 或更高版本上，其中 Java 21 占 40%，Java 25 占 9%。容器化已成为主流，超过 80% 的服务运行在容器中。报告记录了 99 百分位延迟的大幅下降：从 Java 8 的 230ms 降至 Java 21 的 64ms，这一变化归因于垃圾回收方面的改进。Amazon Corretto 和 Eclipse Temurin 主导 JDK 市场，而 Spring 的框架份额超过 75%。自 2025 年 1 月以来，Java 团队对 LLM 的使用量增长了 3 倍；Quarkus 在高吞吐量应用中的采用率也显著提升。",
+  "mainPoints": [
+    {
+      "point": "Java 版本采用情况迅速转向现代版本，80% 的服务运行在 Java 17 或更高版本上，Java 21 的市场份额达到 40%",
+      "explanation": "这表明生态系统正在大规模迁移，逐步告别旧版 Java 8（7%）和 Java 11（9%），广泛采用较新的语言特性和性能改进。"
+    },
+    {
+      "point": "得益于垃圾回收技术的演进，99 百分位延迟从 Java 8 的 230ms 大幅改善至 Java 21 的 64ms",
+      "explanation": "从 Java 8 的 Parallel GC 转向 Java 11 的 G1，并在 Java 17 中进一步改进，带来了可量化的性能提升，这些提升与版本升级相吻合。"
+    },
+    {
+      "point": "容器化已成为主流部署模式，超过 80% 的 Java 服务运行在容器中",
+      "explanation": "这一云原生应用趋势与现代化改造的方向一致；与传统虚拟主机相比，容器化有助于更好地利用资源并提升可扩展性。"
+    },
+    {
+      "point": "自 2025 年 1 月以来，Java 团队对 LLM 的使用量增长了 3 倍，生成式 AI 正在迅速融入应用",
+      "explanation": "通过 Datadog 的执行分析器进行代码路径分析，可以发现 Java 应用中生成式 AI 技术的采用速度正在加快，超过了其他平台。"
+    },
+    {
+      "point": "Spring 以超过 75% 的市场份额保持主导地位，Quarkus 则在高吞吐量场景中逐渐受到青睐",
+      "explanation": "Spring 在容器化环境和虚拟机环境中都得到广泛采用；Quarkus 则在每日处理请求量超过 100k 的应用中展现出优势。"
+    }
+  ],
+  "keyQuotes": [
+    "「这让数据比自我报告的数据准确得多，也让我们对一些非常有意思的趋势更有信心。」",
+    "「Java 8 和 Java 11 到这个阶段已经完全算是旧版本了。」",
+    "「自 2025 年 1 月以来，Datadog 客户对大语言模型（LLM）的使用量增长了 3 倍。」",
+    "「在 Spring Boot 和非 Boot 版本合计后，Spring 仍以超过 75% 的市场份额占据主导地位。」"
+  ],
+  "tags": [
+    "编程与工程",
+    "可观测性",
+    "系统设计",
+    "云原生 / DevOps",
+    "测试与质量"
+  ],
+  "topicTag": "devops",
+  "readTime": 4,
+  "score": 88,
+  "wordCount": 827,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796227200000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-03 00:00:00"
+}

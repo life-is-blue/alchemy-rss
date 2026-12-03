@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-02 15:24:24 | [返回首页](/README.md)
+**更新时间**: 2026-12-03 17:35:51 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18039)
+- [AI & 大模型](#ai-llm) (18063)
 - [软件架构](#architecture) (27)
 - [前端与全栈](#frontend-fullstack) (1044)
-- [DevOps](#devops) (885)
+- [DevOps](#devops) (886)
 - [产品与商业](#product-business) (51)
-- [其他](#other) (7342)
+- [其他](#other) (7349)
 
 
 ---
@@ -22,6 +22,10 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [DR-Tulu-2：通过模拟学会研究、实力超越其-30-倍规模模型的-4B-开源深度研究智能体](https://dev.to/paullovelace/dr-tulu-2-a-4b-open-deep-research-agent-that-learned-to-research-in-simulation-and-beat-models-43il) - AI 精选
+- [推出-MolmoWeb-2：通过强化学习推进开放式视觉网页智能体](https://huggingface.co/blog/allenai/molmoweb2) - AI 精选
+- [EVA-Bench-扩展至多语言：英语评分无法告诉你的事](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) - AI 精选
+- [Kimi-与-16-家互联网企业的-Agent-落地观察：写给-AI-转型期的企业](https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488040&idx=1&sn=f2b80cb28081988535b66f7aa5360ae0) - AI 精选
 - [CellGemma：预测细胞响应，助力加速癌症研究](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) - AI 精选
 - [推出-DR-Tulu-2：在多样化模拟环境中训练的开放式深度研究智能体](https://huggingface.co/blog/allenai/dr-tulu2) - AI 精选
 - [通过配置进行-Harness-工程：VAKRA-给-CUGA-带来的启示](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) - AI 精选
@@ -38,12 +42,8 @@
 - [Manus-联创张涛北大复盘：为何-Agent-时代免费补贴必死？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247669822&idx=1&sn=016076ac10a9a95b30ab500a364354ab) - AI 精选
 - [DeepSeek-同一天更新四个底层库：读-DeepGEMM-的一万行改动](https://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&mid=2247532957&idx=1&sn=71e9ffe7c7df2011b8b2a7696930fb84) - AI 精选
 - [Clay-如何构建-GTM-智能体-—-Jeff-Barg，AI-负责人-—-Latent-Space](https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/) - AI 精选
-- [Clay-如何构建-GTM-智能体——Clay-AI-负责人-Jeff-Barg-—-Latent-Space](https://latent.space/p/how_clay_builds_gtm_agents_jeff_barg_head_of_ai/) - AI 精选
-- [让-Hy4-flash-吐字提速-4.2-倍，混元-DFly2-开源](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499116&idx=1&sn=5e8af49c48d4b3c1d7e06b98d6114160) - AI 精选
-- [用-Mass-Spec-Skills-为-Antigravity-识别分子](https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/) - AI 精选
-- [Hy4-flash-本地部署：让大模型跑在个人设备上](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499086&idx=1&sn=2621d76c5d058dc9b5b0236f602c4895) - AI 精选
 
-- [查看全部 18039 篇...](/details/tags/ai-llm.md)
+- [查看全部 18063 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -130,7 +130,7 @@
 - [介绍-EmDash-——-WordPress-的精神继任者，解决插件安全问题](https://blog.cloudflare.com/emdash-wordpress/) - 编程 精选
 - [如何自建邮件服务器](https://blog.miguelgrinberg.com/post/how-to-host-your-own-email-server) - 编程 精选
 
-- [查看全部 885 篇...](/details/tags/devops.md)
+- [查看全部 886 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7342 篇...](/details/tags/other.md)
+- [查看全部 7349 篇...](/details/tags/other.md)
 
 

@@ -1,0 +1,61 @@
+{
+  "id": "RAW_741369dca7",
+  "title": "还在手工剪视频？那我这个自动化方案你肯定需要",
+  "url": "https://luoruihuan.top/posts/2026-12-03-video-assembly-automation/",
+  "date": "2026-12-03 08:00:00",
+  "author": "技术派罗恩",
+  "siteName": "技术派罗恩",
+  "content": null,
+  "aiSummary": "作者分享了一套基于 Remotion、Manim、Openverse、librosa 的视频自动化组装方案，显著降低了竖屏短视频制作的重复工作量。",
+  "oneSentenceSummary": "作者分享了一套基于 Remotion、Manim、Openverse、librosa 的视频自动化组装方案，显著降低了竖屏短视频制作的重复工作量。",
+  "summary": "本文介绍了作者为自媒体账号视频制作而搭建的自动化组装流水线。作者分析了手工剪辑和代码驱动框架的区别，选用 Remotion 作为核心框架，将标题卡、转场、逐字字幕、结尾卡等组件化管理。配合 Manim 实现图解动画，Openverse 提供免费 BGM，librosa 检测节拍实现卡点转场。实测数据显示，247 秒竖屏视频渲染约 35 分钟，封面 8-15 秒出图。文章还详细阐述了 BGM 音量控制、许可证注意事项、回落方案以及部署环境坑点，为类似需求提供了完整的选型依据和实践指南。",
+  "mainPoints": [
+    {
+      "point": "代码驱动框架优于手工剪辑",
+      "explanation": "Remotion 将模板写成 React 组件，换参数即可批量渲染，改动可全局生效，避免了手工拼接时每集都要重做的重复工作。"
+    },
+    {
+      "point": "四工具组合实现全链路自动化",
+      "explanation": "Remotion 负责视频组装，Manim 生成图解动画，Openverse 提供 CC0 BGM，librosa 检测节拍，实现从素材到成片的自动化流程。"
+    },
+    {
+      "point": "渲染成本与排期需提前规划",
+      "explanation": "247 秒视频渲染约 35 分钟，属于串行任务，必须在排期时预留足够时间，避免与配音、对齐等环节冲突。"
+    },
+    {
+      "point": "许可证边界影响工具选型",
+      "explanation": "Remotion 采用自有双层许可，个人和小规模团队可免费商用；Manim、librosa 为开源协议，使用前需确认许可证兼容性。"
+    },
+    {
+      "point": "回落方案与环境坑点不可忽视",
+      "explanation": "Remotion 渲染失败可回退至 ffmpeg，但需注意 ASS 字幕避免字号过大；/tmp 空间有限、无 swap 环境下需调低并发。"
+    }
+  ],
+  "keyQuotes": [
+    "作为一名程序员，能自动化的东西，绝不手动",
+    "Remotion 的做法是把画面写成代码：模板打包一次之后，每集把文案、图片、时间轴作为参数喂进去批量渲染",
+    "换成这套组合之后，组装从每集手工拼变成模板写一次、每集填参数：片头标题卡、转场、逐字字幕、结尾卡都是组件",
+    "一条 247 秒的竖屏成片渲染约 35 分钟，封面单张出图约 8--15 秒"
+  ],
+  "tags": [
+    "编程与工程",
+    "开发者工具",
+    "AI 编程",
+    "开源项目",
+    "后端开发"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 15,
+  "score": 88,
+  "wordCount": 3747,
+  "domain": "luoruihuan.top",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SRC_eef1306794",
+  "sourceName": "技术派罗恩",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1796256000000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-03 08:00:00"
+}

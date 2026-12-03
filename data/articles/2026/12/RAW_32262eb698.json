@@ -1,0 +1,62 @@
+{
+  "id": "RAW_32262eb698",
+  "title": "如何看待 NSA 的公告",
+  "url": "https://words.filippo.io/nsa-advisory/",
+  "date": "2026-12-03 03:03:44",
+  "author": "Hacker News",
+  "siteName": "Hacker News",
+  "content": "<html>\n <head></head>\n <body>\n  <time datetime=\"2026-12-02\"> 2 Dec 2026</time>\n  <section>\n   <!-- buttondown-editor-mode: plaintext -->\n   <p>The NSA has just published <a href=\"https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF\">an advisory recommending an “immediate transition to post-quantum cryptography.”</a></p>\n   <p>Frustratingly, the implications are somewhat hard to interpret, especially without background on what the NSA’s standing recommendations are.</p>\n   <p>In this (hastily drafted, sorry) post I will try to help decipher them, because the message is pretty clear reading between the lines, and it is important and urgent. The audience is mostly other cryptography engineers or security practitioners. For everyone else: as usual, make sure you can update things.</p>\n   <p>The summary is:</p>\n   <ol>\n    <li>256-bit elliptic curves (P-256 and Curve25519/X25519/Ed25519) are likely broken or significantly weaker than we thought;</li>\n    <li>RSA and P-384 <em>might</em> be fine as an interim solution, but attacks only get better and quantum computers are still coming, so they can only be a stopgap;</li>\n    <li>ML-DSA and ML-KEM are doing fine and it’s what we need to move to ASAP, much quicker than we had planned.</li>\n   </ol>\n   <p>Below, I will quote from the <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">NSA press release</a>, the <a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/\">ONCD, NSA, and CISA joint statement</a>, and the <a href=\"https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF\">NSA advisory</a>.</p>\n   <blockquote>\n    <p>NSA advises National Security Systems (NSS) owners, operators, and vendors to immediately accelerate the transition to post-quantum cryptography (PQC).</p>\n    <p>Organizations must prioritize the transition to PQC before outdated systems can be exploited.</p>\n   </blockquote>\n   <p>This is the top-level bit: move to PQC, now, much faster than you planned.</p>\n   <p>When the NSA says PQC, they mean ML-DSA and ML-KEM. Their CNSA 2.0 guidelines allow only ML-KEM and ML-DSA as general-purpose algorithms.</p>\n   <p>CNSA 2.0 specifically requires the largest parameters, ML-DSA-87 and ML-KEM-1024, but that’s because it uniformly targets the 256-bit security level. I notice that their top-level message is “PQC,” not “CNSA 2.0.” In fact, they relegate</p>\n   <blockquote>\n    <p>When noting PQC throughout, CNSA 2.0 is the guidance specific for NSS.</p>\n   </blockquote>\n   <p>to a footnote. I take this to suggest there is no new concern about either ML-DSA or ML-KEM.</p>\n   <p>(It is unfortunate that just yesterday we got a result about lattices, but that result <a href=\"https://bsky.app/profile/susurrusus.bsky.social/post/3n3mscq4nck2q\">is completely theoretical</a> and should not have gotten as much attention as it did. If anything, it should give us confidence that the labs <em>are</em> looking at ML-DSA and ML-KEM, and this is the best they found.)</p>\n   <blockquote>\n    <p>Adversaries are already collecting encrypted information to decrypt once the capabilities become available.</p>\n   </blockquote>\n   <p>This is a good warning about harvest-now-decrypt-later. Your priority should be getting to PQ confidentiality, but PQ auth also went from a later thing to a now thing.</p>\n   <p>Again, you should <em>already</em> be on post-quantum key exchange (ML-KEM) everywhere, but if you aren’t, start there. Non-PQ connections (by and large secured by P-256 and X25519) might be retroactively compromised much sooner than anticipated.</p>\n   <blockquote>\n    <p>Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information.</p>\n   </blockquote>\n   <p>The news is specifically something disclosed by AI companies. This, to me, says this is a classical attack, because no quantum algorithm would “present a significant threat to cryptographic systems” without <em>also</em> a big progress in CRQC development, which is not mentioned anywhere.</p>\n   <blockquote>\n    <p>Record which algorithms each system uses for key establishment, signatures, and certificates, particularly checking for algorithms not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography).</p>\n   </blockquote>\n   <p>This is the most telling bit. It’s a list of bad things you need to inventory across key exchange and authentication.</p>\n   <p><strong>They are <em>explicitly</em> calling out the P-256 elliptic curve (by exclusion), and Ed25519 (which is the only EdDSA in the NIST specifications).</strong> This implicates X25519/Curve25519/Ed25519 along with P-256.</p>\n   <p><strong>They are <em>not</em> calling out RSA.</strong></p>\n   <p>“DSA” and “deprecated Diffie-Hellman groups” mean finite field DSA and DH, which you already should not be doing and that are essentially gone from the TLS, WebPKI, and SSH ecosystems.</p>\n   <p>“Pairing-based cryptography” is preponderantly done over curves with ~256-bit prime subgroup order, so it’s another hint we lost 256-bit ECC specifically. (Don’t be confused by BLS12-381’s name, its group order is 255 bits.)</p>\n   <blockquote>\n    <p>If needing a hybrid key exchange, configure according to IETF RFC 10024 specifications.</p>\n   </blockquote>\n   <p>The NSA wants you to move to PQC <em>in such a rush</em> that it’s saying explicitly, against all its previous recommendations, that you can use the X25519MLKEM768 hybrid key exchange since it’s the most widely available solution.</p>\n   <p>(I think this is commendable policy, it lends credence to their previous anti-hybrid position being a simplicity expedient, and should probably lead to some retrospective about a lot of FUD from certain parties, but we don’t have time for that today.)</p>\n   <blockquote>\n    <p>Verify the use of RSA 3K³ or P-384 as the base size for roots when updating infrastructure.</p>\n    <p>³ 2K may be required for legacy support in certain instances.</p>\n   </blockquote>\n   <p>The NSA knows updating PKIs to ML-DSA will not always be possible in a couple of weeks. (We’re working on it, but it’s nowhere near as available as X25519MLKEM768.) So it’s telling us what the stopgaps are: P-384 and RSA.</p>\n   <p>You should not delay the rollout of PQC, and if you can go to ML-DSA you should go to ML-DSA, but if that’s not an option, go to RSA 3072 or P-384, or if that’s not an option go to RSA 2048.</p>\n   <p>Again, this is a “get off 256-bit elliptic curves” advisory.</p>\n   <blockquote>\n    <p>Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography.</p>\n   </blockquote>\n   <p>This is from a <em>different</em> press release, one that I think is not meant for “us” but for the general public. They are saying there is no need to panic buy ammo (correct), and one could interpret <em>immediate and widespread</em> as “the attack is barely practical, so it will take some time and few organizations have the money to run it.” That is, the threat might be immediate but not widespread (because it requires a lot of resources at the moment) but might become widespread in the future (if the attack improves).</p>\n   <h2 id=\"ok-so-now-what\">Ok, so now what?</h2>\n   <p>Everywhere I have the authority/responsibility, I am discussing how to</p>\n   <ol>\n    <li>drop 256-bit ECC key exchange ASAP (concretely, by moving to ML-KEM hybrids);</li>\n    <li>prepare to require ML-DSA or RSA 3072/P-384 for auth (which is hard, because auth is secure only once you don’t have <em>any</em> vulnerable anchors);</li>\n    <li>accelerate a full transition to ML-DSA and ML-KEM everywhere, prioritizing it over everything else in cryptography land (although RCEs might still matter more than cryptography);</li>\n    <li>plan contingencies in case attacks against ECC and/or RSA get better or materialize over the next weeks and months.</li>\n   </ol>\n   <p>I regret not having enough time to do a full “what should you do” post, maybe in the coming days. In short: get your TLS connections to X25519MLKEM768, get your private PKI to ML-DSA (or RSA 3072/P-384 if you really can’t do it), get ready to rotate your WebPKI certificates and update your TLS/ACME stack, update OpenSSH to 10.6 and rotate to ssh-mldsa44-ed25519 keys.</p>\n   <p>In bocca al lupo.</p>\n   <h2 id=\"the-picture\">The Picture</h2>\n   <p><img alt=\"A white statue in the night, in front of Castel Sant'Angelo\" src=\"https://assets.buttondown.email/images/9de91808-1162-407e-a3c4-4f5c21180e7d.jpeg?w=960&amp;fit=max\"></p>\n  </section>\n </body>\n</html>",
+  "aiSummary": "NSA 的紧急公告表明，256 位椭圆曲线（P-256、Curve25519、Ed25519）很可能已被攻破，因此必须立即转向后量子密码学（ML-DSA 和 ML-KEM），并以 RSA 和 P-384 作为过渡性替代方案。",
+  "oneSentenceSummary": "NSA 的紧急公告表明，256 位椭圆曲线（P-256、Curve25519、Ed25519）很可能已被攻破，因此必须立即转向后量子密码学（ML-DSA 和 ML-KEM），并以 RSA 和 P-384 作为过渡性替代方案。",
+  "summary": "NSA 发布紧急公告，建议立即加快向后量子密码学（PQC）过渡，具体采用 ML-DSA 和 ML-KEM 算法。公告表明，256 位椭圆曲线（P-256、Curve25519/X25519/Ed25519）很可能已被攻破或遭到显著削弱，而 RSA 和 P-384 可作为过渡性解决方案。威胁源自 AI 公司披露的经典攻击，而非量子计算的进展。NSA 明确将 P-256 和 Ed25519 排除在批准算法之外，却未提及 RSA，这表明椭圆曲线密码学（ECC）存在漏洞。各组织必须优先保障 PQ 机密性和身份认证，立即采用混合密钥交换（X25519MLKEM768），并最终迁移至 ML-DSA-87/ML-KEM-1024，以达到 256 位安全级别。",
+  "mainPoints": [
+    {
+      "point": "256 位椭圆曲线（P-256、Curve25519/X25519/Ed25519）很可能已被攻破，或其安全性远低于此前认知。",
+      "explanation": "NSA 的公告明确将 P-256 和 Ed25519 排除在批准算法之外，同时列入 P-384，这强烈表明这些 256 位 ECC 曲线已遭到攻破。这意味着广泛部署的密码基础设施面临根本性失效。"
+    },
+    {
+      "point": "在向后量子密码学过渡期间，RSA 和 P-384 可作为临时替代方案。",
+      "explanation": "过渡期间，NSA 建议根证书采用 RSA 3072 或 P-384 作为基础规格，并承认将整个 PKI 更新为 ML-DSA 需要时间。对于旧系统支持，RSA 2048 被列为最后手段。"
+    },
+    {
+      "point": "ML-DSA 和 ML-KEM 是应立即部署的指定后量子算法。",
+      "explanation": "NSA 的 CNSA 2.0 指南仅允许将 ML-KEM 和 ML-DSA 用作通用算法；达到 256 位安全级别必须采用 ML-DSA-87 和 ML-KEM-1024。这些基于格的算法是替代已遭攻破 ECC 系统的官方方案。"
+    },
+    {
+      "point": "威胁源自 AI 公司披露的经典攻击，而非量子计算的进展。",
+      "explanation": "公告提到「前沿 SI 公司」披露了可能对密码系统构成「重大威胁」的「近期发现」。公告没有提及量子计算方面的进展，这表明威胁来自经典密码分析领域的突破。"
+    },
+    {
+      "point": "各组织应立即部署混合密钥交换（X25519MLKEM768）作为解决方案。",
+      "explanation": "NSA 明确建议采用 X25519MLKEM768 混合密钥交换，这与其此前反对混合方案的立场相反。这表明事态紧迫，必须在全面迁移期间结合经典方法与后量子方法，立即提供保护。"
+    }
+  ],
+  "keyQuotes": [
+    "NSA 建议国家安全系统（NSS）的所有者、运营者和供应商立即加快向后量子密码学（PQC）过渡。",
+    "对手已经在收集加密信息，准备等相关能力成熟后再进行解密。",
+    "他们明确将 P-256 椭圆曲线排除在外，并点名 Ed25519（它是 NIST 规范中唯一的 EdDSA）。这意味着 X25519/Curve25519/Ed25519 以及 P-256 都受到影响。",
+    "NSA 知道，PKI 不可能总是在几周内完成向 ML-DSA 的更新。因此，它告诉我们可以采用哪些临时替代方案：P-384 和 RSA。",
+    "我们目前与这些技术公司共同评估后认为，近期 SI 领域的进展尚未对这些密码系统构成迫在眉睫且广泛的威胁。"
+  ],
+  "tags": [
+    "编程与工程",
+    "量子计算",
+    "密码学",
+    "安全",
+    "机器学习"
+  ],
+  "topicTag": "other",
+  "readTime": 5,
+  "score": 86,
+  "wordCount": 1173,
+  "domain": "words.filippo.io",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_318e45",
+  "sourceName": "Hacker News",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796238224975,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-03 03:03:44"
+}
