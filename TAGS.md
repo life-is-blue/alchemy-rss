@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-03 17:35:51 | [返回首页](/README.md)
+**更新时间**: 2026-12-04 15:04:01 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18063)
+- [AI & 大模型](#ai-llm) (18113)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1044)
-- [DevOps](#devops) (886)
+- [前端与全栈](#frontend-fullstack) (1045)
+- [DevOps](#devops) (888)
 - [产品与商业](#product-business) (51)
-- [其他](#other) (7349)
+- [其他](#other) (7352)
 
 
 ---
@@ -22,6 +22,9 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [欢迎-Qwen-4：在设备端实现前沿智能](https://huggingface.co/blog/qwen4) - AI 精选
+- [Molmo-3：为开放式视觉语言模型带来-3D-理解与定位能力](https://huggingface.co/blog/allenai/molmo3) - AI 精选
+- [MiniMax-M4:-算力约束下的智能前沿](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83) - AI 精选
 - [DR-Tulu-2：通过模拟学会研究、实力超越其-30-倍规模模型的-4B-开源深度研究智能体](https://dev.to/paullovelace/dr-tulu-2-a-4b-open-deep-research-agent-that-learned-to-research-in-simulation-and-beat-models-43il) - AI 精选
 - [推出-MolmoWeb-2：通过强化学习推进开放式视觉网页智能体](https://huggingface.co/blog/allenai/molmoweb2) - AI 精选
 - [EVA-Bench-扩展至多语言：英语评分无法告诉你的事](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) - AI 精选
@@ -39,11 +42,8 @@
 - [从音频创作走向专业生产｜Seed-Audio-1.5-正式发布](https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&mid=2247494880&idx=1&sn=122dbb1505df4bcdbdfc6aae371c3982) - AI 精选
 - [代码驱动的-AI-插画比专用图像模型生成的图片更实用](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) - AI 精选
 - [MiniMax-Research：重新思考软件保护的新范式](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489332&idx=1&sn=e12ee76871439190e92ae2a7232ba809) - AI 精选
-- [Manus-联创张涛北大复盘：为何-Agent-时代免费补贴必死？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247669822&idx=1&sn=016076ac10a9a95b30ab500a364354ab) - AI 精选
-- [DeepSeek-同一天更新四个底层库：读-DeepGEMM-的一万行改动](https://mp.weixin.qq.com/s?__biz=MzA4MjY4NTk0NQ==&mid=2247532957&idx=1&sn=71e9ffe7c7df2011b8b2a7696930fb84) - AI 精选
-- [Clay-如何构建-GTM-智能体-—-Jeff-Barg，AI-负责人-—-Latent-Space](https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/) - AI 精选
 
-- [查看全部 18063 篇...](/details/tags/ai-llm.md)
+- [查看全部 18113 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【第-3606-期】vivo-前端三剑客发展历程及原理揭秘](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277798&idx=1&sn=f595cc4365c163ce75cfc2c7572f2989) - 编程 精选
 - [从-58MB-到-2.6MB：我是如何将-React-官网性能提升-95%-的](https://juejin.cn/post/7566820121459294214) - 编程 精选
 
-- [查看全部 1044 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1045 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -130,7 +130,7 @@
 - [介绍-EmDash-——-WordPress-的精神继任者，解决插件安全问题](https://blog.cloudflare.com/emdash-wordpress/) - 编程 精选
 - [如何自建邮件服务器](https://blog.miguelgrinberg.com/post/how-to-host-your-own-email-server) - 编程 精选
 
-- [查看全部 886 篇...](/details/tags/devops.md)
+- [查看全部 888 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7349 篇...](/details/tags/other.md)
+- [查看全部 7352 篇...](/details/tags/other.md)
 
 

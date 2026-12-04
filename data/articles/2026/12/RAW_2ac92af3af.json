@@ -1,0 +1,62 @@
+{
+  "id": "RAW_2ac92af3af",
+  "title": "校准检测器分数：Platt 缩放、等距回归与温度缩放",
+  "url": "https://dev.to/sabhari_sriram/calibrating-detector-scores-platt-isotonic-and-temperature-scaling-50b4",
+  "date": "2026-12-04 13:05:32",
+  "author": "SABHARI SRIRAM",
+  "siteName": "DEV Community: machinelearning",
+  "content": "<html>\n <head></head>\n <body>\n  <p>Calibration ensures that the score from a detector means what it says: about 80% of the files scored 0.8 should actually be fake. Platt scaling applies a sigmoid function to the scores, isotonic regression fits a step function to the scores, and temperature scaling scales the logits by dividing them by one learned value. Use Platt or temperature scaling if your calibration data is small, and isotonic regression if it is large (more than about 1,000 labelled examples).</p>\n  <h2><a name=\"why-deepfake-scores-need-it\" href=\"#why-deepfake-scores-need-it\"> </a> Why deepfake scores need it</h2>\n  <p>The raw score may simply be an ordinal measure. As demonstrated by Guo et al. in 2017, modern deep networks tend to be overly confident, outputting 0.99 much more often than being correct 99 percent of the time. In a detector for deep fakes, this would defeat the purpose of thresholds, risk tiers, and the probability of manipulation presented to a reviewer. The guidance on <a href=\"https://neuraldefend.com/insights/evaluation/thresholds-abstention\" target=\"_blank\" rel=\"noopener noreferrer\">thresholds and abstention</a> by Neural Defend can provide insights into this problem.</p>\n  <h2><a name=\"the-three-methods\" href=\"#the-three-methods\"> </a> The three methods</h2>\n  <p><strong>Platt scaling</strong> fits a sigmoid, p = 1 / (1 + exp(A·s + B)), on the holdout data using maximum likelihood. It has two parameters and is thus unlikely to overfit. It is monotonic, hence retaining both the ranking and the ROC-AUC. It assumes the distortion to be sigmoidal, which may not always be the case.</p>\n  <p><strong>Isotonic regression</strong> fits a non-decreasing step function. It is able to correct any form of monotonic distortion, though it requires more data. Niculescu-Mizil and Caruana found that it performs equally well or better than Platt once the calibration dataset has around 1,000 points or more. Below that, it overfits. It creates ties among the score values too, which can shift AUC slightly.</p>\n  <p><strong>Temperature scaling</strong> involves dividing the logits by a single learned constant T. This is obtained by minimizing log loss on a holdout set. Temperature scaling does not change the class that will win, hence the accuracy remains unchanged. According to Guo et al., this is the simplest and often the most effective fix for neural networks.</p>\n  <p><a href=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fij6sssb9fw3hdbgg79t7.png\" class=\"article-body-image-wrapper\"><img src=\"https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Farticles%2Fij6sssb9fw3hdbgg79t7.png\" alt=\"Three calibration mappings side by side: Platt sigmoid, isotonic step function, and temperature scaling flattening a sigmoid\" loading=\"lazy\"></a></p>\n  <p><em>Image created with AI assistance.</em></p>\n  <h2><a name=\"a-minimal-workflow\" href=\"#a-minimal-workflow\"> </a> A minimal workflow</h2>\n  <ol>\n   <li>Create a calibration set that the model has never been trained on.</li>\n   <li>Draw a reliability plot and calculate the expected calibration error before making any changes.</li>\n   <li>Train the calibrator using the calibration set alone. In scikit-learn, <code>CalibratedClassifierCV</code> supports <code>method=\"sigmoid\"</code> and <code>method=\"isotonic\"</code>.</li>\n   <li>Re-check the reliability plot using an independent test set.</li>\n   <li>Apply thresholds to the calibrated scores, taking into account real error costs. The <a href=\"https://neuraldefend.com/insights/evaluation/error-cost-model\" target=\"_blank\" rel=\"noopener noreferrer\">error cost model</a> of Neural Defend gives an example of how to weigh a missed fake against a wrongly blocked customer.</li>\n  </ol>\n  <h2><a name=\"the-trap-calibration-does-not-travel\" href=\"#the-trap-calibration-does-not-travel\"> </a> The trap: calibration does not travel</h2>\n  <p>The calibrator is trained to understand the score distribution of one data set. Deepfake traffic changes all the time with the emergence of new generators, new codecs and new capture systems. Ovadia et al. found in 2019 that traditional post-hoc calibration techniques fall short under dataset shift. Calibration is therefore an element of monitoring:</p>\n  <ul>\n   <li>Calibrate per channel (voice, selfie, document) where volumes permit.</li>\n   <li>Check for reliability on new labelled samples either monthly or on each new model release.</li>\n   <li>Look at the percentage of scores that are close to your threshold. Any abrupt change is usually the first indication of drift.</li>\n  </ul>\n  <p>A calibrated score gives fraud, review and auditing teams the chance to refer to the same number. That alone is worth one extra step in the pipeline.</p>\n  <p><strong>Sources:</strong></p>\n  <ul>\n   <li><a href=\"https://arxiv.org/abs/1706.04599\" target=\"_blank\" rel=\"noopener noreferrer\">Guo et al. (2017), On Calibration of Modern Neural Networks (arXiv)</a></li>\n   <li><a href=\"https://www.cs.cornell.edu/~alexn/papers/calibration.icml05.crc.rev3.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Niculescu-Mizil and Caruana (2005), Predicting Good Probabilities With Supervised Learning (ICML)</a></li>\n   <li><a href=\"https://scikit-learn.org/stable/modules/calibration.html\" target=\"_blank\" rel=\"noopener noreferrer\">scikit-learn: Probability calibration</a></li>\n   <li><a href=\"https://arxiv.org/abs/1906.02530\" target=\"_blank\" rel=\"noopener noreferrer\">Ovadia et al. (2019), Can You Trust Your Model's Uncertainty? (arXiv)</a></li>\n  </ul>\n  <p><em>Note: This article was created with the help of AI. I reviewed and fact-checked it before publishing. The cover and diagram were also made with AI assistance.</em></p>\n  <p><em>Disclosure: I work as an AI intern at Neural Defend, a deepfake detection company. The Neural Defend guides linked in this post are from my employer.</em></p>\n </body>\n</html>",
+  "aiSummary": "本文比较了深度伪造检测器的 3 种分数校准方法——Platt 缩放、等距回归和温度缩放，说明如何根据数据量选择方法，并展示了实用工作流程，同时提醒校准结果无法跨数据集分布偏移泛化。",
+  "oneSentenceSummary": "本文比较了深度伪造检测器的 3 种分数校准方法——Platt 缩放、等距回归和温度缩放，说明如何根据数据量选择方法，并展示了实用工作流程，同时提醒校准结果无法跨数据集分布偏移泛化。",
+  "summary": "本文解释了深度伪造检测器为何需要校准分数，因为神经网络往往过度自信。文章比较了 3 种校准方法：Platt 缩放（用 2 个参数拟合 sigmoid，适合小型数据集）、等距回归（拟合非递减阶梯函数，需要约 1，000+ 个带标签样本以避免过拟合），以及温度缩放（用一个学习得到的常数除 logits，可保持准确率）。文章还概述了一个简要工作流程：创建留出校准集、绘制可靠性图、训练校准器、在独立测试集上重新检查，并结合错误成本设置阈值。文章提醒，校准结果无法跨数据集分布偏移泛化，因此建议按渠道分别校准，并定期监测分布漂移。",
+  "mainPoints": [
+    {
+      "point": "深度伪造检测器的分数过度自信，需要经过校准才有实际意义。",
+      "explanation": "现代深度网络给出的分数常常是 0.99，但其实际正确率远没有达到 99%。这会削弱欺诈处理和审核团队使用的阈值及风险等级的可靠性。"
+    },
+    {
+      "point": "Platt 缩放使用包含 2 个参数的 sigmoid，适合小型校准数据集。",
+      "explanation": "通过最大似然拟合 p = 1 / (1 + exp(A·s + B))，Platt 缩放在假设分数受到 sigmoid 形变的同时，保留 ROC-AUC 和排序结果。"
+    },
+    {
+      "point": "等距回归拟合非递减阶梯函数，需要大型校准数据集。",
+      "explanation": "它可以修正任何单调形变，但在带标签样本少于约 1，000 个时容易过拟合，还可能造成分数并列，使 AUC 略有变化。"
+    },
+    {
+      "point": "温度缩放用一个学习得到的常数除 logits，并能保持分类准确率。",
+      "explanation": "在留出集上最小化对数损失即可完成温度缩放。根据 Guo 等人的研究，这是神经网络最简单且往往最有效的校准方法。"
+    },
+    {
+      "point": "校准结果无法跨数据集分布偏移泛化，因此必须持续监测。",
+      "explanation": "随着新生成器和编解码器的出现，深度伪造流量会不断变化。Ovadia 等人发现，后处理校准在分布偏移下会失效，因此按渠道分别校准并定期检查可靠性至关重要。"
+    }
+  ],
+  "keyQuotes": [
+    "校准可以确保检测器分数名副其实：得分为 0.8 的文件中，实际约有 80% 应为伪造文件。",
+    "Platt 缩放使用最大似然，在留出数据上拟合 sigmoid：p = 1 / (1 + exp(A·s + B))。",
+    "等距回归拟合一个非递减阶梯函数。它能够修正任何形式的单调形变，不过需要更多数据。",
+    "温度缩放通过一个学习得到的常数 T 来除 logits。",
+    "校准器经过训练，能够理解某个数据集的分数分布。随着新生成器、新编解码器和新采集系统不断涌现，深度伪造流量也在持续变化。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 安全与对齐",
+    "模型训练与推理",
+    "测试与质量",
+    "大型语言模型"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 3,
+  "score": 85,
+  "wordCount": 652,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796360732000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-04 13:05:32"
+}

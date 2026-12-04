@@ -1,0 +1,57 @@
+{
+  "id": "RAW_8043e28013",
+  "title": "一种能察觉卒中康复细微进展的腕部传感器",
+  "url": "https://dev.to/maurizio_morri_f7f4bd128c/a-wrist-sensor-that-notices-small-steps-in-stroke-recovery-6p0",
+  "date": "2026-12-04 12:04:11",
+  "author": "Maurizio Morri",
+  "siteName": "DEV Community: machinelearning",
+  "content": "<html>\n <head></head>\n <body>\n  <p>After a stroke, many people have trouble moving an arm. Therapists track progress with clinical tests, but those tests take time and can miss small changes. They also say little about how a person uses their arm at home, while making breakfast or reaching for a door.</p>\n  <p>A team led by Dr. Sunghoon Lee at the University of Massachusetts Amherst has built a wearable tool to fill that gap. The work was published in Science Translational Medicine on September 30, 2026, and <a href=\"https://www.nih.gov/news-events/nih-research-matters/stroke-recovery-tracked-wearable-device\" target=\"_blank\" rel=\"noopener noreferrer\">NIH Research Matters</a> wrote it up in November.</p>\n  <h2><a name=\"how-the-tool-works\" href=\"#how-the-tool-works\"> </a> How the tool works</h2>\n  <p>The researchers call it the digital arm performance scale, or DAPS. Sixty-one people who had a stroke within the previous six months took part, along with 75 healthy people. Everyone wore accelerometers on their wrists for thousands of hours in total, and the devices measured arm movement in three dimensions.</p>\n  <p>The team had two kinds of data: standard clinical test results and everyday movement recordings. Machine learning looked for patterns that connect the two. In effect, the model learned to estimate a clinical test score from ordinary daily motion.</p>\n  <h2><a name=\"what-they-found\" href=\"#what-they-found\"> </a> What they found</h2>\n  <p>Among the patients used to build it, DAPS tracked improvement as well as the clinical tests did. It also worked for 79 other patients who had a stroke more than six months before the study.</p>\n  <p>Using only everyday movement, DAPS could tell healthy people apart from people recovering from a stroke. It could even separate patients who reached the top score on clinical tests from people who never had a stroke, which suggests it picks up very small differences in how people move.</p>\n  <p>The researchers also simulated two earlier clinical trials of stroke treatments. With DAPS, those trials would have needed far fewer participants to show whether a treatment worked.</p>\n  <h2><a name=\"why-it-is-encouraging\" href=\"#why-it-is-encouraging\"> </a> Why it is encouraging</h2>\n  <p>Dr. Lee noted that clinicians currently cannot often check whether patients are responding to their prescribed exercises, and patients have little way of knowing how they are doing. A wrist sensor that gives steady feedback could change that. It may help therapists adjust a plan sooner, and it may help researchers test new therapies faster.</p>\n  <p>It is a good example of machine learning doing a quiet, practical job: turning hours of ordinary motion into a clear picture of progress. For someone in rehab, seeing that picture could be a real boost.</p>\n  <p>You can read the full study summary on the <a href=\"https://www.nih.gov/news-events/nih-research-matters/stroke-recovery-tracked-wearable-device\" target=\"_blank\" rel=\"noopener noreferrer\">NIH page</a>.</p>\n </body>\n</html>",
+  "aiSummary": "一种名为 DAPS 的腕戴式传感器利用加速度计和机器学习，根据日常手臂动作估算临床卒中康复评分，从而更早发现康复进展，并提高临床试验效率。",
+  "oneSentenceSummary": "一种名为 DAPS 的腕戴式传感器利用加速度计和机器学习，根据日常手臂动作估算临床卒中康复评分，从而更早发现康复进展，并提高临床试验效率。",
+  "summary": "马萨诸塞大学阿默斯特分校的研究人员开发了数字手臂表现量表（DAPS），这是一套腕戴式加速度计系统，利用机器学习，根据日常活动中采集的三维手臂运动数据估算临床运动功能评估分数。在一项涉及 61 名近期卒中患者和 75 名健康对照者的研究中，DAPS 准确追踪了患者随时间推移的康复情况，也能区分卒中患者与健康人群。该系统还能识别高分卒中患者与从未发生过卒中的对照者之间细微的动作差异，并证明在临床试验中将 DAPS 用作结局指标，可以显著减少所需参与者人数。",
+  "mainPoints": [
+    {
+      "point": "DAPS 利用机器学习，根据日常腕部加速度计数据估算临床测试分数",
+      "explanation": "该系统基于 61 名卒中患者和 75 名健康对照者的临床评估结果与 3D 运动记录进行训练，学习日常动作与标准化运动功能评分之间的关联。"
+    },
+    {
+      "point": "DAPS 能准确追踪近期卒中患者和慢性期患者的康复情况",
+      "explanation": "在最初的 61 名患者中，该模型监测康复进展的表现与临床测试相当；它还在另外 79 名卒中患者中成功通过验证，这些患者的卒中发生时间均已超过六个月。"
+    },
+    {
+      "point": "DAPS 能区分卒中患者与健康人群，并检测细微的动作差异",
+      "explanation": "仅凭日常动作数据，DAPS 就能区分卒中患者与健康对照者，甚至能辨别表现较好的卒中患者与从未发生过卒中的人，表明它能够敏锐地察觉轻微的运动功能障碍。"
+    },
+    {
+      "point": "DAPS 有望减少卒中疗法临床试验所需的参与者人数",
+      "explanation": "对早期临床试验的模拟表明，将 DAPS 用作结局指标，只需更少的参与者就能检测出治疗效果，从而有望加快疗法研发。"
+    }
+  ],
+  "keyQuotes": [
+    "研究人员将其称为数字手臂表现量表，简称 DAPS。",
+    "机器学习寻找的是两者之间的关联。实际上，该模型学会了根据日常动作估算临床测试分数。",
+    "仅凭日常动作，DAPS 就能区分健康人与正在从卒中中康复的人。",
+    "研究人员还模拟了此前的两项卒中疗法临床试验。若使用 DAPS，这些试验只需更少的参与者，就能判断治疗是否有效。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "机器学习",
+    "AI 工程",
+    "性能优化",
+    "测试与质量"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 85,
+  "wordCount": 402,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796357051000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-04 12:04:11"
+}

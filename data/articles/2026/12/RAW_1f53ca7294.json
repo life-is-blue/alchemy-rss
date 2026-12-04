@@ -1,0 +1,56 @@
+{
+  "id": "RAW_1f53ca7294",
+  "title": "Devframe：面向可插拔开发工具的框架无关基础",
+  "url": "https://www.infoq.com/news/2026/12/devframe-dev-tools/",
+  "date": "2026-12-04 02:44:00",
+  "author": "Daniel Curtis",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>Anthony Fu, whose DevTools projects include <a href=\"https://github.com/nuxt/devtools\">Nuxt DevTools</a>, <a href=\"https://github.com/antfu-collective/vite-plugin-inspect\">Vite Plugin Inspect</a> and <a href=\"https://vitest.dev/guide/ui\">Vitest UI</a>, has introduced <a href=\"https://devfra.me/posts/pluggable-extensible-playful-devtools\">Devframe</a>, which he describes as <q>a framework-neutral foundation for defining a devtool once, then bringing it to different host frameworks, standalone adapters, and coding agents.</q> In a post on <a href=\"https://devfra.me\">devfra.me</a> dated 16 September 2026, Fu writes: <q>Vite DevTools is the first flagship DevTools host built on this foundation.</q> He adds: <q>The new Nuxt DevTools v4 builds on top of both Devframe and Vite DevTools.</q> He also writes: <q>Vue DevTools is also migrating to the Vite DevTools foundation.</q></p>\n   <p>According to the post, <q>A devframe definition describes one tool: its capabilities, RPC functions, shared state, SPA, diagnostics, and coding-agent interface.</q> Every devframe starts with <code>defineDevframe()</code>, and Fu writes that <q>The definition is independent of its presentation.</q> Higher-level adapters package it so that <q>The same definition can become a standalone CLI, a dedicated dev server, a Vite DevTools plugin, an MCP server, or a static report.</q></p>\n   <p><code>initDevframe()</code> turns the definition into a live instance with a Web Standard request handler. The post notes that <q>Hono and Nitro work with Web Standard requests directly. Next.js and SvelteKit expose route handlers. Vite and Rsbuild accept Connect-style middleware, for which the same instance provides <code>nodeMiddleware</code>.</q> A separate composition layer, <code>@devframes/hub</code>, lets multiple devframes <q>contribute docks, commands, messages, terminals, and shared state</q>, and <code>initHub()</code> <q>puts the hub and all of its mounted devframes behind one Web Standard handler.</q></p>\n   <p>The post describes built-in devframes that intentionally use different UI frameworks. The Data Inspector is built with Vue and lets tools explore and query live node-side objects with <a href=\"https://discoveryjs.github.io/jora/\">Jora</a>. The Terminals devframe is built with Svelte and provides a browser-based terminal panel supporting read-only process output and interactive PTY sessions.</p>\n   <p>The Accessibility Inspector is built with Solid, scans the app with <a href=\"https://github.com/dequelabs/axe-core\">axe-core</a> and can also turn the findings into fix prompts for coding agents. On agent access, Fu writes: <q>In Devframe, RPC functions stay private by default and must be explicitly exposed to coding agents.</q> The MCP adapter adds <q>Descriptions, schemas, and safety metadata</q> to help agents understand when and how each capability should be used.</p>\n   <p>On the roadmap, Fu writes: <q>Devframe v1.0 stabilizes the interface for the community to build on and experiment with. Vite DevTools will follow with a stable release, while Nuxt DevTools v4 and the Vue DevTools migration continue testing the model at the framework level.</q> He adds that <q>Nuxt DevTools v4 is expected to ship with Nuxt v5 and will also be available as a manual opt-in for Nuxt 4.</q> <a href=\"https://github.com/nuxt/devtools/releases/tag/v4.2.0\">Nuxt DevTools v4.2.0</a> was published on 15 November 2026.</p>\n   <p>For Nuxt module authors, the <a href=\"https://devtools.nuxt.com/module/migration-v4\">official module migration guide</a> states that <q>Nuxt DevTools v4 is a Vite DevTools integration.</q> It adds that <q>DevTools v4 runs on Nuxt 4.5+ and Nuxt 5</q> and that <code>@nuxt/devtools</code> <q>requires Vite <code>^8.1.5</code>.</q> It says the v3 hooks and helpers <q>are replaced by one entry point, <code>onDevtoolsReady()</code></q>, maps <code>addCustomTab()</code> to <code>ctx.docks.register()</code>, and lists <code>client.devtools.popup</code> (Picture-in-Picture) among removed APIs. On Next.js, Fu writes: <q>internally, we have a working prototype to have Devframes Hub working inside Next.js DevTools without any modifications to the installed devframe plugins.</q> He notes that <q>it's not yet available and does not represent the final state.</q></p>\n   <p>Devframe is <a href=\"https://github.com/devframes/devframe\">open source under the MIT license</a> and published on npm as <code>devframe</code>. Documentation, adapter guides and the <a href=\"https://devfra.me/add-ons\">built-in devframes</a> are available at <a href=\"https://devfra.me\">devfra.me</a>.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"Devframe: A Framework-Neutral Foundation for Pluggable DevTools\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Daniel Curtis\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/devframe-dev-tools/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796323440000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"2748\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "Devframe 是一个框架无关的基础，可让开发者只需定义一次开发工具，就能通过统一接口将其部署到多个宿主、适配器和编程智能体中。",
+  "oneSentenceSummary": "Devframe 是一个框架无关的基础，可让开发者只需定义一次开发工具，就能通过统一接口将其部署到多个宿主、适配器和编程智能体中。",
+  "summary": "Devframe 是 Anthony Fu 推出的框架无关基础，让开发者只需定义一次开发工具，就能将其部署到不同的宿主框架、独立适配器和编程智能体中。系统通过 `defineDevframe()` 描述工具的功能、RPC 函数、共享状态、诊断信息和智能体接口，再通过 `initDevframe()` 创建带有 Web 标准请求处理器的运行实例。适配器可以将同一份定义打包为 CLI、开发服务器、Vite DevTools 插件、MCP 服务器或静态报告。组合层 `@devframes/hub` 支持多个 devframe 通过单个处理器提供停靠面板、命令和共享状态。内置示例包括使用 Jora 查询的 Vue Data Inspector、支持 PTY 会话的 Svelte Terminal，以及集成 axe-core 并为编程智能体生成修复提示词的 Solid Accessibility Inspector。该项目采用 MIT 许可证开源，首个旗舰宿主是 Vite DevTools；Nuxt DevTools v4 和 Vue DevTools 的迁移工作正在进行中。",
+  "mainPoints": [
+    {
+      "point": "Devframe 提供统一接口，让开发者只需定义一次开发工具，就能将其部署到多个环境中",
+      "explanation": "`defineDevframe()` 函数可创建与框架无关的定义，再通过各种适配器将其打包为 CLI、开发服务器、Vite 插件、MCP 服务器或静态报告。"
+    },
+    {
+      "point": "基于 Web 标准的请求处理器让 Devframe 能广泛兼容不同框架",
+      "explanation": "通过 Hono、Nitro、Next.js、SvelteKit、Vite 和 Rsbuild 配合使用 `initDevframe()`，同一个实例即可处理原生 Web 标准请求、Connect 风格中间件和路由处理器。"
+    },
+    {
+      "point": "内置 devframe 展示了跨框架实现 UI 的灵活性",
+      "explanation": "Data Inspector 使用 Vue 和 Jora，Terminal 使用 Svelte 并支持 PTY，Accessibility Inspector 则使用 Solid 并集成 axe-core，充分展现了这一方案的灵活性。"
+    },
+    {
+      "point": "RPC 函数默认设为私有，必须显式开放给编程智能体",
+      "explanation": "MCP 适配器会添加描述、模式和安全元数据，帮助智能体了解各项功能的适用时机和使用方式，同时维护安全边界。"
+    }
+  ],
+  "keyQuotes": [
+    "Devframe 是一个框架无关的基础，让开发者只需定义一次开发工具，就能将其引入不同的宿主框架、独立适配器和编程智能体中。",
+    "定义与其呈现方式相互独立。更高层的适配器会对其进行打包，让同一份定义可以变成独立 CLI、专用开发服务器、Vite DevTools 插件、MCP 服务器或静态报告。",
+    "在 Devframe 中，RPC 函数默认保持私有，必须显式开放给编程智能体。"
+  ],
+  "tags": [
+    "编程与工程",
+    "开发者工具",
+    "系统设计",
+    "AI Agent",
+    "开源项目"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 3,
+  "score": 85,
+  "wordCount": 558,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796323440000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-04 02:44:00"
+}
