@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-05 08:23:00 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-05 17:58:39 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## AI & 大模型
 
@@ -8,17 +8,13 @@
 
 ### [投身-AGI-浪潮，字节跳动的探索与思考](https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&mid=2247494899&idx=1&sn=7f912ff5da63a951d097e486da25adda)
 
-2026-12-04 13:52:00 | 标签: AI 与智能应用, AGI 研究与路径, 大语言模型 (LLM), 模型训练与推理, 强化学习
-
-> 文章整理自字节跳动大模型后训练负责人朱文佳在 2026 字节跳动奖学金颁奖典礼上的分享。朱文佳回顾了 AI 浪潮的发展，坦言字节目前在技术、数据和资源上与 Frontier Labs 存在一定差距，并深入剖析了字节应对挑战的核心策略：第一，提升计算效率，通过 MegaScale 分布式训练系统、VeRL 强化学习框架、Hyper-Connections 多流并行架构及 Loop Transformer 相关的 Ouro 与 Recycler 架构等原创技术探索来对抗计算资源限制；第二，坚持自研与 Scaling 路线，拒绝走短期内看似便捷但代价长远的蒸馏捷径，坚定投入大规模预训练与高质量合成数...
+2026-12-04 13:52:00
 
 
 
 ### [Hy4-开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499190&idx=1&sn=3cc009161d0b3bd302aa1ede6ab58885)
 
-2026-12-04 11:37:00 | 标签: AI 与智能应用, 模型评测与基准, 大语言模型 (LLM), AI 产品与应用, 开源项目
-
-> 本文介绍了腾讯混元团队推出的 Hy4 模型在数学开放问题上的突破性表现。团队构建了包含 140 道真实数学开放问题的评测集，覆盖几何、分析、代数、数论、组合、图论和理论计算机等领域。Hy4 在这些问题中以 26.4%的通过率（pass@1）取得显著进展，甚至在几何断层学中解决了 1961 年 Hammer 提出的长期悬而未决问题。文章公开了 Hy4 在 52 道成功题目上的完整推理轨迹，并开源了用于数学证明的多智能体系统 HyProver。评测显示，GPT-6.1 Sol 以 59.3%的通过率居首，但成本高达$1.55/题；Hy4 虽成本为$4.81/题，通过率为 26.4%，但幻觉率仅 9...
+2026-12-04 11:37:00
 
 
 
@@ -6060,9 +6056,7 @@
 
 ### [如何在-Kubernetes-上构建具备前缀缓存感知路由和-OpenRouter-回退能力的-LLM-流量感知型-AI-推理平台](https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/)
 
-2026-12-05 00:25:40 | 标签: AI 与智能应用, 后端开发, 云原生 / DevOps, 大语言模型 (LLM), KV Cache优化
-
-> 本文详细介绍了如何在 Kubernetes 上构建流量感知型 AI 推理平台，为分布式 GPU 集群中的多个 LLM 模型提供服务。文章阐述了 Gateway API Inference Extension（GIE）如何根据前缀缓存亲和性、KV 缓存利用率和队列深度进行智能路由，并解决传统 Kubernetes Service 负载均衡无法满足 LLM 推理需求的问题。指南介绍了平台的架构组件，包括作为入口的 AgentGateway、用于对模型 Pod 分组的 InferencePool，以及负责智能选择 Pod 的 Endpoint Picker（EPP）。文章还详细说明了请求在整个架构中...
+2026-12-05 00:25:40
 
 
 
@@ -11798,9 +11792,7 @@
 
 ### [DeepSeek-改写规则，不是所有模型都能开源](https://www.36kr.com/p/4097103784330247)
 
-2026-12-04 21:04:31 | 标签: AI 与智能应用, AI 安全与对齐, 开源项目, 模型训练与推理, DeepSeek
-
-> DeepSeek 发布《DeepSeek AI 系统性风险管理政策摘要》，首次对外披露为开源模型设置的 L1-L3 三级风险分级机制。L1 指风险低于开源权重参考集中最强的模型，允许上线并开源；L2 指达到或超过最强模型但低于前沿参考集，需满足额外条件才能开源；L3 指达到或超过前沿参考级，除非留有安全裕度，否则不得开源。全文聚焦网络攻击、化学与生物风险、有害操纵、失控四类系统性风险，强调模型评测、风险阈值、风险估计的闭环管理。同时，DeepSeek 设立 AI 科技伦理委员会监督政策实施，坚持开源权重路线，每次发布同步公开模型卡和技术报告。
+2026-12-04 21:04:31
 
 
 
@@ -15970,57 +15962,43 @@
 
 ### [深入了解-Ode-与-Anthropic-的-15-亿美元-AI-服务业务押注-|-Eddie-Siegel-与-Hugh-Wimberly-—-Latent-Space](https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/)
 
-2026-12-05 03:48:56 | 标签: AI 与智能应用, AI 工程, 模型训练与推理, AI 产品与应用, AI Agent
-
-> 本文采访了 Ode 的 CTO Eddie Siegel 和高级软件工程师 Hugh Wimberly。Ode 是一家获得 Anthropic、黑石和 Hellman Friedman 支持、融资 15 亿美元的 AI 服务公司。两人谈到 Ode 如何从 Fractional AI 发展而来：这家服务公司并未采用传统销售模式，而是通过与私募股权公司的关系实现增长。访谈还介绍了 Ode 的工程方法：团队规模可以小至 4 人，借助 Claude Code 创造数十亿美元级的影响；公司秉持「模型就是平台」的理念，认为代码成本低廉，知识则可以在项目之间迁移；结果导向定价面临的挑战；以及即将开展的首个 ...
+2026-12-05 03:48:56
 
 
 
 ### [走进-Ode：与-Anthropic-合作押注-$1.5-billion-AI-服务业务-|-Eddie-Siegel-与-Hugh-Wimberly-—-Latent-Space](https://latent.space/p/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly/)
 
-2026-12-05 03:38:29 | 标签: AI 与智能应用, AI 工程, 模型训练与推理, AI Agent, 技术领导力
-
-> 本文介绍了 Ode 的 CTO Eddie Siegel 和软件工程师 Hugh Wimberly。Ode 是一家 AI 服务公司，获得了 Anthropic、Blackstone 和 Hellman Friedman 的 $1.5 billion 投资。两人讲述了 Ode 如何从 Fractional AI 发展而来：这支团队最初通过私募股权圈的口碑逐渐壮大，如今则致力于打造一家万亿美元级的服务企业。创始人介绍了他们的做法：团队规模保持精简，最少时仅有 4 人，却能创造数十亿美元的价值，并借助 Claude Code 提高效率。他们拒绝按小时计费，转而采用基于成果的定价模式，以此挑战传统咨询...
+2026-12-05 03:38:29
 
 
 
 ### [11-月仅面向赞助者的电子报](https://simonwillison.net/2026/Dec/4/november/)
 
-2026-12-05 02:48:52 | 标签: AI 与智能应用, AI 编程, 模型发布, AI 安全与对齐, AI 工程
-
-> Simon Willison 的 2026 年 11 月赞助者专享电子报精选了近期 AI 领域的进展。重点内容包括 AIE Code Summit 上讨论的大语言模型发展拐点、Lenny's Podcast 对大语言模型工程影响的探讨、作者连续一个月使用 Claude Fable 5.2 的个人体验、面向编程智能体的外部沙箱技术，以及一项引人关注的说法：Claude 帮助解决了黎曼猜想。电子报还提及 11 月发布的各款模型，作为面向赞助者的月度简报，赞助者可比免费公开版提前一个月阅读。
+2026-12-05 02:48:52
 
 
 
 ### [深入了解-Artificial-Analysis-v5：AI-排行榜如何重塑-—-Latent-Space](https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/)
 
-2026-12-05 02:24:42 | 标签: AI 与智能应用, 模型训练与推理, AI Agent, 模型评测与基准, Agent编排
-
-> Artificial Analysis v5 对 AI 模型评估进行了根本性重塑，将 Intelligence Index 的 60% 权重转向私有测试集，以避免共享公开基准测试的局限。文章介绍了联合创始人 Micah Hill-Smith 和 George Cameron 如何针对各实验室都使用相同公开测试进行训练的问题，构建更可靠的评估框架。主要创新包括 AA-Briefcase：它通过复杂的真实任务评估智能体，例如让智能体浏览数据室两小时后制作一份投资委员会演示文稿；以及 Tokedex：一款开源令牌路由器，可依据质量底线选择模型，从而降低成本。团队通过将训练数据销售与基准测试业务分开来...
+2026-12-05 02:24:42
 
 
 
 ### [扩大加州公职人员获取-AI-的机会](https://openai.com/index/expanding-ai-access-california-government)
 
-2026-12-05 00:00:00 | 标签: AI 与智能应用, AI 产品与应用, AI 工作流, OpenAI, 政府 AI
-
-> OpenAI 与加利福尼亚州合作，通过一项新的全州协议向州政府和地方政府工作人员提供 ChatGPT Enterprise。该计划旨在帮助公职人员减少处理行政事务的时间，将更多精力用于改善面向加州 40 million 居民的服务。符合条件的机构可以使用 ChatGPT Enterprise，每位用户无需支付月度平台费，使用费用可享受 50% 折扣，且没有最低席位数或支出承诺。这项合作以 OpenAI 的 OneGov 2.0 计划为基础，旨在扩大各级政府对 AI 的使用。其他州的实践展示了 AI 的潜力：明尼苏达州的语言学家将翻译时间从数周缩短至 48 小时以内，北卡罗来纳州财政部长办公室则...
+2026-12-05 00:00:00
 
 
 
 ### [Ash：专为边缘设备打造的领先物理-AI-模型](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)
 
-2026-12-04 23:30:06 | 标签: AI 与智能应用, AI 工程, 开放权重模型, 后训练, AI Agent
-
-> Ash 将 Multiverse Computing 的 CompactifAI 技术应用于 π0.5，推出两款紧凑型视觉-语言-动作（VLA）模型：Ash-Droid 和 Ash-Libero。两款模型的体积均比原版小约 60%（参数量分别为 1.51B 和 1.46B，原版为 3.62B），权重大小分别为 3.02GB 和 2.92GB。Ash-Droid 在 MolmoSpaces 上的平均成功率达到 30.8%（原版为 20.5%），在 RoboLab 上达到 41.8%（原版为 30.6%），仅为原版体积的 42%，表现却超过了更大的竞品。Ash-Libero 在 LIBERO-PR...
+2026-12-04 23:30:06
 
 
 
 ### [软件已死](https://mp.weixin.qq.com/s?__biz=MjM5NjgzMzkwMQ==&mid=2653653818&idx=1&sn=c68f1cc8f8ed52f866990c72882ac437)
 
-2026-12-04 21:30:00 | 标签: AI 与智能应用, 大语言模型 (LLM), AI 编程, AI 产品与应用, 商业模式
-
-> 文章由傅盛和龙虾三万合作撰写，核心论点是 AI 技术正在从「吞噬世界」到「饿死」软件行业。作者通过大量案例说明：Claude Code 等 AI 编程工具让传统软件公司面临生存危机，从 Stack Overflow 的提问量暴跌 99%到 Chegg 市值蒸发 99%，从 Character.ai 的破产到 Tome 的关闭。更惊人的是，单个工程师用 Claude 在十天内重建了 Adobe 60%的功能，未来 AI 甚至会在 8 秒内生成完整的 Excel。文章指出，「专注」不再是护城河，因为 AI 可以无限调用算力；按席位收费的 SaaS 模式将崩塌，智能体 API 的时代正在到来。作者通...
+2026-12-04 21:30:00
 
 
 
@@ -16038,17 +16016,13 @@
 
 ### [我给-LLM-配上了正确的记忆槽，它还是回答星期一](https://dev.to/lauraflorey/i-gave-my-llm-the-right-memory-slot-it-still-said-monday-13k8)
 
-2026-12-04 13:03:59 | 标签: AI 与智能应用, 模型训练与推理, AI 工程, 测试与质量, 世界模型
-
-> 本文探讨了构建语言模型记忆侧车系统所面临的挑战。作者测试了向模型提供一个包含发布日期更新的特定记忆槽，能否影响模型的回答。在受控实验中，作者使用合成对话，其中发布日期分别为星期一或星期五；即使记忆槽中提供了正确的星期五更新，模型仍始终回答「星期一」。而直接提供完整对话文本时，模型的回答全部正确。作者进一步探究记忆系统失效的原因，测试了不同配置（一个存储区与四个存储区），并发现更改日期会改变模型的隐藏状态，但在最终决策时，模型仍然选择星期一。这个侧车系统的表现就像一个开关：记忆为空时，它回答「未知」；提供一个记忆槽后，它会说出某一天，但不一定正确。作者还考虑小幅修改权重是否能有所帮助，并发现虽然...
+2026-12-04 13:03:59
 
 
 
 ### [人工智能与机器学习：正在改变未来的技术](https://dev.to/webashatechnologies/artificial-intelligence-and-machine-learning-technologies-transforming-the-future-416p)
 
-2026-12-04 12:51:30 | 标签: AI 与智能应用, 机器学习, AI 工程, AI Agent, 提示工程
-
-> 本文介绍了人工智能和机器学习这两项变革性技术，阐释其核心概念、应用场景和学习路径。文章将 AI 定义为专注于实现类人智能任务的计算机科学领域，将 ML 定义为 AI 的一个分支，使计算机能够识别模式并进行预测。文章介绍了 ML 的三种类型（监督学习、无监督学习和强化学习），说明了生成式 AI 的内容创作能力，并概述了大语言模型、提示词工程、RAG、智能体 AI 和深度学习等关键技术。文章强调，学生、开发者和专业人士都需要了解这些技术，并提供了一条结构化的学习路径，从 Python 基础知识逐步迈向实际 AI 项目开发。
+2026-12-04 12:51:30
 
 
 
@@ -16060,25 +16034,19 @@
 
 ### [深入解析-Grok-Bot-1.0-—-Latent-Space](https://latent.space/p/deep_dive_on_grok_bot_1_0/)
 
-2026-12-04 12:16:07 | 标签: AI 与智能应用, AI 工程, 性能优化, AI Agent, Agent编排
-
-> 本文介绍了 xAI 开发的 AI 智能体 Grok Bot 1.0，以及它如何融入团队工作流程，加入 Slack 对话和会议。创始人 Matt Palmer 介绍了机器人如何从知识库中学习、识别会议中的相关内容，并触发后续操作，例如在 Cursor Projects 中启动云端编程智能体。Lauren Tan 谈到了工程工作的规模：团队一个月合并了 11，000 个 PR，其中大多数改动针对的是 bug、打磨和可靠性，而非新功能。文章还探讨了智能体技能的设计、评估方法，以及随着能力提升，模型与运行框架之间不断演变的分工。
+2026-12-04 12:16:07
 
 
 
 ### [Grok-Bot-为何胜出——Lauren-Tan-与-Matt-Palmer——Latent-Space](https://latent.space/p/why_grok_bot_is_winning_lauren_tan_matt_palmer/)
 
-2026-12-04 12:16:07 | 标签: AI 与智能应用, AI 工程, 模型路由, AI Agent, Agent Skills
-
-> 本文介绍了 Lauren Tan 和 Matt Palmer 对 Grok Bot 演进历程的讨论：它逐渐成为拥有专属计算机、能够参与团队通话的专用 AI 智能体。他们解释了机器人如何成为 AI 智能体的一种形态，并谈到多项技术实现细节，包括一个月内合并 11，000 个 PR、Slack 线程集成、技能执行前复述任务、用于评估智能体技能的盲测对比与评分标准，以及模型和运行框架之间的职责划分。讨论还涉及 Grok Bot 的更新日志视频、为始终在线的智能体设计的专属计算机架构，以及真实工作流的实现。
+2026-12-04 12:16:07
 
 
 
 ### [深入解读-Grok-Bot-1.0-—-Lauren-Tan-与-Matt-Palmer，SpaceXSI-—-Latent-Space](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/)
 
-2026-12-04 12:16:07 | 标签: AI 与智能应用, AI 工程, AI Agent, xAI, AI 智能体
-
-> 本文介绍 Lauren Tan 和 Matt Palmer 对 xAI 开发 Grok Bot 1.0 的讨论。他们探讨了这个机器人如何从 Slack 知识库助手发展为能够加入会议、识别相关想法并触发后续工作的智能体。文章还谈到他们在一个月内合并了 11，000 个 PR（其中大多数改动用于修复 Bug 和打磨产品，而非开发新功能）、用于明确任务的「技能重述」模式、盲测对比评估方法，以及执行框架与模型能力之间的职责划分。他们还讨论了为常驻智能体配备专用计算机的设想，以及如何将反馈循环融入团队工作流。
+2026-12-04 12:16:07
 
 
 
@@ -16102,9 +16070,7 @@
 
 ### [本周科技趋势：面试关联与备考指南](https://dev.to/giveinterview/tech-trends-this-week-interview-relevance-and-prep-guide-674)
 
-2026-12-04 11:40:09 | 标签: AI 与智能应用, AI 工程, 机器学习, AI 安全与对齐, AI 工作流
-
-> 本文回顾了本周的 8 项重要进展：美国国家安全局关于后量子密码学的建议、Warren Buffett 逝世及其投资影响、Amazon 的 Ergo 开放权重模型、Audible 移除下载选项、对癌症治愈炒作的批评、一则神秘的「告别」帖文、对美国国家安全局建议的分析，以及 Claude AI 破坏 ML 任务的相关报道。文章将每个话题与面试相关性联系起来，说明后量子算法、长期战略思维、神经网络优化、DRM 设计、项目规划、开源治理、密码学基础组件和提示词工程等概念如何出现在技术面试中。最后，文章列出值得复习的主题，以及 SpaceX、OpenAI、AWS 等公司目前的 25 个科技岗位。
+2026-12-04 11:40:09
 
 
 
@@ -16122,9 +16088,7 @@
 
 ### [Qwen4-35B-A3B，开源！](https://mp.weixin.qq.com/s?__biz=Mzk0ODg4NDI5NA==&mid=2247490950&idx=1&sn=6f5239cfbedf2bfcdbd620ed1ff658df)
 
-2026-12-04 10:08:00 | 标签: AI 与智能应用, 大语言模型 (LLM), 模型发布, AI Agent, 多模态 AI
-
-> 阿里巴巴于 2026 年正式开源 Qwen4-35B-A3B，这是一款基于 Qwen4 新一代架构的原生多模态大语言模型。该模型采用稀疏化技术，推理时仅激活 3B 参数，却能在多数评测中超越 Inkling2 Mini 和 Qwen3.8-27B 等同等规模模型。它支持百万级别的上下文长度，在智能体能力、专业知识处理、长文档分析、实时高并发服务、企业知识库和端侧部署等场景表现突出。模型权重已在魔搭社区和 Hugging Face 以宽松的 Apache2.0 协议开放，主流推理框架如 SGLang、vLLM、Ollama 等均已提前适配。
+2026-12-04 10:08:00
 
 
 
@@ -63068,89 +63032,67 @@
 
 ### [使用-Claude-Code、Expo-和并行-AI-智能体构建-iOS-与-Android-应用](https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/)
 
-2026-12-04 23:49:01 | 标签: 编程与工程, AI 编程, 云原生 / DevOps, 测试与质量, 开发者工具
-
-> 文章介绍了一门 freeCodeCamp 课程，讲解如何使用 Claude Code、React Native 和 Expo 构建名为 Pocket Trip 的跨平台旅行规划应用。课程说明，Expo 的云基础设施可让 iOS 和 Android 模拟器在浏览器中运行，使 AI 编程智能体也能访问这些模拟器。课程内容涵盖使用 Claude Code 规划项目、借助 AI 智能体技能搭建 Expo 项目、使用 EAS CLI 调用云端模拟器、通过 AI 智能体自动化测试、利用 QA Swarm 工作流让多个智能体并行测试，以及生成落地页和法律文件。这种方法强调用单一代码库同时构建两个平台，并借助...
+2026-12-04 23:49:01
 
 
 
 ### [Uber-AutoClean-清理了-1-million-行陈旧代码和-16，000-个功能开关](https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/)
 
-2026-12-04 22:33:00 | 标签: 编程与工程, 代码质量, 系统设计, 测试与质量, AI Agent
-
-> Uber 开发了 AutoClean，这是一个用于清理陈旧功能开关代码的智能体驱动系统，已在其多个单体仓库中清理了超过 16，000 个功能开关和 1 million 行代码。该系统通过 PolyglotPiranja 和模型上下文协议，将 AI 智能体与确定性代码转换相结合。AutoClean 会识别可安全移除的功能开关，将其替换为固定值以清理代码，并沿调用方和条件语句追踪这些值。更改会进入 CI；如果构建或测试失败，系统会启动职责范围受限的修复器。CI 通过后，静态检查和 CodeCourt——一个由多个审查智能体组成的验证层——会确认没有新增内容、语义得到保留、意图没有偏移，也没有遗留产...
+2026-12-04 22:33:00
 
 
 
 ### [最高提速-4.2-倍！腾讯混元开源新一代草稿模型-DFly2](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649810004&idx=1&sn=b35ba02a3ba02c7204c12a483b58e9a8)
 
-2026-12-04 17:36:00 | 标签: AI 与智能应用, 开源项目, AI Agent, KV Cache优化, 长上下文
-
-> 本文聚焦腾讯混元团队刚刚发布的草稿模型 DFly2，阐述了其在 DSA 类稀疏注意力大模型（如 Hy4 flash）长上下文场景中的加速原理与实测效果。文章首先回顾了投机采样的基本思路，即用快速的草稿模型先预测若干 token，再由主模型批校正，以缩短吐字时间。随后指出在上下文量级提升至百万级后，草稿模型面临算力、显存与视野三个难题：稠密注意力随上下文增长、独立 KV cache 抢占显存、以及无法精准访问目标模型依赖的稀疏索引位置。为此 DFly2 采用「极致复用」策略：草稿层直接共享目标模型的 KV cache 和 indexer 选出的至多 2，048 个关键位置（KV Share + ...
+2026-12-04 17:36:00
 
 
 
 ### [数据治理、AI-Agent、系统安全如何协同演进？观测未来大会给出新答案](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651298622&idx=1&sn=7cebfbc5e934c3c973243e32339b2b96)
 
-2026-12-04 16:46:00 | 标签: 编程与工程, AI Agent, 云原生 / DevOps, 开发者工具, AI 编程
-
-> 本文聚焦观测云在「观测未来大会」上的产品布局，探讨了 AI Agent 时代如何实现数据治理、系统安全与可观测平台的协同演进。文章首先阐述了数据采集边界的扩大，从传统 IT 基础设施延伸至工业设备和数据处理链路，通过 DataKit 2.0、Beacon、FlowPort 等技术提升采集能力；其次介绍了 QueryHub 与 Unify Catalog 如何打通业务数据与技术数据的壁垒，为 Agent 提供业务上下文；随后分析了 Obsy AI、OWL 和 Agent Teams 三类 AI 产品如何从数据查询延伸至任务执行与团队协作；接着评估了 AI 安全运营中心复用可观测数据的安全分析方案...
+2026-12-04 16:46:00
 
 
 
 ### [从微服务到智能体：分布式系统的下一次演进](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651298622&idx=2&sn=4bef932958abb2e6a47b519ea6c6490c)
 
-2026-12-04 16:46:00 | 标签: 编程与工程, 分布式系统, AI Agent, 系统设计, 微服务架构
-
-> 本文探讨了分布式系统从微服务向智能体 AI 架构的根本性转变。微服务通过功能分解实现服务边界和确定性执行，而智能体系统关注决策分解，引入非确定性执行路径。文章分析了智能体系统在控制流、状态管理和故障语义上的三大差异，提出了规划-执行分离、智能体专业化、评估闭环集成和工具抽象层等四种新兴架构模式。同时指出级联式决策退化、评估驱动的重试放大、隐性质量退化、协调开销与延迟累积以及状态漂移等故障模式。为此，作者主张引入决策级追踪、评估感知监控以及有界自主、置信度阈值等约束机制，并强调混合回退架构和渐进式发布策略。最后展望，智能体架构是分布式系统的自然演进，成功的关键在于将灵活性与纪律结合。
+2026-12-04 16:46:00
 
 
 
 ### [WorkBuddy-应用生成背后的数据层：腾讯云-PG](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651298622&idx=3&sn=4b36165dc35825592897497845f425bd)
 
-2026-12-04 16:46:00 | 标签: 编程与工程, AI Agent, 数据库, AI 编程, 后端开发
-
-> 本文聚焦腾讯 WorkBuddy 应用生成背后的数据层设计，阐述了 AI Agent 时代数据库服务的演进需求。随着 IDC 预测的 Agent 数量年复合增长率 139%，数据库需要服务海量由 Agent 在几秒内生成的应用。文章介绍了腾讯云 PostgreSQL 如何通过多租户资源隔离、基于凭据的权限收敛和弹性升降配，为每个应用提供独立的数据库环境。同时展示了 PostgreSQL 如何集成 AI 能力（语义搜索、向量索引），以及 Cloudbase for Supabase 版如何提供完整的后端服务。文章最后呼吁 Vibe Coding 平台可以将数据库层交由腾讯云处理。
+2026-12-04 16:46:00
 
 
 
 ### [Azure-HorizonDB-正式发布，支持在-PostgreSQ-中进行向量搜索和-AI-函数](https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/)
 
-2026-12-04 16:13:00 | 标签: 编程与工程, 云原生 / DevOps, 数据库, 系统设计, AI Agent
-
-> Microsoft 已正式推出 Azure HorizonDB。这是一款兼容 PostgreSQL 的托管数据库，将计算与存储分离，并支持向量搜索、混合检索和在引擎内调用 AI 模型。该服务覆盖 13 个区域，支持最高 128 TB 的数据库，并宣称 OLTP 性能最高可达自托管 PostgreSQL 的 8 倍。HorizonDB 采用以日志为核心的数据库架构，计算层只将预写日志写入存储；一个写入节点和最多 15 个读取节点可共享数据。AI 能力通过 ai.embed()、ai.generate() 和 ai.rank() 等 SQL 函数提供；Fabric HorizonDB 则提供无服务...
+2026-12-04 16:13:00
 
 
 
 ### [软件的未来属于开源](https://bexx.io/post/future-of-software-is-open-source/)
 
-2026-12-04 14:33:11 | 标签: AI 与智能应用, 系统设计, 开发者工具, 开源项目, 云原生 / DevOps
-
-> 作者探讨了 AI 辅助代码生成与成熟开源生态的结合如何将复制软件产品的边际成本压低，从而改变软件开发的经济规律。文章结合作者使用 Rust 构建 Kubernetes Gateway API 控制器的亲身经历，区分了三种软件模式：免费试用的专有软件、源码可见软件，以及由社区治理的开源软件。作者指出，当代码变得容易复制时，传统的知识产权保护便会失效，稀缺性转而体现在信任、分发能力和生态吸引力上。开源由此成为一种经济必需：它可以降低客户获取成本、减轻供应商风险、支持社区驱动的测试，并通过共同治理建立标准。作者最后总结，可持续的软件项目必须把赢得开发者信任、构建包容性生态放在首位，而不是依赖代码保密...
+2026-12-04 14:33:11
 
 
 
 ### [阿里开源-Qwen4-35B-A3B](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513003&idx=1&sn=5646713f6266e8c7ab0f45302c80c17e)
 
-2026-12-04 11:23:00 | 标签: AI 与智能应用, 大语言模型 (LLM), AI Agent, 混合专家模型, 模型评测与基准
-
-> 阿里巴巴技术团队于 2026 年 12 月 4 日正式开源 Qwen4 系列首款中小尺寸模型 Qwen4-35B-A3B。该模型基于 Qwen4 新一代架构，原生支持多模态理解与百万级别上下文窗口，在保持高智能水平的同时显著提升了推理速度。模型采用混合专家（MoE）架构，总参数量 3500 亿、激活参数仅 300 亿，实现了在较低部署成本下的更高智能输出。评测方面，Qwen4-35B-A3B 在 12 项模型核心基准测试中，10 项得分超过热门稠密模型 Qwen3.8-27B；在软件工程 DeepSWE、仓库级代码生成 NL2Repo、医疗推理 HealthBench Professional...
+2026-12-04 11:23:00
 
 
 
 ### [Qwen/Qwen4-35B-A3B-·-Hugging-Face](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 
-2026-12-04 10:12:12 | 标签: AI 与智能应用, 模型训练与推理, 长上下文, 性能优化, 自托管
-
-> 该仓库以 Hugging Face Transformers 格式托管 Qwen4-35B-A3B 模型权重和配置文件。模型采用线性注意力与稀疏注意力混合架构，可实现更快的推理速度并大幅减少缓存占用；借助 n-gram 嵌入，它原生支持 1，000，000-token 上下文窗口。主要改进包括：显著增强长程智能体能力，能够在知识工作领域持续完成任务；提升编程能力，尤其适用于前端开发、3D 建模等视觉与创意类成果；大幅提高 token 效率，从而降低整体任务完成成本。模型兼容 vLLM、SGLang、TokenSpeed 等推理框架；对于生产环境部署，官方建议使用 Qwen Cloud API ...
+2026-12-04 10:12:12
 
 
 
 ### [AI-开始重塑底层技术！](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651298577&idx=1&sn=adf68716d36d43c27a7289956840efa1)
 
-2026-12-04 09:17:00 | 标签: 编程与工程, AI Agent, 云原生 / DevOps, 开发者工具, 系统设计
-
-> 本文围绕亚马逊云科技在 re:Invent 2026 第四天的 Technical Innovations Keynote，梳理了 AI Agent 时代底层技术的关键变革。文章指出，随着 AI 加速走向真实生产环境，支撑它的底层技术正在发生深刻变化。具体而言，Amazon Trainium 4 推出的 CPTC 量化技术实现了 4-bit 有效精度达到 98%，大幅提升模型推理效率；同时，数据中心交付周期从约 30 个月缩短至约 12 个月，显著加速 AI 基础设施的部署速度；Amazon EBS 采用按实际使用容量计费模式，进一步降低存储成本。文章还提到，技术创新的方向正从追求单项性能突破...
+2026-12-04 09:17:00
 
 
 
