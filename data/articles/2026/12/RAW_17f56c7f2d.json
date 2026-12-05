@@ -1,0 +1,56 @@
+{
+  "id": "RAW_17f56c7f2d",
+  "title": "Firefox 159 启用 CSS 滚动驱动动画，主流浏览器现已全面实现基线支持",
+  "url": "https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/",
+  "date": "2026-12-04 23:41:00",
+  "author": "Daniel Curtis",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>Mozilla, the non-profit behind Firefox, has shipped <a href=\"https://www.firefox.com/en-GB/firefox/159.0/releasenotes/\">Firefox 159</a> with CSS scroll-driven animations enabled by default, closing the last major engine gap and promoting the feature to Baseline.</p>\n   <p>Firefox 159 landed on 27 October 2026, and on the same day the <code>animation-timeline</code> property, together with the <code>scroll()</code> and <code>view()</code> timeline functions, moved from limited availability to <a href=\"https://developer.mozilla.org/en-US/docs/Web/CSS/animation-timeline\">Baseline newly available</a> on MDN. The current version of every core browser now supports the API.</p>\n   <p>Scroll-driven animations swap the clock of a standard CSS keyframe animation for the scroll position of a container, or the visibility of an element within the scrollport. A reading-progress bar at the top of a page can now be written in CSS alone, with no scroll listener and no <code>IntersectionObserver</code> .</p>\n   <p>The specification offers two anonymous timeline functions. <code>scroll()</code> follows a scroll container from zero to one hundred percent, and <code>view()</code> tracks a single element as it crosses the scrollport. Named timelines, declared with <code>scroll-timeline-name</code> or <code>view-timeline-name</code>, let a parent drive animations on its descendants.</p>\n   <p>Chrome and Edge shipped the feature in version 115 in July 2023, and Safari enabled it in version 26 in September 2025. Firefox had held the implementation behind the <code>layout.css.scroll-driven-animations.enabled</code> flag since version 111, with <a href=\"https://connect.mozilla.org/t5/ideas/implement-css-scroll-driven-animations-animation-timeline/idi-p/116931\">Mozilla Connect</a> threads tracking the demand. One commenter on that request said:</p>\n   <blockquote>\n    <p>I would also like to have an update on this, with Safari and Chromium fully supporting this now Firefox is the one holdout that is holding our developers back from using this nifty new feature.</p>\n   </blockquote>\n   <p>Scroll-driven animations were also a named Interop 2026 priority.</p>\n   <p>Sébastien Lorber, the Docusaurus maintainer behind This Week In React, <a href=\"https://x.com/sebastienlorber/status/2107114669106188497\">flagged the shipping on X</a>, noting it was arriving in \"the last major browser\". Writing on <a href=\"http://dev.to\">dev.to</a>, <a href=\"https://dev.to/richicodes/scroll-driven-animations-are-baseline-at-last-3c8g\">Richi reminded authors</a> to declare <code>animation-timeline</code> after the animation shorthand or it will not take effect. MDN also documents that Firefox needs a non-zero <code>animation-duration</code> to apply the animation on a scroll timeline, even though the duration itself controls nothing.</p>\n   <p>Commentary online has looked at the feature against established JavaScript libraries. <a href=\"https://gsap.com/docs/v3/Plugins/ScrollTrigger/\">GSAP ScrollTrigger</a>, around 46 KB gzipped once bundled with core GSAP, remains the recommended tool for pinning, scrubbed timelines and sequenced motion. <a href=\"https://blanche.agency/en/blog/css-scroll-driven-animations-replacing-javascript-libraries-2025\">Agency writeups</a> suggest the native approach replaces roughly 80 to 90 percent of ScrollTrigger use cases for simple reveal and progress effects. Unlike scroll-event handlers, scroll-driven animations run on the compositor thread, which keeps motion smooth even under main-thread pressure.</p>\n   <p>A <a href=\"https://news.ycombinator.com/item?id=42989635\">Hacker News thread</a> on the <a href=\"http://scroll-driven-animations.style\">scroll-driven-animations.style</a> demo site drew comments that heavy use could feel \"nauseating\", a reminder to wrap effects in <code>@media (prefers-reduced-motion: reduce)</code> where appropriate.</p>\n   <p>Teams migrating from JavaScript libraries can gate the new styles behind <code>@supports (animation-timeline: scroll())</code> to preserve existing behaviour in older browsers. The <a href=\"https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll-driven_animations\">MDN scroll-driven animations guide</a> and the <a href=\"https://codelabs.developers.google.com/scroll-driven-animations\">Google Developers codelab</a> are the two starting points most commonly cited.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Daniel Curtis\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/firefox-159-scroll-animations/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796398860000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"2748\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "Firefox 159 默认启用 CSS 滚动驱动动画，使这项基于滚动位置实现效果、无需 JavaScript 的声明式动画 API 在各大浏览器中全面达到基线支持。",
+  "oneSentenceSummary": "Firefox 159 默认启用 CSS 滚动驱动动画，使这项基于滚动位置实现效果、无需 JavaScript 的声明式动画 API 在各大浏览器中全面达到基线支持。",
+  "summary": "Firefox 159 于 2026 年 10 月 27 日发布，默认启用 CSS 滚动驱动动画，并使 `animation-timeline` 属性以及 `scroll()`、`view()` 函数在 MDN 上达到 Baseline 状态。此举填补了最后一个主要浏览器引擎的支持空白：Chrome/Edge 自 2023 年 7 月起支持该功能，Safari 则于 2025 年 9 月启用。开发者可以使用这套 API，以纯 CSS 取代 JavaScript 滚动监听器和 IntersectionObserver，实现阅读进度条等效果。规范提供了用于相对容器时间线的 `scroll()`，以及用于跟踪元素可见性的 `view()`；命名时间线还支持由父级控制后代元素的动画。对于简单效果，原生 CSS 动画可以覆盖 GSAP ScrollTrigger 80-90% 的使用场景；但对于固定元素和带滚动同步的时间线等复杂需求，仍建议使用 GSAP。这项功能在合成器线程上运行，可实现流畅的性能，不过开发者应考虑 `prefers-reduced-motion`，以满足无障碍需求。",
+  "mainPoints": [
+    {
+      "point": "Firefox 159 为 CSS 滚动驱动动画补齐跨浏览器基线支持",
+      "explanation": "经过多年的标志位后实现和部分支持，Firefox 于 2026 年 10 月 27 日默认启用该功能，使 `animation-timeline` 属性以及 `scroll()`/`view()` 函数达到 Baseline 状态。至此，所有主流浏览器引擎（Chrome、Edge、Safari、Firefox）都全面支持这套声明式 API。"
+    },
+    {
+      "point": "滚动驱动动画让过去需要 JavaScript 实现的效果可以只用 CSS 完成",
+      "explanation": "开发者现在可以通过纯 CSS 和 `animation-timeline: scroll()`，创建阅读进度条等基于滚动位置的动画，无需滚动事件监听器或 IntersectionObserver。即使主线程负载较高，动画也能由合成器线程处理，保持流畅运行。"
+    },
+    {
+      "point": "对于简单效果，原生 CSS 可覆盖 GSAP ScrollTrigger 80-90% 的使用场景",
+      "explanation": "对于固定元素、带滚动同步的时间线和序列动画等复杂需求，仍建议使用 GSAP ScrollTrigger（压缩后 46KB）；不过，一些代理机构的实践文章指出，对于简单的渐入效果和进度动画，原生 CSS 已足以取代 JavaScript 库。"
+    },
+    {
+      "point": "迁移时需要仔细检测功能支持，并考虑无障碍需求",
+      "explanation": "团队可以使用 `@supports (animation-timeline: scroll())`，确保旧版浏览器中的行为不受影响；MDN 指南和 Google Developers 的 Codelab 则是主要参考资料。此外，开发者还必须在 `@media (prefers-reduced-motion: reduce)` 中处理相关效果，以回应 Hacker News 讨论中提出的无障碍问题。"
+    }
+  ],
+  "keyQuotes": [
+    "Firefox 159 于 2026 年 10 月 27 日发布；同一天，`animation-timeline` 属性以及 `scroll()` 和 `view()` 时间线函数在 MDN 上从有限可用转为 Baseline 新近可用。",
+    "滚动驱动动画将标准 CSS 关键帧动画的时钟，替换为容器的滚动位置，或元素在滚动视口中的可见状态。现在，只用 CSS 就能在页面顶部编写阅读进度条，无需滚动监听器，也无需 `IntersectionObserver`。",
+    "与滚动事件处理程序不同，滚动驱动动画运行在合成器线程上，即使主线程负载较高，也能保持动画流畅。"
+  ],
+  "tags": [
+    "编程与工程",
+    "系统设计",
+    "性能优化",
+    "代码质量",
+    "开发者工具"
+  ],
+  "topicTag": "other",
+  "readTime": 2,
+  "score": 84,
+  "wordCount": 465,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796398860000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-04 23:41:00"
+}

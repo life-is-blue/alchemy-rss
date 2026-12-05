@@ -1,0 +1,56 @@
+{
+  "id": "RAW_c813a76e6f",
+  "title": "Uber AutoClean 清理了 1 million 行陈旧代码和 16，000 个功能开关",
+  "url": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/",
+  "date": "2026-12-04 22:33:00",
+  "author": "Leela Kumili",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>Uber has used <a href=\"https://www.uber.com/us/en/blog/ai-code-cleanup/\">AutoClean, an agentic system for removing stale feature flag code</a>, to clean up more than 16,000 flags and over 1 million lines of code across its monorepos. The system combines AI agents with deterministic code transformations, continuous integration (CI), and independent validation to prepare changes for human review.</p>\n   <p>Feature flags allow teams to gradually enable functionality or roll back changes. Once a rollout is complete, however, conditional branches, configuration fields, function parameters, and tests can remain in the codebase. Uber says this residue complicates maintenance and testing, and increases the code AI agents must inspect when working on related tasks.</p>\n   <p>AutoClean connects to Uber’s feature flag management system to identify flags considered safe to remove. Its cleanup agent searches and edits the code, then uses <a href=\"https://github.com/uber/piranha\">PolyglotPiranha</a>, Uber’s structural code transformation engine, through the <a href=\"https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro\">Model Context Protocol</a>. The agent replaces a flag with its permanent value and traces that value through callers, parameters, and conditionals.</p>\n   <p>Uber describes the division of work:</p>\n   <blockquote>\n    <p>Static tools handle deterministic rewrites well; AI is most useful for propagation decisions.</p>\n   </blockquote>\n   <p>PolyglotPiranha handles boolean and conditional simplification deterministically, rather than leaving potentially behavior-changing rewrites entirely to the language model.</p>\n   <p><img alt=\"\" class=\"zoom-image\" data-src=\"https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/news/2026/12/uber-autoclean-flag-cleanup/en/resources/1uberautoclean-1795671720871.jpeg\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/uber-autoclean-flag-cleanup/en/resources/1uberautoclean-1795671720871.jpeg\" rel=\"share\"></p>\n   <p><em>AutoClean overview (Source: <a href=\"https://www.uber.com/us/en/blog/ai-code-cleanup/\">Uber Blog Post</a>)</em></p>\n   <p>The resulting change enters CI. When builds or tests fail, AutoClean routes failures through fixers, trying deterministic repairs before agent-based ones. Fixers have restricted scopes: a test fixer, for example, can edit test files but not production code. Uber says this prevents an agent from making a failing test pass by changing the behavior the test was intended to verify. The system repeats the repair and CI cycle until the change passes or reaches its attempt limit. Uber describes CI as the source of truth for the change.</p>\n   <p>CI success is not the final safety check. AutoClean runs static checks and then CodeCourt, an agentic validation layer with separate reviewers for properties including no additions, semantic preservation, no intent drift, and no leftover agent artifacts. Each reviewer checks one property independently. If any check fails, the change is abandoned; only changes that pass all checks are sent to the owning team for human review.</p>\n   <p><a href=\"https://www.linkedin.com/in/murad-siddiqui/\">Muhammad Ali Akbar</a>, a software engineer, wrote in a LinkedIn discussion,</p>\n   <blockquote>\n    <p>The CI-as-source-of-truth part is what sold me.</p>\n   </blockquote>\n   <p><a href=\"https://www.linkedin.com/in/deepanshu-udhwani/\">Deepanshu Udhwani</a>, also a software engineer, noted the difference between passing tests and ensuring a cleanup stays within its intended scope.</p>\n   <blockquote>\n    <p>No intent drift is a different check than no regression.</p>\n   </blockquote>\n   <p>Uber says a human reviewer makes the final decision on whether a flag is ready to be removed. AutoClean automates the investigation, rewrite, repair, and validation stages, while leaving that decision with the team responsible for the code.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Leela Kumili\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796394780000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"2498\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "Uber 的 AutoClean 是一个智能体驱动系统，它结合 AI 智能体、确定性转换、CI 验证和多层安全检查，在多个单体仓库中清理陈旧的功能开关代码和 1 million 行代码。",
+  "oneSentenceSummary": "Uber 的 AutoClean 是一个智能体驱动系统，它结合 AI 智能体、确定性转换、CI 验证和多层安全检查，在多个单体仓库中清理陈旧的功能开关代码和 1 million 行代码。",
+  "summary": "Uber 开发了 AutoClean，这是一个用于清理陈旧功能开关代码的智能体驱动系统，已在其多个单体仓库中清理了超过 16，000 个功能开关和 1 million 行代码。该系统通过 PolyglotPiranja 和模型上下文协议，将 AI 智能体与确定性代码转换相结合。AutoClean 会识别可安全移除的功能开关，将其替换为固定值以清理代码，并沿调用方和条件语句追踪这些值。更改会进入 CI；如果构建或测试失败，系统会启动职责范围受限的修复器。CI 通过后，静态检查和 CodeCourt——一个由多个审查智能体组成的验证层——会确认没有新增内容、语义得到保留、意图没有偏移，也没有遗留产物。只有通过全部验证的更改才会交由人工审查者进行最终批准。",
+  "mainPoints": [
+    {
+      "point": "AutoClean 将 AI 智能体与确定性转换相结合，以识别并移除陈旧的功能开关代码",
+      "explanation": "该系统接入 Uber 的功能开关管理系统，通过模型上下文协议使用 PolyglotPiranja 搜索和编辑代码，并将功能开关替换为固定值，同时沿调用方、参数和条件语句追踪相关内容。"
+    },
+    {
+      "point": "CI 是判断依据的权威来源，由职责范围受限的修复器处理构建和测试失败，再进行智能体修复",
+      "explanation": "如果构建或测试失败，AutoClean 会将问题交给职责范围受限的修复器处理（例如，测试修复器只能编辑测试文件），防止智能体为了让测试通过而改变测试行为。"
+    },
+    {
+      "point": "CodeCourt 提供多层智能体验证，检查是否存在新增内容、语义是否得到保留、意图是否偏移以及是否有遗留产物",
+      "explanation": "不同审查者会分别检查每一项要求；任何一项未通过都会导致放弃这项更改，确保只有通过全部验证的更改才能进入人工审查。"
+    },
+    {
+      "point": "人工审查者作出最终决定，AutoClean 则自动完成调查、改写、修复和验证",
+      "explanation": "这种分工让 AI 负责机械性工作，同时保留人工判断来决定是否进行关键代码移除。工程师称赞这种将 CI 作为权威依据的做法。"
+    }
+  ],
+  "keyQuotes": [
+    "静态工具擅长处理确定性的改写；AI 在决定如何传播变更时最有用。",
+    "CI 通过并不意味着安全检查已经结束。",
+    "AutoClean 会运行静态检查，随后运行 CodeCourt——这是一个智能体驱动的验证层，由不同审查者分别检查多项要求，包括没有新增内容、保留语义、意图没有偏移，以及没有遗留的智能体产物。"
+  ],
+  "tags": [
+    "编程与工程",
+    "代码质量",
+    "系统设计",
+    "测试与质量",
+    "AI Agent"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 83,
+  "wordCount": 441,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796394780000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-04 22:33:00"
+}

@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-05 00:33:09 | [返回首页](/README.md)
+**更新时间**: 2026-12-05 08:23:00 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18113)
+- [AI & 大模型](#ai-llm) (18140)
 - [软件架构](#architecture) (27)
 - [前端与全栈](#frontend-fullstack) (1045)
-- [DevOps](#devops) (888)
+- [DevOps](#devops) (890)
 - [产品与商业](#product-business) (51)
-- [其他](#other) (7352)
+- [其他](#other) (7362)
 
 
 ---
@@ -22,6 +22,8 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [投身-AGI-浪潮，字节跳动的探索与思考](https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&mid=2247494899&idx=1&sn=7f912ff5da63a951d097e486da25adda) - AI 精选
+- [Hy4-开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499190&idx=1&sn=3cc009161d0b3bd302aa1ede6ab58885) - AI 精选
 - [欢迎-Qwen-4：在设备端实现前沿智能](https://huggingface.co/blog/qwen4) - AI 精选
 - [Molmo-3：为开放式视觉语言模型带来-3D-理解与定位能力](https://huggingface.co/blog/allenai/molmo3) - AI 精选
 - [MiniMax-M4:-算力约束下的智能前沿](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83) - AI 精选
@@ -40,10 +42,8 @@
 - [在-Qwen-的半年研究:走向模型原生的视觉-Token-压缩](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247521711&idx=1&sn=771ed6a2dfadc4de5ffa948dc8ce48fc) - AI 精选
 - [AutoFA：迈向有针对性的-AI-改进](https://huggingface.co/blog/nvidia/autofa) - AI 精选
 - [从音频创作走向专业生产｜Seed-Audio-1.5-正式发布](https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&mid=2247494880&idx=1&sn=122dbb1505df4bcdbdfc6aae371c3982) - AI 精选
-- [代码驱动的-AI-插画比专用图像模型生成的图片更实用](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) - AI 精选
-- [MiniMax-Research：重新思考软件保护的新范式](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489332&idx=1&sn=e12ee76871439190e92ae2a7232ba809) - AI 精选
 
-- [查看全部 18113 篇...](/details/tags/ai-llm.md)
+- [查看全部 18140 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -130,7 +130,7 @@
 - [介绍-EmDash-——-WordPress-的精神继任者，解决插件安全问题](https://blog.cloudflare.com/emdash-wordpress/) - 编程 精选
 - [如何自建邮件服务器](https://blog.miguelgrinberg.com/post/how-to-host-your-own-email-server) - 编程 精选
 
-- [查看全部 888 篇...](/details/tags/devops.md)
+- [查看全部 890 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7352 篇...](/details/tags/other.md)
+- [查看全部 7362 篇...](/details/tags/other.md)
 
 

@@ -1,0 +1,63 @@
+{
+  "id": "RAW_a18e39c15a",
+  "title": "Grok Bot 为何胜出——Lauren Tan 与 Matt Palmer——Latent Space",
+  "url": "https://latent.space/p/why_grok_bot_is_winning_lauren_tan_matt_palmer/",
+  "date": "2026-12-04 12:16:07",
+  "author": "Latent.Space",
+  "siteName": "Latent.Space",
+  "content": "<html>\n <head></head>\n <body>\n  <div>\n   <p>Grok Bot has its own computer, can join a team call, and can hand work off to other agents. <a href=\"https://x.com/poteto\">Lauren Tan (@poteto)</a> and <a href=\"https://x.com/mattyp\">Matt Palmer (@mattyp)</a> join us at AI Engineer CODE to explain how they built it, why bots work as a form factor for AI agents, and what a team can actually hand off to one.</p>\n   <p>If you can watch, <a href=\"https://youtu.be/wyM8cSv85hk\">see the annotated video on YouTube</a> for Lauren’s original charts, Matt’s product demos, and the walkthroughs we discuss.</p>\n   <ul>\n    <li>\n     <p>11,000 merged PRs in a month and the revert rate behind the number</p>\n    </li>\n    <li>\n     <p>What a bot can do after joining your Slack thread or team call</p>\n    </li>\n    <li>\n     <p>Why a skill should restate the task before it gets to work</p>\n    </li>\n    <li>\n     <p>Blind comparisons and rubrics for grading agent skills</p>\n    </li>\n    <li>\n     <p>What the harness still owns as the models get better</p>\n    </li>\n    <li>\n     <p>What a dedicated computer gives an always-on agent</p>\n    </li>\n    <li>\n     <p>How real workflows become Grok Bot changelog videos</p>\n    </li>\n   </ul>\n  </div>\n  <div class=\"inline-sponsor\">\n   <a class=\"side-sponsor\" href=\"mailto:business@latent.space?subject=Latent%20Space%20sponsorship\"><span class=\"side-sponsor-label\">Sponsored</span><span class=\"side-sponsor-logo\">Your sponsor ad here</span><strong>Reach the AI engineers building what comes next.</strong> \n    <p>Latent Space is read by the people shipping agents, models and infrastructure. Enquire about sponsoring this slot.</p> \n    <span class=\"side-sponsor-cta\">business@latent.space →</span></a>\n  </div>\n  <div>\n   <p>Thanks to <a href=\"https://jira.dev\">Jira from Atlassian</a> for supporting this episode.</p>\n   <p><a href=\"https://grok.com/news/grok-bot-1-0\">Grok Bot 1.0</a> · <a href=\"https://youtu.be/O_zcc6Xl12g\">Lauren’s AI Engineer CODE talk</a> · <a href=\"https://dx.tips/video\">Matt and Sarah on developer videos</a></p>\n   <p>0:00 Cold open\n    <br>\n    0:20 Grok Bot’s road to 1.0\n    <br>\n    4:30 Meet Lauren Tan and Matt Palmer\n    <br>\n    7:20 Team Bots in Slack\n    <br>\n    11:32 The Grok Bot changelogs\n    <br>\n    13:57 A bot joins the call\n    <br>\n    15:27 11,000 pull requests and the revert rate\n    <br>\n    17:22 Making a skill restate the task\n    <br>\n    24:20 Optimizing skills with SkillOpt\n    <br>\n    26:56 Blind comparisons and skill evals\n    <br>\n    31:32 What the harness owns\n    <br>\n    34:25 Two bots and one pull request\n    <br>\n    44:00 A bot with its own computer\n    <br>\n    58:08 Rebuilding Cursor on Dune\n    <br>\n    1:01:10 How feedback reaches the team</p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Lauren Tan 和 Matt Palmer 介绍了 Grok Bot 如何发展为拥有专属计算机、能够参与团队通话并采用技能架构的专用 AI 智能体，并重点谈及 11，000 个已合并 PR、Slack 集成，以及模型能力与运行框架职责之间的平衡。",
+  "oneSentenceSummary": "Lauren Tan 和 Matt Palmer 介绍了 Grok Bot 如何发展为拥有专属计算机、能够参与团队通话并采用技能架构的专用 AI 智能体，并重点谈及 11，000 个已合并 PR、Slack 集成，以及模型能力与运行框架职责之间的平衡。",
+  "summary": "本文介绍了 Lauren Tan 和 Matt Palmer 对 Grok Bot 演进历程的讨论：它逐渐成为拥有专属计算机、能够参与团队通话的专用 AI 智能体。他们解释了机器人如何成为 AI 智能体的一种形态，并谈到多项技术实现细节，包括一个月内合并 11，000 个 PR、Slack 线程集成、技能执行前复述任务、用于评估智能体技能的盲测对比与评分标准，以及模型和运行框架之间的职责划分。讨论还涉及 Grok Bot 的更新日志视频、为始终在线的智能体设计的专属计算机架构，以及真实工作流的实现。",
+  "mainPoints": [
+    {
+      "point": "Grok Bot 已发展为拥有专属计算机、能够参与团队通话的专用 AI 智能体",
+      "explanation": "该机器人可以加入 Slack 线程和团队通话，将工作交给其他智能体处理，并通过专属计算机架构保持始终在线，从而实现持续运行并无缝融入团队。"
+    },
+    {
+      "point": "团队在一个月内合并了 11，000 个 PR，但也出现了值得关注的回滚率",
+      "explanation": "这一数据体现了 Grok Bot 带来的自动化代码贡献规模与速度；不过，回滚率也说明，在高产出下维持代码质量和集成稳定性仍面临挑战。"
+    },
+    {
+      "point": "技能开始执行前应先复述任务，以确保正确执行",
+      "explanation": "这一设计模式要求每项技能明确确认自己对任务的理解，从而提升智能体的可靠性、减少错误，并在开始消耗大量资源的操作前检查任务理解是否一致。"
+    },
+    {
+      "point": "通过盲测对比和评分标准，客观评估智能体技能",
+      "explanation": "结构化评估框架可以系统地衡量智能体在不同任务中的表现，确保质量标准一致，并借助数据洞察发现技能优化方向。"
+    },
+    {
+      "point": "随着模型能力提升，运行框架仍需负责部分关键职责",
+      "explanation": "即使模型能力不断进步，运行框架仍承担关键的编排、安全和工作流管理职能，确保智能体可靠运行，避免过度依赖模型本身的智能。"
+    }
+  ],
+  "keyQuotes": [
+    "Grok Bot 有自己的计算机，可以加入团队通话，也可以把工作交给其他智能体处理。",
+    "加入 Slack 线程或团队通话后，机器人能做些什么",
+    "为什么技能开始执行前应该先复述任务",
+    "通过盲测对比和评分标准评估智能体技能",
+    "随着模型变得更强，运行框架仍负责什么",
+    "专属计算机能为始终在线的智能体带来什么"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 工程",
+    "模型路由",
+    "AI Agent",
+    "Agent Skills"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 84,
+  "wordCount": 295,
+  "domain": "latent.space",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_fc479e",
+  "sourceName": "Latent.Space",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796357767000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-04 12:16:07"
+}

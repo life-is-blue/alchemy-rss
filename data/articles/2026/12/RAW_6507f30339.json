@@ -1,0 +1,52 @@
+{
+  "id": "RAW_6507f30339",
+  "title": "使用 Claude Code、Expo 和并行 AI 智能体构建 iOS 与 Android 应用",
+  "url": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
+  "date": "2026-12-04 23:49:01",
+  "author": "Beau Carnes",
+  "siteName": "freeCodeCamp",
+  "content": "<html>\n <head></head>\n <body>\n  <p>Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow builds on this by running several AI agents in parallel, each with its own cloud simulator and a feature to test.</p>\n  <p>We just published a course on the freeCodeCamp.org YouTube channel that will teach you how to build, test, and package a cross-platform travel planner app for iOS and Android from scratch using Claude Code, React Native, and Expo. The course is from Codesistency.</p>\n  <p>The app, Pocket Trip, lets users create trips and add activities to them. You plan it with Claude Code before writing any code, then build it from a single codebase for both platforms.</p>\n  <p>In this course, you will learn:</p>\n  <ul>\n   <li><strong>Planning &amp; Project Setup</strong>\n    <br>\n    How to get a beginner-friendly development plan from Claude Code, create an Expo project, and install Expo's skills for AI agents.</li>\n   <li><strong>Cloud Simulators With EAS</strong>\n    <br>\n    How to install the EAS CLI, start an iOS simulator session in Expo's cloud, and watch UI changes appear in the browser in real time.</li>\n   <li><strong>Automated Testing With an AI Agent</strong>\n    <br>\n    How to have Claude use the EAS Simulator skill to open the app, create a trip, add an activity, capture screenshots, and report the results.</li>\n   <li><strong>Parallel Testing With QA Swarm</strong>\n    <br>\n    How to connect a GitHub repository, add an Expo access token and a Claude Code OAuth token as environment variables, and run the QA Swarm workflow.</li>\n   <li><strong>Landing Page &amp; Legal Policies</strong>\n    <br>\n    How to generate a landing page, a privacy policy, and terms of service for the finished app.</li>\n  </ul>\n  <p>Watch the full course on the <a href=\"https://youtu.be/DGDjlGCrHB0\">freeCodeCamp.org YouTube channel</a> (41-minute watch).</p>\n  <div class=\"embed-wrapper\">\n   <iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/DGDjlGCrHB0\" title=\"YouTube video player\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen loading=\"lazy\"></iframe>\n  </div>\n </body>\n</html>",
+  "aiSummary": "这门时长 41 分钟的 freeCodeCamp 免费课程演示如何借助 Claude Code、React Native、Expo 云基础设施和并行 AI 智能体，为 iOS 与 Android 构建、测试并打包一款跨平台旅行规划应用。",
+  "oneSentenceSummary": "这门时长 41 分钟的 freeCodeCamp 免费课程演示如何借助 Claude Code、React Native、Expo 云基础设施和并行 AI 智能体，为 iOS 与 Android 构建、测试并打包一款跨平台旅行规划应用。",
+  "summary": "文章介绍了一门 freeCodeCamp 课程，讲解如何使用 Claude Code、React Native 和 Expo 构建名为 Pocket Trip 的跨平台旅行规划应用。课程说明，Expo 的云基础设施可让 iOS 和 Android 模拟器在浏览器中运行，使 AI 编程智能体也能访问这些模拟器。课程内容涵盖使用 Claude Code 规划项目、借助 AI 智能体技能搭建 Expo 项目、使用 EAS CLI 调用云端模拟器、通过 AI 智能体自动化测试、利用 QA Swarm 工作流让多个智能体并行测试，以及生成落地页和法律文件。这种方法强调用单一代码库同时构建两个平台，并借助 AI 完成开发、测试和文档编写。",
+  "mainPoints": [
+    {
+      "point": "Expo 云端模拟器助力跨平台 AI 开发",
+      "explanation": "Expo 模拟器在 Expo 的云基础设施上运行 iOS 和 Android 模拟器，开发者可以通过任何操作系统上的浏览器访问它们，也能为 AI 编程智能体提供远程测试能力。"
+    },
+    {
+      "point": "QA Swarm 支持 AI 智能体并行测试",
+      "explanation": "QA Swarm 工作流让多个 AI 智能体并行运行，每个智能体都拥有自己的云端模拟器，因此可以同时测试应用的不同功能，加快开发周期。"
+    },
+    {
+      "point": "Claude Code 覆盖应用开发的完整生命周期",
+      "explanation": "课程演示如何使用 Claude Code 进行规划、编程、测试并生成法律文档，展示 AI 如何管理从构想到部署的整个开发流程。"
+    }
+  ],
+  "keyQuotes": [
+    "Expo 模拟器在 Expo 的云基础设施上运行 iOS 和 Android 模拟器，因此你可以在 Windows 或 macOS 上通过浏览器打开它们，并让 AI 编程智能体访问这些模拟器。",
+    "这款名为 Pocket Trip 的应用允许用户创建行程并添加活动。你可以先用 Claude Code 规划应用，再开始编写代码，随后用单一代码库为两个平台构建应用。",
+    "如何让 Claude 使用 EAS Simulator 技能打开应用、创建行程、添加活动、截取屏幕截图并汇报结果。"
+  ],
+  "tags": [
+    "编程与工程",
+    "AI 编程",
+    "云原生 / DevOps",
+    "测试与质量",
+    "开发者工具"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 82,
+  "wordCount": 287,
+  "domain": "freecodecamp.org",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_074370",
+  "sourceName": "freeCodeCamp",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796399341072,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-04 23:49:01"
+}

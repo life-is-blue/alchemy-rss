@@ -1,0 +1,55 @@
+{
+  "id": "RAW_a8cabc8e5a",
+  "title": "CircleCI 扩展智能测试，降低 CI/CD 成本并加速 AI 驱动的开发",
+  "url": "https://www.infoq.com/news/2026/12/circleci-ai-testing/",
+  "date": "2026-12-04 20:00:00",
+  "author": "Craig Risi",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p dir=\"ltr\"><a href=\"https://circleci.com/\">CircleCI</a> is expanding its <a href=\"https://circleci.com/docs/guides/test/smarter-testing-overview/\">Smarter Testing</a> capabilities to help engineering teams reduce CI/CD pipeline times and compute costs as AI coding agents increase the volume of code being produced. The enhancements introduce <a href=\"https://circleci.com/docs/guides/test/set-parallelism-dynamically/\">Dynamic Parallelism</a>, which automatically adjusts the number of machines allocated to each test run, alongside intelligent test selection and other optimisation capabilities designed to reduce unnecessary testing and accelerate developer feedback.</p>\n   <p dir=\"ltr\">The announcement addresses an increasingly important bottleneck in software delivery: testing can account for up to half of a CI/CD pipeline's execution time. As AI coding agents make it possible to generate and modify code more rapidly, traditional testing approaches risk becoming a constraint on delivery speed. CircleCI's objective is to make validation more responsive to the size and impact of individual changes, rather than applying the same testing workload to every commit.</p>\n   <p dir=\"ltr\">At the centre of<a href=\"https://circleci.com/blog/smarter-testing-stop-running-tests-that-dont-matter/\"> Smarter Testing</a> is Intelligent Test Selection, which uses test impact analysis to identify which tests are likely to be affected by a particular code change. Instead of executing an entire test suite for every commit, CircleCI selects the relevant tests, reducing execution time and unnecessary compute consumption.</p>\n   <p dir=\"ltr\">The capability also extends beyond the CI pipeline. Developers and AI coding agents can run affected tests locally before pushing changes, allowing problems to be identified earlier without incurring additional CI execution costs. This is particularly relevant to agentic development workflows, where agents may generate several iterations of code and need rapid feedback before submitting changes.</p>\n   <p dir=\"ltr\">The new Dynamic Parallelism capability automatically adjusts the number of machines allocated to a test run based on the volume of testing required.</p>\n   <p dir=\"ltr\">Traditional parallel testing often relies on predefined machine counts, which can result in resources sitting idle during smaller test runs or insufficient capacity during larger ones. By adapting the allocation dynamically, CircleCI aims to reduce unnecessary infrastructure consumption while maintaining efficient execution times.</p>\n   <p dir=\"ltr\">This works alongside <a href=\"https://circleci.com/docs/guides/test/use-dynamic-test-splitting/#your-test-runner-starts-up-quickly\">Dynamic Test Splitting</a>, which distributes tests across available machines to balance execution time and reduce idle capacity. <a href=\"https://circleci.com/docs/guides/test/auto-rerun-failed-tests/#your-test-suite-has-flaky-tests\">Auto Rerun Failed Tests</a> further reduces wasted effort by retrying only failed tests rather than restarting the entire suite.</p>\n   <p dir=\"ltr\"><img alt=\"\" data-src=\"https://www.infoq.com/news/2026/12/circleci-ai-testing/news/2026/12/circleci-ai-testing/en/resources/1Screenshot 2026-11-24 155307-1795533153620.png\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/circleci-ai-testing/en/resources/1Screenshot 2026-11-24 155307-1795533153620.png\" rel=\"share\"></p>\n   <p dir=\"ltr\">Together, these capabilities aim to make test execution more efficient without requiring teams to redesign their existing CI/CD pipelines.</p>\n   <p dir=\"ltr\">Early customers are already reporting improvements, according to CircleCI's own press statement. Healthcare technology company <a href=\"https://www.medallion.co/\">Medallion </a>has used Smarter Testing to accommodate growing development activity, with its pull-request volume increasing tenfold and its test suite growing 2.5 times.</p>\n   <p dir=\"ltr\">William Yardley, Staff Infrastructure Engineer at Medallion, said the capabilities helped reduce cost per pull request and build times despite that growth.</p>\n   <blockquote>\n    <p dir=\"ltr\">\"With the rapid growth of AI-driven workflows, CircleCI's Smarter Testing has helped us bring down our cost per pull request and reduce our build times, even as our pull request volume has gone up 10x and our test suite has grown 2.5x.\"</p>\n   </blockquote>\n   <p dir=\"ltr\">AI-powered customer service platform <a href=\"https://www.kustomer.com/\">Kustomer</a> has also reported savings, with Senior Software Engineer Maria Volpe stating that reducing unnecessary test execution cut the cost of running its tests by approximately 25%, while providing engineers with faster feedback.</p>\n   <blockquote>\n    <p dir=\"ltr\">\"Smarter Testing changed the economics of our CI. The cost of running our tests was cut by a quarter, and because only the tests affected by a change run, our engineers get feedback faster.\"</p>\n   </blockquote>\n   <p dir=\"ltr\">These examples illustrate the potential value of combining test selection with more adaptive resource allocation: increasing development activity does not necessarily need to translate into proportionally higher testing costs.</p>\n   <p dir=\"ltr\">CircleCI's broader argument is that faster code generation must be matched by more efficient validation. AI coding agents can produce changes rapidly, but those changes still need to be tested, evaluated, and verified before reaching production.</p>\n   <p dir=\"ltr\">As AI-driven development increases the volume of code entering delivery pipelines, testing efficiency is becoming as important as code-generation speed. The next challenge for engineering platforms will be ensuring that validation, infrastructure capacity, and quality controls scale alongside the productivity gains promised by AI.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Craig Risi\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/circleci-ai-testing/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796385600000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"1893\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "CircleCI 推出动态并行、智能测试选择及相关优化，以降低 CI/CD 成本，并加快 AI 驱动开发工作流中的反馈速度。",
+  "oneSentenceSummary": "CircleCI 推出动态并行、智能测试选择及相关优化，以降低 CI/CD 成本，并加快 AI 驱动开发工作流中的反馈速度。",
+  "summary": "随着 AI 编码智能体快速生成代码，CI/CD 瓶颈日益加剧。为应对这一问题，CircleCI 扩展了其智能测试套件。新增功能包括动态并行，可根据测试量自动调整机器分配；以及智能测试选择，通过测试影响分析，只运行相关测试，而非完整测试套件。开发者和 AI 智能体可以在提交更改前于本地运行受影响的测试，从而降低 CI 执行成本。动态测试拆分可在多台机器之间平衡测试分配，自动重跑失败测试则只会重试失败的测试。Medallion 和 Kustomer 等早期采用者表示，即使 PR 数量增长 10x、测试套件扩大 2.5x，仍实现了显著的成本下降和更快的构建速度。",
+  "mainPoints": [
+    {
+      "point": "动态并行会根据测试量自动调整机器分配，以优化资源使用",
+      "explanation": "传统并行测试使用固定数量的机器，而动态并行会调整资源分配，避免小规模测试运行时资源闲置，同时为大规模测试提供充足容量。"
+    },
+    {
+      "point": "智能测试选择利用测试影响分析，针对每次代码更改只运行相关测试",
+      "explanation": "这一功能取代了每次提交都运行完整测试套件的传统做法，在维持测试覆盖率的同时，减少执行时间和计算资源消耗。"
+    },
+    {
+      "point": "本地运行测试让 AI 编码智能体能够在提交更改前快速获得反馈",
+      "explanation": "开发者和智能体可以在本地运行受影响的测试，及早发现问题且无需承担额外的 CI 执行成本。这对迭代式智能体开发工作流至关重要。"
+    },
+    {
+      "point": "这些功能结合起来，可在 AI 驱动的开发规模扩大时降低 CI/CD 成本",
+      "explanation": "Medallion 表示，PR 数量增长 10x、测试套件扩大 2.5x 的同时，每个 PR 的成本仍有所下降；Kustomer 则实现了测试成本降低 25%，并让工程师更快获得反馈。"
+    }
+  ],
+  "keyQuotes": [
+    "「随着 AI 驱动工作流迅速增长，CircleCI 的智能测试帮助我们降低了每个拉取请求的成本并缩短了构建时间；即使拉取请求数量增长了 10x、测试套件扩大了 2.5x，依然如此。」",
+    "「智能测试改变了我们的 CI 成本结构。测试运行成本降低了四分之一，而且由于只运行受更改影响的测试，工程师能够更快获得反馈。」"
+  ],
+  "tags": [
+    "编程与工程",
+    "云原生 / DevOps",
+    "测试与质量",
+    "开发者工具",
+    "系统设计"
+  ],
+  "topicTag": "devops",
+  "readTime": 3,
+  "score": 88,
+  "wordCount": 649,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796385600000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-04 20:00:00"
+}

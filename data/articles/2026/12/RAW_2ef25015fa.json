@@ -1,0 +1,56 @@
+{
+  "id": "RAW_2ef25015fa",
+  "title": "扩大加州公职人员获取 AI 的机会",
+  "url": "https://openai.com/index/expanding-ai-access-california-government",
+  "date": "2026-12-05 00:00:00",
+  "author": "OpenAI",
+  "siteName": "OpenAI News",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"w-full\">\n   <div class=\"relative w-full\" style=\"--hero-aspect-ratio:16/9;--hero-aspect-ratio-mobile:3/4\">\n    <div class=\"w-full toc-visible:md:grid-cols-10 gap-x-(--grid-gap) [--grid-gap:8px] md:[--grid-gap:16px] lg:[--grid-gap:24px]\">\n     <div class=\"col-span-full toc-visible:@md:col-span-8 toc-visible:@md:col-start-1\">\n      <div class=\"relative flex flex-col items-center text-center\">\n       <div class=\"mb-8 flex flex-wrap gap-4 justify-center\">\n        <p class=\"text-meta text-primary-100\">\n         <br>\n        </p>\n       </div>\n      </div>\n     </div>\n    </div>\n   </div>\n  </div>\n  <div class=\"contents\">\n   <div class=\"w-full toc-visible:md:grid-cols-10 gap-x-(--grid-gap) [--grid-gap:8px] md:[--grid-gap:16px] lg:[--grid-gap:24px] in-data-article-contained:flex in-data-article-contained:flex-col\">\n    <div class=\"col-span-full toc-visible:@md:col-start-2 max-w-none min-w-0 in-[:where(li)]:contents not-first:mt-6\">\n     <p class=\"mb-(--prose-body-margin-bottom,--spacing(6)) last:mb-0\"><span>Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home.</span></p>\n    </div>\n    <div class=\"col-span-full toc-visible:@md:col-start-2 max-w-none min-w-0 in-[:where(li)]:contents not-first:mt-6\">\n     <p class=\"mb-(--prose-body-margin-bottom,--spacing(6)) last:mb-0\"><span>California is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California.</span></p>\n    </div>\n    <div class=\"col-span-full toc-visible:@md:col-start-2 max-w-none min-w-0 in-[:where(li)]:contents not-first:mt-6\">\n     <p class=\"mb-(--prose-body-margin-bottom,--spacing(6)) last:mb-0\"><span>For Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services. For public servants, it means having tools to help review complex documents, manage budgets, and reduce time spent on routine administrative work.</span></p>\n    </div>\n    <div class=\"col-span-full toc-visible:@md:col-start-2 max-w-none min-w-0 in-[:where(li)]:contents not-first:mt-6\">\n     <p class=\"mb-(--prose-body-margin-bottom,--spacing(6)) last:mb-0\"><span>Public servants in other states are already showing what this kind of access could mean for Californians. In </span><a class=\"transition ease-curve-a duration-250 text-primary-100 hover:text-primary-60 underline-offset-[0.25rem] decoration-1 underline relative\" href=\"https://openai.com/index/state-of-minnesota/\"><span>Minnesota</span></a><span>, linguists use ChatGPT to draft translations that they review themselves. Work that once took weeks can now be done in under 48 hours, so that residents can get important information sooner in a language they understand. In </span><a href=\"https://www.nctreasurer.gov/news/press-releases/2025/06/23/initial-analysis-nc-department-state-treasurer-and-open-ai-better-outcomes-taxpayers\" class=\"transition ease-curve-a duration-250 text-primary-100 hover:text-primary-60 underline-offset-[0.25rem] decoration-1 underline relative\" target=\"_blank\" rel=\"noopener noreferrer\"><span>North Carolina</span>⁠<span class=\"sr-only\">(opens in a new window)</span></a><span>, the state treasurer’s staff used ChatGPT to find businesses that might be holding money owed to residents. Under this new agreement, California’s state and local agencies can start with the needs of their own communities.</span></p>\n    </div>\n    <div class=\"group col-span-full not-first:mt-6 py-8\">\n     <section class=\"w-full toc-visible:md:grid-cols-10 gap-x-(--grid-gap) [--grid-gap:8px] md:[--grid-gap:16px] lg:[--grid-gap:24px]\">\n      <div class=\"col-span-full toc-visible:@md:col-start-1\">\n       <div>\n        <div class=\"border-primary-12 bg-secondary-100 dark:border-primary-4 dark:bg-tertiary-100 relative rounded-md border shadow-[0_18px_60px_rgb(0_0_0/0.08)] px-6 py-8\">\n         <div class=\"no-scrollbar relative scroll-smooth overflow-visible\">\n          <div class=\"sticky inset-s-0 top-0 w-full\">\n           <figure class=\"row-start-1 gap-5 self-start transition-opacity duration-250 ease-[cubic-bezier(0.23,1,0.32,1)] opacity-100\">\n            <blockquote class=\"relative ms-[0.5em] text-h5 font-medium tracking-tight text-pretty text-primary-100\">\n             <span class=\"absolute inset-s-[-0.5em] top-0\">“</span><span>California has long been at the forefront of American innovation, and its public servants should have access to the same powerful technology that is transforming industries across the state. By making advanced AI more accessible and affordable, we can help California deliver better, more efficient services, make taxpayer dollars go further, and improve the everyday lives of its residents.</span>”\n            </blockquote>\n            <figcaption class=\"ms-[0.5em] text-meta text-primary-60\">\n             <span>—Felipe Millon, Head of Federal Civilian and State and Local Government</span>\n            </figcaption>\n           </figure>\n          </div>\n         </div>\n        </div>\n       </div>\n      </div>\n     </section>\n    </div>\n    <div class=\"col-span-full toc-visible:@md:col-start-2 max-w-none min-w-0 in-[:where(li)]:contents not-first:mt-6\">\n     <p class=\"mb-(--prose-body-margin-bottom,--spacing(6)) last:mb-0\"><span>We believe public servants should have access to the very best technology and have a role in shaping how AI is used to meet the needs of the communities they serve. This partnership builds on our broader efforts to expand access to AI across federal, state, local, and tribal governments through the </span><a class=\"transition ease-curve-a duration-250 text-primary-100 hover:text-primary-60 underline-offset-[0.25rem] decoration-1 underline relative\" href=\"https://openai.com/index/expanding-ai-access-us-government/\"><span>OneGov 2.0</span></a><span> initiative. Eligible California state and local government agencies can use ChatGPT Enterprise with no monthly platform fee per user and receive a 50% discount on usage, with no minimum seat count or spending commitment. That flexibility gives a rural county, a small city, or a state agency room to start with a local priority and decide what works for the people it serves.</span></p>\n    </div>\n    <div class=\"col-span-full toc-visible:@md:col-start-2 max-w-none min-w-0 in-[:where(li)]:contents not-first:mt-6\">\n     <p class=\"mb-(--prose-body-margin-bottom,--spacing(6)) last:mb-0\"><span>California state and local government agencies interested in learning more can access the statewide agreement and purchasing instructions through </span><a href=\"https://ostp.cdt.ca.gov/ostp?id=sites_statewide\" class=\"transition ease-curve-a duration-250 text-primary-100 hover:text-primary-60 underline-offset-[0.25rem] decoration-1 underline relative\" target=\"_blank\" rel=\"noopener noreferrer\"><span>California’s OpenAI listing</span>⁠<span class=\"sr-only\">(opens in a new window)</span></a><span>. To get started, request a quote from </span><a class=\"transition ease-curve-a duration-250 text-primary-100 hover:text-primary-60 underline-offset-[0.25rem] decoration-1 underline relative\" href=\"mailto:sites-contract@openai.com\"><span>sites-contract@openai.com</span>⁠</a><span> and submit Form 20A. Agencies can also </span><a href=\"https://carahevents.carahsoft.com/Event/Register/851354-OpenAI\" class=\"transition ease-curve-a duration-250 text-primary-100 hover:text-primary-60 underline-offset-[0.25rem] decoration-1 underline relative\" target=\"_blank\" rel=\"noopener noreferrer\"><span>register for an informational webinar</span>⁠<span class=\"sr-only\">(opens in a new window)</span></a><span> on December 10th.</span></p>\n    </div>\n   </div>\n  </div>\n  <div class=\"w-full\">\n   <div class=\"flex w-auto\">\n    <div class=\"w-full toc-collision-target no-scrollbar overflow-x-auto overflow-y-hidden\">\n     <div class=\"flex min-w-4xl px-6 pe-6 flex-none\">\n      <div class=\"relative mb-8 ps-6 min-w-[calc(100%/3)] ps-0 last:me-0\"></div>\n     </div>\n    </div>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "OpenAI 宣布达成一项全州协议，让加州州政府和地方政府雇员能够使用 ChatGPT Enterprise，每位用户无需支付月度平台费，使用费用可享受 50% 折扣，帮助公职人员减少行政事务并改善居民服务。",
+  "oneSentenceSummary": "OpenAI 宣布达成一项全州协议，让加州州政府和地方政府雇员能够使用 ChatGPT Enterprise，每位用户无需支付月度平台费，使用费用可享受 50% 折扣，帮助公职人员减少行政事务并改善居民服务。",
+  "summary": "OpenAI 与加利福尼亚州合作，通过一项新的全州协议向州政府和地方政府工作人员提供 ChatGPT Enterprise。该计划旨在帮助公职人员减少处理行政事务的时间，将更多精力用于改善面向加州 40 million 居民的服务。符合条件的机构可以使用 ChatGPT Enterprise，每位用户无需支付月度平台费，使用费用可享受 50% 折扣，且没有最低席位数或支出承诺。这项合作以 OpenAI 的 OneGov 2.0 计划为基础，旨在扩大各级政府对 AI 的使用。其他州的实践展示了 AI 的潜力：明尼苏达州的语言学家将翻译时间从数周缩短至 48 小时以内，北卡罗来纳州财政部长办公室则使用 ChatGPT 查找持有居民资金的企业。加州各机构可以从本地需求出发，通过加州的 OpenAI 页面了解并使用该协议；一场介绍网络研讨会定于 December 10th 举行。",
+  "mainPoints": [
+    {
+      "point": "加州政府工作人员将通过一项新的全州协议获得 ChatGPT Enterprise",
+      "explanation": "该合作为州政府和地方政府机构提供 ChatGPT Enterprise，每位用户无需支付月度平台费，使用费用可享受 50% 折扣，且没有最低席位数或支出承诺，机构可以根据本地需求灵活采用。"
+    },
+    {
+      "point": "AI 工具将帮助公职人员减少行政事务并改善政府服务",
+      "explanation": "工作人员可以利用 AI 更快地审阅复杂文件、管理预算和处理申请，从而有更多时间直接为加州近 40 million 居民提供服务。"
+    },
+    {
+      "point": "其他州展示了 AI 在政府工作流程中的成功应用",
+      "explanation": "明尼苏达州利用 ChatGPT 将翻译时间从数周缩短至 48 小时以内；北卡罗来纳州财政部长办公室则用它查找持有居民资金的企业，展现了 AI 应用于公共部门工作的实际成效。"
+    },
+    {
+      "point": "这项协议是 OpenAI 更广泛的 OneGov 2.0 计划的一部分",
+      "explanation": "这项合作延续了 OpenAI 扩大联邦、州、地方和部落政府获取 AI 机会的努力，并以此前与明尼苏达州等机构的合作为基础。"
+    }
+  ],
+  "keyQuotes": [
+    "「加利福尼亚州长期以来一直走在美国创新的前沿，其公职人员也应该能够使用同样强大的技术——这种技术正在改变全州各行各业。」",
+    "「让先进 AI 更易获取、价格更实惠，可以帮助加州提供更优质、更高效的服务，让纳税人的每一分钱发挥更大作用，并改善居民的日常生活。」",
+    "「我们相信，公职人员应该能够使用最先进的技术，也应该参与塑造 AI 的应用方式，以满足他们所服务社区的需求。」"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 产品与应用",
+    "AI 工作流",
+    "OpenAI",
+    "政府 AI"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 85,
+  "wordCount": 477,
+  "domain": "openai.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_8749b9",
+  "sourceName": "OpenAI News",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796400000000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-05 00:00:00"
+}

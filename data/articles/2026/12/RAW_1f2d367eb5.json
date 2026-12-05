@@ -1,0 +1,61 @@
+{
+  "id": "RAW_1f2d367eb5",
+  "title": "深入了解 Artificial Analysis v5：AI 排行榜如何重塑 — Latent Space",
+  "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+  "date": "2026-12-05 02:24:42",
+  "author": "Latent.Space",
+  "siteName": "Latent.Space",
+  "content": "<html>\n <head></head>\n <body>\n  <div>\n   <p>When we <a href=\"https://latent.space/p/artificialanalysis/\">first had Artificial Analysis on</a>, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders <a href=\"https://x.com/micahhsmith\">Micah Hill-Smith (@micahhsmith)</a> and <a href=\"https://x.com/georgecameron\">George Cameron (@georgecameron)</a> what happens once the labs are training against the same public tests everyone uses to judge progress.</p>\n   <p>In <a href=\"https://artificialanalysis.ai/articles/artificial-analysis-intelligence-index-v5\">Intelligence Index v5</a>, 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, knowledge work, and general capability each get an equal share. We walk through the redesign, including what the team can show publicly while keeping the actual scoring tasks private.</p>\n   <p>The best way to see how much the test matters is to watch an agent build an investment-committee deck. In one AA-Briefcase run, the agent spent roughly two hours and took hundreds of steps through a data room before there was a deck to grade. You can price the tokens up front. The number of turns, how much context gets reused, and whether the resulting deck is any good are what make it a useful comparison.</p>\n   <p><b>New since recording.</b> Artificial Analysis launched <a href=\"https://tokedex.artificialanalysis.ai/\">Tokedex</a>, an open-source token router and gateway. You can set a quality floor using their benchmark scores and route to the lowest-cost eligible model. It’s a concrete way to use the tradeoffs we discuss in the episode.</p>\n  </div>\n  <div class=\"inline-sponsor\">\n   <a class=\"side-sponsor\" href=\"mailto:business@latent.space?subject=Latent%20Space%20sponsorship\"><span class=\"side-sponsor-label\">Sponsored</span><span class=\"side-sponsor-logo\">Your sponsor ad here</span><strong>Reach the AI engineers building what comes next.</strong> \n    <p>Latent Space is read by the people shipping agents, models and infrastructure. Enquire about sponsoring this slot.</p> \n    <span class=\"side-sponsor-cta\">business@latent.space →</span></a>\n  </div>\n  <div>\n   <p>If you can watch, <a href=\"https://www.youtube.com/watch?v=fJ9ikum0zaA\">see the annotated episode on YouTube</a> for the cost breakdown, the investment deck and the robot-arm demo.</p>\n   <p><b>In the episode</b></p>\n   <ul>\n    <li>\n     <p>Why cheaper tokens can make for a more expensive agent run</p>\n    </li>\n    <li>\n     <p>What a single Intelligence Index score hides</p>\n    </li>\n    <li>\n     <p>How to publish examples while keeping scoring tasks private</p>\n    </li>\n    <li>\n     <p>When more reasoning buys a better answer</p>\n    </li>\n    <li>\n     <p>Why the harness matters when comparing two models</p>\n    </li>\n    <li>\n     <p>How AA-Briefcase grades an investment-committee deck</p>\n    </li>\n    <li>\n     <p>Why Artificial Analysis keeps training data sales out of its benchmarking business</p>\n    </li>\n    <li>\n     <p>What changes when a physics benchmark lets models run code</p>\n    </li>\n    <li>\n     <p>When you want 20, 200 or 2,000 tokens per second</p>\n    </li>\n    <li>\n     <p>How to benchmark models on your own workload</p>\n    </li>\n    <li>\n     <p>What it takes for a model to write “Hello World” with a real robot arm</p>\n    </li>\n   </ul>\n   <p><b>Sponsored by Deepgram</b></p>\n   <p><a href=\"https://deepgram.com/contextiseverything\">Deepgram. Context is everything.</a></p>\n   <p><b>Chapters</b></p>\n   <p>0:00 Introduction\n    <br>\n    1:48 Deepgram\n    <br>\n    3:33 Cold open\n    <br>\n    4:25 The cost of a task\n    <br>\n    11:14 Inside the index\n    <br>\n    15:22 Model personality\n    <br>\n    25:01 Private test sets\n    <br>\n    30:03 Training to the test\n    <br>\n    38:33 Reasoning effort\n    <br>\n    44:11 Reference harnesses\n    <br>\n    50:02 Gateways &amp; budgets\n    <br>\n    58:33 Briefcase\n    <br>\n    1:05:10 Evaluator independence\n    <br>\n    1:08:13 Building index v5\n    <br>\n    1:23:33 Progress over time\n    <br>\n    1:30:59 The cost frontier\n    <br>\n    1:37:43 Decision models\n    <br>\n    1:46:03 Custom evals\n    <br>\n    1:54:13 Robotics\n    <br>\n    2:01:18 What to measure next</p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Artificial Analysis v5 通过将 60% 的权重分配给私有测试数据，重建了 AI 排行榜；同时推出 AA-Briefcase，用于评估智能体在真实场景中的表现，并推出开源令牌路由器 Tokedex，帮助用户以更低成本选择模型。",
+  "oneSentenceSummary": "Artificial Analysis v5 通过将 60% 的权重分配给私有测试数据，重建了 AI 排行榜；同时推出 AA-Briefcase，用于评估智能体在真实场景中的表现，并推出开源令牌路由器 Tokedex，帮助用户以更低成本选择模型。",
+  "summary": "Artificial Analysis v5 对 AI 模型评估进行了根本性重塑，将 Intelligence Index 的 60% 权重转向私有测试集，以避免共享公开基准测试的局限。文章介绍了联合创始人 Micah Hill-Smith 和 George Cameron 如何针对各实验室都使用相同公开测试进行训练的问题，构建更可靠的评估框架。主要创新包括 AA-Briefcase：它通过复杂的真实任务评估智能体，例如让智能体浏览数据室两小时后制作一份投资委员会演示文稿；以及 Tokedex：一款开源令牌路由器，可依据质量底线选择模型，从而降低成本。团队通过将训练数据销售与基准测试业务分开来保持独立性，并探讨了带代码执行功能的私有评估（例如物理学基准测试）如何揭示出静态测试无法体现的不同模型能力。",
+  "mainPoints": [
+    {
+      "point": "Intelligence Index v5 使用 60% 的私有测试集，避免共享基准测试的局限",
+      "explanation": "通过提高私有评估相较于公开测试的权重，排行榜可以避免各实验室针对相同基准测试过度拟合，从而更准确地衡量模型在编程、科学、知识工作和一般推理方面的综合能力。"
+    },
+    {
+      "point": "AA-Briefcase 通过制作投资演示文稿等复杂真实任务评估智能体",
+      "explanation": "该评估框架不仅衡量准确性，还考察令牌成本、交互轮数、上下文复用效率和最终输出质量，因此能够切实比较智能体在商业场景中的表现。"
+    },
+    {
+      "point": "Tokedex 根据基准测试得分设定质量底线，并提供开源令牌路由",
+      "explanation": "这一网关可以自动将请求路由至满足质量要求的最低成本模型，使组织能够优化成本，同时不牺牲性能标准。"
+    },
+    {
+      "point": "Artificial Analysis 通过将训练数据销售与基准测试业务分开来保持独立",
+      "explanation": "联合创始人明确表示，不会通过训练数据变现，以维护评估的公正性，确保基准测试结果不受商业利益影响。"
+    },
+    {
+      "point": "带代码执行功能的私有评估揭示静态测试无法体现的模型能力",
+      "explanation": "当基准测试允许模型实际运行代码（例如进行物理模拟）时，就能展现静态选择题无法捕捉的推理和工具使用能力。"
+    }
+  ],
+  "keyQuotes": [
+    "60% 的权重来自使用私有测试集或留出答案进行的评估",
+    "想知道测试本身有多重要，最好的办法就是看智能体制作一份投资委员会演示文稿",
+    "Artificial Analysis 推出了 Tokedex，这是一款开源令牌路由器和网关",
+    "你可以根据他们的基准测试得分设定质量底线，并将请求路由至符合条件的最低成本模型"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "模型训练与推理",
+    "AI Agent",
+    "模型评测与基准",
+    "Agent编排"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 88,
+  "wordCount": 461,
+  "domain": "latent.space",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_fc479e",
+  "sourceName": "Latent.Space",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796408682000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-05 02:24:42"
+}

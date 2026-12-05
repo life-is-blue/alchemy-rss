@@ -1,0 +1,56 @@
+{
+  "id": "RAW_ded0fd1805",
+  "title": "AWS 推出 Greenlight，为 AI 智能体起草并正式验证策略",
+  "url": "https://www.infoq.com/news/2026/12/aws-greenlight-agents/",
+  "date": "2026-12-04 18:33:00",
+  "author": "Daniel Dominguez",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>AWS has introduced <a href=\"https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/\">AWS Greenlight</a>, an automated reasoning service that drafts policies for an agent's tool calls, checks them formally, and enforces the ones you approve outside the agent. It is available as a <a href=\"https://docs.aws.amazon.com/greenlight/latest/userguide/getting-started.html\">power for Kiro and as a plugin for Claude Code and Codex</a>, and deploys approved policies to <a href=\"https://docs.aws.amazon.com/greenlight/latest/userguide/what-is-greenlight.html\">Amazon Bedrock AgentCore Gateway or Strands Box</a>.</p>\n   <p>The hook for developers is that a rule such as <code>deny any refund over $500</code>,&nbsp;one of the two rules in <a href=\"https://www.my2cents.ai/deep-dive/aws-greenlight/\">AWS's refund sample agent</a>, no longer has to live in a system prompt the model can ignore. A prompt such as <code>govern my agent</code>&nbsp;starts a review loop: Greenlight drafts policies from procedures, regulations, and recorded traces, including unwritten rules, then looks for gaps, conflicts, and risky combinations of access. Nothing is applied until a person approves a policy set. Enforcement runs on the gateway or in the box, so the agent keeps working if the Greenlight service is unavailable. A gateway can start in log-only mode; a Strands Box has no log-only mode.</p>\n   <p>Greenlight writes the policies in <a href=\"https://github.com/dogwood-policy/dogwood/\">Dogwood</a>, an open-source language that <a href=\"https://aws.amazon.com/blogs/opensource/introducing-dogwood-runtime-verification-for-ai-agents/\">extends Cedar</a> with temporal conditions over earlier calls in the same session. According to AWS, an LLM drafts the rules, then automated reasoning, the same family of techniques used in <a href=\"https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html\">IAM Access Analyzer</a>,&nbsp; translates the set into formal logic and a solver searches every possible sequence of calls in a session for one that breaks a rule. Before a set is turned on, Greenlight can validate policies against the tool schema, replay recorded calls, and run property checks that return Verified, Not verified, or Inconclusive.</p>\n   <p>Those proofs are narrower than some launch posts imply. The <a href=\"https://docs.aws.amazon.com/greenlight/latest/userguide/limitations.html\">official limitations</a> say the analyzer treats tool inputs as any value of their type, does not read IAM or a company directory, and assumes any well-typed tool return is possible, so a trace shows that the policies would not stop a sequence, not that it will happen. Checks can time out as Inconclusive. On an AgentCore gateway, amounts are rounded to four decimal places, and temporal policies typically look back only 24 hours within a session.</p>\n   <p>In a <a href=\"https://www.my2cents.ai/deep-dive/aws-greenlight/\">first-impressions review</a>, <a href=\"https://x.com/FDouek/status/2127914132934471954\">Fabio Douek</a> ran AWS's refund sample in his own account. The $500 cap was verified, but a lookup first rule was not: the first draft only looked for the lookup's response, so a request just outside the 24-hour window still counted. After a fourth policy required the request itself inside the window, the checks passed. When he asked whether the set blocked a second refund of the same order, the service showed that never more than $500 did not mean never refund an order twice. Most of his time, he wrote, went into preview setup rather than into Greenlight itself.</p>\n   <p><a href=\"https://spectrum.ieee.org/aws-greenlight-formal-logic-agents#:~:text=%E2%80%9CYou%E2%80%99re%20never%20really%20sure%20whether%20the%20informal%20natural%20English%20language%20was%20rendered%20correctly%20in%20logic%2C%E2%80%9D%20Platzer%20says.\">André Platzer</a>, a professor at Karlsruhe Institute of Technology, made a similar point in IEEE Spectrum saying:</p>\n   <blockquote>\n    <p>There is no formal way to go from the informal to the formal, so you're never really sure whether the informal natural English language was rendered correctly in logic.</p>\n   </blockquote>\n   <p>Separately, platform engineer&nbsp;<a href=\"https://x.com/adi__ityadi/status/2128103794948923743\">Aditya Aggarwal</a>&nbsp;commented on&nbsp;X:</p>\n   <blockquote>\n    <p>AWS says Greenlight checks every tool call and enforces the policy outside the harness, on AgentCore Gateway or Strands Box. Does that mean it sees the bash command, or the API call the command turns into? An agent with a shell can reach the same action ten ways.</p>\n   </blockquote>\n   <p>Greenlight sits on top of <a href=\"https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/policy.html\">AgentCore Policy</a>, which already authorizes tool calls at the gateway with Cedar and, since August, Dogwood. <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails-automated-reasoning-checks.html\">Amazon Bedrock Guardrails Automated Reasoning checks</a> evaluate what a model says, not whether a tool call may proceed. Teams that write policies by hand can use the <a href=\"https://github.com/dogwood-policy/dogwood/\">Dogwood CLI</a> or more general engines such as <a href=\"https://www.openpolicyagent.org/\">Open Policy Agent</a>. <a href=\"https://docs.nvidia.com/nemo/guardrails/latest/index.html\">NVIDIA NeMo Guardrails</a> takes a programmable, largely model-in-the-loop approach rather than a solver over every call sequence.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"AWS Introduces Greenlight to Draft and Formally Verify Policies for AI Agents\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Daniel Dominguez\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/aws-greenlight-agents/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796380380000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"4523\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "AWS Greenlight 是一项自动化推理服务，使用 Dogwood 策略语言和约束求解器，为 AI 智能体的工具调用起草、正式验证并执行策略。",
+  "oneSentenceSummary": "AWS Greenlight 是一项自动化推理服务，使用 Dogwood 策略语言和约束求解器，为 AI 智能体的工具调用起草、正式验证并执行策略。",
+  "summary": "AWS Greenlight 是一项自动化推理服务，可为 AI 智能体的工具调用起草策略、进行正式检查，并在智能体之外执行已批准的策略。它可与 Kiro、Claude Code 和 Codex 集成，并将策略部署到 Amazon Bedrock AgentCore Gateway 或 Strands Box。Greenlight 使用 Dogwood 策略语言，该语言在 Cedar 的基础上扩展了时间条件，并采用类似 IAM Access Analyzer 的自动化推理技术，根据所有可能的调用序列验证策略。该服务可以根据工具架构验证策略、重放记录的调用，并检查属性。不过，证明能力存在局限：工具输入被视为其类型所允许的任意值，不会读取 IAM 目录，而且检查可能超时。初步体验评测发现，需要进一步完善策略才能表达时间窗口约束，这凸显了将非正式规则转化为形式逻辑所面临的挑战。",
+  "mainPoints": [
+    {
+      "point": "Greenlight 根据操作流程、法规和记录下来的智能体轨迹起草策略，也能涵盖未成文规则。",
+      "explanation": "该服务会分析源材料和实际使用模式，生成策略草案，随后在人工批准前找出其中的缺漏、冲突和高风险权限组合。"
+    },
+    {
+      "point": "Greenlight 使用自动化推理求解器验证策略，检查会话中所有可能的工具调用序列。",
+      "explanation": "Greenlight 会将 Dogwood 策略转化为形式逻辑，并利用约束求解器寻找违反规则的序列。验证结果分为「已验证」「未验证」或「无法得出结论」。"
+    },
+    {
+      "point": "策略通过网关或 Strands Box 执行，Greenlight 不可用时，智能体仍可继续运行。",
+      "explanation": "已批准的策略会部署到 AgentCore Gateway 或 Strands Box 进行运行时执行；网关还支持仅记录日志的模式，以便逐步采用。"
+    },
+    {
+      "point": "验证存在局限：它将工具输入视为其类型所允许的任意值，也不会读取 IAM 或公司目录。",
+      "explanation": "分析器假设任何符合类型定义的工具返回值都有可能出现，因此轨迹只能表明策略无法阻止某个调用序列，而不能证明该序列不会发生；检查还可能超时并得出「无法得出结论」的结果。"
+    }
+  ],
+  "keyQuotes": [
+    "Greenlight 根据操作流程、法规和记录下来的轨迹起草策略，也能涵盖未成文规则，随后查找其中的缺漏、冲突和高风险权限组合。",
+    "Greenlight 使用 Dogwood 编写策略。这是一种开源语言，在 Cedar 的基础上扩展了时间条件，可针对同一会话中先前的调用进行判断。",
+    "从非正式规则到形式化表达并没有正式的方法，因此你永远无法真正确定，非正式的自然语言是否被正确转化成了逻辑。"
+  ],
+  "tags": [
+    "编程与工程",
+    "系统设计",
+    "安全",
+    "云原生 / DevOps",
+    "开发者工具"
+  ],
+  "topicTag": "devops",
+  "readTime": 3,
+  "score": 85,
+  "wordCount": 636,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796380380000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-04 18:33:00"
+}
