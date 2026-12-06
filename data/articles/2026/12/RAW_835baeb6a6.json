@@ -1,0 +1,50 @@
+{
+  "id": "RAW_835baeb6a6",
+  "title": "Cloudflare 采用 QuePaxa：一种无领导者共识算法",
+  "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/",
+  "date": "2026-12-05 13:42:00",
+  "author": "Renato Losio",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>Cloudflare has introduced QuePaxa, a novel consensus algorithm designed to maintain progress without relying on a stable leader. Unlike traditional leader-based approaches, <a href=\"https://blog.cloudflare.com/choosing-quepaxa/\">QuePaxa allows nodes to make progress despite leader failures</a>, potentially reducing delays caused by leader election and recovery.</p>\n   <p><a href=\"https://www.infoq.com/news/2026/08/cloudflare-meerkat-consensus/\">As previously reported by InfoQ</a>, Cloudflare is using it in Meerkat, an experimental distributed consensus service intended to improve coordination across geographically distributed infrastructure. <a href=\"https://research.cloudflare.com/people/joao-leite/\"> João Pedro Leite</a>, research engineer at Cloudflare, <a href=\"https://www.linkedin.com/in/robert-halley-635ab7152/\">Bob Halley</a>, principal research engineer at Cloudflare, and<a href=\"https://www.linkedin.com/in/jameslarisch/\"> James Larisch</a>, research engineer at Cloudflare, acknowledge:</p>\n   <blockquote>\n    <p>QuePaxa is an unusual choice; most consensus systems use well-established consensus algorithms like Raft, (Multi-)Paxos or Viewstamped Replication. These algorithms are well understood, have mature implementations, and usually work well. Unfortunately, common consensus algorithms often suffer in wide-area networks with volatile network connectivity and latency, i.e., networks like the Internet, which is where Meerkat runs.</p>\n   </blockquote>\n   <p><a href=\"https://www.infoq.com/presentations/future-distributed-consensus/\">Consensus algorithms</a> enable a group of machines to agree on a shared value, even when some machines fail or become disconnected, ensuring that no machines make conflicting decisions.</p>\n   <p><img alt=\"Phase and round progression\" class=\"zoom-image\" data-src=\"https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/news/2026/12/quepaxa-consensus-algorithm/en/resources/101M742V4V70RZ0GWP04ZEPQQAS-1794930612028.jpg\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/quepaxa-consensus-algorithm/en/resources/101M742V4V70RZ0GWP04ZEPQQAS-1794930612028.jpg\" rel=\"share\"></p>\n   <p><em>Source: Cloudflare blog</em></p>\n   <p>QuePaxa operates in four phases per round. At each phase, proposers send their current proposals to all recorders and advance after receiving replies from a majority. They progressively adopt and spread the highest-priority proposals, then check whether there is sufficient agreement to decide on a value. If no decision is reached, they carry the best-known proposal into the next round. Leite, Halley, and Larisch add:</p>\n   <blockquote>\n    <p>In our own evaluations of Meerkat, where we had servers spanning nearly all continents, we’ve directly experienced the impact that QuePaxa has on the overall performance and availability of the system. Meerkat continuously processes requests, even when the leader crashes, disconnects, or just becomes slow. At no point have we ever seen it completely stall. This is exactly what we wanted.</p>\n   </blockquote>\n   <p><img alt=\"Relative decision rate\" class=\"zoom-image\" data-src=\"https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/news/2026/12/quepaxa-consensus-algorithm/en/resources/101M73MN2G9VJ180TS373QNGVJJ-1794930612028.jpg\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/quepaxa-consensus-algorithm/en/resources/101M73MN2G9VJ180TS373QNGVJJ-1794930612028.jpg\" rel=\"share\"></p>\n   <p><em>Source: Cloudflare blog</em></p>\n   <p>Unlike traditional consensus algorithms, QuePaxa does not depend on a functioning leader to make progress. Any node can propose a value, and a short, configurable timeout allows other nodes to take over proactively without waiting to detect a leader failure. Manas Maheshwari, senior software engineer at Apex, <a href=\"https://lnkd.in/p/dQVgAsUZ\">comments</a> on LinkedIn:</p>\n   <blockquote>\n    <p>I think the real win here isn’t being leaderless for its own sake. It’s that a bad guess about failure costs throughput instead of availability. In a global network, slow and dead can look identical for long enough that the recovery logic becomes the outage. Falling back from one round trip to three without stopping feels like the right trade.</p>\n   </blockquote>\n   <p><a href=\"https://www.reddit.com/r/programming/comments/1xuv4ux/how_cloudflare_uses_quepaxaa_leaderless/\">On Reddit</a>, some users ask how Cloudflare avoids having multiple leaders participating in proposals. User <em>leros</em> writes:</p>\n   <blockquote>\n    <p>I'm surprised we keep coming out with new and improved core stuff like consensus algorithms. I figured we would have optimized this stuff 10-20 years ago.</p>\n   </blockquote>\n   <p>QuePaxa offers an alternative to leader-based consensus for maintaining availability in geographically distributed systems. The <a href=\"https://dl.acm.org/doi/10.1145/3600006.3613150\">research paper</a> behind the consensus algorithm is available on ACM.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Renato Losio\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796449320000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"2497\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "Cloudflare 推出了 QuePaxa，这是一种无需依赖稳定领导者即可持续推进的新型共识算法，目前已用于实验性分布式共识服务 Meerkat，以改善地理分散基础设施之间的协调。",
+  "oneSentenceSummary": "Cloudflare 推出了 QuePaxa，这是一种无需依赖稳定领导者即可持续推进的新型共识算法，目前已用于实验性分布式共识服务 Meerkat，以改善地理分散基础设施之间的协调。",
+  "summary": "Cloudflare 采用了无领导者共识算法 QuePaxa，以应对分布式系统中领导者可能故障或无响应、进而难以持续推进的问题。与传统的基于领导者的方案不同，即使领导者不可用，QuePaxa 也能让节点继续作出决策，从而有望减少领导者选举和故障恢复造成的延迟。该算法每轮分为四个阶段：提议者将当前提案发送给所有记录节点，并在收到多数回复后进入下一阶段。在对 Meerkat 服务的评估中，即使发生领导者崩溃或网络断连，QuePaxa 也展现出持续处理请求、避免停滞的能力。",
+  "mainPoints": [
+    {
+      "point": "QuePaxa 是一种无领导者共识算法，即使领导者发生故障，节点也能继续推进。",
+      "explanation": "传统共识算法依赖稳定的领导者来协调决策。如果领导者故障或无响应，系统可能会在等待选出新领导者期间停滞。QuePaxa 消除了对领导者的这种依赖：任何节点都可以提出一个值，只要收到多数回复就能继续推进，因此即使没有正常工作的领导者，系统仍能保持可用。"
+    },
+    {
+      "point": "Cloudflare 正在其名为 Meerkat 的实验性分布式共识服务中使用 QuePaxa。",
+      "explanation": "Meerkat 旨在改善 Cloudflare 地理分散基础设施之间的协调。通过实现 QuePaxa，Meerkat 能够保持较高的可用性和吞吐量，因为该算法可以避免系统因领导者故障或网络延迟问题而停滞。"
+    },
+    {
+      "point": "该算法每轮分为四个阶段，并设置较短的超时时间，让节点能够主动接手提案流程。",
+      "explanation": "在每一轮中，提议者会将当前提案发送给所有记录节点，并在收到多数回复后进入下一阶段。可配置的短超时时间允许其他节点在当前领导者无响应时接手提案流程，避免系统无限期等待故障领导者恢复。"
+    }
+  ],
+  "keyQuotes": [
+    "QuePaxa 是一种不同寻常的选择；大多数共识系统采用 Raft、（Multi-）Paxos 或 Viewstamped Replication 等成熟的共识算法。这些算法广为人知，拥有成熟的实现，通常也能良好运行。遗憾的是，常见的共识算法在广域网中往往表现不佳，尤其是网络连接不稳定、延迟波动的环境——也就是互联网这样的网络，而 Meerkat 正是在这样的网络中运行。"
+  ],
+  "tags": [
+    "编程与工程",
+    "分布式系统",
+    "新闻快报",
+    "Cloudflare",
+    "共识算法"
+  ],
+  "topicTag": "devops",
+  "readTime": 2,
+  "score": 85,
+  "wordCount": 479,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796449320000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-05 13:42:00"
+}

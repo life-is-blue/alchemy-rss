@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-06 02:33:55 | [返回首页](/README.md)
+**更新时间**: 2026-12-06 09:22:33 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18140)
+- [AI & 大模型](#ai-llm) (18165)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1045)
-- [DevOps](#devops) (890)
-- [产品与商业](#product-business) (51)
-- [其他](#other) (7362)
+- [前端与全栈](#frontend-fullstack) (1050)
+- [DevOps](#devops) (892)
+- [产品与商业](#product-business) (52)
+- [其他](#other) (7375)
 
 
 ---
@@ -22,6 +22,7 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [别再把-AI-当外星生物：DeepMind-新论文反击末日论](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078367&idx=2&sn=f2dcdb9f299fe2f6235b2d7a283e4dd5) - AI 精选
 - [投身-AGI-浪潮，字节跳动的探索与思考](https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&mid=2247494899&idx=1&sn=7f912ff5da63a951d097e486da25adda) - AI 精选
 - [Hy4-开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499190&idx=1&sn=3cc009161d0b3bd302aa1ede6ab58885) - AI 精选
 - [欢迎-Qwen-4：在设备端实现前沿智能](https://huggingface.co/blog/qwen4) - AI 精选
@@ -41,9 +42,8 @@
 - [发现并修复服务器固件中一个存在-18-年的漏洞](https://www.anthropic.com/research/server-firmware-vulnerability) - AI 精选
 - [在-Qwen-的半年研究:走向模型原生的视觉-Token-压缩](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247521711&idx=1&sn=771ed6a2dfadc4de5ffa948dc8ce48fc) - AI 精选
 - [AutoFA：迈向有针对性的-AI-改进](https://huggingface.co/blog/nvidia/autofa) - AI 精选
-- [从音频创作走向专业生产｜Seed-Audio-1.5-正式发布](https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&mid=2247494880&idx=1&sn=122dbb1505df4bcdbdfc6aae371c3982) - AI 精选
 
-- [查看全部 18140 篇...](/details/tags/ai-llm.md)
+- [查看全部 18165 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【第-3606-期】vivo-前端三剑客发展历程及原理揭秘](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277798&idx=1&sn=f595cc4365c163ce75cfc2c7572f2989) - 编程 精选
 - [从-58MB-到-2.6MB：我是如何将-React-官网性能提升-95%-的](https://juejin.cn/post/7566820121459294214) - 编程 精选
 
-- [查看全部 1045 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1050 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -112,6 +112,7 @@
 - [Amazon-Bedrock-+-Whisper：构建高效无服务器音频摘要方案-|-亚马逊云科技](https://aws.amazon.com/blogs/machine-learning/build-a-serverless-audio-summarization-solution-with-amazon-bedrock-and-whisper/) - AI 精选
 - [Docker-万字教程：从入门到掌握](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247705250&idx=1&sn=80139792160e38252609a4a46cc8bf95&subscene=0) - AI 精选
 - [在-Hugging-Face-上部署语音转语音模型](https://mp.weixin.qq.com/s/7LjioA4FlUR3GPR-FjL0AA) - AI 精选
+- [Google-开源-ABFS，加速大型-Git-仓库的开发](https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/) - 编程 精选
 - [LinkedIn-借助-Apache-Celeborn-将-Spark-每日-Shuffle-拉取失败次数从-750-次降至-20-次](https://www.infoq.com/news/2026/11/linkedin-celeborn-remote-shuffle/) - 编程 精选
 - [Yelp-通过迁移-EBS-卷将-Cassandra-迁至-EKS](https://www.infoq.com/news/2026/11/kubernetes-cassandra-eks/) - 编程 精选
 - [深入了解-GitHub-全新的-Git-存储架构](https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/) - 编程 精选
@@ -128,9 +129,8 @@
 - [这大概是我读过最硬核的一次-Linux-内核重构文章了](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649801153&idx=1&sn=4e89b5dd7a0f02f12a5f8b2536507b99) - 编程 精选
 - [Spotify-如何每周向-6.75-亿用户发布更新且不破坏系统](https://blog.bytebytego.com/p/how-spotify-ships-to-675-million) - 编程 精选
 - [介绍-EmDash-——-WordPress-的精神继任者，解决插件安全问题](https://blog.cloudflare.com/emdash-wordpress/) - 编程 精选
-- [如何自建邮件服务器](https://blog.miguelgrinberg.com/post/how-to-host-your-own-email-server) - 编程 精选
 
-- [查看全部 890 篇...](/details/tags/devops.md)
+- [查看全部 892 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -159,7 +159,7 @@
 - [Castro-Podcasts-—-我做错的事：客户支持](https://www.uncommonapps.nyc/p/castro-podcasts-things-i-got-wrong-support) - 编程 更多
 - [Cycle-推出欧盟控制面板，主权争议持续](https://www.infoq.com/news/2026/07/cycle-eu-control-plane/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) - 编程 更多
 
-- [查看全部 51 篇...](/details/tags/product-business.md)
+- [查看全部 52 篇...](/details/tags/product-business.md)
 
 
 ## <a id="other"></a>其他
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7362 篇...](/details/tags/other.md)
+- [查看全部 7375 篇...](/details/tags/other.md)
 
 

@@ -1,0 +1,52 @@
+{
+  "id": "RAW_5bc74bf790",
+  "title": "OpenAI 与 Anthropic 联合声明摘录",
+  "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+  "date": "2026-12-06 02:13:53",
+  "author": "Simon Willison",
+  "siteName": "Simon Willison's Weblog",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"entry entryPage\">\n   <p class=\"mobile-date-eyebrow\">5th December 2026</p>\n   <div class=\"quote\">\n    <blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\">\n     <p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]</p>\n     <p>We strongly support the <a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\">government’s call⁠</a> to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to <a href=\"https://github.com/anthropics/formal-math/tree/main/lattices\">Anthropic’s recent papers on lattice cryptography⁠</a>.</p>\n    </blockquote>\n    <p class=\"cite\">— <a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\">Joint statement from OpenAI and Anthropic</a>, <span class=\"context\">on recent advances in cryptography</span></p>\n   </div>\n   <p class=\"edit-page-link\" data-admin-url=\"/admin/blog/quotation/2522/\" style=\"display: none;\"></p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "OpenAI 和 Anthropic 表示，其尚未发布的 AI 模型发现了互联网密码学数学基础中长期存在的弱点，并呼吁加快采用后量子密码学标准。",
+  "oneSentenceSummary": "OpenAI 和 Anthropic 表示，其尚未发布的 AI 模型发现了互联网密码学数学基础中长期存在的弱点，并呼吁加快采用后量子密码学标准。",
+  "summary": "联合声明透露，在内部测试中，OpenAI 和 Anthropic 的研究人员发现了当前密码系统底层数学中的漏洞。这些弱点源于算法本身，自算法诞生之初便已存在，并非近期攻击或实现错误所致。研究结果不会影响新近制定的后量子密码学标准，因为这些标准基于不同的数学原理。两家公司强调，应转向采用这些新标准，以确保长期安全。",
+  "mainPoints": [
+    {
+      "point": "发现长期存在的密码学弱点",
+      "explanation": "OpenAI 和 Anthropic 尚未发布的 AI 模型成功发现了现有密码算法数学基础中的漏洞。这些弱点一直存在，只是此前未被发现，凸显了 AI 分析复杂数学结构的能力。"
+    },
+    {
+      "point": "目前不会对公众构成直接威胁",
+      "explanation": "声明澄清，这些发现不会立即危及公众，也不会影响互联网当前的安全性。现阶段，这些漏洞仍停留在理论层面，还需进一步分析其实际影响。"
+    },
+    {
+      "point": "倡导采用后量子密码学",
+      "explanation": "针对这些发现，两家公司强烈支持政府加快部署后量子密码学的倡议。这些新标准基于不同的数学原理，不受已发现弱点的影响，从而能够保障未来的安全。"
+    }
+  ],
+  "keyQuotes": [
+    "近几个月来，在测试尚未发布的模型时，OpenAI 和 Anthropic 的研究人员分别发现了保护互联网的部分密码学存在弱点。",
+    "这些弱点存在于底层数学中，而且一直以来都存在。",
+    "我们强烈支持政府关于加快转向后量子密码学的倡议。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "量子计算",
+    "密码学",
+    "安全",
+    "数学"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 1,
+  "score": 86,
+  "wordCount": 108,
+  "domain": "simonwillison.net",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_7808b7",
+  "sourceName": "Simon Willison's Weblog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796494433000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-06 02:13:53"
+}

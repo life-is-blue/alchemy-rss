@@ -1,0 +1,46 @@
+{
+  "id": "RAW_6faad8efad",
+  "title": "劳伦斯·莱西格的一段话",
+  "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+  "date": "2026-12-05 14:14:18",
+  "author": "Simon Willison",
+  "siteName": "Simon Willison's Weblog",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"entry entryPage\">\n   <p class=\"mobile-date-eyebrow\">5th December 2026</p>\n   <div class=\"quote\">\n    <blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\">\n     <p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p>\n     <p>So why don’t ordinary people get the same privilege? [...]</p>\n     <p>Or at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.</p>\n    </blockquote>\n    <p class=\"cite\">— <a href=\"https://twitter.com/lessig/status/2117700723345338412\">Lawrence Lessig</a>, <span class=\"context\">Against AI-shaming</span></p>\n   </div>\n   <p class=\"edit-page-link\" data-admin-url=\"/admin/blog/quotation/2497/\" style=\"display: none;\"></p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "劳伦斯·莱西格反对对 AI 使用者进行羞辱，指出有权势的人经常把写作和准备工作交给员工，却对普通人使用 AI 工具实现类似效率的做法横加指责。",
+  "oneSentenceSummary": "劳伦斯·莱西格反对对 AI 使用者进行羞辱，指出有权势的人经常把写作和准备工作交给员工，却对普通人使用 AI 工具实现类似效率的做法横加指责。",
+  "summary": "在《反对 AI 羞辱》一文中，劳伦斯·莱西格指出，社会对 AI 使用的态度存在虚伪之处。他注意到，知名人士经常让助理代拟通信内容，而这种做法却被社会接受。相比之下，普通人为了同样的目的使用 AI 时，往往会遭受羞辱和批评。这表明，社会需要以一致的标准看待辅助技术的使用。",
+  "mainPoints": [
+    {
+      "point": "AI 使用中的社会虚伪",
+      "explanation": "莱西格指出，有影响力的人经常把写作和演讲任务外包给员工，这被视为理所当然。然而，普通人使用 AI 完成类似任务时，却常常受到污名化，这表明人们看待技术辅助的方式存在双重标准。"
+    },
+    {
+      "point": "呼吁采用一致标准",
+      "explanation": "作者主张以统一的标准评估 AI 的使用。如果 AI 应受到批评，那么把工作交给人类助理的做法也应接受审视，确保评判依据是结果，而非获得帮助的方式。"
+    }
+  ],
+  "keyQuotes": [
+    "「问题在于，我们生活在这样一个社会里：各种重要人物总是让别人替他们写作、演讲，以及为演讲做准备。我们都已经适应了这一现实，选择忽视这样一个事实：那些被认为是某部作品作者的人，并非独自完成了写作。」"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "文学与写作",
+    "创意文化",
+    "AI 安全与伦理",
+    "社会评论"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 1,
+  "score": 85,
+  "wordCount": 131,
+  "domain": "simonwillison.net",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_7808b7",
+  "sourceName": "Simon Willison's Weblog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796451258000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-05 14:14:18"
+}

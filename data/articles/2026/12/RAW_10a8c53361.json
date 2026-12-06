@@ -1,0 +1,56 @@
+{
+  "id": "RAW_10a8c53361",
+  "title": "OpenAI 与 Anthropic 关于密码学近期进展的联合声明",
+  "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+  "date": "2026-12-05 17:00:00",
+  "author": "OpenAI",
+  "siteName": "OpenAI News",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"w-full\">\n   <div class=\"relative w-full\" style=\"--hero-aspect-ratio:16/9;--hero-aspect-ratio-mobile:3/4\">\n    <div class=\"w-full toc-visible:md:grid-cols-10 gap-x-(--grid-gap) [--grid-gap:8px] md:[--grid-gap:16px] lg:[--grid-gap:24px]\">\n     <div class=\"col-span-full toc-visible:@md:col-span-8 toc-visible:@md:col-start-1\">\n      <div class=\"relative flex flex-col items-center text-center\">\n       <div class=\"mb-8 flex flex-wrap gap-4 justify-center\">\n        <p class=\"text-meta text-primary-100\">\n         <br>\n        </p>\n       </div>\n      </div>\n     </div>\n    </div>\n   </div>\n  </div>\n  <div class=\"contents\">\n   <div class=\"w-full toc-visible:md:grid-cols-10 gap-x-(--grid-gap) [--grid-gap:8px] md:[--grid-gap:16px] lg:[--grid-gap:24px] in-data-article-contained:flex in-data-article-contained:flex-col\">\n    <div class=\"col-span-full toc-visible:@md:col-start-2 max-w-none min-w-0 in-[:where(li)]:contents not-first:mt-6\">\n     <p class=\"mb-(--prose-body-margin-bottom,--spacing(6)) last:mb-0\"><span>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.</span></p>\n    </div>\n    <div class=\"col-span-full toc-visible:@md:col-start-2 max-w-none min-w-0 in-[:where(li)]:contents not-first:mt-6\">\n     <p class=\"mb-(--prose-body-margin-bottom,--spacing(6)) last:mb-0\"><span>We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in </span><a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\" class=\"transition ease-curve-a duration-250 text-primary-100 hover:text-primary-60 underline-offset-[0.25rem] decoration-1 underline relative\" target=\"_blank\" rel=\"noopener noreferrer\"><span>its December 2 announcement</span>⁠<span class=\"sr-only\">(opens in a new window)</span></a><span>.</span></p>\n    </div>\n    <div class=\"col-span-full toc-visible:@md:col-start-2 max-w-none min-w-0 in-[:where(li)]:contents not-first:mt-6\">\n     <p class=\"mb-(--prose-body-margin-bottom,--spacing(6)) last:mb-0\"><span>We strongly support the </span><a href=\"https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities\" class=\"transition ease-curve-a duration-250 text-primary-100 hover:text-primary-60 underline-offset-[0.25rem] decoration-1 underline relative\" target=\"_blank\" rel=\"noopener noreferrer\"><span>government’s call</span>⁠<span class=\"sr-only\">(opens in a new window)</span></a><span> to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to </span><a href=\"https://github.com/anthropics/formal-math/tree/main/lattices\" class=\"transition ease-curve-a duration-250 text-primary-100 hover:text-primary-60 underline-offset-[0.25rem] decoration-1 underline relative\" target=\"_blank\" rel=\"noopener noreferrer\"><span>Anthropic’s recent papers on lattice cryptography</span>⁠<span class=\"sr-only\">(opens in a new window)</span></a><span>.</span></p>\n    </div>\n    <div class=\"col-span-full toc-visible:@md:col-start-2 max-w-none min-w-0 in-[:where(li)]:contents not-first:mt-6\">\n     <p class=\"mb-(--prose-body-margin-bottom,--spacing(6)) last:mb-0\"><span>AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier.</span></p>\n    </div>\n    <div class=\"col-span-full toc-visible:@md:col-start-2 max-w-none min-w-0 in-[:where(li)]:contents not-first:mt-6\">\n     <p class=\"mb-(--prose-body-margin-bottom,--spacing(6)) last:mb-0\"><span>We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser </span><a href=\"https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/?googsrc=ai-uk\" class=\"transition ease-curve-a duration-250 text-primary-100 hover:text-primary-60 underline-offset-[0.25rem] decoration-1 underline relative\" target=\"_blank\" rel=\"noopener noreferrer\"><span>wrote this week</span>⁠<span class=\"sr-only\">(opens in a new window)</span></a><span>, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. </span><span>Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.</span></p>\n    </div>\n   </div>\n  </div>\n  <div class=\"w-full\">\n   <div class=\"flex w-auto\">\n    <div class=\"w-full toc-collision-target no-scrollbar overflow-x-auto overflow-y-hidden\">\n     <div class=\"flex min-w-4xl px-6 pe-6 flex-none\">\n      <div class=\"relative mb-8 ps-6 min-w-[calc(100%/3)] ps-0 last:me-0\"></div>\n     </div>\n    </div>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "OpenAI 和 Anthropic 在模型测试期间发现现有互联网密码学存在弱点，因此呼吁加快迁移至后量子标准，以防范未来威胁。",
+  "oneSentenceSummary": "OpenAI 和 Anthropic 在模型测试期间发现现有互联网密码学存在弱点，因此呼吁加快迁移至后量子标准，以防范未来威胁。",
+  "summary": "在测试尚未发布的模型时，OpenAI 和 Anthropic 的研究人员发现，当前互联网密码学的数学基础存在漏洞。这些发现不会影响 NIST 的后量子标准，并已立即报告给美国政府。两家公司目前正优先推动向后量子密码学过渡。后量子密码学依托不同且更安全的数学原理，可帮助防范潜在的漏洞利用。",
+  "mainPoints": [
+    {
+      "point": "发现密码学弱点",
+      "explanation": "OpenAI 和 Anthropic 的研究人员在测试尚未发布的模型时，分别发现当前互联网密码学的底层数学存在漏洞。这些弱点是现有系统固有的，自该系统诞生以来就一直存在。"
+    },
+    {
+      "point": "与政府合作并披露发现",
+      "explanation": "两家公司迅速将发现报告给美国政府，并与政府密切合作，确定公开披露的适当时机和范围。美国政府近期的公告将这些发现纳入更广泛的网络安全形势中加以讨论。"
+    },
+    {
+      "point": "倡导迁移至后量子密码学",
+      "explanation": "OpenAI 和 Anthropic 坚决支持美国政府加快向后量子密码学过渡的呼吁。新标准基于不同的数学原理，不受已发现弱点的影响，从而保障长期安全。"
+    },
+    {
+      "point": "内部安全与测试协议",
+      "explanation": "两家公司正在实施严格的内部管控措施，防止模型遭到滥用，包括限制对相关发现方法的访问，并加强高能力模型的安全防护。两家公司也在积极推动自身系统提前迁移至后量子标准。"
+    }
+  ],
+  "keyQuotes": [
+    "我们迅速将这些弱点报告给美国政府，此后一直与政府密切合作，包括就披露哪些内容、何时披露进行深入磋商，同时强调必须以负责任且迅速的方式推进迁移。",
+    "我们坚决支持美国政府加快向后量子密码学过渡的呼吁——新标准依赖不同的数学原理，不存在相同的弱点。",
+    "OpenAI 和 Anthropic 正在大力提前推进自身系统的迁移计划：原本计划在数年后完成的工作，如今将于 2027 年上半年完成，关键系统则会更早完成迁移。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "量子计算",
+    "密码学",
+    "安全",
+    "数学"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 90,
+  "wordCount": 326,
+  "domain": "openai.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_8749b9",
+  "sourceName": "OpenAI News",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796461200000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-05 17:00:00"
+}

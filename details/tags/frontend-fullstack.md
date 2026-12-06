@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-06 02:33:55 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-06 09:22:33 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## 前端与全栈
 
@@ -402,7 +402,7 @@
 
 
 
-### [Cloudflare-Workers-+-Hyperdrive：构建高性能全球-MySQL-应用](https://blog.cloudflare.com/building-global-mysql-apps-with-cloudflare-workers-and-hyperdrive/)
+### [使用-Cloudflare-适配器在-Cloudflare-Workers-上部署-Next.js-应用](https://blog.cloudflare.com/deploying-nextjs-apps-to-cloudflare-workers-with-the-opennext-adapter/)
 
 2025-04-08 14:00:00
 
@@ -414,7 +414,7 @@
 
 
 
-### [使用-Cloudflare-适配器在-Cloudflare-Workers-上部署-Next.js-应用](https://blog.cloudflare.com/deploying-nextjs-apps-to-cloudflare-workers-with-the-opennext-adapter/)
+### [Cloudflare-Workers-+-Hyperdrive：构建高性能全球-MySQL-应用](https://blog.cloudflare.com/building-global-mysql-apps-with-cloudflare-workers-and-hyperdrive/)
 
 2025-04-08 14:00:00
 
@@ -804,6 +804,14 @@
 
 
 
+### [BetterSPICE（Better-SPICE）：免费-SPICE-电路仿真器](https://bspicesim.com/)
+
+2026-12-05 12:52:49 | 标签: 编程与工程, 开源项目, WebAssembly, Linux, Windows 与微软生态
+
+> BetterSPICE 是一款免费开源的 SPICE 电路仿真器，让工程师在设计时就能直观看到电路的运行情况。软件提供实时仿真视图：导线颜色表示电压，电流指示点显示电流流向，帮助用户即时了解电路的运行状态。它支持完整的 SPICE 分析（瞬态、AC、DC、噪声），并包含超过 160，000 个厂商模型。该应用可下载为适用于 Windows、macOS 和 Linux 的桌面版，也提供无需安装的网页版。
+
+
+
 ### [如何使用-i18next-为德语用户本地化-React-应用](https://www.freecodecamp.org/news/localize-react-app-german-i18next/)
 
 2026-12-04 08:49:50
@@ -876,13 +884,13 @@
 
 
 
-### [实用的-JavaScript-函数测试指南：不让你的工作流程复杂化](https://www.sitepoint.com/a-practical-guide-to-testing-javascript-functions-without-overcomplicating-your-workflow/)
+### [如何将网站从-cPanel-迁移到其他控制面板并避免停机](https://www.sitepoint.com/how-to-move-a-site-off-cpanel-to-another-control-panel-without-downtime/)
 
 2026-10-14 15:00:07
 
 
 
-### [如何将网站从-cPanel-迁移到其他控制面板并避免停机](https://www.sitepoint.com/how-to-move-a-site-off-cpanel-to-another-control-panel-without-downtime/)
+### [实用的-JavaScript-函数测试指南：不让你的工作流程复杂化](https://www.sitepoint.com/a-practical-guide-to-testing-javascript-functions-without-overcomplicating-your-workflow/)
 
 2026-10-14 15:00:07
 
@@ -942,7 +950,7 @@
 
 
 
-### [从屏幕录制到无障碍视频文档：开发者工作流](https://www.sitepoint.com/from-screen-recording-to-accessible-video-documentation-a-developer-s-workflow/)
+### [使用原生-JavaScript-构建硬件诊断日志](https://www.sitepoint.com/build-a-hardware-diagnostic-log-with-vanilla-javascript/)
 
 2026-10-07 23:00:07
 
@@ -954,7 +962,7 @@
 
 
 
-### [使用原生-JavaScript-构建硬件诊断日志](https://www.sitepoint.com/build-a-hardware-diagnostic-log-with-vanilla-javascript/)
+### [从屏幕录制到无障碍视频文档：开发者工作流](https://www.sitepoint.com/from-screen-recording-to-accessible-video-documentation-a-developer-s-workflow/)
 
 2026-10-07 23:00:07
 
@@ -1212,7 +1220,7 @@
 
 
 
-### [在-Node.js-中构建代理感知的-HTTP-客户端，同时避免应用与特定代理提供商耦合](https://www.sitepoint.com/building-a-proxy-aware-http-client-in-node-js-without-coupling-your-app-to-a-provider/?utm_source=rss)
+### [如何自动获取更多-Google-评论：开发者实施指南](https://www.sitepoint.com/how-to-get-more-google-reviews-automatically-a-developer-s-implementation-guide/?utm_source=rss)
 
 2026-09-02 23:00:09
 
@@ -1224,7 +1232,7 @@
 
 
 
-### [如何自动获取更多-Google-评论：开发者实施指南](https://www.sitepoint.com/how-to-get-more-google-reviews-automatically-a-developer-s-implementation-guide/?utm_source=rss)
+### [在-Node.js-中构建代理感知的-HTTP-客户端，同时避免应用与特定代理提供商耦合](https://www.sitepoint.com/building-a-proxy-aware-http-client-in-node-js-without-coupling-your-app-to-a-provider/?utm_source=rss)
 
 2026-09-02 23:00:09
 
@@ -2502,13 +2510,13 @@
 
 
 
-### [Next.js-16.2](https://nextjs.org/blog/next-16-2)
+### [Turbopack：Next.js-16.2-有哪些新功能](https://nextjs.org/blog/next-16-2-turbopack)
 
 2026-03-18 20:00:00
 
 
 
-### [Turbopack：Next.js-16.2-有哪些新功能](https://nextjs.org/blog/next-16-2-turbopack)
+### [Next.js-16.2](https://nextjs.org/blog/next-16-2)
 
 2026-03-18 20:00:00
 
@@ -2658,13 +2666,13 @@
 
 
 
-### [统一缓存之道：利用-Durable-Objects-处理响应与进行中的请求](https://www.infoq.com/articles/durable-objects-handle-inflight-requests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [从像素到字符：GitHub-Copilot-CLI-动画-ASCII-横幅背后的工程设计](https://github.blog/engineering/from-pixels-to-characters-the-engineering-behind-github-copilot-clis-animated-ascii-banner/)
 
 2026-01-28 09:00:00
 
 
 
-### [从像素到字符：GitHub-Copilot-CLI-动画-ASCII-横幅背后的工程设计](https://github.blog/engineering/from-pixels-to-characters-the-engineering-behind-github-copilot-clis-animated-ascii-banner/)
+### [统一缓存之道：利用-Durable-Objects-处理响应与进行中的请求](https://www.infoq.com/articles/durable-objects-handle-inflight-requests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-01-28 09:00:00
 
@@ -4158,13 +4166,13 @@
 
 
 
-### [保障互联网：Cloudflare-的-Merkle-树证书创新方案](https://blog.cloudflare.com/bootstrap-mtc/)
+### [Vercel-函数上的-Bun-运行时---Vercel](https://vercel.com/blog/bun-runtime-on-vercel-functions)
 
 2025-10-28 13:00:00
 
 
 
-### [Vercel-函数上的-Bun-运行时---Vercel](https://vercel.com/blog/bun-runtime-on-vercel-functions)
+### [保障互联网：Cloudflare-的-Merkle-树证书创新方案](https://blog.cloudflare.com/bootstrap-mtc/)
 
 2025-10-28 13:00:00
 
@@ -5868,13 +5876,13 @@
 
 
 
-### [Htmx-的未来：稳定与兼容](https://www.infoq.com/news/2025/03/htmx-future-stability-compat/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Google-发布-Gemma-3-1B，用于移动和-Web-应用](https://www.infoq.com/news/2025/03/google-gemma-3-1b/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-17 00:00:00
 
 
 
-### [Google-发布-Gemma-3-1B，用于移动和-Web-应用](https://www.infoq.com/news/2025/03/google-gemma-3-1b/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Htmx-的未来：稳定与兼容](https://www.infoq.com/news/2025/03/htmx-future-stability-compat/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-17 00:00:00
 
@@ -6087,6 +6095,38 @@
 ### [刷题前必学！数组实战-双指针！用-JavaScript-学数据结构与算法](https://juejin.cn/post/7466133542687309859)
 
 2025-02-01 11:42:03
+
+
+
+### [比特币跌破-4.2-万美元：这场暴跌如何冲击全球资本市场？](http://mp.weixin.qq.com/s?__biz=MzI0ODA3MzUwNg==&mid=2460400747&idx=1&sn=330ccad588b87a4ff5189f7f82688ab8&chksm=ff7b82b541c858710be257ef7347d664891a364a730eff28fa1c6119e00fca38d81ed0863cbc)
+
+2026-12-05 23:29:51 | 标签: 财经与经济, 密码学, 加密与Web3, ETF 与指数投资, 量子计算
+
+> 2026 年 12 月 5 日，比特币跌至约 4.2 万美元，创 2024 年初以来最低水平，年内跌幅约 31%-35%，累计跌幅达 67%。文章梳理了从 2025 年 10 月历史高点 126，000 美元到 2026 年底的跌势时间线，指出暴跌由美联储紧缩政策、ETF 资金创纪录流出、MicroStrategy 被 MSC 剔除及后量子密码恐慌等五大结构性压力驱动。这些因素导致加密市场总市值跌破 2 万亿美元，恐惧与贪婪指数跌至 7（近五年最低），并引发 39.1 亿美元爆仓。文章进一步分析了对全球资本市场的系统性冲击路径，包括风险偏好压制、加密概念股连锁暴跌、流动性螺旋传染风险及 A 股...
+
+
+
+### [比特币这轮熊市的底在哪？用历史周期做一次系统测算](http://mp.weixin.qq.com/s?__biz=Mzk4ODk3NDEyMA==&mid=2247484601&idx=1&sn=d432e1b36130c8966dff244cf65a962f&chksm=c4f31492de6c052a1948fc35f9e78379501a78cbc658013177a1bc0b9d322aa941ececea0d98)
+
+2026-12-05 22:39:36 | 标签: 商业与创业, 加密与Web3, 宏观经济, ETF 与指数投资, 历史
+
+> 本文以历史周期为框架，对比特币当前熊市进行系统测算。作者回顾了 2011、2013-2015、2017-2018 和 2021-2022 四轮熊市的跌幅（从 93%收窄到 77%）和持续时间（365-410 天），发现跌幅收窄呈弧度趋势。结合挖矿成本、MVRV 链上估值、牛市涨幅回吐比例、底部间倍数递减等方法，对比特币底部进行多维测算。回测显示，跌幅直线递减法和牛市涨幅回吐比例法在预测 2022 年底部时误差在 4%以内，故对本轮底部给出 34，731 美元至 37，508 美元的预测区间。作者指出，本轮熊市跌得最浅却跌得最久，原因在于机构持币结构变化、ETF 赎回取币、宏观利率压制等因素；同...
+
+
+
+### [比特币，暴跌了](http://mp.weixin.qq.com/s?__biz=MzkxODg1NTkyNw==&mid=2247487984&idx=1&sn=0f9f4cb664e72a75beaf7c8639fbf648&chksm=c00b00e42a4ceb298a60d1b6bceccb3f0a1c2b7689b50e34f67cffc67457c6289fc61c668d33)
+
+2026-12-05 22:32:25 | 标签: 商业与创业, 加密与Web3, 量子计算, 宏观经济, 安全
+
+> 本文聚焦比特币在 2024 年底创下历史新低的暴跌行情，回撤约 65%，4.5 万美元关口被击破。作者将暴跌归因于三层因素：首先，Anthropic 披露量子算法成果后，美国国家安全局及头部 AI 公司联合呼吁加速后量子密码迁移，市场对量子威胁的权重被大幅提升，尽管技术上比特币尚未遭受实际破坏，但‘风险溢价’被重定价。其次，杠杆资金在单日爆仓超 50 万人、37 亿美元，跌破全网实现价格（MCP）5.28 万美元，显示出清主要来自新入场者和高杠杆头寸。最后，特朗普媒体科技集团以比特币抵押借入 4.5 亿美元，部分抵押品存在高 LTV 触发清算的结构性风险，可能引发机构级连锁清算。作者进一步指出...
+
+
+
+### [比特币大跌：不是密码被破解，是流动性收紧给叙事资产重新定价](http://mp.weixin.qq.com/s?__biz=MzY4ODUxOTc1OA==&mid=2247485868&idx=1&sn=ea3272dbd0b87d6461652669c8048db2&chksm=f27a3dc00a6b7b29cda7a82abe8ddb468b19c0f0777a76274a66ff1dea5f32599cb2edc19e5b)
+
+2026-12-05 21:29:32 | 标签: 财经与经济, 量子计算, 密码学, 文学与写作, 加密与Web3
+
+> 本文聚焦 2024 年比特币的暴跌，主张其本质是流动性收紧背景下叙事资产价值的重估，而非密码学危机。文章先还原了 11 月 Anthropic 发布的格密码学论文被简化传播的过程，指出其结论限定于“远超现实规模的密钥”和“不存在的量子计算机”，实际不构成即时威胁；随后分析了美元指数升破 105、10 年期美债收益率逼近 5%、加息共识等资金成本上行信号；再结合 11 月现货比特币 ETF 净流出 58-62 亿美元的记录性卖压，指出 ETF 资金流是本轮下跌最实在的直接动力；最后阐释了杠杆如何将叙事松动放大为集中出清，爆仓人数从 27 万增至近 50 万，单日亏损 40 亿美元，超过 2022...
 
 
 

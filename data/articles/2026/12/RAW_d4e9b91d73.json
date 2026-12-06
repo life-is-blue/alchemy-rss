@@ -1,0 +1,58 @@
+{
+  "id": "RAW_d4e9b91d73",
+  "title": "Molmo 3：Ai2 的开源模型具备 3D 感知能力，并在 Ai2 自有测试中深度表现胜过 Gemini",
+  "url": "https://dev.to/paullovelace/molmo-3-ai2s-open-model-sees-in-3d-and-beats-gemini-on-depth-on-ai2s-own-tests-2eg5",
+  "date": "2026-12-06 01:41:59",
+  "author": "Paul Lovelace",
+  "siteName": "DEV Community: machinelearning",
+  "content": "<html>\n <head></head>\n <body>\n  <p>Most vision-language models look at a photo and describe it. Molmo 3 looks at a photo and understands the space inside it: how far away the chair is, which way the tabletop tilts, and where the same mug sits when you look at it from a different camera.</p>\n  <p>The Allen Institute for AI (Ai2) announced Molmo 3 on December 3, 2026, and it is the last of four releases in Ai2's \"Beyond the Model\" week. It comes in two sizes, 4B and 8B parameters, with open weights, training data and code. If you build anything that needs a machine to see the world the way a person does, this is the release to pay attention to.</p>\n  <h2><a name=\"what-molmo-3-actually-does\" href=\"#what-molmo-3-actually-does\"> </a> What Molmo 3 actually does</h2>\n  <p>Molmo 3 is a vision-language model built for 3D and spatial understanding. It keeps the general image, video and multi-image abilities of Molmo 2, and adds a set of spatial skills in the same model:</p>\n  <ul>\n   <li><strong>Metric depth at a point:</strong> how far away something is, in metres, not just \"near\" or \"far\"</li>\n   <li><strong>Surface normals and camera field of view:</strong> which way a surface faces, and the geometry of the shot itself</li>\n   <li><strong>Corresponding points across views:</strong> find the same point in a different camera angle, even when it is hidden in one of them</li>\n   <li><strong>2D and 3D grounding:</strong> point at, segment, or draw a 3D bounding box around anything you describe in plain language</li>\n   <li><strong>Spatial and embodied reasoning:</strong> affordance pointing, step-by-step instructions grounded in points and motion directions, trajectories, and spatial Q&amp;A</li>\n  </ul>\n  <p>It also accepts a depth map as an extra input, which gives it more information about distances when you have it.</p>\n  <p>The clever part is how it points. Most models answer \"where is the handle\" by printing pixel coordinates as text. Molmo 3 uses a dedicated pointing head, inherited from MolmoPoint, that picks an image patch, then a sub-patch, then a cell in a small grid, using special tokens instead of text. A separate segmentation head draws the mask. Coordinates as text are a hack; this is the model actually locating things.</p>\n  <h2><a name=\"the-numbers-all-ai2s-own\" href=\"#the-numbers-all-ai2s-own\"> </a> The numbers, all Ai2's own</h2>\n  <p>Ai2's headline results put Molmo 3 ahead of the big closed models on spatial tasks, by wide margins:</p>\n  <div class=\"table-wrapper-paragraph\">\n   <table>\n    <thead>\n     <tr>\n      <th>Benchmark</th>\n      <th>Molmo 3</th>\n      <th>Best closed model</th>\n     </tr>\n    </thead>\n    <tbody>\n     <tr>\n      <td>Depth-Eval (8B)</td>\n      <td>83.0</td>\n      <td>Gemini 4 Argon, 62.0</td>\n     </tr>\n     <tr>\n      <td>3D MVP-Eval, multi-view pointing (8B)</td>\n      <td>66.6</td>\n      <td>GPT-6 Astra, 12.3</td>\n     </tr>\n     <tr>\n      <td>RefDepth-Eval (4B, F1)</td>\n      <td>79.9</td>\n      <td>Gemini 4 Argon, 64.1</td>\n     </tr>\n    </tbody>\n   </table>\n  </div>\n  <p>The 4B model averages 64.5 across seven spatial-reasoning benchmarks, ahead of the 27-billion-parameter Qwen3.8-27B at 55.1. Used as the backbone of a robot manipulation policy, the 4B reaches a 28.7% success rate on the hard split of RoboTwin 2.0, against 16.3% for Qwen3.5-4B in the same setup.</p>\n  <p>Read those numbers the way they deserve to be read. Every figure above is Ai2's own, from benchmarks Ai2 built itself: 11 of them are new. Ai2 also tuned the prompts and thinking settings for the rival models. That does not make the results wrong, but it does make them provisional. Independent results will take a few weeks, and the honest test of Molmo 3 is what happens when someone else's lab runs it on someone else's data.</p>\n  <p>What is not provisional is the direction. A 4-billion-parameter open model beating a 27-billion-parameter model on spatial reasoning, and an 8B open model scoring 66.6 where the best closed model scores 12.3 on multi-view pointing, tells you the gap on 3D perception is not about scale anymore. It is about training for space specifically.</p>\n  <h2><a name=\"the-family-connection-molmoweb-2\" href=\"#the-family-connection-molmoweb-2\"> </a> The family connection: MolmoWeb 2</h2>\n  <p>If Molmo 3 feels familiar, that is because Ai2 released its sibling two days earlier. MolmoWeb 2, announced December 2, is the open visual web agent that browses by looking at screenshots. Molmo 3 is the perception layer underneath that kind of work: the model that knows where things are in 3D space, how far away they sit, and what you can do with them.</p>\n  <p>Think of it this way. MolmoWeb 2 is the hands, clicking and scrolling through a browser. Molmo 3 is the eyes that understand depth, distance and geometry. Together they sketch Ai2's bet for the next year: open models that do not just describe the world, but act in it, starting from genuinely understanding where things are.</p>\n  <h2><a name=\"what-it-is-built-on-and-what-it-costs-to-run\" href=\"#what-it-is-built-on-and-what-it-costs-to-run\"> </a> What it is built on, and what it costs to run</h2>\n  <p>Molmo 3 4B starts from Qwen3-4B-Instruct-2507 and the 8B from Qwen3-8B, with a SigLIP 2 vision encoder. The weights are Apache 2.0, and Ai2 is releasing the training data and training code too, though some of that is marked as forthcoming at launch.</p>\n  <p>The practical numbers:</p>\n  <div class=\"table-wrapper-paragraph\">\n   <table>\n    <thead>\n     <tr>\n      <th>Model</th>\n      <th>GPU memory needed</th>\n     </tr>\n    </thead>\n    <tbody>\n     <tr>\n      <td>Molmo 3 4B</td>\n      <td>16 GB or more</td>\n     </tr>\n     <tr>\n      <td>Molmo 3 8B</td>\n      <td>24 GB or more</td>\n     </tr>\n    </tbody>\n   </table>\n  </div>\n  <p>The 4B runs on a single high-end consumer GPU. It runs with Transformers 5.2 or newer using <code>trust_remote_code</code>, and there is a vLLM plugin for serving. The models are on Hugging Face now at <code>allenai/Molmo3-4B</code> and <code>allenai/Molmo3-8B</code>, with an interactive demo on the Ai2 Playground.</p>\n  <h2><a name=\"the-fine-print-worth-reading\" href=\"#the-fine-print-worth-reading\"> </a> The fine print worth reading</h2>\n  <p>Two caveats travel with this release, and both matter if you plan to build on it.</p>\n  <p>First, the licence. The weights are Apache 2.0, which is genuinely permissive. But the models were trained partly on third-party data that carries academic and non-commercial research restrictions. If you are shipping a commercial product, read the model card's licence section before you assume everything in the release is equally free to use.</p>\n  <p>Second, the scope. Molmo 3 is a spatial-perception backbone, not a finished agent. Ai2 is explicit that it does not do coding, tool use, computer use, or direct robot action prediction. It tells you where things are and what you could do with them; something else has to do the doing. That is a feature, not a flaw, but it means Molmo 3 is a component for builders, not a product for end users.</p>\n  <h2><a name=\"why-this-one-matters\" href=\"#why-this-one-matters\"> </a> Why this one matters</h2>\n  <p>The open-model story of the last two years has been about catching up on chat. Molmo 3 is about something else: open models leading on a capability the closed labs have not cracked as well. 3D perception is the missing piece for robotics, augmented reality, and 3D reconstruction, and it has been locked inside proprietary systems or narrow research demos.</p>\n  <p>A 4B model you can download, run on one GPU, and fine-tune for your own robot or AR app changes who gets to build in that space. That is the real release here, more than any single benchmark number. The numbers will be argued about for weeks. The weights are already out there.</p>\n  <p><strong>Sources:</strong> Ai2, \"Molmo 3: Bringing 3D understanding and grounding to an open vision-language model\", December 3, 2026 (allenai.org/blog/molmo3) · Hugging Face model card, allenai/Molmo3-4B · Ai2 MolmoWeb 2 announcement, December 2, 2026. All benchmark figures are Ai2's own evaluations; no independent verification has been published yet.</p>\n </body>\n</html>",
+  "aiSummary": "Molmo 3 是 Ai2 开源的 4B/8B 视觉语言模型，擅长 3D 空间理解，包括度量深度、表面法线和多视角指向；在 Ai2 自有的空间基准测试中，它的表现优于 Gemini 和 GPT 等闭源模型。",
+  "oneSentenceSummary": "Molmo 3 是 Ai2 开源的 4B/8B 视觉语言模型，擅长 3D 空间理解，包括度量深度、表面法线和多视角指向；在 Ai2 自有的空间基准测试中，它的表现优于 Gemini 和 GPT 等闭源模型。",
+  "summary": "Allen Institute for AI 于 2026 年 12 月 3 日发布了 Molmo 3。这是一款专为 3D 和空间理解设计的开源视觉语言模型，基于 Qwen3 构建，并采用 SigLIP 2 视觉编码器。它具备度量深度估计、表面法线预测、多视角点对应、2D/3D 定位和空间推理能力。4B 模型在七项空间基准测试中的平均分为 64.5，高于 27B 的 Qwen3.8-27B（55.1）。在 Ai2 自有测试中，Molmo 3 8B 在 Depth-Eval 上得分为 83.0，高于 Gemini 4 Argon 的 62.0；在 3D MVP-Eval 上得分为 66.6，高于 GPT-6 Astra 的 12.3。该模型使用专用的指向头和分割头进行精准定位，支持将深度图作为输入，并可在消费级 GPU 上运行（4B 需要 16GB，8B 需要 24GB）。所有权重、训练数据和代码均采用 Apache 2.0 许可，不过部分训练数据受到非商业用途限制。Ai2 强调，相关结果仍属初步结论，因为测试基于内部开发的基准；Molmo 3 是感知骨干模型，而非完整的智能体。",
+  "mainPoints": [
+    {
+      "point": "Molmo 3 在专有基准测试中实现了先进的空间理解能力，表现显著优于闭源模型",
+      "explanation": "在 Ai2 的 Depth-Eval 上，8B 模型得分为 83.0，高于 Gemini 4 Argon 的 62.0；在 3D MVP-Eval 上，它得分为 66.6，高于 GPT-6 Astra 的 12.3。4B 模型在空间任务上的表现超过了 27B 的 Qwen 模型，说明针对空间能力进行训练比单纯扩大模型规模更重要。"
+    },
+    {
+      "point": "模型采用专用的指向头和分割头进行精准空间定位，而非使用文本坐标",
+      "explanation": "该指向头继承自 MolmoPoint，通过特殊标记选择图像块和子图像块，使模型能够准确定位物体并绘制 3D 边界框；这种方法比将像素坐标作为文本输出更加可靠。"
+    },
+    {
+      "point": "Molmo 3 是空间感知骨干模型，能力边界明确：它不具备编程、工具使用或直接预测机器人动作的能力",
+      "explanation": "Ai2 明确表示，该模型可以告诉用户物体在哪里，以及可以对物体做什么，但具体执行需要由其他组件负责。因此，它是机器人和 AR 应用的基础模块，而不是独立的智能体。"
+    },
+    {
+      "point": "所有基准测试结果均来自 Ai2 自行设计，仍属初步结果，需要独立验证",
+      "explanation": "Ai2 自行构建了所用的 11 项基准测试，并为竞争模型调整了提示词。因此，在其他实验室使用自己的数据复现结果之前，应将这些结果视为初步结论。"
+    }
+  ],
+  "keyQuotes": [
+    "Molmo 3 能观察照片并理解其中的空间信息：椅子距离有多远，桌面朝哪个方向倾斜，以及换一个摄像机视角后，同一个马克杯在哪里。",
+    "4B 模型在七项空间推理基准测试中的平均分为 64.5，高于拥有 270 亿参数的 Qwen3.8-27B 的 55.1。",
+    "Depth-Eval（8B）：得分为 83.0，高于 Gemini 4 Argon 的 62.0。",
+    "3D MVP-Eval，多视角指向（8B）：得分为 66.6，高于 GPT-6 Astra 的 12.3。",
+    "Molmo 3 是空间感知骨干模型，而非完成品智能体。Ai2 明确表示，它不具备编程、工具使用、计算机操作或直接预测机器人动作的能力。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "视觉语言模型",
+    "模型训练与推理",
+    "开放权重模型",
+    "AI 工程"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 5,
+  "score": 88,
+  "wordCount": 1133,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796492519000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-06 01:41:59"
+}
