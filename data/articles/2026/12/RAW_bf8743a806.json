@@ -1,0 +1,56 @@
+{
+  "id": "RAW_bf8743a806",
+  "title": "在你工作的各处使用多人协作智能体 · Cursor",
+  "url": "https://cursor.com/changelog/multiplayer-slack",
+  "date": "2026-12-07 08:00:00",
+  "author": "Cursor Team",
+  "siteName": "Cursor Blog",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"gap-y-0 mb-v5\">\n   <div class=\"mb-v2/12 col-span-full max-xl:mx-auto max-xl:w-full max-xl:max-w-[48rem] xl:col-end-7\">\n    <p class=\"text-theme-text-sec sticky top-[var(--site-sticky-top)] left-[-1px] inline-flex items-center\"><time datetime=\"2026-12-07T00:00:00.000Z\" class=\"type-base\">Dec 7, 2026</time><span class=\"xl:hidden\"> · </span><a class=\"text-theme-text-sec hover:text-theme-text active:text-theme-text xl:hidden\" href=\"https://cursor.com/changelog\">Changelog</a></p>\n   </div>\n   <div class=\"col-span-full xl:col-start-7 xl:col-end-19\">\n    <div class=\"mx-auto w-full max-w-[48rem]\">\n     <header class=\"mb-v1 relative\">\n      <div class=\"type-base pb-v3/12 absolute left-0 z-10 max-xl:hidden\" style=\"transform:translateY(-100%)\">\n       <a class=\"text-theme-text-sec hover:text-theme-text active:text-theme-text\" href=\"https://cursor.com/changelog\">Changelog</a>\n      </div>\n     </header>\n     <div class=\"prose prose--block\">\n      <p>Cloud Agents are now built for multiplayer teamwork and steering by default. Mention <code>@Build</code> in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works.</p>\n      <p>Across shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe multiplayer steering by default.</p>\n      <h2 id=\"faster-cleaner-collaboration\" class=\"anchor-heading group\"><a href=\"#faster-cleaner-collaboration\" class=\"anchor-link\" aria-label=\"Link to this section\"></a>Faster, cleaner collaboration</h2>\n      <p>Working with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration.</p>\n      <ul>\n       <li><strong>Multiplayer steering:</strong> Teammates can add context or steer a running agent in the thread instead of interrupting it.</li>\n       <li><strong>Instant replies and live progress:</strong> <code>@Build</code> confirms what it's working on right away and posts live status updates as it goes.</li>\n       <li><strong>Concise replies and better channel etiquette:</strong> Responses are shorter and easier to parse. Agents only wake on relevant messages.</li>\n       <li><strong>In-thread permissions:</strong> When an agent needs clarification or permission, it asks the right person in the thread for auth or guidance while notifying the channel what it's waiting on. Agents resume when they get an appropriate answer or permissions.</li>\n      </ul>\n      <h2 id=\"running-as-team-owned-service-accounts\" class=\"anchor-heading group\"><a href=\"#running-as-team-owned-service-accounts\" class=\"anchor-link\" aria-label=\"Link to this section\"></a>Running as team-owned service accounts</h2>\n      <p>Agents started on shared surfaces run under a team-owned service account rather than the creator's account, so personal secrets, files, and other resources never attach onto the cloud agent VM. This allows for safe, secure multiplayer steering by default.</p>\n      <p>Note that Automation and API service accounts still run on their own using the team credentials and MCP connections configured for that service account.</p>\n      <h2 id=\"per-user-auth-attribution-and-billing\" class=\"anchor-heading group\"><a href=\"#per-user-auth-attribution-and-billing\" class=\"anchor-link\" aria-label=\"Link to this section\"></a>Per-user auth, attribution, and billing</h2>\n      <p>Agents run as the teammate who is steering their work, not the person who initially started the agent. Agents use the steering individual's auth, route approval prompts privately to them, open pull requests and credit commits under their name, and bill usage to them. Teammates can view or steer an agent only if they belong to the same Cursor team and have their own access to its repository.</p>\n      <h2 id=\"behavior-changes-to-keep-in-mind\" class=\"anchor-heading group\"><a href=\"#behavior-changes-to-keep-in-mind\" class=\"anchor-link\" aria-label=\"Link to this section\"></a>Behavior changes to keep in mind</h2>\n      <p>Check that shared follow-ups are turned on under <strong>Team Followups</strong> in <a href=\"https://cursor.com/dashboard/cloud-agents\" rel=\"noopener noreferrer\" target=\"_blank\">Cloud Agents settings</a>, or ask a team admin to enable them.</p>\n      <p>Multiplayer agents no longer load personal secrets, personal files, or personal skills. Move any workflow that depends on them to team-level or environment-level configuration.</p>\n      <p>Agents fall back to running under a personal account when launched on a personal self-hosted machine, a personal environment, or in a team that restricts Cloud Agent access to individual users.</p>\n      <h2 id=\"get-started\" class=\"anchor-heading group\"><a href=\"#get-started\" class=\"anchor-link\" aria-label=\"Link to this section\"></a>Get started</h2>\n      <p>Mention <code>@Build</code> in a channel or thread to try it out, or review your settings in the <a href=\"https://cursor.com/dashboard/cloud-agents\" rel=\"noopener noreferrer\" target=\"_blank\">Cloud Agents dashboard</a>. Learn more in the <a href=\"https://cursor.com/docs/cloud-agent\" rel=\"noopener noreferrer\" target=\"_blank\">Cloud Agents docs</a>, <a href=\"https://cursor.com/docs/integrations/slack\" rel=\"noopener noreferrer\" target=\"_blank\">Slack integration docs</a>, and <a href=\"https://cursor.com/docs/cloud-agent/settings#team-follow-ups\" rel=\"noopener noreferrer\" target=\"_blank\">Team Followups settings docs</a>.</p>\n     </div>\n    </div>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Cursor 推出运行于团队所有服务账户下的多人协作智能体，让团队能在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 中协作使用 AI，同时保障按用户进行身份验证和计费。",
+  "oneSentenceSummary": "Cursor 推出运行于团队所有服务账户下的多人协作智能体，让团队能在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 中协作使用 AI，同时保障按用户进行身份验证和计费。",
+  "summary": "Cursor 宣布，Cloud Agents 现已默认支持多人团队协作。用户可以在频道、讨论串、史诗任务或 PR 中提及 @Build，让队友为智能体补充上下文或引导其工作。智能体运行于团队所有的服务账户下，在安全保护个人凭据的同时，使用每位用户的身份验证信息，并按用户记录操作归属和计费。本次更新还带来了更快捷的协作体验，包括即时回复、实时进度更新、简洁答复，以及在讨论串中申请权限。多人协作智能体不再加载个人密钥和文件，因此需要将相关配置迁移至团队级配置。使用自托管机器或受限团队时，智能体会改用个人账户。",
+  "mainPoints": [
+    {
+      "point": "多人协作智能体让团队能在共享平台上协同使用 AI。",
+      "explanation": "队友可以在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 的讨论串中补充上下文或引导正在运行的智能体，而不会打断工作流程。"
+    },
+    {
+      "point": "智能体运行于团队所有的服务账户下，并按用户进行身份验证、操作归属记录和计费。",
+      "explanation": "个人密钥和资源不会暴露；引导智能体的用户凭据将用于审批、创建 PR 和计费，从而保障协作安全。"
+    },
+    {
+      "point": "协作功能包括即时回复、实时进度更新和在讨论串中申请权限。",
+      "explanation": "智能体会立即确认操作、发布状态更新、简洁作答，并向合适的人申请权限，同时通知频道。"
+    },
+    {
+      "point": "多人协作智能体不再加载个人密钥和文件。",
+      "explanation": "用户必须将依赖个人资源的工作流迁移至团队级或环境级配置，以确保安全运行。"
+    }
+  ],
+  "keyQuotes": [
+    "「Cloud Agents 现已默认支持多人团队协作和引导。」",
+    "「智能体运行于团队所有的服务账户下，并在工作中使用每位用户的身份验证信息、操作归属记录和计费信息。」",
+    "「个人凭据和资源不会暴露，因此默认即可安全地引导多人协作。」"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 编程",
+    "代码助手",
+    "开发者工具",
+    "AI 工作流"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 88,
+  "wordCount": 457,
+  "domain": "cursor.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_a88d43f5",
+  "sourceName": "Cursor Blog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796601600000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-07 08:00:00"
+}

@@ -1,0 +1,61 @@
+{
+  "id": "RAW_8268bb30a7",
+  "title": "GitHub 能流畅打开百万行 PR 了，但人类审查 200 行就开始掉质量",
+  "url": "https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651298717&idx=3&sn=18dde4a633250199b85fac8104c1667e",
+  "date": "2026-12-06 10:15:00",
+  "author": "InfoQ 中文",
+  "siteName": "InfoQ 中文",
+  "content": "<html>\n <head></head>\n <body>\n  <div style=\"margin:0;font-weight:400;font-size:16px;font-family:Avenir,-apple-system-font,微软雅黑,sans-serif;box-sizing:border-box;\">\n   <p style=\"font-family: Avenir,-apple-system-font,微软雅黑,sans-serif;box-sizing: border-box;font-size: 14px;font-weight: normal;color: #919191;text-align: left;line-height: 1em;margin: 0;margin-top: 13px;padding-left: 14px;\"><span>作者 ｜ Daniel Curtis </span></p>\n   <p style=\"font-family: Avenir,-apple-system-font,微软雅黑,sans-serif;box-sizing: border-box;font-size: 14px;font-weight: normal;color: #919191;text-align: left;line-height: 1em;margin: 0;margin-top: 13px;padding-left: 14px;\"><span>译者 ｜ 田橙 </span></p>\n   <p style=\"padding:23px 8px 0 8px;margin:0;white-space:pre-line;font-weight:400;font-size:16px;font-family:Avenir,-apple-system-font,微软雅黑,sans-serif;line-height:27px;box-sizing:border-box;text-align:justify;\"><span>GitHub 工程团队发布了一篇 详细文章，介绍其如何重构 GitHub Copilot 应用中的 Diff 界面，使其能够打开包含 2200 个文件、超过 100 万行变更和 400 多条行内审查评论的 Pull Request，而不会让代码审查变成漫长的等待。</span></p>\n   <p style=\"padding:23px 8px 0 8px;margin:0;white-space:pre-line;font-weight:400;font-size:16px;font-family:Avenir,-apple-system-font,微软雅黑,sans-serif;line-height:27px;box-sizing:border-box;text-align:justify;\"><span>文章由首席设计工程师 Alberto Gimeno 撰写。当前，AI 编码智能体生成 Pull Request 的速度已经远超审查人员的消化能力，瓶颈也从编写代码转移到了阅读代码。</span></p>\n   <p style=\"padding:23px 8px 0 8px;margin:0;white-space:pre-line;font-weight:400;font-size:16px;font-family:Avenir,-apple-system-font,微软雅黑,sans-serif;line-height:27px;box-sizing:border-box;text-align:justify;\"><span>这次重构的核心，是不再假设 Pull Request 是一个完全统一的列表。在给定字体大小的情况下，代码行的高度是已知的，因此可以预先计算其几何布局，并且无须反复重建。评论则不同。Markdown 正文在不同宽度下会以不同方式换行，</span><code><span>&lt;details&gt;</span></code><span>&nbsp;区域可以原地展开和折叠，回复编辑器会随着用户输入而增高，图片也会在加载后改变高度。团队没有强迫一个支持可变高度的虚拟化组件同时处理这两类内容，而是将文档拆分成两个相互独立的区域：</span></p>\n   <p class=\"code-snippet__fix code-snippet__js\"></p>\n   <ul class=\"code-snippet__line-index code-snippet__js\"></ul>\n   <pre class=\"code-snippet__js\"><code><span>总高度 = 确定的代码高度</span></code><br><code><span><span class=\"code-snippet__addition\">+ Σ 动态区块的有效高度</span></span></code><br><code><span><span class=\"code-snippet__addition\">+ 滚动留白</span></span></code><br></pre>\n   <p></p>\n   <p style=\"padding:23px 8px 0 8px;margin:0;white-space:pre-line;font-weight:400;font-size:16px;font-family:Avenir,-apple-system-font,微软雅黑,sans-serif;line-height:27px;box-sizing:border-box;text-align:justify;\"><span>动态区块根据其身份（文件、行和所在侧）而不是像素位置进行标识，并通过一个指纹跟踪内容、展开状态和测量宽度。系统会在浏览器空闲时进行一次集中测量，批量读取已经挂载的区块，测量范围限制在视口前后约 2400 像素以内。布局修正会锚定在读者当前查看的内容上，因此界面不会在用户主动滚动时与其争夺位置。</span></p>\n   <p style=\"padding:23px 8px 0 8px;margin:0;white-space:pre-line;font-weight:400;font-size:16px;font-family:Avenir,-apple-system-font,微软雅黑,sans-serif;line-height:27px;box-sizing:border-box;text-align:justify;\"><span>Gimeno 坦率地谈到了团队早期犯下的一个错误。团队最初的想法是为每个区块配置一个&nbsp;</span><code><span>ResizeObserver</span></code><span>，再将测得的高度写回布局。这会形成典型的反馈循环，其成本随着已挂载区块数量的增加而不断上升。最终上线的设计保留了 Observer，但默认只用它标记需要重新测量的内容，而不直接写入高度。只有当用户切换&nbsp;</span><code><span>&lt;details&gt;</span></code><span>&nbsp;的展开状态或展开回复编辑器时，系统才会有意采用与帧同步的例外处理，使下方代码在同一帧中完成移动。</span></p>\n   <p style=\"padding:23px 8px 0 8px;margin:0;white-space:pre-line;font-weight:400;font-size:16px;font-family:Avenir,-apple-system-font,微软雅黑,sans-serif;line-height:27px;box-sizing:border-box;text-align:justify;\"><span>这项工作建立在 2026 年 4 月的一篇文章 之上。负责 github.com“文件变更”界面的团队此前报告称，在统一视图中，每一行 Diff 过去大约需要渲染 8 个 React 组件和 10 个 DOM 元素，随后团队将这两个数字都减少了约一半。</span></p>\n   <p style=\"padding:23px 8px 0 8px;margin:0;white-space:pre-line;font-weight:400;font-size:16px;font-family:Avenir,-apple-system-font,微软雅黑,sans-serif;line-height:27px;box-sizing:border-box;text-align:justify;\"><span>GitHub 自己的 堆叠式 Pull Request 已于 2026 年 7 月 30 日进入公开预览阶段，明确用于应对 AI 生成的巨型 Pull Request。一篇 DEV Community 文章 援引 Microsoft 的研究称，当 Pull Request 超过约 200 行时，审查质量会急剧下降；与 Copilot 应用的百万行测试用例相比，这个数字几乎只是个零头。</span></p>\n   <p style=\"padding:23px 8px 0px;margin:0px;white-space:pre-line;font-weight:400;font-size:16px;font-family:Avenir, -apple-system-font, 微软雅黑, sans-serif;line-height:27px;box-sizing:border-box;text-align:left;\"><span>第三方工具也开始从代码审查侧填补这一空白。Graphite、Pullfrog 和 CodeRabbit 分别采用了不同方式应对智能体时代的代码审查。Codegen CEO Jay Hack 认为，新时代的赢家将是那些围绕一个事实重新设计工作流的团队：如今的瓶颈已经不是编写代码，而是审查代码。</span></p>\n   <p style=\"padding:23px 8px 0px;margin:0px;white-space:pre-line;font-weight:400;font-size:16px;font-family:Avenir, -apple-system-font, 微软雅黑, sans-serif;line-height:27px;box-sizing:border-box;text-align:left;\"><span>团队还介绍了围绕此次重构建立的测量循环。该界面内置了用于检查自身不变量的永久结构化探针，并以一个合成的超大型 Pull Request 固定样本为基础，在 CI 中作为性能预算运行。一个自动化程序还会按照预设流程驱动真实的桌面应用，分别进行冷启动和热启动测试，使智能体能够读取保存在磁盘上的日志，在无须任何人操作键盘的情况下发现性能回退。Gimeno 在文章结尾对所有以代码审查为工作的人说道：打开你手头最糟糕的那个 Pull Request。</span></p>\n   <p style=\"padding:23px 8px 0px;margin:0px;white-space:pre-line;font-weight:400;font-size:16px;font-family:Avenir, -apple-system-font, 微软雅黑, sans-serif;line-height:27px;box-sizing:border-box;text-align:left;\"><span><span style=\"font-size: 14px;color: rgb(136, 136, 136);font-weight: bold;\">原文链接：</span></span></p>\n   <p style=\"padding:23px 8px 0px;margin:0px;white-space:pre-line;font-weight:400;font-size:16px;font-family:Avenir, -apple-system-font, 微软雅黑, sans-serif;line-height:27px;box-sizing:border-box;text-align:left;\"><span><span style=\"font-size: 14px;color: rgb(136, 136, 136);\"><a href=\"https://www.infoq.com/news/2026/11/github-pull-requests-rebuild/\" target=\"_blank\">https://www.infoq.com/news/2026/11/github-pull-requests-rebuild/</a></span></span></p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "GitHub 重构 Copilot 应用的 Diff 界面，通过拆分固定高度代码区域和动态区块两类内容、指纹追踪和批量测量技术，实现百万行 Pull Request 的流畅浏览，解决了 AI 生成代码审查质量下降的核心瓶颈。",
+  "oneSentenceSummary": "GitHub 重构 Copilot 应用的 Diff 界面，通过拆分固定高度代码区域和动态区块两类内容、指纹追踪和批量测量技术，实现百万行 Pull Request 的流畅浏览，解决了 AI 生成代码审查质量下降的核心瓶颈。",
+  "summary": "GitHub 工程团队通过重构 Copilot 应用的 Diff 界面，解决了 AI 生成巨型 Pull Request 审查效率问题。文章阐述，当前 AI 编码智能体生成的 Pull Request 速度远超审查人员消化能力，审查成为新瓶颈。团队采用拆分固定高度代码区域和动态区块（如 Markdown 文本、<details> 区域、图片）的策略，利用指纹追踪和浏览器空闲时批量测量技术，实现对包含 2200 个文件、100 万行变更的 Pull Request 流畅浏览。该设计建立在 2026 年 4 月的文件变更界面优化基础上，目标应对 AI 生成的大规模变更，提升审查质量。",
+  "mainPoints": [
+    {
+      "point": "AI 生成 Pull Request 审查成为新瓶颈",
+      "explanation": "AI 编码智能体的生成速度远超人类审查消化能力，传统 Diff 界面在面对百万行变更时会导致审查质量下降，瓶颈从编写代码转移到审查环节。"
+    },
+    {
+      "point": "拆分固定高度代码与动态区块实现高效渲染",
+      "explanation": "将 Diff 界面分为两类区域：固定高度的代码行（可预计算几何布局）和动态区块（Markdown 文本、<details> 区域、图片等），分别处理，避免同时渲染导致性能问题。"
+    },
+    {
+      "point": "指纹追踪和批量测量提升动态区块性能",
+      "explanation": "动态区块通过指纹识别（文件、行、侧边）而非像素位置进行标识，浏览器空闲时批量读取视口前后 2400 像素内区块的有效高度，减少测量成本。"
+    },
+    {
+      "point": "响应式布局修正不抢占用户滚动",
+      "explanation": "布局修正锚定在用户当前查看内容上，确保界面在用户主动滚动时不会与用户动作冲突，维持流畅体验。"
+    },
+    {
+      "point": "第三方工具和研究支持审查质量重要性",
+      "explanation": "DEV Community 文章引用 Microsoft 研究表明，超过 200 行的 Pull Request 审查质量急剧下降，而 GitHub 的百万行测试用例则只是个“零头”，第三方工具如 CodeRabbit 等也在应对智能体时代的审查挑战。"
+    }
+  ],
+  "keyQuotes": [
+    "GitHub 重构 Copilot 应用的 Diff 界面，让百万行 Pull Request 也能流畅打开。",
+    "AI 编码智能体生成 Pull Request 的速度已经远超审查人员的消化能力，瓶颈也从编写代码转移到了阅读代码。",
+    "当 Pull Request 超过约 200 行时，审查质量会急剧下降；与 Copilot 应用的百万行测试用例相比，这个数字几乎只是个零头。",
+    "团队没有强迫一个支持可变高度的虚拟化组件同时处理这两类内容，而是将文档拆分成两个相互独立的区域。"
+  ],
+  "tags": [
+    "编程与工程",
+    "AI 编程",
+    "AI Agent",
+    "代码质量",
+    "科技评论"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 6,
+  "score": 88,
+  "wordCount": 1257,
+  "domain": "mp.weixin.qq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_8f2a9f",
+  "sourceName": "InfoQ 中文",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1796523300000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-06 10:15:00"
+}

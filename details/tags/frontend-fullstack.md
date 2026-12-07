@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-07 02:24:38 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-07 09:36:52 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## 前端与全栈
 
@@ -882,13 +882,13 @@
 
 
 
-### [如何将网站从-cPanel-迁移到其他控制面板并避免停机](https://www.sitepoint.com/how-to-move-a-site-off-cpanel-to-another-control-panel-without-downtime/)
+### [实用的-JavaScript-函数测试指南：不让你的工作流程复杂化](https://www.sitepoint.com/a-practical-guide-to-testing-javascript-functions-without-overcomplicating-your-workflow/)
 
 2026-10-14 15:00:07
 
 
 
-### [实用的-JavaScript-函数测试指南：不让你的工作流程复杂化](https://www.sitepoint.com/a-practical-guide-to-testing-javascript-functions-without-overcomplicating-your-workflow/)
+### [如何将网站从-cPanel-迁移到其他控制面板并避免停机](https://www.sitepoint.com/how-to-move-a-site-off-cpanel-to-another-control-panel-without-downtime/)
 
 2026-10-14 15:00:07
 
@@ -948,7 +948,7 @@
 
 
 
-### [使用原生-JavaScript-构建硬件诊断日志](https://www.sitepoint.com/build-a-hardware-diagnostic-log-with-vanilla-javascript/)
+### [从屏幕录制到无障碍视频文档：开发者工作流](https://www.sitepoint.com/from-screen-recording-to-accessible-video-documentation-a-developer-s-workflow/)
 
 2026-10-07 23:00:07
 
@@ -960,7 +960,7 @@
 
 
 
-### [从屏幕录制到无障碍视频文档：开发者工作流](https://www.sitepoint.com/from-screen-recording-to-accessible-video-documentation-a-developer-s-workflow/)
+### [使用原生-JavaScript-构建硬件诊断日志](https://www.sitepoint.com/build-a-hardware-diagnostic-log-with-vanilla-javascript/)
 
 2026-10-07 23:00:07
 
@@ -1218,7 +1218,7 @@
 
 
 
-### [如何自动获取更多-Google-评论：开发者实施指南](https://www.sitepoint.com/how-to-get-more-google-reviews-automatically-a-developer-s-implementation-guide/?utm_source=rss)
+### [在-Node.js-中构建代理感知的-HTTP-客户端，同时避免应用与特定代理提供商耦合](https://www.sitepoint.com/building-a-proxy-aware-http-client-in-node-js-without-coupling-your-app-to-a-provider/?utm_source=rss)
 
 2026-09-02 23:00:09
 
@@ -1230,7 +1230,7 @@
 
 
 
-### [在-Node.js-中构建代理感知的-HTTP-客户端，同时避免应用与特定代理提供商耦合](https://www.sitepoint.com/building-a-proxy-aware-http-client-in-node-js-without-coupling-your-app-to-a-provider/?utm_source=rss)
+### [如何自动获取更多-Google-评论：开发者实施指南](https://www.sitepoint.com/how-to-get-more-google-reviews-automatically-a-developer-s-implementation-guide/?utm_source=rss)
 
 2026-09-02 23:00:09
 
@@ -2508,13 +2508,13 @@
 
 
 
-### [Turbopack：Next.js-16.2-有哪些新功能](https://nextjs.org/blog/next-16-2-turbopack)
+### [Next.js-16.2](https://nextjs.org/blog/next-16-2)
 
 2026-03-18 20:00:00
 
 
 
-### [Next.js-16.2](https://nextjs.org/blog/next-16-2)
+### [Turbopack：Next.js-16.2-有哪些新功能](https://nextjs.org/blog/next-16-2-turbopack)
 
 2026-03-18 20:00:00
 
@@ -2664,13 +2664,13 @@
 
 
 
-### [从像素到字符：GitHub-Copilot-CLI-动画-ASCII-横幅背后的工程设计](https://github.blog/engineering/from-pixels-to-characters-the-engineering-behind-github-copilot-clis-animated-ascii-banner/)
+### [统一缓存之道：利用-Durable-Objects-处理响应与进行中的请求](https://www.infoq.com/articles/durable-objects-handle-inflight-requests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-01-28 09:00:00
 
 
 
-### [统一缓存之道：利用-Durable-Objects-处理响应与进行中的请求](https://www.infoq.com/articles/durable-objects-handle-inflight-requests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [从像素到字符：GitHub-Copilot-CLI-动画-ASCII-横幅背后的工程设计](https://github.blog/engineering/from-pixels-to-characters-the-engineering-behind-github-copilot-clis-animated-ascii-banner/)
 
 2026-01-28 09:00:00
 
@@ -4164,13 +4164,13 @@
 
 
 
-### [Vercel-函数上的-Bun-运行时---Vercel](https://vercel.com/blog/bun-runtime-on-vercel-functions)
+### [保障互联网：Cloudflare-的-Merkle-树证书创新方案](https://blog.cloudflare.com/bootstrap-mtc/)
 
 2025-10-28 13:00:00
 
 
 
-### [保障互联网：Cloudflare-的-Merkle-树证书创新方案](https://blog.cloudflare.com/bootstrap-mtc/)
+### [Vercel-函数上的-Bun-运行时---Vercel](https://vercel.com/blog/bun-runtime-on-vercel-functions)
 
 2025-10-28 13:00:00
 
@@ -5874,13 +5874,13 @@
 
 
 
-### [Google-发布-Gemma-3-1B，用于移动和-Web-应用](https://www.infoq.com/news/2025/03/google-gemma-3-1b/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Htmx-的未来：稳定与兼容](https://www.infoq.com/news/2025/03/htmx-future-stability-compat/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-17 00:00:00
 
 
 
-### [Htmx-的未来：稳定与兼容](https://www.infoq.com/news/2025/03/htmx-future-stability-compat/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Google-发布-Gemma-3-1B，用于移动和-Web-应用](https://www.infoq.com/news/2025/03/google-gemma-3-1b/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-17 00:00:00
 
@@ -6093,6 +6093,38 @@
 ### [刷题前必学！数组实战-双指针！用-JavaScript-学数据结构与算法](https://juejin.cn/post/7466133542687309859)
 
 2025-02-01 11:42:03
+
+
+
+### [52-万人爆仓，加密市场发生了什么？](http://mp.weixin.qq.com/s?__biz=MzkxODY1OTI4Ng==&mid=2247483881&idx=1&sn=4fc3cb0feee84a744cc79d14345c8b5f&chksm=c082247b99b670d1d946d72794f09c1fc420360593d05cf89669e2c8150679bbdc85288b6984)
+
+2026-12-07 01:27:31 | 标签: 商业与创业, 加密与Web3, 量子计算, 安全, 密码学
+
+> 2026 年 12 月 5 日，比特币单日跌幅近 17%，年内跌幅逾 50%，触发全网 52 万人爆仓，金额接近 38 亿美元。暴跌的直接导火索是科技巨头联合发声呼吁加紧后量子密码学过渡，引发市场对比特币安全的信任危机。随后，杠杆多头清算规模创历史新高，形成强制平仓的死亡螺旋；同时，现货 ETF 连续十天净流出 40 多亿美元，资金不断撤离。宏观层面，强劲劳动力数据巩固加息预期，美元指数和 10 年期美债收益率攀升，资金流向国债与避险资产。此外，70 多年沉寂的比特币地址被激活，释放超 4 亿美元休眠筹码，进一步加剧了市场信心危机。文章最终指出，比特币的脆弱性在于其安全依赖密码学、价值依赖共识...
+
+
+
+### [币市下泻始末调查](http://mp.weixin.qq.com/s?__biz=MzY4OTE3NTcxNQ==&mid=2247483664&idx=1&sn=eb10e09d431dbcb8c5a08fd343dd5945&chksm=f2c5417086149a49b3ea3a5a753ec350aee2f8af6ec110990cb922a2595943d5603f72c17e15)
+
+2026-12-07 00:45:28 | 标签: 财经与经济, 密码学, 宏观经济, 加密与Web3, ETF 与指数投资
+
+> 本文在 2026 年 12 月 6 日对比特币自 11 月 4 日高点 81，196 美元跌至 40，833 美元的暴跌进行了系统性调查。作者将下跌划分为三段：第一阶段是 11 月因利率路径逆转和现货 ETF 连续流出导致的慢跌，累计跌幅 23.1%；第二阶段是 12 月 2--3 日因 NSA 后量子公告被误读为比特币被破解，叠加沉睡地址异动引发的恐慌，单日跌 10.3%；第三阶段是 12 月 4 日因美股 AI 板块传染（英伟达内控缺陷、OpenAI 收入走平）以及无证据的 P=BQP 传言，在杠杆多头强平和市场流动性稀薄下触发 34 分钟内的闪崩，跌至 42，000 美元。文章逐点拆解了...
+
+
+
+### [下一轮牛市彻底变天！ETH-凭什么碾压-BTC？](http://mp.weixin.qq.com/s?__biz=MzIyMDUyMjE4MQ==&mid=2247485764&idx=1&sn=368b903f0ae207e7aa25a84718216528&chksm=9617a761f0c5fda27cdff3edc0e2d8d01de89b4e3d4b906ae342d98d526f211729f413a39dda)
+
+2026-12-06 23:33:28 | 标签: 商业与创业, 量子计算, 加密与Web3, 市场周期, 加密货币
+
+> 本文围绕量子计算机威胁 bitcoin 私钥泄露的风险，剖析了当前加密市场的信心危机。作者指出，约 700 万枚 BTC 的公钥已被暴露，若量子计算机达到破解标准，全部资产将面临被盗。比特币社区因缺乏核心团队和治理效率，面临两条死路：要么冻结高危币违背去中心化原则，要么不管不问导致抛压持续。相对而言，以太坊自 2013 年即布局抗量子架构，V 神主导治理，12 月 8 日启动 leanXMSS 签名方案测试，规模覆盖 65536 个验证者和 182 个节点，技术迭代明确。作者认为，若以太坊顺利完成抗量子升级，整个加密市场将迎来大反弹，ETH 将成为下一轮牛市的绝对龙头。
+
+
+
+### [下一轮牛市彻底变天！ETH-凭什么碾压-BTC？](http://mp.weixin.qq.com/s?__biz=MzU3Njk1MDk4Mw==&mid=2247487453&idx=1&sn=d9cc23bd3fd24337cd9bad7abd063694&chksm=fca9329d4d6fba67a7010578265974f4a2ec0915bc110b0d43d68f63e77cddd19816f03eb812)
+
+2026-12-06 23:30:32 | 标签: 商业与创业, 量子计算, 价值投资, 加密与Web3, 市场周期
+
+> 本文围绕量子计算威胁对加密货币市场的冲击，系统分析了比特币（BTC）在公钥暴露、治理僵化和无解决方案等方面的致命弱点，以及以太坊（ETH）在抗量子签名方案（leanXMSS）推进、核心团队高效治理和历史遗留风险较低等优势。文章指出，随着 2024 年 12 月 8 日以太坊抗量子安全测试的启动，以及其技术迭代的确定性时间表，市场资金正在从信任已破的 BTC 转向风险可控的 ETH。通过 ETH/BTC 汇率飙升 8%的实时数据，作者断言下一轮牛市将以 ETH 为先，BTC 的“数字黄金”叙事在危机面前崩塌，仅剩减半旧故事，未来增长点彻底消失。
 
 
 

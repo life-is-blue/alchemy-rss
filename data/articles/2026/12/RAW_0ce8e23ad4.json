@@ -1,0 +1,52 @@
+{
+  "id": "RAW_0ce8e23ad4",
+  "title": "Microsoft 在 Azure Local 上正式推出 Foundry Local 和 GitHub Enterprise Local",
+  "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/",
+  "date": "2026-12-06 13:30:00",
+  "author": "Steef-Jan Wiggers",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>At the recent Ignite 2026, Microsoft <a href=\"https://techcommunity.microsoft.com/blog/azurearcblog/whats-new-with-sovereign-private-cloud-at-microsoft-ignite-2026/4573886\">announced</a> a set of releases for its Sovereign Private Cloud, an offering built on Azure Local that runs Azure services on customer-owned hardware, connected to Azure or fully disconnected from it. Foundry Local, confidential virtual machines, and GitHub Enterprise Local are now generally available on Azure Local, while an agent service, the transition of an existing deployment from connected to disconnected operation, DocumentDB, and Blob Storage enter public preview.</p>\n   <p>Earlier, the company <a href=\"https://www.infoq.com/news/2025/11/data-residency-azure-local/\">began the push a year ago</a> by raising Azure Local's ceiling from 16 servers per cluster to hundreds and adding on-premises GPUs, followed in <a href=\"https://blogs.microsoft.com/blog/2026/02/24/microsoft-sovereign-cloud-adds-governance-productivity-and-support-for-large-ai-models-securely-running-even-when-completely-disconnected/\">February</a> by the general availability of disconnected operations and in <a href=\"https://blogs.microsoft.com/blog/2026/04/27/microsoft-sovereign-private-cloud-scales-to-thousands-of-nodes-with-azure-local/\">April</a> by scale to thousands of nodes. The Azure Arc team describes the Ignite set as the next layer on that base:</p>\n   <blockquote>\n    <p>At Microsoft Ignite 2026, we're building on that foundation with the general availability of Foundry Local, confidential virtual machines, and GitHub Enterprise Local, on Azure Local, along with public previews for agentic AI, connected to disconnected operations, and local data services. These announcements expand what organizations can build and run in their own sovereign environments, while keeping control over where data resides, who can access it, and how systems are operated, even when fully disconnected.</p>\n   </blockquote>\n   <p><a href=\"https://techcommunity.microsoft.com/blog/azurearcblog/advancing-sovereign-ai-with-foundry-local-and-azure-local/4566144\">Foundry Local</a> runs model inference on the cluster in connected and disconnected environments and adds agentic retrieval, with local ingestion, indexing, an MCP server, and a chat experience; the agent service and guardrails remain in preview. It installs as an Azure Arc extension on an AKS Arc cluster and supports a list of NVIDIA GPUs from the T4 to the RTX Pro 6000, with validated NVIDIA HGX B300 systems from Dell, HPE, and Lenovo announced for later.</p>\n   <p>Florian Blischke, managing director of the German software firm torck, <a href=\"https://www.torck.io/en/foundry-local-azure-local/\">worked through</a> the documentation and partner price lists. He estimates that one supported GPU \"can handle models with up to about 14 billion parameters\" before quantization or a second card, and puts the platform cost of a two-node, 64-core cluster at between zero and $2,131 a month depending on existing Windows Server licenses, hardware excluded. His verdict turns on whether Azure Local is already there:</p>\n   <blockquote>\n    <p>Foundry Local makes the most financial sense if you already run Azure Local or plan to deploy it anyway. Adopting Azure Local solely for AI means paying a monthly fee per physical processor core and choosing from a limited set of validated systems and supported NVIDIA GPUs. Agents and guardrails are still in preview. In that situation, a vendor-neutral setup with vLLM and open models usually costs less and gives you more flexibility.</p>\n   </blockquote>\n   <p>The other general-availability items are confidential VMs on AMD SEV-SNP, with Intel TDX in preview, SQL Server on Azure Local in connected and disconnected mode, and <a href=\"https://techcommunity.microsoft.com/blog/azurearcblog/github-enterprise-local-bringing-modern-development-to-environments-you-control/4560556\">GitHub Enterprise Local</a>, which ships GitHub Enterprise Server as a prebuilt virtual appliance; connected environments can use GitHub Copilot and disconnected ones fall back to Foundry Local. DocumentDB and Blob Storage on Azure Local are in preview.</p>\n   <p>Two operational changes drew the most attention from practitioners. The management control plane can now be moved without redeploying the cluster or interrupting workloads, and an Azure-connected deployment can be transitioned to locally managed, disconnected operation (in preview). Silvio Di Benedetto, a Microsoft MVP, <a href=\"https://www.silviodibenedetto.com/blog/azure-local-and-windows-server-2028-ignite-2026-recap/\">writes</a> that this \"removes one of the main reasons to redeploy a cluster,\" and reads the week as a whole:</p>\n   <blockquote>\n    <p>Ignite 2026 confirms a direction that has been visible for some time: the boundary between cloud and datacenter is defined by management and governance, not by where the hardware sits. Azure Local becomes the place where Azure services run under the customer's control, and Windows Server 2028 adopts the security, identity, and management model that Azure and Windows 11 already use.</p>\n   </blockquote>\n   <p>Multitenancy with logical isolation is \"coming soon,\" with initial access limited to qualified customers through a sign-up form. On the migration side, Azure Migrate to Azure Local is being renamed Azure Catalyst, a VMware data plane built on SCSI HotAdd that removes the VDDK dependency; it is due in preview by the end of the year, and private endpoint support is targeted for the first quarter of 2027. A new Azure Local for Hybrid and Sovereign Private Cloud specialization launched in the partner program with ten partners, among them Dell, Lenovo, HCLTech and NTT DATA.</p>\n   <p>The announcements land in a season of sovereign cloud&nbsp;moves by all three hyperscalers. AWS opened its <a href=\"https://www.infoq.com/news/2026/01/aws-european-sovereign-cloud\">European Sovereign Cloud</a> in January and last month <a href=\"https://www.infoq.com/news/2026/10/aws-sovereign-cloud-exercise/\">ran it disconnected</a> from its global network, and Google sells an air-gapped Google Distributed Cloud. Microsoft's answer is the customer's own hardware, and the remaining gaps are dated in its own post: HGX B300 details, multitenancy access, and online Oracle migration are all to come.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Steef-Jan Wiggers\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796535000000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"2961\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "Microsoft 在 Ignite 2026 上宣布，Foundry Local、机密 VM 和 GitHub Enterprise Local 已在 Azure Local 上正式推出，进一步扩展主权私有云能力，支持在客户自有硬件上进行 AI 模型推理、断网运行和现代化开发。",
+  "oneSentenceSummary": "Microsoft 在 Ignite 2026 上宣布，Foundry Local、机密 VM 和 GitHub Enterprise Local 已在 Azure Local 上正式推出，进一步扩展主权私有云能力，支持在客户自有硬件上进行 AI 模型推理、断网运行和现代化开发。",
+  "summary": "在 Ignite 2026 上，Microsoft 宣布 Foundry Local、机密虚拟机和 GitHub Enterprise Local 已在 Azure Local 上正式推出。Azure Local 是其主权私有云产品的一部分，可在客户自有硬件上运行 Azure 服务。Foundry Local 支持在联网和断网环境中进行 AI 模型推理和智能体检索，并支持从 T4 到 RTX Pro 6000 的 NVIDIA GPU。机密 VM 使用 AMD SEV-SNP，Intel TDX 仍处于预览阶段；GitHub Enterprise Local 则以预构建虚拟设备的形式提供，并在联网模式下支持 Copilot。其他正式推出的项目还包括 Azure Local 上的 SQL Server，以及无需重新部署即可迁移管理控制平面等运维改进。DocumentDB、Blob Storage 和智能体服务仍处于预览阶段，多租户和 Oracle 迁移计划在未来版本推出。",
+  "mainPoints": [
+    {
+      "point": "Foundry Local 支持在客户自有硬件上进行 AI 模型推理和智能体工作流。",
+      "explanation": "Foundry Local 可在联网和断网环境中运行模型推理，并提供本地数据导入、索引、MCP 服务器和聊天体验；它支持从 T4 到 RTX Pro 6000 的 NVIDIA GPU。Dell、HPE 和 Lenovo 经验证的 HGX B300 系统也已公布，将于之后推出。"
+    },
+    {
+      "point": "Azure Local 的主权私有云现已支持机密 VM 和 GitHub Enterprise Local。",
+      "explanation": "机密 VM 使用 AMD SEV-SNP，Intel TDX 仍处于预览阶段。GitHub Enterprise Local 以预构建虚拟设备的形式提供，可在由客户掌控的环境中支持现代化开发；联网模式下支持 Copilot，断网模式下则可使用 Foundry Local 作为替代方案。"
+    },
+    {
+      "point": "运维改进让联网与断网模式之间的切换更加顺畅。",
+      "explanation": "无需重新部署集群即可迁移管理控制平面，也可以将已连接 Azure 的部署转为本地管理的断网运行模式。这消除了重新部署集群的一项主要原因，也体现出云与数据中心之间的界限由管理方式而非硬件所在地决定。"
+    }
+  ],
+  "keyQuotes": [
+    "在 Microsoft Ignite 2026 上，我们将以现有基础为起点，在 Azure Local 上正式推出 Foundry Local、机密虚拟机和 GitHub Enterprise Local，同时公开预览智能体 AI、从联网到断网运行以及本地数据服务。",
+    "如果你已经在运行 Azure Local，或者本来就计划部署它，那么 Foundry Local 在财务上最划算。",
+    "Ignite 2026 确认了一个早已显现的趋势：云与数据中心之间的界限，由管理和治理方式决定，而不是由硬件所在位置决定。"
+  ],
+  "tags": [
+    "编程与工程",
+    "云原生 / DevOps",
+    "开发者工具",
+    "系统设计",
+    "安全"
+  ],
+  "topicTag": "devops",
+  "readTime": 4,
+  "score": 86,
+  "wordCount": 787,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796535000000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-06 13:30:00"
+}
