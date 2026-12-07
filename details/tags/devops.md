@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-07 09:36:52 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-07 18:44:32 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## DevOps
 
@@ -698,25 +698,19 @@
 
 ### [AWS-re:Invent-2026：AI-智能体、基础设施与数据库成为亮点](https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/)
 
-2026-12-07 04:07:00 | 标签: 编程与工程, 云原生 / DevOps, 开发者工具, 系统设计, 性能优化
-
-> 在拉斯维加斯举行的 2026 年 AWS re:Invent 大会以 AI 为核心主题，推出了多项新服务，包括为智能体提供业务背景信息的 AWS Context、面向软件工程的 Amazon Ergo，以及用于约束智能体行为的 AWS Greenlight。基础设施方面，大会发布了 EC2 P7-VeraRubin UltraServers，以及面向 AI 训练、网络密集型和存储工作负载的新实例系列（C9gn、X9g、I9g）。数据库创新包括 Aurora MySQL 集群组和支持并行开发的 Aurora PostgreSQL 分支功能。存储更新包括 EBS Adaptive Volumes ...
+2026-12-07 04:07:00
 
 
 
 ### [Datadog-开源-PG-Proxy，统一-PostgreSQL-连接池与路由](https://www.infoq.com/news/2026/12/datadog-pg-proxy/)
 
-2026-12-07 02:10:00 | 标签: 编程与工程, 开发者工具, 数据库, 云原生 / DevOps, 系统设计
-
-> PG Proxy 是 Datadog 开源的 PostgreSQL 代理和事务级连接池工具，使用 Go 编写。它将连接池、负载均衡和目标端路由整合为一套解决方案，无需再分别使用 PgBouncer、HAProxy 和 Envoy 等工具。该系统采用事务池化，高效共享后端连接，同时支持命名预处理语句。PG Proxy 可部署在数千台 PostgreSQL 主机和数百个逻辑集群前，每个核心每秒可处理超过 1，000 条消息，每月可处理 4 trillion 条消息。借助动态路由，系统可将只读事务发送到副本、将写入操作发送到主库，从而简化迁移并实现集中式目标端管理。
+2026-12-07 02:10:00
 
 
 
 ### [Microsoft-在-Azure-Local-上正式推出-Foundry-Local-和-GitHub-Enterprise-Local](https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/)
 
-2026-12-06 13:30:00 | 标签: 编程与工程, 云原生 / DevOps, 开发者工具, 系统设计, 安全
-
-> 在 Ignite 2026 上，Microsoft 宣布 Foundry Local、机密虚拟机和 GitHub Enterprise Local 已在 Azure Local 上正式推出。Azure Local 是其主权私有云产品的一部分，可在客户自有硬件上运行 Azure 服务。Foundry Local 支持在联网和断网环境中进行 AI 模型推理和智能体检索，并支持从 T4 到 RTX Pro 6000 的 NVIDIA GPU。机密 VM 使用 AMD SEV-SNP，Intel TDX 仍处于预览阶段；GitHub Enterprise Local 则以预构建虚拟设备的形式提供，并在...
+2026-12-06 13:30:00
 
 
 
