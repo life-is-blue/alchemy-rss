@@ -1,0 +1,52 @@
+{
+  "id": "RAW_d4a127de44",
+  "title": "JEP 546 让 ZGC 在 JDK 28 中自行调整堆大小，但需通过可选标志启用",
+  "url": "https://www.infoq.com/news/2026/12/jep-546-jdk-28/",
+  "date": "2026-12-07 23:35:00",
+  "author": "A N M Bazlur Rahman",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p><a href=\"https://openjdk.org/jeps/546\">JEP 546</a>, Adaptive Heap Sizing for ZGC, has been integrated into <a href=\"https://openjdk.org/projects/jdk/28/\">JDK 28</a>. Enabled with <code>-XX:+ZAdaptiveHeapSizing</code>, it adds a policy that decides how large the Z Garbage Collector's heap should be, based on the resources available, the application's needs, and the needs of neighboring applications contending for the same resources. It is off by default.</p>\n   <p>ZGC already adapts in several ways. It resizes generations, scales the number of GC threads, and adjusts tenuring thresholds as the workload changes (see Oracle's <a href=\"https://docs.oracle.com/en/java/javase/24/gctuning/z-garbage-collector.html\">ZGC tuning guide</a>). It can also return unused memory to the operating system, with an uncommit delay that defaults to 300 seconds. What it has lacked is a say in the ceiling. The maximum heap is a static choice, and sizing it is a trade-off. A heap that is too small means more frequent collections and more CPU time, and one that is too large takes memory from neighbors. The existing mitigation is <code>-XX:SoftMaxHeapSize</code>, a soft limit that ZGC strives not to exceed but may pass, up to the maximum heap size (described in the <a href=\"https://docs.oracle.com/en/java/javase/11/gctuning/z-garbage-collector.html\">JDK 11 guide</a>). Choosing both values well is hard, because live-object volume shifts while the application runs.</p>\n   <p>With adaptive sizing enabled, ZGC uses a default maximum heap size of 100% of physical memory, minus a small reserve, instead of the original 25%. It monitors GC CPU usage and adjusts the heap size to maintain a target intensity. <code>-XX:ZGCIntensity</code> sets that target. The default is 5. Lower values make ZGC collect less often, so it needs less CPU time but occupies more memory, and higher values do the opposite. According to a <a href=\"https://ankurm.com/zgc-jdk-28-adaptive-heap-sizing-faster-startup/\">summary of the JEP</a>, the link between the value and actual CPU use is left unspecified so it can change in later releases.</p>\n   <pre>\r\n<code class=\"language-java\">java -XX:+UseZGC -XX:+ZAdaptiveHeapSizing -XX:ZGCIntensity=4 -jar app.jar</code></pre>\n   <p>This opt-in, which follows the form of the JEP's own example, sets an intensity below the default of 5, so ZGC collects less often and holds more memory. <a href=\"https://infoq.com/news/2026/11/jep-545-jdk-28\">InfoQ's JEP 545 coverage</a> contrasts the no-tuning form with JDK 25, where startup tuning meant <code>-Xms2m -Xmx32g</code> and warmup tuning meant a fixed 32 GB heap with <code>-XX:+AlwaysPreTouch</code>.</p>\n   <p>The JEP requires that existing sizing options keep working, so current command lines are unaffected. Its case study runs several applications in a single container, with ZGC adjusting the heap size and trading off CPU usage so that all of them run well within the container's limits. That shows the resource-sharing behavior, but it is not evidence of production performance.</p>\n   <p>JEP 546 is the companion to <a href=\"https://openjdk.org/jeps/545\">JEP 545</a>, Faster Startup and Warmup with ZGC. The 2 MB initial heap behind JEP 545's 38% startup and 90% warmup gains requires the adaptive sizing flag. Teams running ZGC in dense containers can try it on JDK 28 early-access builds and compare resident memory and GC CPU against their current settings. A larger ceiling is not a guarantee, so test memory limits before relying on it in Kubernetes.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"A N M Bazlur Rahman\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/jep-546-jdk-28/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796657700000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"1\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "JEP 546 为 JDK 28 中的 ZGC 引入自适应堆大小调整功能，使垃圾收集器能够根据可用资源和应用需求动态调整堆大小，从而提升容器化环境中的资源利用率。",
+  "oneSentenceSummary": "JEP 546 为 JDK 28 中的 ZGC 引入自适应堆大小调整功能，使垃圾收集器能够根据可用资源和应用需求动态调整堆大小，从而提升容器化环境中的资源利用率。",
+  "summary": "JEP 546 为 JDK 28 中的 ZGC 增加了自适应堆大小调整功能，可通过 -XX:+ZAdaptiveHeapSizing 标志启用。该功能允许 ZGC 根据可用物理内存和应用工作负载动态确定最大堆大小，将此前固定的 25% 默认值调整为最高可达物理内存的 100%（减去预留空间）。垃圾收集器会监控 GC 的 CPU 使用率，并调整堆大小，以维持由 -XX:ZGCIntensity 设置的目标强度（默认值为 5）。较低的强度值会降低 GC 频率和 CPU 使用率，但会增加内存消耗；较高的强度值则相反。这项改进与 JEP 545 的启动优化相辅相成，有助于在容器化部署中更好地共享资源，但在 Kubernetes 环境中投入生产使用前仍需进行测试。",
+  "mainPoints": [
+    {
+      "point": "ZGC 现在可以根据工作负载和可用资源动态调整堆大小",
+      "explanation": "启用 -XX:+ZAdaptiveHeapSizing 后，ZGC 可使用最高达物理内存 100%（减去预留空间）的内存，而不再受此前固定的 25% 上限约束，并可根据 GC 的 CPU 使用率和目标强度设置调整堆大小。"
+    },
+    {
+      "point": "-XX:ZGCIntensity 参数用于控制 CPU 使用率与内存消耗之间的权衡",
+      "explanation": "较低的强度值（例如 4）会让 ZGC 降低收集频率，减少 CPU 使用，但占用更多内存；较高的值则会提高收集频率，同时增加 CPU 时间消耗。"
+    },
+    {
+      "point": "自适应堆大小调整功能补充了 JEP 545 针对 ZGC 的启动优化",
+      "explanation": "JEP 545 的 2MB 初始堆需要配合自适应调整，才能实现 38% 的启动性能提升和 90% 的预热性能提升；两项改进结合后，有助于在容器化环境中更好地共享资源。"
+    }
+  ],
+  "keyQuotes": [
+    "「JEP 546——ZGC 自适应堆大小调整——已合并到 JDK 28。启用 -XX:+ZAdaptiveHeapSizing 后，它会根据可用资源、应用的需求，以及与其争用相同资源的相邻应用的需求，制定策略来决定 Z Garbage Collector 的堆大小。」",
+    "「启用自适应堆大小调整后，ZGC 的默认最大堆大小为物理内存的 100%（减去少量预留空间），而不再是原先的 25%。」",
+    "「较低的值会让 ZGC 减少收集频率，因此消耗更少的 CPU 时间，但占用更多内存；较高的值则相反。」"
+  ],
+  "tags": [
+    "编程与工程",
+    "开发者工具",
+    "系统设计",
+    "性能优化",
+    "云原生 / DevOps"
+  ],
+  "topicTag": "devops",
+  "readTime": 2,
+  "score": 88,
+  "wordCount": 486,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796657700000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-07 23:35:00"
+}

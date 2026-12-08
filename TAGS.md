@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-07 18:44:32 | [返回首页](/README.md)
+**更新时间**: 2026-12-08 08:59:04 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18189)
+- [AI & 大模型](#ai-llm) (18220)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1054)
-- [DevOps](#devops) (895)
+- [前端与全栈](#frontend-fullstack) (1057)
+- [DevOps](#devops) (899)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7377)
+- [其他](#other) (7391)
 
 
 ---
@@ -22,6 +22,7 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [阶跃首席科学家张祥雨：Coding-是物理世界的一种表征](https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488457&idx=1&sn=9797a0e59514b19d50633a583e4e1676) - AI 精选
 - [闫俊杰：Dare-to-Dream，-Build-in-the-Open](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489400&idx=1&sn=108c06c39e0d5f7a32c6211849aa1b79) - AI 精选
 - [别再把-AI-当外星生物：DeepMind-新论文反击末日论](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078367&idx=2&sn=f2dcdb9f299fe2f6235b2d7a283e4dd5) - AI 精选
 - [投身-AGI-浪潮，字节跳动的探索与思考](https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&mid=2247494899&idx=1&sn=7f912ff5da63a951d097e486da25adda) - AI 精选
@@ -41,9 +42,8 @@
 - [“大多数在岗机器人都是负资产！”从美国终身副教授到具身创业者，张巍直面三大终极拷问](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247669886&idx=1&sn=dd4dcf74049f06fb78dece2be05a037d) - AI 精选
 - [Hugging-Face-开源现状：2026-年秋季](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) - AI 精选
 - [发现并修复服务器固件中一个存在-18-年的漏洞](https://www.anthropic.com/research/server-firmware-vulnerability) - AI 精选
-- [在-Qwen-的半年研究:走向模型原生的视觉-Token-压缩](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247521711&idx=1&sn=771ed6a2dfadc4de5ffa948dc8ce48fc) - AI 精选
 
-- [查看全部 18189 篇...](/details/tags/ai-llm.md)
+- [查看全部 18220 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【第-3606-期】vivo-前端三剑客发展历程及原理揭秘](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277798&idx=1&sn=f595cc4365c163ce75cfc2c7572f2989) - 编程 精选
 - [从-58MB-到-2.6MB：我是如何将-React-官网性能提升-95%-的](https://juejin.cn/post/7566820121459294214) - 编程 精选
 
-- [查看全部 1054 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1057 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -130,7 +130,7 @@
 - [Spotify-如何每周向-6.75-亿用户发布更新且不破坏系统](https://blog.bytebytego.com/p/how-spotify-ships-to-675-million) - 编程 精选
 - [介绍-EmDash-——-WordPress-的精神继任者，解决插件安全问题](https://blog.cloudflare.com/emdash-wordpress/) - 编程 精选
 
-- [查看全部 895 篇...](/details/tags/devops.md)
+- [查看全部 899 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7377 篇...](/details/tags/other.md)
+- [查看全部 7391 篇...](/details/tags/other.md)
 
 

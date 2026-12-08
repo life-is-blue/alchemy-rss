@@ -1,0 +1,56 @@
+{
+  "id": "RAW_f990f7200b",
+  "title": "OpenAI 为 ChatGPT 构建基于 LLM 的广告技术栈，营收运行率达到 $1B",
+  "url": "https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/",
+  "date": "2026-12-07 22:31:00",
+  "author": "Leela Kumili",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>OpenAI has built a<a href=\"https://openai.com/index/building-chatgpt-ad-stack/\"> conversational advertising system for ChatGPT that uses a custom post-trained large language model (LLM</a>) to interpret user intent, retrieve relevant advertisements, and coordinate ad selection. The architecture maintains conversational context while isolating advertising from answer generation, allowing ChatGPT to respond without waiting for advertisements to be selected.</p>\n   <p>ChatGPT Ads reached a $1 billion annualized revenue run rate in less than 200 days after launch, with more than 100,000 advertisers having run ads on the platform. The advertising stack combines an LLM orchestrator, semantic retrieval, and a separate auction service to select advertisements based on conversational context. The system maintains stateful advertising sessions, retaining and updating information as conversational intent evolves across turns and conversations.</p>\n   <p>The orchestrator summarizes conversation context into retrieval queries, converts them into semantic embeddings, and uses <a href=\"https://en.wikipedia.org/wiki/Nearest_neighbor_search\">approximate nearest neighbor</a> (ANN) search across multiple indices to find candidate advertisements. It coordinates eligibility filters covering targeting, policy restrictions, budgets, pacing, and campaign availability. Scoring systems assess semantic relevance and predicted engagement, while a separate auction service handles admission thresholds, bidding, quality-adjusted ranking, pricing, and final ad selection.</p>\n   <p><img alt=\"\" class=\"zoom-image\" data-src=\"https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/news/2026/12/openai-chatgpt-llm-ad-stack/en/resources/1Screenshot 2026-11-26 at 12.21.25 AM-1795682325341.png\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/openai-chatgpt-llm-ad-stack/en/resources/1Screenshot 2026-11-26 at 12.21.25 AM-1795682325341.png\" rel=\"share\"></p>\n   <p><em>OpenAI ads orchestrator workflow (Source: <a href=\"https://openai.com/index/building-chatgpt-ad-stack/\">OpenAI Blog Post</a>)</em></p>\n   <p>A separate service boundary isolates ad selection from ChatGPT's response generation. The two paths use different services, models, and code, with no dependency from the core response path on advertising infrastructure. If ad serving is unavailable or slow, response generation continues independently. Advertisements that miss the response delivery window are discarded rather than delaying the answer. OpenAI considers returning no advertisement a successful outcome.</p>\n   <p><img alt=\"\" class=\"zoom-image\" data-src=\"https://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/news/2026/12/openai-chatgpt-llm-ad-stack/en/resources/1openaiaflow-1795682325341.jpeg\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/openai-chatgpt-llm-ad-stack/en/resources/1openaiaflow-1795682325341.jpeg\" rel=\"share\"></p>\n   <p><em>Advertising runs alongside the ChatGPT answer path (Source: <a href=\"https://openai.com/index/building-chatgpt-ad-stack/\">OpenAI Blog Post</a>)</em></p>\n   <p>OpenAI's technical overview does not specify whether the system separately evaluates decisions to serve no advertisement. <a href=\"https://www.linkedin.com/in/bikidas/\">Beeky Das</a>, associated with KeyIO AI, <a href=\"https://lnkd.in/p/gvkxj6ij\">highlighted</a> the importance of evaluating these outcomes independently:</p>\n   <blockquote>\n    <p>Abstention quality should be measured separately from ranking quality, so pressure to fill slots cannot quietly erode that behaviour.</p>\n   </blockquote>\n   <p>The use of conversational context for advertising also raises questions about targeting and user privacy. In a<a href=\"https://lnkd.in/p/gR7Bg6hn\"> LinkedIn post</a>,<a href=\"https://www.linkedin.com/in/michepstein/\"> Michelle Epstein</a> considered the potential for AI to help nonprofits reach people interested in causes they might not otherwise discover:</p>\n   <blockquote>\n    <p>Could AI recognize someone's interest in a cause before they've even thought about making a donation? And could that create new opportunities to introduce people to organizations and missions they might not otherwise discover?</p>\n   </blockquote>\n   <p><a href=\"https://www.linkedin.com/in/michepstein/\">Michelle Epstein</a>, VP of Philanthropy at<a href=\"https://www.linkedin.com/company/2642086/\"> Individual Giving</a>, raised a related concern about the use of sensitive conversational data for advertising:</p>\n   <blockquote>\n    <p>Just because a conversation reveals an opportunity to advertise doesn't mean it's appropriate to do so.</p>\n   </blockquote>\n   <p>OpenAI uses model-based evaluations and human feedback to improve the system. Higher-capability models evaluate advertising outcomes and help improve smaller models used for orchestration and retrieval. Feedback includes user clicks, ad hides, surveys, and advertiser input. Datta and Gopalratnam write that while models can understand user intent, \"people shape taste.\"</p>\n   <p>The team also used OpenAI Codex during development, with code-generation guardrails and data infrastructure plugins to accelerate investigation, implementation, and system improvements.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"OpenAI Builds LLM-Based Ad Stack for ChatGPT, Reaching $1B Revenue Run Rate\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Leela Kumili\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/openai-chatgpt-llm-ad-stack/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796653860000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"2498\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "OpenAI 为 ChatGPT 构建了一套对话式广告系统，采用定制化后训练 LLM 编排器来理解用户意图，通过语义嵌入和 ANN 搜索检索相关广告，并由独立的竞价服务协调广告选择；该系统在不到 200 天内实现 $1 billion 的年化收入运行率，广告主数量超过 100，000。",
+  "oneSentenceSummary": "OpenAI 为 ChatGPT 构建了一套对话式广告系统，采用定制化后训练 LLM 编排器来理解用户意图，通过语义嵌入和 ANN 搜索检索相关广告，并由独立的竞价服务协调广告选择；该系统在不到 200 天内实现 $1 billion 的年化收入运行率，广告主数量超过 100，000。",
+  "summary": "OpenAI 为 ChatGPT 打造的对话式广告系统，利用定制化后训练 LLM 理解用户意图，通过语义嵌入和近似最近邻（ANN）搜索检索相关广告，并通过独立的竞价服务协调广告选择。该架构保留对话上下文，同时将广告与答案生成隔离，确保即使广告投放服务不可用，回答生成也能独立继续。该系统在不到 200 天内实现 $1 billion 的年化收入运行率，广告主数量超过 100，000。系统采用有状态的广告会话、用于定向和政策限制的资格筛选机制，以及结合人工反馈的基于模型评估来改善效果。开发过程中，团队还使用了 OpenAI Codex，并设置了代码生成防护措施和数据基础设施插件。",
+  "mainPoints": [
+    {
+      "point": "广告系统使用定制化后训练 LLM 编排器来理解用户意图并检索相关广告。",
+      "explanation": "编排器会将对话上下文概括为检索查询，将查询转换为语义嵌入，并在多个索引中使用近似最近邻（ANN）搜索来寻找候选广告，同时协调资格筛选机制，涵盖定向、政策限制、预算、投放节奏和广告活动可用性。"
+    },
+    {
+      "point": "广告选择通过独立的服务边界与 ChatGPT 的回答生成隔离。",
+      "explanation": "两条路径使用不同的服务、模型和代码，核心回答路径不依赖广告基础设施。如果广告投放服务不可用或响应缓慢，回答生成仍会独立继续；未能赶上回答交付时限的广告会被丢弃，而不会延迟答案。"
+    },
+    {
+      "point": "该系统在不到 200 天内实现 $1 billion 的年化收入运行率，广告主数量超过 100，000。",
+      "explanation": "这一快速普及证明，将对话上下文与语义检索及基于竞价的广告选择相结合，可以在 ChatGPT 对话中实现实时且与上下文相关的广告投放。"
+    },
+    {
+      "point": "基于模型的评估和人工反馈推动系统持续改进。",
+      "explanation": "能力更强的模型会评估广告效果，并帮助改进用于编排和检索的小型模型。系统利用用户点击、隐藏广告、调查问卷和广告主反馈等信息，优化定向与互动预测。"
+    }
+  ],
+  "keyQuotes": [
+    "OpenAI 为 ChatGPT 构建了一套对话式广告系统，使用定制化后训练大语言模型（LLM）来理解用户意图、检索相关广告并协调广告选择。",
+    "独立的服务边界将广告选择与 ChatGPT 的回答生成隔离。两条路径使用不同的服务、模型和代码，核心回答路径不依赖广告基础设施。",
+    "编排器会将对话上下文概括为检索查询，将查询转换为语义嵌入，并在多个索引中使用近似最近邻（ANN）搜索来寻找候选广告。"
+  ],
+  "tags": [
+    "编程与工程",
+    "开发者工具",
+    "系统设计",
+    "性能优化",
+    "云原生 / DevOps"
+  ],
+  "topicTag": "devops",
+  "readTime": 2,
+  "score": 88,
+  "wordCount": 496,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796653860000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-07 22:31:00"
+}

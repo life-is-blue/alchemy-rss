@@ -1,0 +1,48 @@
+{
+  "id": "RAW_6f493dd3d3",
+  "title": "MiniMax 开源 MFlashKV：用国产 SSD 将 KV Cache 成本降低约 99%",
+  "url": "https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489435&idx=1&sn=dd73cab95e7fea6e8cae6d23a27f41aa",
+  "date": "2026-12-07 23:11:00",
+  "author": "MiniMax 稀宇科技",
+  "siteName": "MiniMax 稀宇科技",
+  "content": "<html>\n <head></head>\n <body>\n  <p>原创 <span>MiniMax</span> <span>2026-12-07 23:11</span> <span style=\"display: inline-block;\">上海</span></p>\n  <p><img src=\"https://media.bestblogs.dev/20261207204243_f1c3512.jpeg\"></p>\n  <p data-pm-slice=\"0 0 []\" style=\"margin-bottom: 24px;margin-left: 8px;margin-right: 8px;\"><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">今天，我们正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。</span></span></p>\n  <p style=\"text-align: center;margin-left: 8px;margin-right: 8px;\" nodeleaf=\"\"><img class=\"rich_pages wxw-img\" data-aistatus=\"1\" data-imgfileid=\"100005782\" data-ratio=\"0.5625\" data-s=\"300,640\" type=\"block\" data-type=\"png\" data-w=\"1600\" src=\"https://media.bestblogs.dev/20261207204243_450e1e1.png\"></p>\n  <p data-pm-slice=\"0 0 []\" style=\"margin-left: 8px;margin-right: 8px;\"><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">稀疏注意力机制是目前大模型常见的加速方式，它让 KVCache 有了冷热之分，而 MFlashKV 作为完整的生产级解决方案，在 PD 分离架构的基础上实现了 Decoding 侧基于 SSD 的动态 KV 加载，</span></span><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">既增大了总&nbsp;</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">KV</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">&nbsp;缓存容量</span></span></strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">，</span></span><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">也大幅减少了每个请求的平均 HBM 占用量。</span></span></strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">在高并发的 Agentic 对话场景中，通过更大的运行时请求容量上限，</span></span><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">将</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">&nbsp;Decoding 节点的输出 Token 吞吐上限推至更高。</span></span></strong></p>\n  <p style=\"margin-bottom: 24px;margin-left: 8px;margin-right: 8px;text-align: center;\" nodeleaf=\"\"><img class=\"rich_pages wxw-img\" data-aistatus=\"1\" data-backh=\"266\" data-backw=\"414\" data-height=\"1510\" data-imgfileid=\"100005774\" data-ratio=\"0.6431005110732538\" style=\"width:425px;height:273px;\" data-type=\"png\" data-w=\"2348\" data-width=\"2348\" src=\"https://media.bestblogs.dev/20261207204243_f23f400.png\"></p>\n  <p style=\"margin-bottom: 24px;margin-left: 8px;margin-right: 8px;\"><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">我们开源 MFlashKV 方案中为长上下文推理开发的远端 NVMe SSD 读写引擎。MFlashKV 利用 MSA2 提前两层选出的 KV 块，</span></span><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">在模型继续计算的同时，由</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">加速器</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">从 SSD&nbsp;</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">池中</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">批量取回所需数据</span></span></strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">。</span></span></p>\n  <p style=\"margin-bottom: 24px;margin-left: 8px;margin-right: 8px;\"><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">在 MiniMax M4 的实验中，SSD 方案和全显存方案的每输出 token 耗时等性能已实现一致。</span></span><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">全国产 SSD 的方案可以降低</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">约</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">&nbsp;99.4%</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">&nbsp;的成本</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">，大大降低行业对 HBM 以及 DRAM 的依赖</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">。</span></span></strong></p>\n  <p style=\"margin-bottom: 0px;margin-left: 8px;margin-right: 8px;text-align: center;\" nodeleaf=\"\"><img data-aistatus=\"1\" class=\"rich_pages wxw-img\" data-ratio=\"0.7202614379084967\" data-s=\"300,640\" data-type=\"png\" data-w=\"2295\" style=\"width: 420px;height: 303px;\" data-croporisrc=\"https://mmbiz.qpic.cn/sz_mmbiz_png/UqLjwjsK1PdjkqXFbpdicAaG00UEyaJWSvgicdF2kiacU73P5bdDVZSJIwStLaHgxfETaTNw5M3K26PHfvXAxRT6cib9omUibCPias0zBcvN21aUU/0?wx_fmt=png&amp;from=appmsg\" data-cropselx1=\"0\" data-cropselx2=\"562\" data-cropsely1=\"0\" data-cropsely2=\"356\" data-imgfileid=\"100005783\" src=\"https://media.bestblogs.dev/20261207204243_d373439.png\"></p>\n  <p style=\"margin-bottom: 24px;margin-left: 8px;margin-right: 8px;text-align: center;\"><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 14px;color: rgb(136, 136, 136);font-weight: normal;\">（*单价以2026年11月均价计算）</span></span></strong></p>\n  <p style=\"margin-bottom: 24px;margin-left: 8px;margin-right: 8px;\"><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">MFlashKV 已适配华为昇腾 950DT，开源实现支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe&nbsp;</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">SSD</span></span></strong><strong><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">&nbsp;批量读写。</span></span></strong></p>\n  <div style=\"box-sizing: border-box;font-style: normal;font-weight: 400;text-align: justify;font-size: 16px;color: rgb(62, 62, 62);text-autospace: normal;\" data-pm-slice=\"0 0 []\">\n   <p style=\"white-space: normal;margin: 0px 8px 8px;padding: 0px;box-sizing: border-box;text-align: left;\"><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">附开源项目和论文链接：</span></span></p>\n   <ul style=\"list-style-type: disc;margin-left: 8px;margin-right: 8px;\" class=\"list-paddingleft-1\">\n    <li>\n     <p style=\"margin-top: 0px;padding: 0px;box-sizing: border-box;text-align: left;\"><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">MFlashKV:&nbsp;</span><span textstyle=\"\" style=\"font-size: 15px;color: rgb(0, 128, 255);\"><a href=\"https://github.com/MiniMax-AI/MFlashKV\" target=\"_blank\">https://github.com/MiniMax-AI/MFlashKV</a></span></span></p>\n    </li>\n    <li>\n     <p style=\"margin-top: 0px;padding: 0px;box-sizing: border-box;text-align: left;\"><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">《MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving》:&nbsp;</span><span textstyle=\"\" style=\"font-size: 15px;color: rgb(0, 128, 255);\"><a href=\"https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf\" target=\"_blank\">https://github.com/MiniMax-AI/MFlashKV/blob/main/docs/MFlashKV-MiniMax.pdf</a></span></span></p>\n    </li>\n   </ul>\n  </div>\n  <p style=\"margin-bottom: 24px;margin-left: 8px;margin-right: 8px;\"><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">我们相信，更高的智能并不意味着必须依赖更多、更昂贵的硬件资源。模型架构与基础设施的协同创新，仍有巨大的探索空间。希望此次开源能够为社区在高效训练、长上下文推理及多元硬件生态的探索提供新的基础。</span></span></p>\n  <p style=\"margin-bottom: 24px;margin-left: 8px;margin-right: 8px;\"><span leaf=\"\"><span textstyle=\"\" style=\"font-size: 15px;\">Intelligence with Everyone.</span></span></p>\n  <p style=\"text-align: center;margin-bottom: 0px;margin-left: 8px;margin-right: 8px;\" nodeleaf=\"\"><img data-aistatus=\"1\" class=\"rich_pages wxw-img\" data-ratio=\"0.4423558897243108\" data-type=\"gif\" data-w=\"798\" type=\"block\" data-imgfileid=\"100005339\" src=\"https://media.bestblogs.dev/20260808125044_3cf1b6e.gif\"></p>\n  <p style=\"display: none;\"><mp-style-type data-value=\"3\"></mp-style-type></p>\n </body>\n</html>",
+  "aiSummary": "MiniMax 宣布开源高性能加速基础组件 MFlashKV，通过软硬件协同设计和国产 SSD 替代，将大模型长上下文推理中的 KV Cache 成本大幅降低约 99.4%。",
+  "oneSentenceSummary": "MiniMax 宣布开源高性能加速基础组件 MFlashKV，通过软硬件协同设计和国产 SSD 替代，将大模型长上下文推理中的 KV Cache 成本大幅降低约 99.4%。",
+  "summary": "MiniMax 正式开源其 M4 模型依赖的高性能加速基础组件 MFlashKV。该方案基于 PD 分离架构，结合 MSA2 稀疏注意力机制，实现了 Decoding 侧基于国产 NVMe SSD 的动态 KV 异步读写与批量加载。实验表明，该方案在保持与全显存方案一致性能的同时，将成本降低了约 99.4%，显著降低了行业对 HBM 和 DRAM 的依赖。目前 MFlashKV 已完成对华为昇腾 950DT 的适配，支持昇腾 AIV 通过 UDMA 直接发起本地 NVMe SSD 读写。",
+  "mainPoints": [
+    {
+      "point": "开源高性能加速组件 MFlashKV",
+      "explanation": "MiniMax 开源了 M4 依赖的 MFlashKV，实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写，支撑高并发 Agentic 对话场景。"
+    },
+    {
+      "point": "结合稀疏注意力与 SSD 降低 HBM 依赖",
+      "explanation": "利用 MSA2 提前两层选出 KV 块，在模型继续计算的同时由加速器批量取回数据，大幅减少每个请求的平均 HBM 占用量，并将吞吐推向更高。"
+    },
+    {
+      "point": "实现约 99.4% 的成本降幅并适配国产硬件",
+      "explanation": "实验显示 SSD 方案与全显存方案性能一致，全国产 SSD 方案可降低约 99.4% 的成本；同时已适配华为昇腾 950DT，支持 AIV 通过 UDMA 直接发起本地 NVMe SSD 批量读写。"
+    }
+  ],
+  "keyQuotes": [],
+  "tags": [
+    "AI 与智能应用",
+    "KV Cache优化",
+    "开源项目",
+    "性能优化",
+    "大语言模型 (LLM)"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 3,
+  "score": 89,
+  "wordCount": 526,
+  "domain": "mp.weixin.qq.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_39cbd7",
+  "sourceName": "MiniMax 稀宇科技",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1796656260000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-07 23:11:00"
+}
