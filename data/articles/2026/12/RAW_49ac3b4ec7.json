@@ -1,0 +1,57 @@
+{
+  "id": "RAW_49ac3b4ec7",
+  "title": "魔改 2080 Ti 续命，单卡跑起 Qwen4-35B-A3B",
+  "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650458376&idx=1&sn=03d6bca42a4a32478c82ad66b465a777",
+  "date": "2026-12-08 10:20:00",
+  "author": "AINLP",
+  "siteName": "AINLP",
+  "content": null,
+  "aiSummary": "作者通过魔改 22GB RTX 2080 Ti 配合 GSQ-RCO 量化模型和 llama.cpp，实现了单卡运行 Qwen4-35B-A3B，实测 4K 上下文下达到 111.9token/s 的高速推理。",
+  "oneSentenceSummary": "作者通过魔改 22GB RTX 2080 Ti 配合 GSQ-RCO 量化模型和 llama.cpp，实现了单卡运行 Qwen4-35B-A3B，实测 4K 上下文下达到 111.9token/s 的高速推理。",
+  "summary": "本文详细记录了作者如何利用已有的魔改 22GB RTX 2080 Ti 显卡，结合 ISTA-DASLab 提供的 GSQ-RCO IQ3_XXS 量化权重和 llama.cpp 推理框架，在 Ubuntu 24.04 系统上成功部署运行 Qwen4-35B-A3B 大模型。文章介绍了从模型下载、环境配置、llama.cpp 源码编译（针对 sm_75 架构优化）到服务启动的完整步骤，并通过实测验证了 MTP（多 token 预测）技术带来的性能提升。作者进一步将 32K 上下文窗口配置后，显存占用仍保持在 15144MiB 以下，证明了该方案的可行性。最后，作者将本地模型通过 SSH 隧道接入 Mac 上的 DeepSeek Harness，实现了完整的 Agent 链路测试。",
+  "mainPoints": [
+    {
+      "point": "魔改 22GB RTX 2080 Ti 成功运行 Qwen4-35B-A3B",
+      "explanation": "通过 GSQ-RCO IQ3_XXS 量化（3.25bpw）将模型权重压缩至 14.03GB，核心计算权重加载至显存，n-gram 查表通过内存映射保留在 CPU 侧，实现了单卡部署 35B 参数的混合专家模型。"
+    },
+    {
+      "point": "MTP 技术显著提升推理速度",
+      "explanation": "开启 MTP（多 token 预测）后，4K 热态生成速度从 83.1token/s 提升至 111.9token/s，约增长 25.5token/s，为显著的性能优化贡献。"
+    },
+    {
+      "point": "32K 上下文窗口下的显存控制得当",
+      "explanation": "将上下文从 4K 扩至 32K 后，显存占用仅从 14368MiB 增至 15144MiB，仍有充足余量，证明了该配置在长上下文场景下的可行性。"
+    },
+    {
+      "point": "SSH 隧道实现本地模型与 DeepSeek Harness 集成",
+      "explanation": "通过 SSH 端口转发将 llama-server 服务接入 Mac 端的 DeepSeek Harness，完成了从推理到 Agent 操作的完整链路测试，虽然首轮请求耗时较长，但结构化工具调用已验证通过。"
+    }
+  ],
+  "keyQuotes": [
+    "实测跑出 111.9token/s",
+    "4K 热态生成速度从 83.1 拉到了 111.9token/s",
+    "上下文暴涨 8 倍，整卡显存只从 14368MiB 涨到 15144MiB",
+    "单卡就能把 Qwen4-35B-A3B 跑起来"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "大语言模型 (LLM)",
+    "AI 编程",
+    "模型训练与推理",
+    "AI 工程"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 17,
+  "score": 88,
+  "wordCount": 4078,
+  "domain": "mp.weixin.qq.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_6d214b",
+  "sourceName": "AINLP",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1796696400000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-08 10:20:00"
+}

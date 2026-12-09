@@ -1,0 +1,58 @@
+{
+  "id": "RAW_c1559cd60b",
+  "title": "Findings of EMNLP 2026 | 首套细粒度中文内容安全护栏与数据集，1.7B 跑赢 27B",
+  "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650458376&idx=2&sn=8421063d54366d0878c12670eb7deb2c",
+  "date": "2026-12-08 10:20:00",
+  "author": "AINLP",
+  "siteName": "AINLP",
+  "content": null,
+  "aiSummary": "本文介绍了 CHILLGuard 方案，这是首套针对中文大模型的细粒度内容安全护栏，采用全新的数据构建管线和 MDPO 训练方法，1.7B 模型在多个中文评测基准上均超越了 27B 及更大规模的开源基线。",
+  "oneSentenceSummary": "本文介绍了 CHILLGuard 方案，这是首套针对中文大模型的细粒度内容安全护栏，采用全新的数据构建管线和 MDPO 训练方法，1.7B 模型在多个中文评测基准上均超越了 27B 及更大规模的开源基线。",
+  "summary": "本文提出了 CHILLGuard——首套面向细粒度中文内容安全护栏的完整方案，旨在解决将英文护栏简单翻译成中文的可行性问题。该方案包含三大核心贡献：一是构建了 5 大类 31 小类的风险体系，完全对齐国标 GB/T 45654---2025 与《网络信息内容生态治理规定》《生成式人工智能服务管理暂行办法》《民法典》；二是搭建了持续产出数据的管线，整合检索增强生成、真实用户请求和提示词工程改写三种来源，最终构建 405，007 条训练样本和 51，745 条评测样本；三是提出 MDPO 方法，通过生成器-分类器协同训练，动态调整 KL 惩罚系数，将训练重心压到难题上。实验表明，CHILLGuard-8B 在 CHILLGuardTest 上整体 F1 达 89.77，相较 Qwen3Guard-8B-Strict 提升 15.92%；最小的 1.7B 模型也达 82.72，超越了包括 27B 在内的全部 13 个开源基线。",
+  "mainPoints": [
+    {
+      "point": "中文内容安全护栏的构建面临风险体系、数据稀缺、训练范式单一三个关键缺口",
+      "explanation": "将英文护栏翻译成中文在风险体系对齐（谐音、典故、隐喻）、数据构建（隐晦混淆样本稀缺）、训练方法（缺乏偏好对齐）上都存在根本性障碍，必须从体系、数据、方法三层面同步重构"
+    },
+    {
+      "point": "CHILLGuard 构建了 5 大类 31 小类的合规风险体系，完全对齐国标与法规",
+      "explanation": "依据国家标准 GB/T 45654---2025 和三部法规制定体系，为企业部署护栏提供合规背书，同时通过分层采样和精细评测定位具体短板"
+    },
+    {
+      "point": "提出持续数据管线与 MDPO 训练方法，实现小模型跑赢大模型",
+      "explanation": "通过三路数据来源（RAG 检索、真实请求、PE 改写）构建高质量数据集，采用生成器-分类器协同训练和动态 KL 缩放的 MDPO 方法，1.7B 模型 F1 达 82.72，超越 27B 及更大规模的开源基线"
+    },
+    {
+      "point": "消融实验验证数据管线与 MDPO 方法均为关键贡献",
+      "explanation": "协同训练使 F1 提升显著，MDPO 在小模型上尤为关键，避免了标准 DPO 在小模型上过拟合或性能下降的问题"
+    }
+  ],
+  "keyQuotes": [
+    "意图藏在语境里",
+    "中文的语境又格外难缠：谐音、拼音缩写、emoji 替换、文言典故、反讽，一层层把违规意图裹起来",
+    "CHILLGuardTest 上整体 F1 达到 89.77，相对 Qwen3Guard-8B-Strict 提升 15.92%",
+    "最小的 1.7B 也有 82.72，高于全部 13 个开源基线，包括 8B、12B 乃至 27B 的模型",
+    "MDPO 的做法是按 batch 内模型当前的响应情况动态缩放 β"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "大语言模型 (LLM)",
+    "AI 安全与对齐",
+    "模型训练与推理",
+    "AI 工程"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 21,
+  "score": 90,
+  "wordCount": 5005,
+  "domain": "mp.weixin.qq.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_6d214b",
+  "sourceName": "AINLP",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1796696400000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-08 10:20:00"
+}
