@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-09 08:27:37 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-09 21:56:01 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## 其他
 
@@ -16645,17 +16645,13 @@
 
 ### [Flutter-中-Material-与-Cupertino-的解耦：如何迁移而不破坏依赖](https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/)
 
-2026-12-09 03:08:25 | 标签: 编程与工程, 移动开发, Dart 与 Flutter, UI 设计, Flutter
-
-> 本文全面介绍了 Flutter 的 Material 和 Cupertino 库解耦的情况：它们现在以独立软件包（material_ui 和 cupertino_ui）的形式提供。文章涵盖了这一变更的历史背景和动机、如何迁移单个项目、第三方依赖带来的挑战，以及如何使用 MaterialUiCompatibilityBridge 确保迁移期间顺利运行。
+2026-12-09 03:08:25
 
 
 
 ### [聚变物理学向聚变能源迈进的进展-|-Fusion-Energy-Base](https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria)
 
-2026-12-08 22:55:03 | 标签: 编程与工程, 科学前沿, 聚变物理, 等离子体约束, 科学增益
-
-> 本文深入探讨聚变等离子体中的微观过程，说明聚变反应速率如何随温度升高而增加。文章介绍了科学增益（Q_sci）的概念，即聚变功率与外部加热功率之比，并以化学燃烧作类比。随后，文章阐述了劳森判据，说明它如何从数学上将 Q_sci 与等离子体温度以及密度和约束时间的乘积联系起来。最后，文章讨论如何将磁约束和惯性约束实验的实际数据与这些判据进行对照，以评估聚变能源的发展进展。
+2026-12-08 22:55:03
 
 
 
@@ -44361,11 +44357,11 @@
 
 
 
-### [Codex-的野心，MCP-和-Skill-的下一步](https://baoyu.io/blog/2026-05-11/skill-next-codex)
+### [AI-时代到底该怎么管一个工程团队](https://baoyu.io/blog/2026-05-12/running-an-ai-native-engineering-org)
 
-2026-05-11T00:00:00.000Z
+2026-05-12T00:00:00.000Z
 
-> Codex 右侧工作区的演进不只是 UI 变化，而是在为插件生态铺路。
+> Fiona Fung 以 Claude Code 团队实践说明，AI 时代的软件工程不再卡在写代码，而是卡在验证、评审、跨职能协作和安全边界。真正需要重构的是流程、组织结构、知识共享方式和衡量指标。
 
 
 
