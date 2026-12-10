@@ -1,0 +1,64 @@
+{
+  "id": "RAW_af9a2584f6",
+  "title": "腾讯开源 Terminal-RSI：Qwen3.8-27B 在 Terminal-Bench 暴涨 34.8 分",
+  "url": "https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650458474&idx=1&sn=56df8469816d4c002163e58176d00e15",
+  "date": "2026-12-09 14:36:00",
+  "author": "AINLP",
+  "siteName": "AINLP",
+  "content": null,
+  "aiSummary": "腾讯开源 Terminal-RSI 方案，通过五阶段交替迭代（RSR 与 RPR）提升 Qwen3.8-27B 在 Terminal-Bench 等终端基准上的成功率，最终在 2.1 上达到 86.52%，显著超越 GPT-6 Sol 等旗舰模型。",
+  "oneSentenceSummary": "腾讯开源 Terminal-RSI 方案，通过五阶段交替迭代（RSR 与 RPR）提升 Qwen3.8-27B 在 Terminal-Bench 等终端基准上的成功率，最终在 2.1 上达到 86.52%，显著超越 GPT-6 Sol 等旗舰模型。",
+  "summary": "本文介绍了腾讯团队开源的 Terminal-RSI 方案，这是一种针对终端 Agent 的创新训练方法。该方案通过五阶段交替迭代：递归自重写（RSR）和递归策略精炼（RPR），解决了直接使用 PPO 训练的三个核心问题：日志过长导致信用稀释、微调后价值网络跟不上、进度奖励喂胖失败轨迹。文章详细阐述了 RSR 通过改写成功轨迹为清晰教程、监督微调 Actor 的过程，以及 RPR 通过固定 Critic 进行校准后联合 PPO 优化的机制。最终，Qwen3.8-27B 模型在 Terminal-Bench 2.1 上成功率提升至 86.52%，在 Hard 基准上达到 79.00%，显著超越 GPT-6 Sol 等模型。",
+  "mainPoints": [
+    {
+      "point": "直接使用 PPO 训练终端 Agent 存在三个关键瓶颈",
+      "explanation": "日志过长导致信用稀释、微调后价值网络跟不上、进度奖励喂胖失败轨迹，这些问题使得直接 PPO 训练效果有限，无法有效提升模型性能。"
+    },
+    {
+      "point": "Terminal-RSI 采用 RSR 与 RPR 交替迭代的训练框架",
+      "explanation": "RSR（递归自重写）通过改写成功轨迹为教程进行监督微调，RPR（递归策略精炼）则固定 Critic 进行校准后联合 PPO 优化，实现了两阶段交替滚动的训练过程。"
+    },
+    {
+      "point": "提出 TB-GAE 解决长日志信用稀释问题",
+      "explanation": "跨轮次跳过观测的广义优势估计 TB-GAE，使每个生成 token 保留价值基线，折扣和衰减只在交互轮次边界发生，中间环境输出不再扣减远端回报。"
+    },
+    {
+      "point": "动态调整奖励函数应对训练过程中的挑战",
+      "explanation": "第一轮使用家族密集奖励 FDR 防止测试项极多的家族垄断梯度，第二轮切至成功优先奖励 SPR，确保失败轨迹得分小于 1，成功轨迹至少得 1 分，有效控制奖励分配。"
+    },
+    {
+      "point": "最终模型在多个终端基准上显著超越现有模型",
+      "explanation": "Terminal-RSI-27B 在 Terminal-Bench 2.1 上达到 86.52% 成功率，Hard 基准上达 79.00%，甚至在 3.0、4.0 上也取得了 16.95%、19.84% 的分数，显著超越 GPT-6 Sol 等旗舰模型。"
+    }
+  ],
+  "keyQuotes": [
+    "直接上 PPO 为什么推不动",
+    "日志太长，把信用稀释了",
+    "微调之后，价值网络跟不上了",
+    "进度奖励容易喂胖失败轨迹",
+    "两套机制交替滚雪球",
+    "Terminal-RSI-27B 在 Terminal-Bench 2.1 上拿到 86.52%",
+    "RPR-1 在第 20 步后继续跑到 35 步，2.1 微涨到 78.95%，4.0 却从 16.67% 跌回 11.11%"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "大语言模型 (LLM)",
+    "AI 工程",
+    "模型训练与推理",
+    "AI Agent"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 15,
+  "score": 90,
+  "wordCount": 3683,
+  "domain": "mp.weixin.qq.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_6d214b",
+  "sourceName": "AINLP",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1796798160000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-09 14:36:00"
+}

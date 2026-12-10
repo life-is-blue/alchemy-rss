@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-09 21:56:01 | [返回首页](/README.md)
+**更新时间**: 2026-12-10 12:49:01 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18248)
+- [AI & 大模型](#ai-llm) (18272)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1057)
-- [DevOps](#devops) (911)
+- [前端与全栈](#frontend-fullstack) (1058)
+- [DevOps](#devops) (912)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7393)
+- [其他](#other) (7396)
 
 
 ---
@@ -22,6 +22,10 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [多智能体治理的政治经济学](https://www.anthropic.com/research/multi-agent-governance) - AI 精选
+- [马自达与-OpenAI-如何借助-Astra-重新构想汽车设计](https://openai.com/index/mazda-openai-automotive-design-astra) - AI 精选
+- [AI-会消耗多少水和电？](https://openai.com/index/how-much-water-and-electricity-does-ai-use) - AI 精选
+- [两次创业卖给巨头后，这个-MIT-团队用一张消费级显卡“驯服”了机械臂](https://mp.weixin.qq.com/s?__biz=MzAxMDMxOTI2NA==&mid=2649113629&idx=1&sn=697f17e43c71b9b7216abcf91802a69e) - AI 精选
 - [Nano-Banana-3-为图像带来精准的创意控制](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/) - AI 精选
 - [我发起了一场大模型文风整顿运动](https://mp.weixin.qq.com/s?__biz=Mzk4ODYxNDE2OQ==&mid=2247490129&idx=1&sn=b1415fb3b6388422214eb1bc2b849de1) - AI 精选
 - [阶跃首席科学家张祥雨：Coding-是物理世界的一种表征](https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488457&idx=1&sn=9797a0e59514b19d50633a583e4e1676) - AI 精选
@@ -38,12 +42,8 @@
 - [Kimi-与-16-家互联网企业的-Agent-落地观察：写给-AI-转型期的企业](https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488040&idx=1&sn=f2b80cb28081988535b66f7aa5360ae0) - AI 精选
 - [CellGemma：预测细胞响应，助力加速癌症研究](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) - AI 精选
 - [推出-DR-Tulu-2：在多样化模拟环境中训练的开放式深度研究智能体](https://huggingface.co/blog/allenai/dr-tulu2) - AI 精选
-- [通过配置进行-Harness-工程：VAKRA-给-CUGA-带来的启示](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) - AI 精选
-- [投-500-万美元换-1000-万-ARR，联创却说“工具产品绝对不赚钱”?](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247523492&idx=2&sn=c9da3ed1d30421eb7ccd1ec0ffa66c72) - AI 精选
-- [HyBioBench-发布：面向真实生命科学研究的智能体评测基准](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499173&idx=1&sn=e5da207dace717f1419b34eb7eea7e0d) - AI 精选
-- [“大多数在岗机器人都是负资产！”从美国终身副教授到具身创业者，张巍直面三大终极拷问](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247669886&idx=1&sn=dd4dcf74049f06fb78dece2be05a037d) - AI 精选
 
-- [查看全部 18248 篇...](/details/tags/ai-llm.md)
+- [查看全部 18272 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【第-3606-期】vivo-前端三剑客发展历程及原理揭秘](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277798&idx=1&sn=f595cc4365c163ce75cfc2c7572f2989) - 编程 精选
 - [从-58MB-到-2.6MB：我是如何将-React-官网性能提升-95%-的](https://juejin.cn/post/7566820121459294214) - 编程 精选
 
-- [查看全部 1057 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1058 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -130,7 +130,7 @@
 - [这大概是我读过最硬核的一次-Linux-内核重构文章了](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649801153&idx=1&sn=4e89b5dd7a0f02f12a5f8b2536507b99) - 编程 精选
 - [Spotify-如何每周向-6.75-亿用户发布更新且不破坏系统](https://blog.bytebytego.com/p/how-spotify-ships-to-675-million) - 编程 精选
 
-- [查看全部 911 篇...](/details/tags/devops.md)
+- [查看全部 912 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7393 篇...](/details/tags/other.md)
+- [查看全部 7396 篇...](/details/tags/other.md)
 
 
