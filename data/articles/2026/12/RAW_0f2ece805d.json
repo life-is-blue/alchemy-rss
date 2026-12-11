@@ -1,0 +1,62 @@
+{
+  "id": "RAW_0f2ece805d",
+  "title": "关于 2026 年 5 月 GitHub 安全事件的最新情况",
+  "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+  "date": "2026-12-11 06:01:44",
+  "author": "Alexis Wales",
+  "siteName": "The GitHub Blog",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"readability-page-1\" class=\"page\">\n   <div>\n    <p>GitHub is publishing this update of a <a href=\"https://github.blog/security/investigating-unauthorized-access-to-githubs-internal-repositories/\">previously reported May 2026 data exfiltration incident</a> to provide customers and the broader community with a clear account of what happened, what we learned, and the actions we have taken to protect our systems from similar threats.</p>\n    <p>We are publishing this update now because we have completed the extensive review of the data copied during the incident and notified affected customers. Given the size of the data set, we engaged a third-party firm to review it comprehensively, which took time but was essential to understanding what information was exposed and identifying all affected customers.</p>\n    <p>Our goal is to be factual and transparent about the incident while avoiding speculation beyond the evidence available to us. Based on our review, we do not expect to identify additional impact. If that changes, we will notify affected customers directly and update this post. Here’s what we know:</p>\n    <h2 id=\"summary\" tabindex=\"-1\"><span id=\"h-summary\"></span></h2>\n    <h2 id=\"what-you-should-do\" tabindex=\"-1\"><span id=\"h-what-you-should-do\"></span></h2>\n    <h2 id=\"what-happened\" tabindex=\"-1\"><span id=\"h-what-happened\"></span></h2>\n    <p>Nx Console is a popular open-source VS Code extension. On May 18, a malicious version (v18.95.0) was published to the Visual Studio Marketplace as part of a <a href=\"https://nx.dev/blog/nx-console-v18-95-0-postmortem\">broader supply-chain attack against the Nx ecosystem</a>. The malicious version was designed to harvest credentials from developer environments.</p>\n    <p>A GitHub employee had Nx Console installed, and the extension updated automatically to the malicious version. At approximately 15:21 UTC, it collected the employee's GitHub CLI OAuth token and sent it to attacker-controlled infrastructure.</p>\n    <p>Within minutes, the attacker used the token to push GitHub Actions workflows to internal GitHub repositories. These workflows printed the repository and organization secrets available to them, and the attacker then deleted the workflow runs to remove the logs. Over the following hours, the attacker repeated this technique using the original token and bot-account credentials obtained from the first workflows, affecting 11 internal repositories in total. Audit-log records of the secrets passed to each workflow run allowed us to identify exactly which secrets were exposed, despite the deleted logs.</p>\n    <p>Between 16:48 and 17:47 UTC, the attacker first used the stolen token to download 3,566 private internal repositories as archives and cloned several more. Additional cloning with compromised bot credentials brought the total to approximately 4,300 private internal repositories.</p>\n    <p>On May 19 and 20, the attacker used a small number of exposed credentials, including an internal automation account token and several Slack bot tokens, to query our internal GitHub API and Slack workspace for additional secrets. Canary tokens—digital decoys deployed by GitHub and designed to trigger an alert when accessed or used—alerted us to this activity. We then revoked the credentials and removed the affected Slack apps.</p>\n    <h2 id=\"detection\" tabindex=\"-1\"><span id=\"h-detection\"></span></h2>\n    <p>Our automated detections flagged the combination of workflow-run deletions and bulk repository archive downloads at 16:45 UTC, about 85 minutes after the initial compromise and just as the bulk download began. Our incident response team took over at 17:58 UTC. Initial analysis showed GitHub Actions jobs that dumped repo secrets via the compromised credential. Follow-on detections identified the attacker's use of compromised bot credentials, the internal automation token, and the Slack canary tokens, which helped us scope the incident as it developed.</p>\n    <h2 tabindex=\"-1\"><span id=\"h-timeline\"></span></h2>\n    <table aria-labelledby=\"timeline\">\n     <thead>\n      <tr>\n       <th scope=\"col\">Time (UTC)</th>\n       <th scope=\"col\">Event</th>\n      </tr>\n     </thead>\n     <tbody>\n      <tr>\n       <td>May 18, 15:21</td>\n       <td>Malicious extension harvests the employee's GitHub CLI token. First unauthorized workflows run.</td>\n      </tr>\n      <tr>\n       <td>May 18, 16:45</td>\n       <td>Automated detection fires on workflow-run deletions and archive downloads.</td>\n      </tr>\n      <tr>\n       <td>May 18, 16:48–17:47</td>\n       <td>Bulk download of internal repositories.</td>\n      </tr>\n      <tr>\n       <td>May 18, 17:58</td>\n       <td>Incident response engaged; incident opened at 18:03.</td>\n      </tr>\n      <tr>\n       <td>May 18, 19:57–22:55</td>\n       <td>Attacker runs additional secret-extraction workflows using compromised bot credentials.</td>\n      </tr>\n      <tr>\n       <td>May 18, 19:58</td>\n       <td>CSIRT revokes compromised OAuth token.</td>\n      </tr>\n      <tr>\n       <td>May 19, 01:25</td>\n       <td>Attacker publicly claims responsibility.</td>\n      </tr>\n      <tr>\n       <td>May 19</td>\n       <td><a href=\"https://x.com/github/status/2056884788179726685?lang=en\">Initial GitHub public statement</a> issued.</td>\n      </tr>\n      <tr>\n       <td>May 20</td>\n       <td><a href=\"https://blog.github.com/security/investigating-unauthorized-access-to-githubs-internal-repositories/\">Initial GitHub public blog post</a> published.</td>\n      </tr>\n      <tr>\n       <td>May 19–20</td>\n       <td>Attacker uses exposed tokens to query internal API and Slack; canary tokens alert us. Affected Slack apps removed.</td>\n      </tr>\n      <tr>\n       <td>May 20, 18:57</td>\n       <td>Production deployments paused while high-risk credentials are rotated.</td>\n      </tr>\n      <tr>\n       <td>May 20, 20:27</td>\n       <td>Primary compromised credentials confirmed revoked.</td>\n      </tr>\n      <tr>\n       <td>May 21, 03:13</td>\n       <td>Deployment pause lifted (about 8 hours).</td>\n      </tr>\n      <tr>\n       <td>May 21</td>\n       <td>Affected laptop reimaged.</td>\n      </tr>\n      <tr>\n       <td>May 23</td>\n       <td>GHES update-package signing key rotation begins.</td>\n      </tr>\n      <tr>\n       <td>May 23</td>\n       <td>Incident confirmed contained.</td>\n      </tr>\n      <tr>\n       <td>May 26</td>\n       <td><a href=\"https://blog.github.com/security/investigating-unauthorized-access-to-githubs-internal-repositories/\">Updated GitHub public blog post</a> published.</td>\n      </tr>\n     </tbody>\n    </table>\n    <h2 id=\"how-we-responded\" tabindex=\"-1\"><span id=\"h-how-we-responded\"></span></h2>\n    <p>To stop the attack and prevent further unauthorized access, we revoked the compromised credentials, isolated the affected laptop, and removed the affected Slack apps.</p>\n    <p>Once we confirmed data had been exfiltrated, we immediately began assessing potential impact, focusing on identifying customer exposure, vulnerabilities in exfiltrated code, and stolen secrets. This initial review included credential scanning, and framework risk review to assess the risks created by a threat actor’s access to infrastructure and internal repository information. Due to the size of the data set, we then engaged a third-party firm to review the content comprehensively, including to identify customer-provided and personal information.</p>\n    <p>Our response included work across the following areas:</p>\n    <h2 id=\"impact-to-customers\" tabindex=\"-1\"><span id=\"h-impact-to-customers\"></span></h2>\n    <p>We found no evidence that the attacker accessed data in customer enterprises, organizations, or repositories. The activity we observed was limited to GitHub's internal repositories, internal credentials, and internal Slack workspace.</p>\n    <p>Our review found a limited amount of customer-provided information in GitHub-owned internal repositories. It was primarily operational and administrative, such as account setup, support, platform administration, and configuration details. We have contacted affected customers directly.</p>\n    <h2 id=\"what-were-changing\" tabindex=\"-1\"><span id=\"h-what-we-re-changing\"></span></h2>\n    <h2 id=\"learnings-to-share\" tabindex=\"-1\"><span id=\"h-learnings-to-share\"></span></h2>\n    <p>Two things we learned may help other teams. First, developer tools and editor extensions run with the same access as the developer, so treat them as supply-chain dependencies with the same scrutiny as code dependencies. Second, deactivating a Slack app or using “reinstall” in its settings does not change its OAuth token. To rotate the token, uninstall the app from the workspace completely and install it again.</p>\n    <p>We recognize that security incidents can affect customer trust even when customer systems and data are not directly compromised. We’ll continue to strengthen our defenses to protect our customers and our systems as threats evolve.</p>\n    <p>When a security incident occurs, we’ll investigate it thoroughly and give our customers and community a clear account of what we know and what we’re still working to understand. By sharing our findings publicly, we hope to help others apply those lessons to their own security practices and make the software ecosystem safer for everyone.</p>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "GitHub 详细介绍了 2026 年 5 月安全事件的时间线与分析：恶意 Nx Console 扩展窃取员工凭据，并外传了约 4，300 个内部仓库。",
+  "oneSentenceSummary": "GitHub 详细介绍了 2026 年 5 月安全事件的时间线与分析：恶意 Nx Console 扩展窃取员工凭据，并外传了约 4，300 个内部仓库。",
+  "summary": "GitHub 在 2026 年 5 月发生的安全事件始于 15:21 UTC：恶意版本的 Nx Console VS Code 扩展窃取了一名开发者的 CLI OAuth 令牌。几分钟内，攻击者便利用该令牌运行未经授权的 GitHub Actions 工作流，暴露内部机密，随后删除工作流日志以掩盖行踪。在接下来的数小时内，攻击者下载了约 4，300 个私有内部仓库，并利用其他遭泄露的凭据查询内部 API 和 Slack 工作区。金丝雀令牌向 GitHub 发出了警报，促使其撤销凭据，并于 17:58 UTC 启动事件响应。调查过程中，第三方对外传数据进行了审查，确认没有客户企业数据遭到访问，但在内部仓库中发现了一些客户提供的运营信息。GitHub 强调，开发者工具应被视为供应链依赖项；要轮换 Slack 应用令牌，则必须彻底卸载应用。",
+  "mainPoints": [
+    {
+      "point": "攻击者利用恶意 Nx Console 扩展（v18.95.0），从开发者环境中窃取了 GitHub CLI OAuth 令牌。",
+      "explanation": "5 月 18 日 15:21 UTC，该扩展自动更新至恶意版本并收集了员工的 OAuth 令牌；随后，攻击者利用该令牌向内部仓库推送未经授权的 GitHub Actions 工作流。"
+    },
+    {
+      "point": "攻击者外传了约 4，300 个私有内部仓库，并通过工作流运行暴露了内部机密。",
+      "explanation": "在 16:48-17:47 UTC 期间，攻击者以归档文件形式下载了 3，566 个仓库，另有一些仓库通过克隆方式下载，总数达到约 4，300 个。工作流运行输出了仓库机密，随后被删除以清除日志；不过，审计记录帮助识别了遭暴露的凭据。"
+    },
+    {
+      "point": "金丝雀令牌和自动化检测机制帮助 GitHub 快速响应并遏制事件。",
+      "explanation": "5 月 19-20 日，金丝雀令牌对未经授权的 API 和 Slack 查询发出了警报。自动化检测于 16:45 UTC 触发，即初次遭到入侵后 85 分钟；事件响应团队于 17:58 UTC 开始处置。到 5 月 23 日，事件已确认得到遏制。"
+    },
+    {
+      "point": "没有客户企业数据遭到访问，但内部仓库中发现了一些客户提供的运营信息。",
+      "explanation": "调查包括第三方对约 4，300 个外传仓库的审查，确认攻击者的活动仅涉及 GitHub 的内部仓库、凭据和 Slack 工作区。受影响的客户已收到直接通知。"
+    },
+    {
+      "point": "GitHub 为更广泛的开发者社区总结了安全经验。",
+      "explanation": "开发者工具和编辑器扩展应被视为供应链依赖项，并像代码依赖项一样接受严格审查。此外，停用或重新安装 Slack 应用不会轮换 OAuth 令牌；必须彻底卸载应用才能完成令牌轮换。"
+    }
+  ],
+  "keyQuotes": [
+    "GitHub 发布此次更新，是为了让客户和更广泛的社区清楚了解事件经过、我们的经验教训，以及我们为保护系统免受类似威胁而采取的措施。",
+    "我们的自动化检测在 16:45 UTC 发现了工作流运行被删除与仓库归档文件被批量下载这两种行为同时出现的情况；当时距离最初遭到入侵约 85 分钟，批量下载也刚刚开始。",
+    "我们没有发现攻击者访问客户企业、组织或仓库中数据的证据。我们观察到的活动仅限于 GitHub 的内部仓库、内部凭据和内部 Slack 工作区。",
+    "开发者工具和编辑器扩展拥有与开发者相同的访问权限，因此应将它们视为供应链依赖项，并像对待代码依赖项一样严格审查。",
+    "停用 Slack 应用或在其设置中使用「reinstall」不会更改其 OAuth 令牌。要轮换令牌，必须从工作区彻底卸载该应用，然后重新安装。"
+  ],
+  "tags": [
+    "编程与工程",
+    "安全",
+    "供应链安全",
+    "开源项目",
+    "实战案例"
+  ],
+  "topicTag": "other",
+  "readTime": 5,
+  "score": 91,
+  "wordCount": 1003,
+  "domain": "blog.github.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_9315eb",
+  "sourceName": "The GitHub Blog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796940104000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-11 06:01:44"
+}

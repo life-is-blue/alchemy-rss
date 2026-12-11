@@ -1,0 +1,57 @@
+{
+  "id": "RAW_d529a4dc7f",
+  "title": "Pulumi 关于后量子密码学指南的声明",
+  "url": "https://www.pulumi.com/blog/pulumi-statement-on-post-quantum-cryptography-guidance/",
+  "date": "2026-12-11 08:10:26",
+  "author": "Craig Symonds",
+  "siteName": "Pulumi Blog",
+  "content": "<html>\n <head></head>\n <body>\n  <p>On December 2, 2026, the NSA advised owners, operators, and vendors of national security systems to <a href=\"https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF\">immediately accelerate their move to post-quantum cryptography</a> (PQC), in response to recent advances in AI and cryptographic capabilities. The guidance relates to a type of attack known as “<a href=\"https://en.wikipedia.org/wiki/Harvest_now,_decrypt_later\">harvest now, decrypt later</a>”, in which an attacker records encrypted traffic to decrypt it at some point in the future, when a quantum computer is able to break the key exchange that originally protected it.</p>\n  <p>In the notice, the NSA advises:</p>\n  <ul>\n   <li>Using post-quantum key exchange wherever possible</li>\n   <li>Where that isn’t possible, using RSA keys of 3072 bits or larger, or the P-384 and P-521 elliptic curves</li>\n   <li>Continuing to use AES-256 for symmetric encryption</li>\n  </ul>\n  <p>Connections to Pulumi Cloud have used post-quantum key exchange since 2025, and the secrets and data you store with Pulumi are encrypted with AES-256. Read on to learn more about how we’ve implemented PQC across the Pulumi platform, along with what we’re doing to help customers evaluate their broader security posture.</p>\n  <h2 id=\"connections-to-pulumi-cloud-are-already-post-quantum\">Connections to Pulumi Cloud are already post-quantum</h2>\n  <p>We enabled post-quantum key exchange across Pulumi services in 2025, and have configured our systems to prefer it where it’s available.</p>\n  <p>If you use a modern browser, or a Pulumi CLI newer than <a href=\"https://github.com/pulumi/pulumi/releases/tag/v3.202.0\">v3.202.0</a> (released October 10, 2025), your connection to Pulumi Cloud already uses post-quantum key exchange.</p>\n  <p>Pulumi Cloud, the Pulumi CLI, and our providers also prefer post-quantum key exchange when connecting to cloud and service providers that support it.</p>\n  <h2 id=\"data-stored-in-pulumi-cloud-is-protected-by-aes-256\">Data stored in Pulumi Cloud is protected by AES-256</h2>\n  <p><a href=\"https://www.pulumi.com/docs/iac/concepts/secrets/\">Stack secrets</a>, <a href=\"https://www.pulumi.com/docs/esc/\">Pulumi ESC</a> secrets, and Pulumi Cloud’s own S3 object storage and database backups all use symmetric AES-256 encryption. The key that wraps ESC secrets, stored in AWS KMS, uses AES-256 as well. Since AES-256 is already considered quantum-resistant, none of this needs to change in response to the NSA’s guidance.</p>\n  <p>If you’re using an <a href=\"https://www.pulumi.com/docs/esc/providers/secrets/\">external secrets provider</a> with Pulumi IaC or ESC, such as Azure Key Vault, your protection depends on the key you configured there. If it’s an RSA key, make sure the key is at least 3072 bits.</p>\n  <h2 id=\"post-quantum-signatures-are-waiting-on-industry-standards\">Post-quantum signatures are waiting on industry standards</h2>\n  <p>Signatures aren’t at risk in the same way, because a forged signature is only useful while the key it claims to come from is trusted. Once that key is rotated or expires, it’s no longer trusted, so forging signatures with it gets an attacker nothing.</p>\n  <p>Post-quantum signature algorithms are standardized, but the rules for using them in TLS certificates aren’t final yet, and the cloud identity systems and signing services we rely on don’t accept them yet either. Until they do, we follow the NSA’s interim direction and use stronger classical keys:</p>\n  <ul>\n   <li><a href=\"https://www.pulumi.com/docs/esc/guides/configuring-oidc/\">OIDC</a> tokens issued by Pulumi are signed with RSA-4096.</li>\n   <li>Our <a href=\"https://www.pulumi.com/docs/administration/guides/saml/\">SAML</a> signing key has been updated to RSA-4096 as well.</li>\n   <li>Pulumi CLI releases are signed with <a href=\"https://www.sigstore.dev/\">Sigstore</a>, and Windows binaries are also signed with <a href=\"https://learn.microsoft.com/en-us/azure/artifact-signing/overview\">Microsoft Azure Artifact Signing</a>. Both use classical signatures with short-lived keys. Neither offers a post-quantum option yet, and we’ll adopt one when it’s available.</li>\n  </ul>\n  <p>Our <code>pulumi.com</code> TLS certificate is issued by Amazon Web Services and carries AWS’s RSA-2048 signature, which is below the NSA’s 3072-bit minimum. It will update automatically when AWS upgrades its signing certificate.</p>\n  <p>Our internal AWS services use the strongest cipher suites available, and we’re auditing service-to-service connections for gaps. Remaining AWS dependencies will switch to post-quantum key exchange as AWS adds support.</p>\n  <h2 id=\"what-you-need-to-do\">What you need to do</h2>\n  <p>Most Pulumi customers need to do very little:</p>\n  <ul>\n   <li>Upgrade the Pulumi CLI if you’re on v3.202.0 or older, including in CI images and build agents.</li>\n   <li>Review the key type and size of any external secrets provider you’re using with Pulumi IaC or Pulumi ESC, and ensure any RSA keys are at least 3072 bits.</li>\n   <li>If you run <a href=\"https://www.pulumi.com/docs/administration/self-hosting/\">self-hosted Pulumi Cloud</a>, <a href=\"https://www.pulumi.com/docs/administration/self-hosting/operations/upgrades/\">upgrade</a> to a version released after February 2025. Earlier versions don’t support post-quantum key exchange.</li>\n  </ul>\n  <p>We’ve updated our self-hosted reference architectures with the current recommended cipher settings, and we’re contacting self-hosted customers who haven’t yet upgraded.</p>\n  <h2 id=\"checking-your-infrastructure-with-post-quantum-policy-packs\">Checking your infrastructure with post-quantum policy packs</h2>\n  <p>For most organizations, the larger exposure is in their own cloud accounts. Many load balancers, CDNs, API gateways, and managed services support post-quantum key exchange but don’t have it turned on. On AWS it’s <a href=\"https://aws.amazon.com/security/post-quantum-cryptography/\">opt-in</a> for most services.</p>\n  <p>We published the Post-Quantum Cryptography Readiness policy packs to find those gaps. They cover <a href=\"https://www.pulumi.com/docs/reference/pre-built-policy-packs/post-quantum/aws/\">AWS</a>, <a href=\"https://www.pulumi.com/docs/reference/pre-built-policy-packs/post-quantum/azure/\">Azure</a>, <a href=\"https://www.pulumi.com/docs/reference/pre-built-policy-packs/post-quantum/google-cloud/\">Google Cloud</a>, <a href=\"https://www.pulumi.com/docs/reference/pre-built-policy-packs/post-quantum/oci/\">Oracle Cloud</a>, <a href=\"https://www.pulumi.com/docs/reference/pre-built-policy-packs/post-quantum/cloudflare/\">Cloudflare</a>, and <a href=\"https://www.pulumi.com/docs/reference/pre-built-policy-packs/post-quantum/kubernetes/\">Kubernetes</a>, and they check two things:</p>\n  <ul>\n   <li>Load balancers, CDNs, API gateways, and managed services use post-quantum key exchange.</li>\n   <li>Certificates and keys meet the NSA’s interim minimums of RSA-3072 or larger, or the P-384 and P-521 elliptic curves.</li>\n  </ul>\n  <p>The packs are available now in the Essentials, Pro, and Enterprise editions of Pulumi Cloud, with <a href=\"https://www.pulumi.com/docs/discovery-governance/guides/pre-built-policy-packs/\">setup documentation</a>. We’re adding the same rules to our NIST, CMMC, PCI DSS, and other compliance packs. We also run the packs against Pulumi Cloud’s own infrastructure.</p>\n  <p><a href=\"https://www.pulumi.com/docs/discovery-governance/operations/posture-report/\">Infrastructure posture reports</a> now include post-quantum exposure checks. Organizations on the Pro and Enterprise editions receive them monthly, and organizations on the Essentials edition receive them quarterly.</p>\n  <h2 id=\"whats-next\">What’s next</h2>\n  <p>Cloud providers may add post-quantum cipher suites to their APIs before the underlying SDKs support them, so our providers need updates to use them. We’ll update <a href=\"https://www.pulumi.com/docs/support/provider-support-policy/\">LTS providers</a> on our regular cadence and ship updates for other providers over the coming months.</p>\n  <p>We’ll adopt post-quantum signatures and certificates as the standards are finalized and as our cloud and signing providers support them.</p>\n  <p>We’ll update this statement as that work ships.</p>\n </body>\n</html>",
+  "aiSummary": "Pulumi 宣布已在整个产品平台实施后量子密码学，自 2025 年起为所有连接启用 PQC 密钥交换，并提供策略包，帮助客户审查自身基础设施的抗量子安全性。",
+  "oneSentenceSummary": "Pulumi 宣布已在整个产品平台实施后量子密码学，自 2025 年起为所有连接启用 PQC 密钥交换，并提供策略包，帮助客户审查自身基础设施的抗量子安全性。",
+  "summary": "在 NSA 于 2026 年 12 月发布指南后，Pulumi 就后量子密码学（PQC）的实施情况发表了全面声明。公司详细介绍了如何在 2025 年为所有 Pulumi 服务启用 PQC 密钥交换，确保使用现代浏览器和高于 v3.202.0 版本的 CLI 连接 Pulumi Cloud 时，已采用后量子算法。存储在 Pulumi Cloud 中的数据仍使用 AES-256 加密，而该算法已具备抗量子能力。声明还指出，后量子签名仍需等待行业标准最终确定，因此 Pulumi 采用 RSA-4096 为 OIDC 令牌和 SAML 签名密钥提供保护等过渡措施。Pulumi 还为 AWS、Azure、Google Cloud、Oracle Cloud、Cloudflare 和 Kubernetes 发布了后量子密码学就绪情况策略包，帮助客户发现自身基础设施中的安全差距。公司明确说明了客户需要进行哪些升级，并介绍了其持续推进的工作，以便在 PQC 标准最终确定后采用这些标准。",
+  "mainPoints": [
+    {
+      "point": "自 2025 年起，Pulumi 已在所有服务中启用后量子密钥交换，默认使连接到 Pulumi Cloud 的所有连接具备抗量子能力。",
+      "explanation": "高于 v3.202.0 版本的现代浏览器和 CLI 会自动为连接使用 PQC；静态存储的数据则继续使用 AES-256，该算法已具备抗量子能力。"
+    },
+    {
+      "point": "由于行业标准尚未最终确定，Pulumi 暂未实施后量子签名，因此采用密钥更强的传统密码学作为过渡方案。",
+      "explanation": "OIDC 令牌和 SAML 签名密钥已升级至 RSA-4096；Pulumi CLI 版本则使用 Sigstore 和有效期较短的传统签名，并计划在标准最终确定后采用 PQC 签名。"
+    },
+    {
+      "point": "Pulumi 提供后量子密码学就绪情况策略包，帮助客户审查自身云基础设施中的量子安全风险。",
+      "explanation": "这些策略包适用于 AWS、Azure、Google Cloud、Oracle Cloud、Cloudflare 和 Kubernetes，可检查负载均衡器、CDN 和托管服务是否使用 PQC 密钥交换，以及是否满足 NSA 过渡期的最低密钥要求。"
+    },
+    {
+      "point": "采用自托管 Pulumi Cloud 部署的客户必须升级到 2025 年 2 月之后发布的版本，才能支持后量子密钥交换。",
+      "explanation": "较早版本不支持 PQC。对于尚未升级的自托管客户，Pulumi 正主动联系他们，并更新参考架构，加入建议的密码套件设置。"
+    }
+  ],
+  "keyQuotes": [
+    "2026 年 12 月 2 日，NSA 建议国家安全系统的所有者、运营者和供应商立即加快向后量子密码学（PQC）转型，以应对 AI 和密码学能力的近期进展。",
+    "自 2025 年起，连接 Pulumi Cloud 时一直使用后量子密钥交换；您通过 Pulumi 存储的机密和数据则使用 AES-256 加密。",
+    "我们发布了后量子密码学就绪情况策略包，以发现这些差距。",
+    "大多数 Pulumi 客户几乎不需要做什么：如果您使用的是 v3.202.0 或更早版本，请升级 Pulumi CLI。"
+  ],
+  "tags": [
+    "编程与工程",
+    "安全",
+    "云原生 / DevOps",
+    "密码学",
+    "开发者工具"
+  ],
+  "topicTag": "devops",
+  "readTime": 4,
+  "score": 88,
+  "wordCount": 913,
+  "domain": "pulumi.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SRC_bcecf88907",
+  "sourceName": "Pulumi Blog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796947826000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-11 08:10:26"
+}

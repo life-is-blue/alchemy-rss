@@ -1,0 +1,57 @@
+{
+  "id": "RAW_b5c0e2a744",
+  "title": "软件工厂的产出量应该较低",
+  "url": "https://seangoedecke.com/software-factories-should-have-a-low-output-volume/",
+  "date": "2026-12-11 08:00:00",
+  "author": "Sean Goedecke",
+  "siteName": "Sean Goedecke",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"post-body\">\n   <section>\n    <p>A “software factory” is an agentic system that automates the entire software engineering loop<sup id=\"fnref-1\"><a href=\"#fn-1\" class=\"footnote-ref\">1</a></sup>: taking in requirements, drafting changes, reviewing and testing code, and shipping it to production. Proponents of this idea believe that the job of the software engineer will become maintaining that factory, instead of doing any of the actual code-writing and bug-fixing.</p>\n    <p>I have lots of thoughts<sup id=\"fnref-2\"><a href=\"#fn-2\" class=\"footnote-ref\">2</a></sup> about software factories. But the main thing I’m confused about is why everyone seems to think that software factories <a href=\"https://x.com/akshay_pachaar/status/2129640314420052121\">ought</a> <a href=\"https://circleci.com/blog/software-factory/\">to be</a> <a href=\"https://www.youtube.com/watch?v=O_zcc6Xl12g\">shipping</a> a torrent of code. Most discussion around software factories dwells on how engineering teams can adjust to handle this massive change in code quantity. How can we update our <a href=\"https://entire.com/blog/hello-entire-world\">tooling</a> to handle 100x or 1000x the volume of PRs? Obviously no human engineer can review 1000x the code, so <a href=\"https://www.benshoemaker.us/writing/in-defense-of-not-reading-the-code/\">should we not even try</a> to read the code? How can we automate the “gardening the codebase” part of the engineering job?</p>\n    <p>None of this makes sense to me, because <strong>I don’t see why we’d want software factories to produce a billion lines of code a month</strong>. I can understand a temporary increase in volume as companies take advantage of AI to do megaprojects like <a href=\"https://shopify.engineering/rust\">rewriting the Shopify renderer in Rust</a>, but are you really going to do a megaproject every month? Once you’ve done all the migrations you want, is there really thirty million lines of code worth of useful work to do every day?</p>\n    <p>Many of the highest-impact features I’ve seen in my career have required surprisingly little code: maybe two thousand lines in total per feature, for instance. Most of the bugfixes I’ve shipped have involved much less code than that: a line here and there, or even removing big chunks of code. I am optimistic about the ability of AI to improve software engineering, but not because I think it can finally help us output the volume of code changes we’ve always wanted. I’m optimistic because I think careful use of AI can help us get to the <em>correct</em> code changes more quickly and confidently.</p>\n    <p>Good products are typically not the products with the highest volume of features. They’re the products with a small, carefully-curated set of features, each of which is highly polished. For every single good product I’ve worked on, <strong>I could already have written a bunch more features if I wanted to</strong>. The reason I didn’t is not because I wasn’t capable of writing code that quickly, it’s because the goal was to deliver a good product, and the bottlenecks there — taste, design, a sense of what the user cares about, good judgement — could not be addressed by a higher volume of code.</p>\n    <p>In other words, when it comes to software factories, I am in the <a href=\"https://nolanlawson.com/2026/05/25/using-ai-to-write-better-code-more-slowly/\"><em>Using AI to write better code more slowly</em></a> camp. I think a software factory should write a ton of code <em>internally</em>, and then iterate until it comes up with a small set of targeted diffs that elegantly solve the right problem. My ideal software factory would (under most circumstances) produce one small PR a day, but that one PR would be <em>actually good</em>.</p>\n    <p>As I said above, there is an exception for megaproject rewrites or <em>some</em> types of greenfield work. You probably want a high volume of code for those, at least initially. However, most work at big tech companies is the careful stewardship of successful projects. For that work, while it is occasionally useful to have way <em>more</em> software, it is fantastically valuable to have the <em>right</em> software. If we’re going to spend millions of dollars of tokens on software factories, it would be a catastrophic mistake to target <em>volume</em>.</p>\n    <div class=\"footnotes\">\n     <hr>\n     <ol>\n      <li id=\"fn-1\">\n       <p>For instance, you might tell your Copilot instance to poll Reddit for complaints about your app and automatically fix them.</p>\n       <a href=\"#fnref-1\" class=\"footnote-backref\">↩</a>\n      </li>\n      <li id=\"fn-2\">\n       <p>Why would we need every engineer to maintain their own? Is it <a href=\"https://www.seangoedecke.com/human-ai-partnerships-are-for-alignment-not-capability/\">sustainable</a> to have a purely AI-driven codebase? Are software factories developer tools or developer replacements?</p>\n       <a href=\"#fnref-2\" class=\"footnote-backref\">↩</a>\n      </li>\n     </ol>\n    </div>\n   </section>\n  </div>\n  <hr style=\"margin-top:2.625rem;margin-bottom:2.625rem\">\n  <p>If you liked this post, consider <a href=\"https://buttondown.com/seangoedecke\" target=\"_blank\">subscribing</a> to email updates about my new posts, or <a href=\"https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fwww.seangoedecke.com%2Fsoftware-factories-should-have-a-low-output-volume%2F&amp;t=Software%20factories%20should%20have%20a%20low%20output%20volume\" target=\"_blank\">sharing it on Hacker News</a>.</p>\n  <p>Here's a preview of a related post that shares tags with this one.</p>\n  <blockquote style=\"border-left:4px solid #d9d9d9;margin-top:0.875rem;margin-bottom:0.875rem;padding-left:0.875rem\">\n   <p style=\"font-weight:600;margin-bottom:0.4375rem;margin-top:0\">AI mathematics does not rely on brute force</p>\n   <div>\n    <p>There is <a href=\"https://warwickpowell.substack.com/p/condensed-energy-refined-brute-force\">a</a> <a href=\"https://kylesaunders.substack.com/p/openai-posted-722-math-papers-in\">common</a> <a href=\"https://news.ycombinator.com/item?id=50651617\">view</a> that AI “creativity” relies on brute force: generating millions of candidate ideas that are then tested against some non-AI verifier. For instance, you might <a href=\"https://x.com/ChombaBupe/status/2128608811405791354?a=sbPn0BArnSAyuz4HW5Y&amp;s=20\">explain</a> the recent flood of AI-driven results in mathematics by saying that AI models are guessing at millions of candidate proofs and then checking them through Lean to try and luck into a correct one. If this is correct, the fact that Claude can prove the Riemann Hypothesis is no more proof of creativity than the fact that my GPU can (theoretically) produce a <a href=\"https://www.seangoedecke.com/blockchain-for-beginners/#require-proof-of-work\">valid hash</a> for a Bitcoin block. Is it correct? No. AI mathematics does not rely on brute force.\n     <br>\n     <a href=\"https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/\">Continue reading...</a></p>\n   </div>\n  </blockquote>\n  <hr style=\"margin-bottom:1.75rem\">\n </body>\n</html>",
+  "aiSummary": "文章主张，软件工厂应优先保证质量而非数量，减少代码变更的产出，但提升每次变更的质量，而不是生成海量代码。",
+  "oneSentenceSummary": "文章主张，软件工厂应优先保证质量而非数量，减少代码变更的产出，但提升每次变更的质量，而不是生成海量代码。",
+  "summary": "文章质疑了软件工厂应该生成海量代码这一普遍看法。作者认为，目标不应是最大化产出数量，而应通过审慎、精准的改动提升质量。高影响力功能所需的代码量通常少得出人意料；优秀产品的特点，是一小组经过打磨的功能，而非功能数量。理想的软件工厂应在内部编写代码，通过反复迭代找到优雅的解决方案，每天交付一个小而优质的 PR，而不是生成数千行代码。文章承认，大型项目重写可能是例外，但强调大多数工程工作都需要审慎维护现有项目；在这种情况下，做出恰当的软件比增加软件数量更重要。",
+  "mainPoints": [
+    {
+      "point": "软件工厂应优先保证产出质量，而非数量。",
+      "explanation": "作者认为，每月生成 10 亿行代码既没有必要，也会适得其反。高影响力功能通常只需几千行代码；优秀产品的特点，是经过精心打磨和筛选的功能，而非功能数量。"
+    },
+    {
+      "point": "理想的软件工厂每天交付一个小而优质的 PR。",
+      "explanation": "作者设想的软件工厂不会追求海量产出，而是在内部编写代码，通过反复迭代找到优雅的解决方案，最终交付一个精准的改动，有效解决真正的问题。"
+    },
+    {
+      "point": "AI 在软件工程中的价值，是帮助人们更快、更有把握地做出正确的代码改动，而不是增加产出量。",
+      "explanation": "作者看好 AI 改进软件工程的能力，但这种改进应体现在代码变更更优、实施更有把握，而不只是更快地生成更多代码。"
+    },
+    {
+      "point": "大多数工程工作都是审慎维护成功项目，而非开发大型项目。",
+      "explanation": "大型项目重写起初可能需要生成大量代码，但大型科技公司的大部分工作都在于维护和改进现有系统；在这些工作中，质量比数量更重要。"
+    }
+  ],
+  "keyQuotes": [
+    "我不明白为什么我们会希望软件工厂每月生成 10 亿行代码。",
+    "优秀产品通常不是功能数量最多的产品，而是拥有一小组经过精心筛选的功能、且每项功能都打磨得十分完善的产品。",
+    "在大多数情况下，我理想中的软件工厂每天会交付一个小 PR，但这个 PR 得真正做好。",
+    "如果我们要在软件工厂上花费数百万美元购买 tokens，那么把产出量作为目标将是灾难性的错误。"
+  ],
+  "tags": [
+    "编程与工程",
+    "AI 编程",
+    "系统设计",
+    "开发者工具",
+    "人机协作"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 4,
+  "score": 89,
+  "wordCount": 811,
+  "domain": "seangoedecke.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_acd612",
+  "sourceName": "Sean Goedecke",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796947200000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-11 08:00:00"
+}

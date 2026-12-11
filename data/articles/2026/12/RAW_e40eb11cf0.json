@@ -1,0 +1,62 @@
+{
+  "id": "RAW_e40eb11cf0",
+  "title": "LinkedIn 在 500，000 台裸金属服务器上运行自管理 Kubernetes",
+  "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/",
+  "date": "2026-12-11 04:10:00",
+  "author": "Mark Silvester",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>LinkedIn has described how it runs self-managed Kubernetes across more than 500,000 bare-metal servers. Its platform coordinates machine maintenance with workload availability and gives application teams APIs that hide much of the underlying Kubernetes infrastructure.</p>\n   <p>In a <a href=\"https://www.linkedin.com/blog/engineering/infrastructure/how-linkedin-runs-compute-self-managed-kubernetes-on-500000-bare-metal-servers\">November engineering post</a>, <a href=\"https://www.linkedin.com/in/ronaknnathani\">Ronak Nathani</a>, principal staff software engineer in LinkedIn's compute infrastructure team, said most company workloads now run on Kubernetes. They include stateless services, stateful systems, batch jobs and AI workloads. LinkedIn previously used its own container runtime and scheduler, which became more difficult and expensive to evolve.</p>\n   <p>Nathani also presented the architecture at <a href=\"https://qconsf.com/presentation/nov2026/how-linkedin-runs-compute-self-managed-kubernetes-500000-bare-metal-servers\">QCon San Francisco 2026</a> on 18 November. The session abstract cites five million pods, more than 110,000 deployments a week, and a centrally run migration covering more than 25 million CPU cores. According to the abstract, applications could run on both platforms during the transition without changes.</p>\n   <p>LinkedIn divides the platform into a machine layer, Kubernetes cluster management and workload platforms. Compute Broker allocates machines to pools, while a quota ledger tracks allocated and consumed compute. The workload platforms expose APIs and deployment tools to application teams.</p>\n   <p>The company divides each data centre into 20 maintenance zones and rolls fleet-wide changes through one zone at a time after staged validation. If a change causes failures, LinkedIn can stop after one zone, limiting affected capacity to around 5% of a data centre. Nathani said LinkedIn can patch the fleet without human intervention in less than 30 days.</p>\n   <p>A disruption protocol coordinates both planned maintenance and host repairs. Kubernetes Cluster Management asks the workload handlers whether it can cordon the node. After it cordons the node, each handler drains its own workloads. Once all handlers approve the disruption, cluster management hands control of the machine to the maintenance system. For stateful workloads, the handler checks with the <a href=\"https://www.linkedin.com/blog/engineering/infrastructure/stateful-workload-operator-stateful-systems-on-kubernetes-at-linkedin\">Application Cluster Manager</a> to confirm it is safe to drain a pod. A pool-level unschedulable-capacity budget can also delay maintenance when too much capacity is already unavailable.</p>\n   <p>LinkedIn favours clusters of around 6,000 nodes, compared with the 5,000 nodes per cluster listed in the <a href=\"https://kubernetes.io/docs/setup/best-practices/cluster-large/\">upstream Kubernetes guidance for large clusters</a>. LinkedIn runs production control planes outside Kubernetes and uses fast solid-state drives with a 32 GiB etcd backend quota. Nathani said LinkedIn had run that etcd configuration in production for more than a year; it is not a general sizing recommendation.</p>\n   <p>For stateless and stateful applications, teams use the custom resources <code>LiDeployment</code> and <code>LiStatefulSet</code>. The platform selects clusters and pools, validates quota and supplies a shared deployment status. Its jobs platform and Kubernetes-as-a-service offering have separate access models; the latter gives some platform teams broader Kubernetes API access.</p>\n   <p>LinkedIn provisions clusters with its own tooling. The open-source <a href=\"https://cluster-api.sigs.k8s.io/\">Cluster API</a> offers an alternative: shared declarative APIs for repeatable cluster lifecycle management across different infrastructure environments. LinkedIn's approach instead integrates cluster operations with its own machine and workload systems.</p>\n   <p>Nathani wrote: \"This redistributes finite capacity rather than creating new hardware.\" Prepared machines can join a pool in under two minutes, but pods remain pending if no matching machine is available. LinkedIn is building a multi-cluster-native workload platform and continuing to test clusters beyond 6,000 nodes.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Mark Silvester\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1796933400000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"1893\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "LinkedIn 通过自定义平台，在 500，000 台裸金属服务器上运行自管理 Kubernetes，并借助机器层、配额账本和中断协议，在维护期间协调工作负载可用性。",
+  "oneSentenceSummary": "LinkedIn 通过自定义平台，在 500，000 台裸金属服务器上运行自管理 Kubernetes，并借助机器层、配额账本和中断协议，在维护期间协调工作负载可用性。",
+  "summary": "LinkedIn 在超过 500，000 台裸金属服务器上运行自管理 Kubernetes，并通过三层平台协调机器维护与工作负载可用性。该系统使用 Compute Broker 将机器分配到资源池，并通过配额账本跟踪容量。应用运行在无状态服务、有状态系统、批处理作业和 AI 工作负载上。平台将每个数据中心划分为 20 个维护区域，每次只在一个区域内逐步推出变更，并进行分阶段验证。中断协议通过在隔离节点前征求工作负载处理程序的批准，协调维护和维修。LinkedIn 使用约 6，000 个节点的集群，生产环境中的控制平面运行在 Kubernetes 之外，后端采用 32 GiB 的 etcd。公司使用自定义资源 LiDeployment 和 LiStatefulSet，并正在构建原生支持多集群的工作负载平台。",
+  "mainPoints": [
+    {
+      "point": "LinkedIn 通过三层平台架构，在 500，000+ 台裸金属服务器上运行自管理 Kubernetes。",
+      "explanation": "平台通过彼此独立的层级协调机器维护与工作负载可用性，包括机器层、Kubernetes 集群管理层和工作负载平台，从而支持大规模平稳运行。"
+    },
+    {
+      "point": "Compute Broker 和配额账本系统负责管理整个服务器群的机器分配与容量跟踪。",
+      "explanation": "Compute Broker 将机器分配到资源池，配额账本则跟踪已分配和已消耗的计算资源，确保容量得到高效分配并防止超额承诺。"
+    },
+    {
+      "point": "维护区域和分阶段验证支持安全、渐进地更改整个服务器群，同时尽量减少中断。",
+      "explanation": "每个数据中心分为 20 个维护区域，完成验证后一次只在一个区域推出变更。如果发生故障，受影响范围仅限于数据中心的 ~5%；整个服务器群无需人工介入，就能在 30 days 内完成修补。"
+    },
+    {
+      "point": "中断协议通过征求工作负载处理程序的批准，协调计划内维护和主机维修。",
+      "explanation": "Kubernetes 集群管理层会在隔离节点前征求工作负载处理程序的批准，每个处理程序负责迁移自身的工作负载；对于有状态工作负载，应用集群管理器还会在继续操作前确认安全性。"
+    },
+    {
+      "point": "LinkedIn 使用自定义资源，并采用原生支持多集群的方案，而不是标准的 Cluster API 工具。",
+      "explanation": "各团队使用 LiDeployment 和 LiStatefulSet 自定义资源，由平台管理集群选择和配额验证；LinkedIn 将集群运维与自有系统集成，而非采用开源 Cluster API。"
+    }
+  ],
+  "keyQuotes": [
+    "LinkedIn 介绍了如何在超过 500，000 台裸金属服务器上运行自管理 Kubernetes。",
+    "该平台会协调机器维护与工作负载可用性，并为应用团队提供 API，屏蔽底层 Kubernetes 基础设施的大部分细节。",
+    "LinkedIn 将平台划分为机器层、Kubernetes 集群管理层和工作负载平台。",
+    "中断协议负责协调计划内维护和主机维修。",
+    "LinkedIn 倾向于使用规模约为 6，000 个节点的集群，而上游 Kubernetes 的大型集群指南中列出的每集群节点数是 5，000。"
+  ],
+  "tags": [
+    "编程与工程",
+    "云原生 / DevOps",
+    "系统设计",
+    "分布式系统",
+    "性能优化"
+  ],
+  "topicTag": "devops",
+  "readTime": 3,
+  "score": 88,
+  "wordCount": 521,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796933400000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-11 04:10:00"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "RAW_e1fed69d2e",
+  "title": "借助 VirusTotal 和 Wiz 保障 AI 供应链安全",
+  "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz/",
+  "date": "2026-12-11 08:00:00",
+  "author": "Marc Manzano, Aviel Erdis",
+  "siteName": "Google Cloud Blog",
+  "content": "<html>\n <head></head>\n <body>\n  <section class=\"Wy08Ac nRhiJb-qJTHM-OWXEXe-hJDwNd nRhiJb-DbgRPb-II5mzb-cGMI2b\">\n   <div jsaction=\"rcuQ6b:npT2md\" jscontroller=\"M0Q3Qb\" data-is-cws-richtext=\"true\" class=\" \">\n    <p><span style=\"vertical-align:baseline\">As agents perform more autonomous tasks, their instructions and skills can create an unmonitored blind spot in software supply chains. These natural language instructions may look clean, but they can still harbor hidden, malicious behaviors.</span></p>\n    <p><span style=\"vertical-align:baseline\">Traditional security tools scan code for known malware signatures, but they struggle to catch cognitive threats such as prompt injection, credential theft, and unauthorized system access. To detect malicious intent hidden inside agent skills, we’re introducing VirusTotal Skills Scan, the first of several security scanners included in </span><a href=\"https://cloud.google.com/security/products/threat-intelligence\" track-name=\"google threat intelligence\" track-type=\"inline link\" track-metadata-eventdetail=\"cloud.google.com/security/products/threat-intelligence\"><span style=\"text-decoration:underline;vertical-align:baseline\">Google Threat Intelligence</span></a><span style=\"vertical-align:baseline\"> and Wiz.&nbsp;</span></p>\n    <h3 class=\"MnozTc-Bz112c MnozTc-Bz112c-OWXEXe-R6PoUb\"><strong style=\"vertical-align:baseline\">Enabling secure agent behavior with VirusTotal</strong></h3>\n    <p><span style=\"vertical-align:baseline\">VirusTotal Skills Scan is a threat analysis engine that combines fast threat intelligence screening with multi-model semantic reasoning. Powered by Gemini models and safety classifiers and available to all Google Threat Intelligence and Wiz customers now, the scanner can identify harmful agent skills and quickly deliver security verdicts.</span></p>\n    <p><span style=\"vertical-align:baseline\">For Google Threat Intelligence and VirusTotal users, Skills Scan works like other analyzers in the platform: Upload a skill file or package to VirusTotal to automatically trigger analysis. Results will surface directly in the platform interface and through the API. Teams can then embed cognitive security checks natively into their agent validation suites.</span></p>\n    <p><span style=\"vertical-align:baseline\">To help make your multi-cloud environments more secure, we’ve added VirusTotal Skills Scan findings to the Wiz Security Graph. By extending Wiz AI Security Posture Management (AI-SPM) and supply chain visibility across code repositories, cloud workloads, and workstations security teams can pinpoint and remediate high-risk combinations of malicious skills.</span></p>\n    <p><span style=\"vertical-align:baseline\">For Wiz customers, the integration is agentless and automatic. Threat intelligence from Google automatically enriches the Wiz Security Graph without requiring additional scanning.&nbsp;</span></p>\n    <h3 class=\"MnozTc-Bz112c MnozTc-Bz112c-OWXEXe-ibL1re\"><strong style=\"vertical-align:baseline\">Securing autonomous technology adoption</strong></h3>\n    <p><span style=\"vertical-align:baseline\">The visibility that Skills Scan offers can change how you adopt autonomous technology. Instead of slowing down daily workflows with manual security reviews, users across the enterprise can quickly validate and adopt third-party agent skills. When a skill introduces risky behaviors or unexpected external calls, security teams will receive clear, contextual alerts directly in their console.&nbsp;</span></p>\n    <p><span style=\"vertical-align:baseline\">Allowing employees to work and innovate quickly while ensuring that threat defenses remain active can help provide a crucial and too-often missing piece of the puzzle to secure AI adoption.</span></p>\n    <p><span style=\"vertical-align:baseline\">Because findings appear alongside existing infrastructure context in the Wiz Security Graph, teams can prioritize remediating malicious skills based on real exposure paths. Analysts can immediately see when a flagged skill belongs to an externally exposed agent, has high identity permissions, and has access to sensitive data.&nbsp;</span></p>\n    <p><span style=\"vertical-align:baseline\">By mapping these relationships across the broader environment, defenders can accurately assess the potential blast radius of an agent's actions. Incident response shifts from reactive cleanup to proactive risk reduction, allowing teams to isolate exposed workloads, restrict risky permissions, and enforce guardrails before a single workflow is compromised.</span></p>\n    <p><span style=\"vertical-align:baseline\">Designed to scale across enterprise pipelines, the integration can help businesses protect proprietary data, defend sensitive credentials, and maintain operational stability by stopping malicious skills before deployment. By doing so, businesses can protect all of these while continuing to innovate without interruption</span><span style=\"font-style:italic;vertical-align:baseline\">.</span></p>\n    <h3 class=\"MnozTc-Bz112c MnozTc-Bz112c-OWXEXe-c5RTEf\"><strong style=\"vertical-align:baseline\">Put your agent skills to the test</strong></h3>\n    <p><span style=\"vertical-align:baseline\">Reducing blind spots starts with validating agent skills before deployment. Wiz customers can start auditing cloud workloads, and workstations for malicious agent skills in the Wiz Security Graph today. VirusTotal and Google Threat Intelligence users can scan skill packages directly with Skills Scan through the platform interface or </span><a href=\"https://docs.virustotal.com/reference/files-scan\" rel=\"noopener\" target=\"_blank\" track-name=\"api\" track-type=\"inline link\" track-metadata-eventdetail=\"docs.virustotal.com/reference/files-scan\"><span style=\"text-decoration:underline;vertical-align:baseline\">API</span></a><span style=\"vertical-align:baseline\">.</span></p>\n   </div>\n  </section>\n </body>\n</html>",
+  "aiSummary": "Google Cloud 推出 VirusTotal Skills Scan，通过认知安全分析检测 AI 智能体技能中的恶意行为，并与 Wiz 的 Security Graph 集成，助力安全地采用自主智能体。",
+  "oneSentenceSummary": "Google Cloud 推出 VirusTotal Skills Scan，通过认知安全分析检测 AI 智能体技能中的恶意行为，并与 Wiz 的 Security Graph 集成，助力安全地采用自主智能体。",
+  "summary": "Google Cloud 推出威胁分析引擎 VirusTotal Skills Scan，旨在弥补 AI 智能体技能中的安全盲点。该引擎结合威胁情报与多模型语义推理，检测提示词注入、凭证窃取等恶意行为。扫描器与 Google Threat Intelligence 和 Wiz 集成，帮助团队在部署前验证智能体技能，并在发现高风险行为时提供情境化警报。通过扩展 Wiz 的 AI 安全态势管理能力，安全团队能够识别高风险技能组合，并评估其对云工作负载、工作站和代码仓库的潜在影响范围，从被动清理转向主动降低风险。",
+  "mainPoints": [
+    {
+      "point": "VirusTotal Skills Scan 能检测传统安全工具无法发现的 AI 智能体技能恶意行为。",
+      "explanation": "与基于代码的恶意软件扫描器不同，Skills Scan 由 Gemini 模型驱动，运用多模型语义推理，识别隐藏在自然语言指令中的认知威胁，例如提示词注入、凭证窃取和未经授权的系统访问。"
+    },
+    {
+      "point": "与 Wiz Security Graph 集成，可全面洞察多云环境中的风险。",
+      "explanation": "VirusTotal 的发现结果会自动补充到 Wiz Security Graph 中，让安全团队无需额外扫描，就能定位代码仓库、云工作负载和工作站中的高风险技能组合。"
+    },
+    {
+      "point": "借助情境化警报和暴露路径映射，主动降低风险。",
+      "explanation": "发现被标记的技能后，分析人员可以立即查看它们是否属于对外暴露的智能体、是否拥有较高的身份权限，或是否能够访问敏感数据，从而在发生安全失陷前隔离工作负载并实施安全防护措施。"
+    },
+    {
+      "point": "企业级保护助力安全采用自主技术。",
+      "explanation": "该集成让组织能够快速验证第三方智能体技能，在部署前拦截恶意技能，从而维持业务稳定、保护专有数据和凭证，并持续创新而不受干扰。"
+    }
+  ],
+  "keyQuotes": [
+    "这些自然语言指令看起来可能毫无问题，但其中仍可能藏有恶意行为。",
+    "VirusTotal Skills Scan 是一款威胁分析引擎，结合快速威胁情报筛查与多模型语义推理。",
+    "通过在更广泛的环境中梳理这些关联关系，防御人员能够准确评估智能体行为可能造成的影响范围。",
+    "事件响应由被动清理转向主动降低风险，让团队能够隔离暴露的工作负载、限制高风险权限，并在任何工作流遭到入侵之前实施安全防护措施。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "安全",
+    "AI 安全与对齐",
+    "AI Agent",
+    "AI安全与伦理"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 3,
+  "score": 88,
+  "wordCount": 549,
+  "domain": "cloud.google.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_bc3236",
+  "sourceName": "Google Cloud Blog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1796947200000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-11 08:00:00"
+}

@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-11 05:37:21 | [返回首页](/README.md)
+**更新时间**: 2026-12-11 19:16:31 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18272)
+- [AI & 大模型](#ai-llm) (18305)
 - [软件架构](#architecture) (27)
 - [前端与全栈](#frontend-fullstack) (1058)
-- [DevOps](#devops) (912)
+- [DevOps](#devops) (918)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7396)
+- [其他](#other) (7400)
 
 
 ---
@@ -22,6 +22,12 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [Nemotron-模型背后的开放数据](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) - AI 精选
+- [为什么开放模型很重要，团队何时应该对其进行定制](https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models) - AI 精选
+- [面向真实场景音频的精准、稳健转录](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/) - AI 精选
+- [使用-Google-Cloud-TPU-训练下一代-Olmo](https://huggingface.co/blog/allenai/google-cloud-neurips) - AI 精选
+- [安全决策模型：Gemini-表现领先，Jev-存在漏洞，Clef-成本翻倍-—-Latent-Space](https://latent.space/p/decision-models-security/) - AI 精选
+- [AlphaFold-Kinome：绘制细胞内部的连接网络](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) - AI 精选
 - [多智能体治理的政治经济学](https://www.anthropic.com/research/multi-agent-governance) - AI 精选
 - [马自达与-OpenAI-如何借助-Astra-重新构想汽车设计](https://openai.com/index/mazda-openai-automotive-design-astra) - AI 精选
 - [AI-会消耗多少水和电？](https://openai.com/index/how-much-water-and-electricity-does-ai-use) - AI 精选
@@ -36,14 +42,8 @@
 - [欢迎-Qwen-4：在设备端实现前沿智能](https://huggingface.co/blog/qwen4) - AI 精选
 - [Molmo-3：为开放式视觉语言模型带来-3D-理解与定位能力](https://huggingface.co/blog/allenai/molmo3) - AI 精选
 - [MiniMax-M4:-算力约束下的智能前沿](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83) - AI 精选
-- [DR-Tulu-2：通过模拟学会研究、实力超越其-30-倍规模模型的-4B-开源深度研究智能体](https://dev.to/paullovelace/dr-tulu-2-a-4b-open-deep-research-agent-that-learned-to-research-in-simulation-and-beat-models-43il) - AI 精选
-- [推出-MolmoWeb-2：通过强化学习推进开放式视觉网页智能体](https://huggingface.co/blog/allenai/molmoweb2) - AI 精选
-- [EVA-Bench-扩展至多语言：英语评分无法告诉你的事](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) - AI 精选
-- [Kimi-与-16-家互联网企业的-Agent-落地观察：写给-AI-转型期的企业](https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488040&idx=1&sn=f2b80cb28081988535b66f7aa5360ae0) - AI 精选
-- [CellGemma：预测细胞响应，助力加速癌症研究](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) - AI 精选
-- [推出-DR-Tulu-2：在多样化模拟环境中训练的开放式深度研究智能体](https://huggingface.co/blog/allenai/dr-tulu2) - AI 精选
 
-- [查看全部 18272 篇...](/details/tags/ai-llm.md)
+- [查看全部 18305 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -130,7 +130,7 @@
 - [这大概是我读过最硬核的一次-Linux-内核重构文章了](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649801153&idx=1&sn=4e89b5dd7a0f02f12a5f8b2536507b99) - 编程 精选
 - [Spotify-如何每周向-6.75-亿用户发布更新且不破坏系统](https://blog.bytebytego.com/p/how-spotify-ships-to-675-million) - 编程 精选
 
-- [查看全部 912 篇...](/details/tags/devops.md)
+- [查看全部 918 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7396 篇...](/details/tags/other.md)
+- [查看全部 7400 篇...](/details/tags/other.md)
 
 
