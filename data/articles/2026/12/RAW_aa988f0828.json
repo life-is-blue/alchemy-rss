@@ -1,0 +1,57 @@
+{
+  "id": "RAW_aa988f0828",
+  "title": "打造与业务同步成长的应用：Microsoft Ignite 2026 上的 Redis",
+  "url": "https://redis.io/blog/building-apps-that-keep-up-redis-at-microsoft-ignite-2026/",
+  "date": "2026-12-12 04:30:29",
+  "author": "Richard Dalceno Chaves",
+  "siteName": "Redis Blog",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"readability-page-1\" class=\"page\">\n   <div>\n    <div>\n     <p>How do you keep an application responsive as data, traffic, and background work grow? At Microsoft Ignite 2026, Sitecore’s use of Azure Managed Redis offered a practical example, alongside caching demonstrations and seven feature announcements.</p>\n     <p>If you’re already building with or evaluating Azure Managed Redis, the session offers practical ways to choose data structures, manage cache freshness, and prepare for production. Azure Managed Redis, a first-party Azure service built in partnership with Redis, brings these capabilities into a fully managed Azure service.</p>\n     <p>For Sitecore, the benefits extend beyond the architecture. As the Microsoft <a href=\"https://www.microsoft.com/en/customers/story/27572-sitecore-azure-kubernetes-service\" target=\"_blank\" tabindex=\"0\" rel=\"noopener nofollow noreferrer\">published customer story</a> explains, automating routine management and upgrades freed two dedicated operations resources to focus on customer requests and AI innovation. Sitecore migrated about 1,000 databases live to Azure Managed Redis with no downtime.</p>\n     <p>Not every application needs Sitecore’s architecture. The lesson is to start with the work your application needs to do, and consider both the technical requirements and the effort involved in running it.</p>\n     <p>Read more on the story here: <a href=\"https://www.microsoft.com/en/customers/story/27572-sitecore-azure-kubernetes-service\" target=\"_blank\" tabindex=\"0\" rel=\"noopener nofollow noreferrer\">How Sitecore builds with Azure Managed Redis</a></p>\n     <h3 id=\"anchor1\">More than a cache: How Sitecore puts Redis to work</h3>\n     <p>Sitecore’s Content Hub manages digital assets, but storing files is only part of the job. It must also track relationships, keep assets searchable, and process background tasks as content changes.</p>\n     <p>In the breakout session, <a href=\"https://ignite.microsoft.com/en-US/sessions/BRK374\" target=\"_blank\" tabindex=\"0\" rel=\"noopener nofollow noreferrer\">Beyond the cache: How Sitecore builds to scale on Azure Managed Redis</a>, Shruti Pathak explained the architecture: files and renditions live in Azure Blob Storage, entity data and relationships sit in Redis, and Elasticsearch handles search. Redis supports that work in three ways:</p>\n     <p>The lesson isn’t that every application needs this architecture. Sitecore needed flexible relationships and prioritized background processing. Consider whether Redis fits similar requirements around your cache, not just the reads passing through it.</p>\n     <h3 id=\"anchor2\">Before adding a cache, look at what’s slowing your application down</h3>\n     <p>A slow application doesn’t always need a cache. In the caching demonstration, the starting point was queries, indexes, and database configuration. Once those are in good shape, caching can help where applications repeatedly request the same data.</p>\n     <p>Using a storefront backed by Azure SQL and Azure Managed Redis, Justine Cocchi demonstrated five patterns:</p>\n     <p>A price change needs to reach customers promptly; a page-view count can wait for a batch update. Choose caching patterns based on how fresh the data needs to be.</p>\n     <h3 id=\"anchor3\">What the seven announcements mean for your application on Azure</h3>\n     <p>All the details about AMR announcements can be found <a href=\"https://techcommunity.microsoft.com/blog/azure-managed-redis/what%E2%80%99s-new-in-azure-managed-redis-at-microsoft-ignite-2026/4574168\" target=\"_blank\" tabindex=\"0\" rel=\"noopener nofollow noreferrer\">here</a>. I would highlight:</p>\n     <p><a href=\"https://techcommunity.microsoft.com/blog/azure-managed-redis/what%E2%80%99s-new-in-azure-managed-redis-at-microsoft-ignite-2026/4574168\" target=\"_blank\" tabindex=\"0\" rel=\"noopener nofollow noreferrer\">Read the details of all seven Azure Managed Redis announcements</a></p>\n     <h3 id=\"anchor4\">Plan for what happens in production</h3>\n     <p>The breakout session (BRK374) closed with a few checks worth making before putting an application into production:</p>\n     <p>These details matter whether Redis holds application data or caches database results. Start with one workload, test how it behaves when requests spike or connections fail, and use what you learn before expanding.</p>\n     <h3 id=\"anchor5\">Rewatch the session and choose your next step</h3>\n     <p>For the Sitecore architecture walkthrough, caching-pattern demonstrations, and agent kit example, <a href=\"https://ignite.microsoft.com/en-US/sessions/BRK374\" target=\"_blank\" tabindex=\"0\" rel=\"noopener nofollow noreferrer\">watch BRK374 on demand: Beyond the cache</a>.</p>\n     <p>Then put one lesson into practice: map an access pattern to a Redis data structure, review a caching freshness policy, or try a relevant capability in a test environment.</p>\n     <p>Already building on Azure? <a href=\"https://learn.microsoft.com/en-us/azure/redis/quickstart-create-managed-redis\" target=\"_blank\" tabindex=\"0\" rel=\"noopener nofollow noreferrer\">Create an Azure Managed Redis instance</a> or use the linked migration and integration resources to plan your next step.</p>\n    </div>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "本文介绍了 Sitecore 如何在 Microsoft Ignite 2026 上利用 Azure Managed Redis 应对扩展挑战，并分享了适用于不断发展的应用的实用建议，涵盖数据结构、缓存新鲜度和生产环境就绪度。",
+  "oneSentenceSummary": "本文介绍了 Sitecore 如何在 Microsoft Ignite 2026 上利用 Azure Managed Redis 应对扩展挑战，并分享了适用于不断发展的应用的实用建议，涵盖数据结构、缓存新鲜度和生产环境就绪度。",
+  "summary": "本文探讨了 Sitecore 如何使用 Azure Managed Redis 扩展其 Content Hub 应用。该应用用于管理数字资产、关联关系和后台处理。文章重点介绍了 Redis 的三种用途：存储实体数据及关联关系、支持灵活的数据结构，以及处理后台任务。此外，文章还介绍了适用于不同数据新鲜度要求的 5 种缓存模式、在 Ignite 2026 上公布的 7 项 Azure Managed Redis 新功能，以及生产环境就绪度检查要点，包括工作负载测试和容量规划。Sitecore 的案例显示，迁移 1，000 个数据库时实现了零停机，同时释放了运维资源，使其能够投入创新工作。",
+  "mainPoints": [
+    {
+      "point": "Sitecore 在 Content Hub 中使用 Redis 存储实体数据和关联关系，并处理后台任务，而不只是将其用作传统缓存。",
+      "explanation": "文件存储在 Azure Blob Storage 中，Redis 负责处理结构化数据和关联关系，Elasticsearch 则负责搜索，展现了 Redis 不止于简单缓存的多种用途。"
+    },
+    {
+      "point": "缓存模式应根据数据新鲜度要求来选择：有些数据需要立即更新，另一些则可以批量处理。",
+      "explanation": "价格变动需要及时传达给客户，而页面浏览量可以等到批量更新时再处理，这说明缓存策略应与业务需求相匹配。"
+    },
+    {
+      "point": "Azure Managed Redis 在 Microsoft Ignite 2026 上公布了 7 项新功能，会影响应用设计与性能。",
+      "explanation": "这些新功能有助于开发者选择合适的数据结构、管理缓存新鲜度，并为大规模生产工作负载做好准备。"
+    },
+    {
+      "point": "在扩展 Redis 使用范围之前，生产环境就绪工作需要先在流量激增和连接故障等情况下测试工作负载。",
+      "explanation": "Sitecore 迁移 1，000 个数据库且实现零停机的案例表明，应从单个工作负载入手，测试系统在压力下的表现，并在逐步扩展前总结经验。"
+    }
+  ],
+  "keyQuotes": [
+    "随着数据、流量和后台任务不断增长，如何让应用始终保持响应迅速？",
+    "关键不在于每个应用都需要这样的架构。Sitecore 需要灵活的关联关系，并将后台处理置于优先位置。",
+    "价格变动需要及时传达给客户；页面浏览量则可以等到批量更新时再处理。",
+    "通过自动化日常管理和升级，团队释放了 2 名专职运维人员，使他们能够专注于客户需求和 AI 创新。"
+  ],
+  "tags": [
+    "编程与工程",
+    "数据库",
+    "云原生 / DevOps",
+    "后端开发",
+    "系统设计"
+  ],
+  "topicTag": "devops",
+  "readTime": 3,
+  "score": 82,
+  "wordCount": 553,
+  "domain": "redis.io",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SRC_81d3cce5",
+  "sourceName": "Redis Blog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797021029000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-12 04:30:29"
+}

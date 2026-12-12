@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-11 19:16:31 | [返回首页](/README.md)
+**更新时间**: 2026-12-12 12:46:01 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18305)
+- [AI & 大模型](#ai-llm) (18349)
 - [软件架构](#architecture) (27)
 - [前端与全栈](#frontend-fullstack) (1058)
-- [DevOps](#devops) (918)
+- [DevOps](#devops) (926)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7400)
+- [其他](#other) (7405)
 
 
 ---
@@ -22,6 +22,11 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [GPT‑6.3-Astra-正式发布](https://openai.com/index/introducing-gpt-6-3-astra) - AI 精选
+- [借助-CANOS-PST-和-CANOS-Switch-缓解电网拥堵](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/) - AI 精选
+- [我们让-26-个-AI-智能体在真实网站上工作，结果这些地方出了问题](https://www.unite.ai/running-26-ai-agents-in-production/) - AI 精选
+- [我测试了-40-款翻译系统：本地-LLM-在应对难题前都能跟上](https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/) - AI 精选
+- [人人都觉得自己能识别-AI-写作。但这些所谓的特征并不靠谱](https://theslowai.substack.com/p/how-to-tell-if-chatgpt-wrote-something) - AI 精选
 - [Nemotron-模型背后的开放数据](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) - AI 精选
 - [为什么开放模型很重要，团队何时应该对其进行定制](https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models) - AI 精选
 - [面向真实场景音频的精准、稳健转录](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/) - AI 精选
@@ -37,13 +42,8 @@
 - [阶跃首席科学家张祥雨：Coding-是物理世界的一种表征](https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488457&idx=1&sn=9797a0e59514b19d50633a583e4e1676) - AI 精选
 - [闫俊杰：Dare-to-Dream，-Build-in-the-Open](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489400&idx=1&sn=108c06c39e0d5f7a32c6211849aa1b79) - AI 精选
 - [别再把-AI-当外星生物：DeepMind-新论文反击末日论](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078367&idx=2&sn=f2dcdb9f299fe2f6235b2d7a283e4dd5) - AI 精选
-- [投身-AGI-浪潮，字节跳动的探索与思考](https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&mid=2247494899&idx=1&sn=7f912ff5da63a951d097e486da25adda) - AI 精选
-- [Hy4-开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499190&idx=1&sn=3cc009161d0b3bd302aa1ede6ab58885) - AI 精选
-- [欢迎-Qwen-4：在设备端实现前沿智能](https://huggingface.co/blog/qwen4) - AI 精选
-- [Molmo-3：为开放式视觉语言模型带来-3D-理解与定位能力](https://huggingface.co/blog/allenai/molmo3) - AI 精选
-- [MiniMax-M4:-算力约束下的智能前沿](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489362&idx=1&sn=631f205d2cdcb7c638d7613beb171e83) - AI 精选
 
-- [查看全部 18305 篇...](/details/tags/ai-llm.md)
+- [查看全部 18349 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -112,6 +112,7 @@
 - [Amazon-Bedrock-+-Whisper：构建高效无服务器音频摘要方案-|-亚马逊云科技](https://aws.amazon.com/blogs/machine-learning/build-a-serverless-audio-summarization-solution-with-amazon-bedrock-and-whisper/) - AI 精选
 - [Docker-万字教程：从入门到掌握](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247705250&idx=1&sn=80139792160e38252609a4a46cc8bf95&subscene=0) - AI 精选
 - [在-Hugging-Face-上部署语音转语音模型](https://mp.weixin.qq.com/s/7LjioA4FlUR3GPR-FjL0AA) - AI 精选
+- [赶在截止日期前：Cloudflare-如何升级你的域名加密](https://blog.cloudflare.com/pq-your-domain/) - 编程 精选
 - [基于概率组件实现可靠决策：分布保证与封存决策清单](https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/) - 编程 精选
 - [Google-开源-ABFS，加速大型-Git-仓库的开发](https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/) - 编程 精选
 - [LinkedIn-借助-Apache-Celeborn-将-Spark-每日-Shuffle-拉取失败次数从-750-次降至-20-次](https://www.infoq.com/news/2026/11/linkedin-celeborn-remote-shuffle/) - 编程 精选
@@ -128,9 +129,8 @@
 - [动态-Workers-中的持久对象：为每个-AI-生成的应用提供专属数据库](https://blog.cloudflare.com/durable-object-facets-dynamic-workers/) - 编程 精选
 - [动态、身份感知且安全的沙盒认证](https://blog.cloudflare.com/sandbox-auth/) - 编程 精选
 - [这大概是我读过最硬核的一次-Linux-内核重构文章了](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649801153&idx=1&sn=4e89b5dd7a0f02f12a5f8b2536507b99) - 编程 精选
-- [Spotify-如何每周向-6.75-亿用户发布更新且不破坏系统](https://blog.bytebytego.com/p/how-spotify-ships-to-675-million) - 编程 精选
 
-- [查看全部 918 篇...](/details/tags/devops.md)
+- [查看全部 926 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7400 篇...](/details/tags/other.md)
+- [查看全部 7405 篇...](/details/tags/other.md)
 
 

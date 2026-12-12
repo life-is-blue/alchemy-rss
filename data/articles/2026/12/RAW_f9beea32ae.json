@@ -1,0 +1,57 @@
+{
+  "id": "RAW_f9beea32ae",
+  "title": "借助 CANOS-PST 和 CANOS-Switch 缓解电网拥堵",
+  "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+  "date": "2026-12-11 22:59:34",
+  "author": "The Energy Grids Team",
+  "siteName": "Google DeepMind News",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"readability-page-1\" class=\"page\">\n   <section>\n    <div>\n     <div>\n      <p>Introducing two new methods that help relieve power grid congestion in milliseconds</p>\n      <p>Today, we introduce two new machine learning models, <a href=\"https://arxiv.org/pdf/2612.08029\" rel=\"noopener\" target=\"_blank\">CANOS-PST</a> and <a href=\"https://doi.org/10.48550/arXiv.2612.11860\" rel=\"noopener\" target=\"_blank\">CANOS-Switch</a>, that could help grid operators relieve power congestion in a fraction of the time traditional tools take. By finding smarter ways to route electricity around bottlenecks, these models could support more affordable, reliable, and clean energy.</p>\n      <p>As demand for electricity grows, power grids face a problem: even when they have enough power to meet demand, they often lack the transmission capacity to route that power where it needs to go. This problem is called congestion: each power line can carry only a limited amount of power, and beyond that limit it begins to overheat. Because even a single overloaded line threatens the safety of the entire grid, operators must take actions, such as cutting or adjusting power plant output, to address congestion.</p>\n      <p>These actions are often costly: in 2025, U.S. grid congestion costs <a href=\"https://www.researchgate.net/publication/388034154_Grid-enhancing_technologies_for_clean_energy_systems\" rel=\"noopener\" target=\"_blank\">exceeded $17 billion</a>, while European congestion management reached an estimated <a href=\"https://cms-production.auroraer.com/wp-content/uploads/2025/12/The-State-of-European-Power-Grids%E2%80%94A-Meta-Analysis-.pdf\" rel=\"noopener\" target=\"_blank\">€8.9 billion</a> in 2024. Unfortunately, consumers often bear these costs either directly through their bills or indirectly through premiums built into supply contracts.</p>\n      <p>In day-to-day operations, operators usually relieve congestion through last-minute adjustments to power generation schedules, turning down generation on one side of a bottleneck and ramping it up on the other. While there are methods to reroute power without this cost, they are often too slow to use in practice. With CANOS-PST and CANOS-Switch, we address this tradeoff: in simulations based on realistic networks, our models find routing options in milliseconds—orders of magnitude faster than conventional methods and without relying on costly generation changes.</p>\n      <h2 id=\"anchor1\">Tackling energy grid congestion</h2>\n      <p>Grids often have untapped capacity, where only a few lines are overloaded while headroom remains on neighboring lines. Grid operators can move power onto those uncongested lines using two strategies: power flow control, which steers how much power travels along each transmission line, and topology optimization, which changes how the power grid is connected. Our models focus on steering hardware that implements each approach: phase-shifting transformers (PSTs) for power flow control, and switches that open or close connections within substations for topology optimization.</p>\n      <p>Adjusting a single PST or a switch affects the whole network, and can create wider effects across the grid. Traditional optimizers can trace those effects, but they must solve the physics of alternating current alongside vast combinations of possible settings. Because this process is very slow, operators fall back on expensive generator adjustments even when existing hardware could have cleared the bottleneck.</p>\n      <p><a href=\"https://arxiv.org/abs/2612.08029\" rel=\"noopener\" target=\"_blank\">CANOS-PST</a> and <a href=\"https://arxiv.org/abs/2612.11860\" rel=\"noopener\" target=\"_blank\">CANOS-Switch</a> are physics-constrained models that can solve these optimization problems fast enough for real-world grid scales.</p>\n      <p>Both models take a snapshot of the grid as input, with features like overall layout and the demand and generation at particular points. They then predict physically valid grid control settings — PST settings for CANOS-PST, and open or closed substation switches for CANOS-Switch — by pairing a graph neural network and an embedded differentiable power flow solver, which means they can accurately model and predict how power flows across a network.</p>\n      <p>We tested both models on synthetic datasets modeled on realistic U.S. transmission networks and data from the <a href=\"https://arpa-e.energy.gov/programs-and-initiatives/view-all-programs/go-competition\" rel=\"noopener\" target=\"_blank\">ARPA-E Grid Optimization Competition</a>. On a synthetic network with over a thousand substations, thousands of lines, and 29 PSTs, CANOS-PST cut total line overloads by 31%, matching a traditional optimizer but 2–3 orders of magnitude faster. On a similar network with 15 switches, CANOS-Switch cuts overloads by 21% — more than double a fast approximate solver (10%) and on par with a slower, accurate optimizer (20%) — at similar speedups.</p>\n      <p>These results show that our models could help grid operators by studying thousands of possible scenarios for optimizing PST settings and network topologies, which traditional optimizers are too slow to analyze.</p>\n      <h2 id=\"anchor2\">Partnering for real-world impact</h2>\n      <p>CANOS-PST and CANOS-Switch are part of our growing family of machine learning tools for power grids and build on our <a href=\"https://arxiv.org/abs/2403.17660\" rel=\"noopener\" target=\"_blank\">CANOS model</a>, which optimizes generator dispatch to lower costs.</p>\n      <p>Moving solve times down to milliseconds changes what grid tools can do. In the short term, it could help operators clear daily bottlenecks without wasting clean power or increasing costs for consumers. In the long term, this could help open up more renewable energy options by demonstrating they would not be limited by congestion. For example, when planners run simulations to screen new solar or wind farm proposals for congestion, a project that might otherwise be turned down could be accommodated through careful control of PSTs or switches. While traditional methods are too slow for this screening process, CANOS-PST and CANOS-Switch can help uncover that untapped capacity.</p>\n      <p>There is still significant work to move from research to live grid operations. While these two new models control PSTs and switches separately, real control rooms coordinate multiple types of equipment together. Extending this approach to jointly coordinate additional grid controls is a natural next step to unlock even more capacity from existing lines. Before either model can be deployed in control rooms, it must be evaluated by domain experts with rigorous offline testing and comparisons against live operations.</p>\n      <p>We look forward to collaborating with transmission system operators, energy researchers, and the wider power systems community. Together with our work on <a href=\"https://deepmind.google/science/weathernext/\" rel=\"noopener\" target=\"_blank\">weather forecasting</a> for energy, we hope these tools open new paths toward reliable, affordable, and clean electricity for everyone. For questions, reach out to: <a href=\"mailto:canos-grid-ai@google.com\">canos-grid-ai@google.com</a></p>\n     </div>\n    </div>\n   </section>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Google DeepMind 推出 CANOS-PST 和 CANOS-Switch 两种机器学习模型，通过优化潮流控制和电网拓扑，在毫秒内缓解电网拥堵，为传统且成本高昂的发电机调整提供更快速的替代方案。",
+  "oneSentenceSummary": "Google DeepMind 推出 CANOS-PST 和 CANOS-Switch 两种机器学习模型，通过优化潮流控制和电网拓扑，在毫秒内缓解电网拥堵，为传统且成本高昂的发电机调整提供更快速的替代方案。",
+  "summary": "CANOS-PST 和 CANOS-Switch 是旨在通过优化潮流控制和电网拓扑，快速缓解电网拥堵的机器学习模型。CANOS-PST 利用移相变压器（PST）引导潮流，CANOS-Switch 则通过变电站开关重新配置连接。两种模型都采用图神经网络，并结合内嵌的可微潮流求解器，以预测符合物理规律的设置。在真实的美国输电网络上进行的测试显示，CANOS-PST 将线路过载减少了 31%，CANOS-Switch 减少了 21%；两者的表现均达到或超过传统优化器，运行速度却快了多个数量级。这些毫秒级解决方案有望降低美国每年超过 $17 billion 的电网拥堵成本，并通过加快新项目筛选，推动更多可再生能源并网。",
+  "mainPoints": [
+    {
+      "point": "用于缓解电网拥堵的物理约束机器学习模型",
+      "explanation": "CANOS-PST 和 CANOS-Switch 将图神经网络与内嵌的可微潮流求解器结合起来，预测符合物理规律的 PST 设置和开关配置，并在毫秒内解决优化问题，而传统方法需要数小时。"
+    },
+    {
+      "point": "性能显著优于传统方法",
+      "explanation": "在包含数千条线路的合成网络中，CANOS-PST 将过载减少了 31%，达到传统优化器的水平，速度快 2-3 个数量级；CANOS-Switch 将过载减少了 21%，降幅超过快速近似求解器的两倍，速度提升幅度相近。"
+    },
+    {
+      "point": "具备经济与环境影响潜力",
+      "explanation": "美国每年电网拥堵成本超过 $17 billion。这些毫秒级解决方案有望降低消费者成本，并通过加快新建太阳能和风电场的筛选，推动更多可再生能源项目落地；这些项目过去可能因传统分析速度缓慢而遭到拒绝。"
+    },
+    {
+      "point": "迈向现实部署的路径",
+      "explanation": "目前，这些模型分别控制 PST 和开关，但实际控制室会协调多种设备。要投入实际运行，还需要扩展模型以实现联合协调，并由领域专家进行严格的离线测试。"
+    }
+  ],
+  "keyQuotes": [
+    "今天，我们推出两种新的机器学习模型 CANOS-PST 和 CANOS-Switch，它们有望帮助电网运营商缓解电力拥堵，所需时间远少于传统工具。",
+    "2025 年，美国电网拥堵成本超过 $17 billion；2024 年，欧洲拥堵管理成本估计达到 €8.9 billion。",
+    "CANOS-PST 将线路总过载减少了 31%，达到传统优化器的水平，速度却快了 2--3 个数量级。",
+    "CANOS-Switch 将过载减少了 21%——降幅超过快速近似求解器的两倍（10%），与较慢但准确的优化器（20%）不相上下——同时实现了相近的速度提升。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "机器学习",
+    "AI 产品与应用",
+    "科学前沿",
+    "模型发布"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 4,
+  "score": 90,
+  "wordCount": 895,
+  "domain": "deepmind.google",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_cca1dc",
+  "sourceName": "Google DeepMind News",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797001174258,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-11 22:59:34"
+}

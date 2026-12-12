@@ -1,0 +1,56 @@
+{
+  "id": "RAW_eff8249070",
+  "title": "Canva 为队列工作器添加自适应背压，以限制依赖项过载",
+  "url": "https://www.infoq.com/news/2026/12/canva-worker-backpressure/",
+  "date": "2026-12-12 00:19:00",
+  "author": "Leela Kumili",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>Canva has introduced&nbsp;<a href=\"https://www.canva.dev/blog/engineering/worker-backpressure-part-1-how-we-taught-our-queue-workers-to-slow-down/\">Worker Backpressure, a mechanism that dynamically adjusts queue worker</a> concurrency based on processing failures. Integrated into its shared queue library, the approach reduces pressure on unhealthy dependencies without requiring an external coordinator. During a 32.5-hour sustained overload, workers completed 63.3 million messages while 1.8 million processing attempts failed, with only 22 messages reaching the Dead Letter Queue (DLQ).</p>\n   <p>The system addresses a failure mode in&nbsp;<a href=\"https://www.canva.dev/blog/engineering/worker-backpressure-part-1-how-we-taught-our-queue-workers-to-slow-down/\">asynchronous architectures</a> where workers continue consuming messages at full speed even when a dependency is unhealthy. Canva runs thousands of queues for workloads including asset processing, machine learning, email, and subscription reconciliation. Under normal conditions, aggressively consuming available messages minimizes latency, but continuing at that rate during an outage can generate additional failed requests and retries against an already degraded dependency.</p>\n   <p>Worker Backpressure is implemented as a feedback loop. After processing a message, the worker records success or failure. A pluggable controller uses those outcomes to maintain a backoff factor between 0.0, representing full speed, and 1.0, representing a fully backed-off worker. Once the observed failure rate exceeds a configured set point, the controller reduces the number of messages the worker can process concurrently. As failures subside, concurrency increases again.</p>\n   <p><img alt=\"\" class=\"zoom-image\" data-src=\"https://www.infoq.com/news/2026/12/canva-worker-backpressure/news/2026/12/canva-worker-backpressure/en/resources/2canvabackpressure-1796362394064.jpeg\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/canva-worker-backpressure/en/resources/2canvabackpressure-1796362394064.jpeg\" rel=\"share\"></p>\n   <p><em>Canva's Worker extended with Backpressure mechanism (Source: <a href=\"https://www.canva.dev/blog/engineering/worker-backpressure-part-1-how-we-taught-our-queue-workers-to-slow-down/\">Canva Blog Post</a>)</em></p>\n   <p>Canva software engineer <a href=\"https://www.linkedin.com/in/mikalai-barysau/\">Mikalai Barysau</a> described the mechanism as</p>\n   <blockquote>\n    <p>a feedback loop around the worker's calls to its dependency.</p>\n   </blockquote>\n   <p>The implementation operates locally, without an external coordinator or additional network calls. Canva says its runtime path adds two arithmetic operations: updating the backoff factor after an outcome and scaling requested concurrency during queue polling.</p>\n   <p>The approach differs from related mechanisms.&nbsp;<a href=\"https://github.com/Netflix/concurrency-limits\">Netflix's concurrency-limits library</a> dynamically adjusts concurrency based on latency, timeouts, and rejected requests, using AIMD and Vegas-based algorithms.&nbsp;<a href=\"https://developers.cloudflare.com/queues/configuration/consumer-concurrency/\">Cloudflare Queues consumer concurrency</a> adjusts concurrent consumers using backlog and failed invocation rates, primarily to scale processing capacity. It also supports maximum concurrency limits when upstream capacity is fixed, trading backlog growth for reduced pressure on dependencies.</p>\n   <p>Canva reports two production tests. During an approximately four-hour cloud provider outage, workers processed 1,610,173 successful messages and recorded 498 errors, with one message added to the DLQ. During the second incident, 63.3 million messages completed while 1,795,025 processing attempts failed, producing 22 DLQ messages over 32.5 hours. In this incident, a downstream queue's throughput quota was exceeded, causing sustained failures until a fix was deployed.</p>\n   <p>The mechanism complements retry and backoff strategies. AWS documents how frequent retries can overload services, while its&nbsp;<a href=\"https://docs.aws.amazon.com/sdkref/latest/guide/feature-retry-behavior.html\">SDK adaptive retry mode</a> provides client-side rate limiting. Canva's controller instead operates at the worker concurrency level, reducing new work sent to a dependency rather than delaying individual retries.</p>\n   <p>The first implementation has trade-offs. Reduced concurrency can lower throughput, while success or failure remains its primary health signal. Canva says future work may incorporate latency and messages in flight, alongside improvements to recovery behavior and controller tuning.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"Canva Adds Adaptive Backpressure to Queue Workers to Limit Dependency Overload\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Leela Kumili\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/canva-worker-backpressure/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1797005940000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"2498\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "Canva 在队列工作器中实现了自适应背压机制，根据处理失败情况动态调整并发度，在事故期间减少依赖项过载，同时保持较高吞吐量。",
+  "oneSentenceSummary": "Canva 在队列工作器中实现了自适应背压机制，根据处理失败情况动态调整并发度，在事故期间减少依赖项过载，同时保持较高吞吐量。",
+  "summary": "Canva 推出了 Worker Backpressure，这是一种反馈回路机制，可根据处理失败情况动态调整队列工作器的并发度。该方案集成在共享队列库中，无需外部协调即可在本地运行，并使用介于 0.0（全速运行）和 1.0（完全退避）之间的退避系数。当失败率超过设定阈值时，控制器会减少并发处理的消息数量；随着失败减少，并发度则会提高。在生产环境中，该系统曾在持续 32.5 小时的过载期间处理 63.3 million 条消息，其中有 1.8 million 次失败，但最终只有 22 条消息进入死信队列。该机制不同于 Netflix 基于延迟的并发限制和 Cloudflare 基于积压量的扩缩容方案：它作用于工作器并发度，而非单条重试的延迟。",
+  "mainPoints": [
+    {
+      "point": "Worker Backpressure 通过本地反馈回路，根据处理失败情况动态调整队列工作器的并发度。",
+      "explanation": "该机制将退避系数维持在 0.0 至 1.0 之间：失败率超过阈值时减少并发处理的消息数量，失败减少后则提高并发度，且无需外部协调。"
+    },
+    {
+      "point": "该系统成功应对了持续过载事故，仅有少量消息进入死信队列。",
+      "explanation": "在持续 32.5 小时的事故期间，工作器处理了 63.3 million 条消息，其中有 1.8 million 次失败，但最终只有 22 条消息进入死信队列，展现了有效保护依赖项的能力。"
+    },
+    {
+      "point": "Worker Backpressure 与现有方案不同，它作用于工作器并发度，而非单条重试的延迟。",
+      "explanation": "Netflix 的 AIMD/Vegas 算法基于延迟，Cloudflare 的方案则根据积压量扩缩容；Canva 的方案会减少发送给依赖项的新工作量，而不是延迟单条重试。"
+    },
+    {
+      "point": "该实现存在取舍，未来也计划进一步改进。",
+      "explanation": "降低并发度可能会减少吞吐量，而且当前系统仅将成功或失败作为健康信号；未来可能会纳入延迟和处理中消息数量等指标。"
+    }
+  ],
+  "keyQuotes": [
+    "围绕工作器对其依赖项的调用建立反馈回路",
+    "我们的微服务架构中有 900 多个服务",
+    "我们不希望用例了解构建模块的内部细节，也不希望构建模块过于了解具体用例"
+  ],
+  "tags": [
+    "编程与工程",
+    "系统设计",
+    "云原生 / DevOps",
+    "后端开发",
+    "分布式系统"
+  ],
+  "topicTag": "devops",
+  "readTime": 2,
+  "score": 88,
+  "wordCount": 473,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797005940000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-12 00:19:00"
+}
