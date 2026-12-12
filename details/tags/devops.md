@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-12 12:46:01 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-13 05:15:05 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## DevOps
 
@@ -26,9 +26,7 @@
 
 ### [赶在截止日期前：Cloudflare-如何升级你的域名加密](https://blog.cloudflare.com/pq-your-domain/)
 
-2026-12-11 23:59:41 | 标签: 编程与工程, 量子计算, 密码学, 安全, Cloudflare
-
-> Cloudflare 宣布将主动为客户域名升级后量子密码技术，采用结合经典算法与抗量子算法的混合密钥交换机制。此次升级旨在应对量子计算对现有密码系统（尤其是 TLS 连接）日益迫近的威胁。Cloudflare 将在部署传统方法的同时，加入后量子密钥交换算法，确保向后兼容，并为后量子时代做好准备。该公司强调，此次过渡将以透明方式进行，所有域名都将自动获得增强的密码功能，客户无需手动操作。
+2026-12-11 23:59:41
 
 
 
@@ -712,41 +710,31 @@
 
 ### [打造与业务同步成长的应用：Microsoft-Ignite-2026-上的-Redis](https://redis.io/blog/building-apps-that-keep-up-redis-at-microsoft-ignite-2026/)
 
-2026-12-12 04:30:29 | 标签: 编程与工程, 数据库, 云原生 / DevOps, 后端开发, 系统设计
-
-> 本文探讨了 Sitecore 如何使用 Azure Managed Redis 扩展其 Content Hub 应用。该应用用于管理数字资产、关联关系和后台处理。文章重点介绍了 Redis 的三种用途：存储实体数据及关联关系、支持灵活的数据结构，以及处理后台任务。此外，文章还介绍了适用于不同数据新鲜度要求的 5 种缓存模式、在 Ignite 2026 上公布的 7 项 Azure Managed Redis 新功能，以及生产环境就绪度检查要点，包括工作负载测试和容量规划。Sitecore 的案例显示，迁移 1，000 个数据库时实现了零停机，同时释放了运维资源，使其能够投入创新工作。
+2026-12-12 04:30:29
 
 
 
 ### [暴露的-Docker-API-就是一扇友好的-root-Shell：如何保护流水线中的远程-Docker-主机](https://cloudnativenow.com/contributed-content/an-exposed-docker-api-is-a-root-shell-with-a-friendly-interface-securing-remote-docker-hosts-in-your-pipeline/)
 
-2026-12-12 04:11:58 | 标签: 编程与工程, 安全, 云原生 / DevOps, 渗透测试与安全工具, 命令行与终端
-
-> 文章警告，未经过身份验证便暴露 Docker 守护进程的 TCP 端口 2375，实际上就等于交出了 root Shell，因为守护进程以 root 身份运行，允许不受限制地操作容器。文章引用 Datadog 2024 年的报告，介绍了一起加密货币挖矿活动：攻击者利用暴露的 Docker API 获取主机文件系统访问权限、建立持久化机制并部署恶意软件。文章还说明，攻击者如何通过云构建主机上的实例元数据服务，进一步获取云凭证。文中提供了一分钟自查方法，使用 curl 和 docker 命令进行检查，并建议通过 SSH 上下文、使用客户端证书的双向 TLS、防火墙限制、无 root 模式，以及监控...
+2026-12-12 04:11:58
 
 
 
 ### [你的-IaC-流水线也是安全边界：HashiCorp-CI-事件带来的教训](https://spacelift.io/blog/lessons-from-the-hashicorp-ci-incident)
 
-2026-12-12 00:42:39 | 标签: 编程与工程, 云原生 / DevOps, 安全, 供应链安全, 供应链管理
-
-> 本文探讨了 2026 年 12 月的 HashiCorp CI 安全事件：其持续集成系统中发现恶意活动，导致 HCP Terraform 遭到未授权访问。文章解释了传统供应链验证方式（校验和验证）为何会在签名基础设施本身遭到入侵时失效。作者为 IaC 平台提出了六项关键安全实践：（1）启用全面的日志记录和网络可见性；（2）使用短期 OIDC 凭证，消除长期有效的密钥；（3）梳理通往核心资产的执行路径并加以限制；（4）通过加密和访问控制保护状态文件；（5）固定依赖版本，而非自动升级；（6）维护经过测试的紧急访问流程。文章强调，IaC 平台持有敏感凭证、云访问权限，以及包含网络拓扑图和安全策略的状...
+2026-12-12 00:42:39
 
 
 
 ### [Canva-为队列工作器添加自适应背压，以限制依赖项过载](https://www.infoq.com/news/2026/12/canva-worker-backpressure/)
 
-2026-12-12 00:19:00 | 标签: 编程与工程, 系统设计, 云原生 / DevOps, 后端开发, 分布式系统
-
-> Canva 推出了 Worker Backpressure，这是一种反馈回路机制，可根据处理失败情况动态调整队列工作器的并发度。该方案集成在共享队列库中，无需外部协调即可在本地运行，并使用介于 0.0（全速运行）和 1.0（完全退避）之间的退避系数。当失败率超过设定阈值时，控制器会减少并发处理的消息数量；随着失败减少，并发度则会提高。在生产环境中，该系统曾在持续 32.5 小时的过载期间处理 63.3 million 条消息，其中有 1.8 million 次失败，但最终只有 22 条消息进入死信队列。该机制不同于 Netflix 基于延迟的并发限制和 Cloudflare 基于积压量的扩缩容...
+2026-12-12 00:19:00
 
 
 
 ### [Quarkus-发布-4.0-版本，带来-Vert.x-5、Hibernate-ORM-8、Quarkus-Data-等](https://www.infoq.com/news/2026/12/quarkus-4-0/)
 
-2026-12-12 00:09:00 | 标签: 编程与工程, 后端开发, 系统设计, 云原生 / DevOps, 可观测性
-
-> Quarkus 4.0 是一次重大版本发布：最低 Java 版本提升至 21，以与 Jakarta EE 12 保持一致；网络层迁移至 Vert.x 5 和 Netty 4.2，并升级 Jackson 3、CDI 5.0 和 Hibernate ORM 8 等关键依赖。此版本推出了实验性扩展 Quarkus Data，将 Panache 的简洁性与 Jakarta Data 仓库相结合，并支持编译期查询验证。其他新功能包括通过新扩展支持 HTTP/3、为阻塞式 REST 端点启用虚拟线程执行，以及在 Dev UI 中提供可观测性仪表板。Micrometer Observation API 集成...
+2026-12-12 00:09:00
 
 
 
@@ -758,17 +746,13 @@
 
 ### [哎，我们又一次都依赖了-Microsoft，结果再次吃了苦头](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/)
 
-2026-12-11 20:01:05 | 标签: 编程与工程, 系统设计, 平台工程, 云原生 / DevOps, Microsoft
-
-> 文章探讨了 Microsoft 长期以来反复出现的一种模式：先推出真正优秀的产品（MS-DOS、Windows 95、Excel、Active Directory），随后却让产品逐渐退化，导致依赖这些工具的开发者面临系统性风险。作者以 Exchange 2010 为典型案例，说明 Microsoft 如何先解决一个关键问题，之后却推出一团糟的 Exchange 2013，并花了 15 个月打补丁，直到 Exchange 2016 才终于恢复稳定。这种循环如今也出现在 GitHub 上：平台的可靠性使其成为现代开发工作流的核心枢纽，但 Microsoft 的管理不善，加上 LLM 驱动开发带来的...
+2026-12-11 20:01:05
 
 
 
 ### [GitLab-19.6-拓展智能体开发，强化-AI-治理并实现安全自动化](https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/)
 
-2026-12-11 20:00:00 | 标签: 编程与工程, 安全, 开发者工具, 云原生 / DevOps, 代码质量
-
-> GitLab 19.6 通过增强 GitLab Duo 的智能体能力，进一步拓展 AI 辅助开发，让开发者能够委派耗时更长的任务、安排自动化工作流，并通过新增的 /goal 命令指定目标。此版本推出用于处理专项任务的工作区子智能体、可按设定间隔运行的定时自动化，以及对 GitLab 模型上下文协议（MCP）服务器的治理改进，包括审计事件和三级权限控制。安全增强功能包括针对 SAST、机密检测和依赖项扫描的自动分流与修复，以及恶意软件检测策略和 AI 驱动的业务逻辑漏洞检测。其他改进包括可加快合并请求响应速度的 Rapid Diffs、可配置的流水线变量上限、GitLab Runner 的 HT...
+2026-12-11 20:00:00
 
 
 
