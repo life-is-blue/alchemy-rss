@@ -1,0 +1,52 @@
+{
+  "id": "RAW_a4e7aef7d5",
+  "title": "Skill-Venus 训练智能体在执行过程中搜索技能",
+  "url": "https://dev.to/aimodels-fyi/skill-venus-trains-agents-to-search-for-skills-during-execution-5eno",
+  "date": "2026-12-13 13:46:18",
+  "author": "aimodels-fyi",
+  "siteName": "DEV Community: machinelearning",
+  "content": "<html>\n <head></head>\n <body>\n  <p><em>This is a Plain English Papers summary of a research paper called <a href=\"https://aimodels.fyi/papers/arxiv/skill-venus-towards-agent-oriented-skill-search?utm_source=devto&amp;utm_medium=referral&amp;utm_campaign=arxiv_papers\" target=\"_blank\" rel=\"noopener noreferrer\">Skill-Venus Trains Agents to Search for Skills During Execution</a>. If you like these kinds of analyses, you can find more AI and machine-learning research on <a href=\"https://aimodels.fyi?utm_source=devto&amp;utm_medium=referral&amp;utm_campaign=arxiv_papers\" target=\"_blank\" rel=\"noopener noreferrer\">AIModels.fyi</a> or follow us on <a href=\"https://x.com/aimodelsfyi\" target=\"_blank\" rel=\"noopener noreferrer\">Twitter</a>.</em></p>\n  <h2><a name=\"ondemand-skill-search-improves-task-scores-while-using-fewer-searches\" href=\"#ondemand-skill-search-improves-task-scores-while-using-fewer-searches\"> </a> On-demand skill search improves task scores while using fewer searches</h2>\n  <p>Skill-Venus trains a skill retriever for agents that search while working, rather than selecting all skills from the initial request. Across three agent models, it raises average end-to-end task scores by 6.3% and cuts search calls by 26.4%; on agent-issued queries, it improves Recall@5 by as much as 13.27 percentage points over the corresponding base model. The central idea is to retrieve for the agent’s current need, then search again if execution reveals another gap.</p>\n  <p>The authors package search and skill loading as a “meta-skill”: agents formulate a query from their current execution state, inspect candidate descriptions, fetch a chosen skill’s full instructions, and resume work. This differs from one-shot retrieval, where the user’s entire request is the only query and skills are chosen before execution begins. For broader context on why reusable procedures matter beyond atomic tools, see the <a href=\"https://aimodels.fyi/papers/arxiv/comprehensive-survey-agent-skills-taxonomy-techniques-applications?utm_source=devto&amp;utm_medium=referral&amp;utm_campaign=arxiv_papers\" target=\"_blank\" rel=\"noopener noreferrer\">agent skills survey</a>; Skill-Venus focuses specifically on finding those procedures at the moment an agent needs them....</p>\n  <hr>\n  <p><strong><a href=\"https://aimodels.fyi/papers/arxiv/skill-venus-towards-agent-oriented-skill-search?utm_source=devto&amp;utm_medium=referral&amp;utm_campaign=arxiv_papers\" target=\"_blank\" rel=\"noopener noreferrer\">Continue reading the full paper summary on AIModels.fyi →</a></strong></p>\n </body>\n</html>",
+  "aiSummary": "Skill-Venus 为 AI 智能体引入按需技能检索框架，使其能够在任务执行过程中搜索所需流程技能，而非提前一次性检索；这一方法让任务得分提高 6.3%，同时将搜索调用次数减少 26.4%。",
+  "oneSentenceSummary": "Skill-Venus 为 AI 智能体引入按需技能检索框架，使其能够在任务执行过程中搜索所需流程技能，而非提前一次性检索；这一方法让任务得分提高 6.3%，同时将搜索调用次数减少 26.4%。",
+  "summary": "Skill-Venus 是一种为 AI 智能体配备可复用技能的新方法：它将传统的一次性预先检索，转变为执行过程中的动态按需搜索。该框架不再仅凭用户最初的请求来选择所有必要工具或流程，而是将搜索和技能加载封装为一种元技能。智能体根据当前执行状态构造查询、查看候选技能描述，并按需加载完整指令；当出现新的能力缺口时，还可以重复这一过程。在 3 种智能体模型上的测试显示，Skill-Venus 将端到端任务平均得分提高了 6.3%，搜索调用次数减少了 26.4%，Recall@5 相较基础模型最高提升 13.27 个百分点，为智能体编排提供了一种更高效的范式。",
+  "mainPoints": [
+    {
+      "point": "动态按需检索技能，取代静态预先选择",
+      "explanation": "Skill-Venus 不再仅依据初始提示词，在执行前选定所有技能，而是允许智能体在执行过程中发现能力缺口后，逐步搜索并加载技能。"
+    },
+    {
+      "point": "通过元技能实现结合上下文的搜索",
+      "explanation": "该框架将搜索和技能加载视为一种元技能：智能体根据当前执行状态构造查询、查看候选技能描述，并获取完整指令。"
+    },
+    {
+      "point": "任务表现与搜索效率均得到可量化提升",
+      "explanation": "在 3 种智能体模型上，Skill-Venus 将端到端任务得分提高了 6.3%，Recall@5 最高提升 13.27 个百分点，同时将搜索调用总次数减少了 26.4%。"
+    }
+  ],
+  "keyQuotes": [
+    "Skill-Venus 训练了一种技能检索器，让智能体能够在工作过程中搜索技能，而不是根据初始请求选定所有技能。",
+    "核心思路是根据智能体当前的需求检索技能；如果执行过程中发现新的能力缺口，就再次搜索。",
+    "作者将搜索和技能加载封装为一种「元技能」：智能体根据当前执行状态构造查询、查看候选技能描述、获取所选技能的完整指令，然后继续执行任务。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 工程",
+    "模型训练与推理",
+    "AI Agent",
+    "Agent编排"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 1,
+  "score": 82,
+  "wordCount": 219,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797140778000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-13 13:46:18"
+}

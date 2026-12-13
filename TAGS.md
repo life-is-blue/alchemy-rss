@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-13 05:15:05 | [返回首页](/README.md)
+**更新时间**: 2026-12-13 17:22:53 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18349)
+- [AI & 大模型](#ai-llm) (18383)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1058)
-- [DevOps](#devops) (926)
+- [前端与全栈](#frontend-fullstack) (1059)
+- [DevOps](#devops) (928)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7405)
+- [其他](#other) (7416)
 
 
 ---
@@ -22,6 +22,7 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [将回测日期提前一天，最佳预测规则就可能改变](https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/) - AI 精选
 - [GPT‑6.3-Astra-正式发布](https://openai.com/index/introducing-gpt-6-3-astra) - AI 精选
 - [借助-CANOS-PST-和-CANOS-Switch-缓解电网拥堵](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/) - AI 精选
 - [我们让-26-个-AI-智能体在真实网站上工作，结果这些地方出了问题](https://www.unite.ai/running-26-ai-agents-in-production/) - AI 精选
@@ -41,9 +42,8 @@
 - [我发起了一场大模型文风整顿运动](https://mp.weixin.qq.com/s?__biz=Mzk4ODYxNDE2OQ==&mid=2247490129&idx=1&sn=b1415fb3b6388422214eb1bc2b849de1) - AI 精选
 - [阶跃首席科学家张祥雨：Coding-是物理世界的一种表征](https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488457&idx=1&sn=9797a0e59514b19d50633a583e4e1676) - AI 精选
 - [闫俊杰：Dare-to-Dream，-Build-in-the-Open](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247489400&idx=1&sn=108c06c39e0d5f7a32c6211849aa1b79) - AI 精选
-- [别再把-AI-当外星生物：DeepMind-新论文反击末日论](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078367&idx=2&sn=f2dcdb9f299fe2f6235b2d7a283e4dd5) - AI 精选
 
-- [查看全部 18349 篇...](/details/tags/ai-llm.md)
+- [查看全部 18383 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【第-3606-期】vivo-前端三剑客发展历程及原理揭秘](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277798&idx=1&sn=f595cc4365c163ce75cfc2c7572f2989) - 编程 精选
 - [从-58MB-到-2.6MB：我是如何将-React-官网性能提升-95%-的](https://juejin.cn/post/7566820121459294214) - 编程 精选
 
-- [查看全部 1058 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1059 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -130,7 +130,7 @@
 - [动态、身份感知且安全的沙盒认证](https://blog.cloudflare.com/sandbox-auth/) - 编程 精选
 - [这大概是我读过最硬核的一次-Linux-内核重构文章了](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649801153&idx=1&sn=4e89b5dd7a0f02f12a5f8b2536507b99) - 编程 精选
 
-- [查看全部 926 篇...](/details/tags/devops.md)
+- [查看全部 928 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7405 篇...](/details/tags/other.md)
+- [查看全部 7416 篇...](/details/tags/other.md)
 
 

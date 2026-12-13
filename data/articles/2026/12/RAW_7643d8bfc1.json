@@ -1,0 +1,61 @@
+{
+  "id": "RAW_7643d8bfc1",
+  "title": "运行 LLM 实际需要多少 VRAM？（2026 年表格 + 计算公式）",
+  "url": "https://dev.to/cloudgpu_app/how-much-vram-do-you-actually-need-to-run-an-llm-2026-table-the-formula-1kfc",
+  "date": "2026-12-13 13:43:31",
+  "author": "CloudGPU",
+  "siteName": "DEV Community: machinelearning",
+  "content": "<html>\n <head></head>\n <body>\n  <blockquote>\n   <p>This is a cross-post. The original (with a live GPU list and an open dataset of the numbers below) lives at <a href=\"https://cloudgpu.app/blog/how-much-vram-to-run-llm-2026\" target=\"_blank\" rel=\"noopener noreferrer\">cloudgpu.app</a>.</p>\n  </blockquote>\n  <p>\"What GPU do I need for model X\" gets asked every day, and the answers are usually a single number with no context length attached. Here is a table you can actually plan from: weights at FP16 and Q4, the KV cache you need for realistic context, and which card that adds up to.</p>\n  <h2><a name=\"two-rules-of-thumb-before-the-table\" href=\"#two-rules-of-thumb-before-the-table\"> </a> Two rules of thumb before the table</h2>\n  <p><strong>1. Weights.</strong> Parameters × bytes per parameter. FP16/BF16 is 2 bytes, so a 32B model is 64 GB. Q4_K_M in GGUF averages about 4.4–4.8 bits, so call it ~0.55–0.6 bytes per parameter → a 32B model is 19–20 GB. Add 5–10% for CUDA context and buffers.</p>\n  <p><strong>2. KV cache.</strong> This is what people forget. For a dense model it scales with context length, roughly <code>2 × layers × hidden_size × 2 bytes</code> per token at FP16. For Llama-3-8B that is ~0.5 MB per token, so 32k tokens of context costs ~16 GB <em>on top of</em> the 16 GB of weights. Grouped-query attention (most 2025–2026 releases) cuts that 4–8×. llama.cpp and Ollama can quantise the cache to Q8 and halve it again.</p>\n  <p>Weights are approximate sizes of the common GGUF quant or the safetensors release; \"fits\" means weights plus at least 8k tokens of context with headroom. \"Tight\" = it runs, but you are trimming context or batch size.</p>\n  <div class=\"table-wrapper-paragraph\">\n   <table>\n    <thead>\n     <tr>\n      <th>Model</th>\n      <th>Params</th>\n      <th>FP16</th>\n      <th>Q4_K_M</th>\n      <th>24 GB (3090/4090)</th>\n      <th>32 GB (5090)</th>\n      <th>48 GB (A6000)</th>\n      <th>80 GB (A100)</th>\n      <th>96 GB</th>\n     </tr>\n    </thead>\n    <tbody>\n     <tr>\n      <td>Llama 3.1 8B, Qwen3 8B</td>\n      <td>8B</td>\n      <td>16 GB</td>\n      <td>4.9 GB</td>\n      <td>FP16 tight, Q4 fine @64k</td>\n      <td>FP16 fine</td>\n      <td>FP16 long ctx</td>\n      <td>FP16 + batch</td>\n      <td>FP16 + batch</td>\n     </tr>\n     <tr>\n      <td>Qwen3 14B, Phi-4</td>\n      <td>14B</td>\n      <td>28 GB</td>\n      <td>9 GB</td>\n      <td>Q4 fine <a class=\"mentioned-user\" href=\"https://dev.to/32k\">@32k</a></td>\n      <td>Q4 fine; FP16 tight</td>\n      <td>FP16 fine</td>\n      <td>batch</td>\n      <td>batch</td>\n     </tr>\n     <tr>\n      <td>Mistral Small 3 24B, Gemma 3 27B</td>\n      <td>24–27B</td>\n      <td>48–54 GB</td>\n      <td>14–17 GB</td>\n      <td>Q4 @16k</td>\n      <td>Q4 <a class=\"mentioned-user\" href=\"https://dev.to/32k\">@32k</a></td>\n      <td>Q4 long; FP16 tight</td>\n      <td>FP16 fine</td>\n      <td>FP16 fine</td>\n     </tr>\n     <tr>\n      <td>Qwen3 32B, QwQ 32B, R1-Distill-32B</td>\n      <td>32B</td>\n      <td>64 GB</td>\n      <td>19–20 GB</td>\n      <td>Q4 tight @8k</td>\n      <td><strong>Q4 fine <a class=\"mentioned-user\" href=\"https://dev.to/16\">@16</a>–32k</strong></td>\n      <td>Q4 long, or Q8</td>\n      <td>FP16 fine</td>\n      <td>FP16 fine</td>\n     </tr>\n     <tr>\n      <td>Llama 3.3 70B, Qwen2.5 72B</td>\n      <td>70–72B</td>\n      <td>140 GB</td>\n      <td>40–43 GB</td>\n      <td>no (2 cards, slow)</td>\n      <td>no</td>\n      <td>Q4 tight @8k</td>\n      <td>Q4 <a class=\"mentioned-user\" href=\"https://dev.to/32k\">@32k</a>; FP16 = 2 cards</td>\n      <td>Q4 comfy; Q8 tight</td>\n     </tr>\n     <tr>\n      <td>gpt-oss-20b</td>\n      <td>21B MoE (3.6B act)</td>\n      <td>42 GB</td>\n      <td>MXFP4 ~13 GB</td>\n      <td>fine</td>\n      <td>fine</td>\n      <td>fine</td>\n      <td>fine</td>\n      <td>fine</td>\n     </tr>\n     <tr>\n      <td>gpt-oss-120b</td>\n      <td>117B MoE (5.1B act)</td>\n      <td>234 GB</td>\n      <td>MXFP4 ~63 GB</td>\n      <td>no</td>\n      <td>no</td>\n      <td>no</td>\n      <td><strong>MXFP4 @16k</strong></td>\n      <td>MXFP4 <a class=\"mentioned-user\" href=\"https://dev.to/32k\">@32k</a></td>\n     </tr>\n     <tr>\n      <td>FLUX.1 dev/schnell</td>\n      <td>12B + T5-XXL</td>\n      <td>~24 GB FP16 / 12–16 GB FP8</td>\n      <td>—</td>\n      <td>FP8 fine; FP16 tight</td>\n      <td>FP16 fine</td>\n      <td>FP16 fine</td>\n      <td>batch</td>\n      <td>batch</td>\n     </tr>\n     <tr>\n      <td>Whisper large-v3</td>\n      <td>1.5B</td>\n      <td>3 GB</td>\n      <td>—</td>\n      <td>fine</td>\n      <td>fine</td>\n      <td>fine</td>\n      <td>fine</td>\n      <td>fine</td>\n     </tr>\n    </tbody>\n   </table>\n  </div>\n  <p>Notes:</p>\n  <ul>\n   <li><strong>gpt-oss</strong> ships MXFP4 natively — that is why the 120B fits an 80 GB card at all. There is no FP16 path worth using.</li>\n   <li><strong>The really big MoEs (DeepSeek V4, Kimi K3)</strong> are not here because they do not fit a single rented card at any practical quant. If you need them, call a hosted OpenAI-compatible endpoint instead.</li>\n   <li><strong>Fine-tuning needs more than inference.</strong> Full FT at FP16 is ~16 bytes/param with Adam (weights + grads + optimiser states): 8B = 128 GB → multiple 80 GB cards. QLoRA brings it to ~1.5–2× the quantised inference footprint: QLoRA a 32B on a 48 GB card, a 70B on 80 GB, an 8B on 24 GB with room. LLaMA-Factory and Unsloth default to these.</li>\n  </ul>\n  <h2><a name=\"which-card-by-what-you-are-doing\" href=\"#which-card-by-what-you-are-doing\"> </a> Which card, by what you are doing</h2>\n  <div class=\"table-wrapper-paragraph\">\n   <table>\n    <thead>\n     <tr>\n      <th>You want to</th>\n      <th>Smallest comfortable card</th>\n     </tr>\n    </thead>\n    <tbody>\n     <tr>\n      <td>8B–14B at Q4 for chat, RAG, agents</td>\n      <td>RTX 3090 24 GB</td>\n     </tr>\n     <tr>\n      <td>8B at FP16, or FLUX.1 dev at FP8</td>\n      <td>RTX 4090 24 GB</td>\n     </tr>\n     <tr>\n      <td>32B at Q4 <a class=\"mentioned-user\" href=\"https://dev.to/16\">@16</a>–32k ctx, or FLUX.1 dev at FP16</td>\n      <td>RTX 5090 32 GB</td>\n     </tr>\n     <tr>\n      <td>QLoRA a 32B, or 70B at Q4 short ctx</td>\n      <td>RTX A6000 48 GB</td>\n     </tr>\n     <tr>\n      <td>70B at Q4 long ctx, gpt-oss-120b, QLoRA a 70B</td>\n      <td>A100 80 GB</td>\n     </tr>\n     <tr>\n      <td>Same, more KV headroom or batch</td>\n      <td>96 GB card</td>\n     </tr>\n    </tbody>\n   </table>\n  </div>\n  <p>For many solo developers the 5090 is the practical step up: 32 GB turns \"32B at Q4 with 8k context and no room to breathe\" into a comfortable setup without jumping to an 80 GB card.</p>\n  <h2><a name=\"check-your-own-numbers\" href=\"#check-your-own-numbers\"> </a> Check your own numbers</h2>\n  <p>The symptom of \"not enough VRAM\" is usually a <strong>slow</strong> model, not a crash — llama.cpp/Ollama offload layers to CPU rather than error out. So measure:\n   <br></p>\n  <div class=\"highlight js-code-highlight\">\n   <pre class=\"highlight shell\"><code>ollama run qwen3:32b <span class=\"s2\">\"hello\"</span>\nnvidia-smi --query-gpu=memory.used,memory.total --format=csv\n<span class=\"c\"># then raise context and watch it again</span>\n<span class=\"nv\">OLLAMA_CONTEXT_LENGTH</span><span class=\"o\">=</span>32768 ollama serve\n</code></pre>\n   <div class=\"highlight__panel js-actions-panel\">\n    <div class=\"highlight__panel-action js-fullscreen-code-action\">\n     <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20px\" height=\"20px\" viewbox=\"0 0 24 24\" class=\"highlight-action crayons-icon highlight-action--fullscreen-on\">\n      <title>Enter fullscreen mode</title> <path d=\"M16 3h6v6h-2V5h-4V3zM2 3h6v2H4v4H2V3zm18 16v-4h2v6h-6v-2h4zM4 19h4v2H2v-6h2v4z\"></path>\n     </svg>\n     <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20px\" height=\"20px\" viewbox=\"0 0 24 24\" class=\"highlight-action crayons-icon highlight-action--fullscreen-off\">\n      <title>Exit fullscreen mode</title> <path d=\"M18 7h4v2h-6V3h2v4zM8 9H2V7h4V3h2v6zm10 8v4h-2v-6h6v2h-4zM8 15v6H6v-4H2v-2h6z\"></path>\n     </svg>\n    </div>\n   </div>\n  </div>\n  <p>That second line tells you exactly what the model plus its context took. If a row here does not match what you measure, I would genuinely like to know — the table is maintained.</p>\n  <hr>\n  <p><em>I help run <a href=\"https://cloudgpu.app\" target=\"_blank\" rel=\"noopener noreferrer\">CloudGPU</a>, where you can rent these cards with per-minute billing and call the big hosted models over one OpenAI-compatible API on the same balance. The <a href=\"https://cloudgpu.app/datasets\" target=\"_blank\" rel=\"noopener noreferrer\">VRAM numbers above are published as an open dataset</a> (CC BY 4.0) if you want to build on them. But the table is independent of where you rent — use it anywhere.</em></p>\n </body>\n</html>",
+  "aiSummary": "本文提供实用参考表格和计算公式，帮助估算以不同量化精度和上下文长度运行热门 LLM 所需的 VRAM，涵盖 8B 至 120B 参数的模型，以及 24 GB 至 96 GB 的 GPU 显卡。",
+  "oneSentenceSummary": "本文提供实用参考表格和计算公式，帮助估算以不同量化精度和上下文长度运行热门 LLM 所需的 VRAM，涵盖 8B 至 120B 参数的模型，以及 24 GB 至 96 GB 的 GPU 显卡。",
+  "summary": "本文提供了一份全面的本地运行 LLM 的 VRAM 规划表，按实际可用的上下文长度，分别列出模型权重（FP16 和 Q4_K_M）与 KV 缓存的显存需求。文章解释了两个关键公式：权重 = 参数量 × 每个参数占用的字节数（FP16 为 2 bytes，Q4 约为 0.55-0.6 bytes）；FP16 下，KV 缓存 ≈ 2 × 层数 × hidden_size × 每个 token 2 bytes，而分组查询注意力可将其减少 4-8 倍。表格涵盖 10 个模型系列（Llama、Qwen、Mistral、Gemma、Phi、gpt-oss、FLUX、Whisper）和 6 个 GPU 显存档位（24 GB 至 96 GB），并标注适配情况（足够、紧张、长上下文、批处理）。文章还估算了微调所需的 VRAM（全量微调约为每个参数 16 bytes，QLoRA 约为量化推理显存的 1.5-2 倍），并提供使用 ollama 和 nvidia-smi 进行实际测量的命令。最后，文章给出一份决策指南，根据不同用途推荐最低且用起来舒适的 GPU 显卡。",
+  "mainPoints": [
+    {
+      "point": "VRAM 需求 = 模型权重 + 目标上下文长度所需的 KV 缓存",
+      "explanation": "权重的计算方式是参数量 × 每个参数占用的字节数（FP16/BF16 为 2 bytes，Q4_K_M 约为 0.55-0.6 bytes）。KV 缓存随上下文长度增长：对于稠密模型，FP16 下每个 token 约需 2 × 层数 × hidden_size × 2 bytes；分组查询注意力可将其减少 4-8 倍，而在 llama.cpp/Ollama 中使用 Q8 量化还可再减半。"
+    },
+    {
+      "point": "对于独立开发者来说，32 GB（RTX 5090）是运行 32B Q4 模型并使用实用上下文长度的理想选择",
+      "explanation": "24 GB 显卡只能在 8k 上下文下勉强运行 32B Q4，几乎没有余量；32 GB 则足以舒适地支持 16-32k 上下文。对于许多本地开发工作流，这样就不必升级到价格昂贵的 80 GB 显卡。"
+    },
+    {
+      "point": "像 gpt-oss-120b 这样的 MoE 模型之所以能装进 80 GB 显卡，是因为它们原生采用 MXFP4 量化",
+      "explanation": "117B 参数的 gpt-oss-120b（5.1B 激活参数）在 FP16 下需要 234 GB，而采用 MXFP4 后只需约 63 GB，因此可以在单张显卡上推理。这类模型实际上没有可行的 FP16 运行方案。"
+    },
+    {
+      "point": "微调比推理需要显著更多的 VRAM：全量微调约为每个参数 16 bytes，QLoRA 则约为量化推理显存的 1.5-2 倍",
+      "explanation": "使用 Adam 优化器进行 FP16 全量微调，需要存储权重、梯度和优化器状态，合计约为每个参数 16 bytes：8B 模型需要 128 GB（需多张 80 GB 显卡）。QLoRA 可将需求降至量化推理显存的约 1.5-2 倍：32B 模型需要 48 GB，70B 模型需要 80 GB，8B 模型则可在 24 GB 上留有余量。"
+    },
+    {
+      "point": "VRAM 不足时通常会变慢（CPU 卸载），而不是崩溃；可用 nvidia-smi 测量实际用量",
+      "explanation": "llama.cpp 和 Ollama 会将部分层卸载到 CPU，而不是直接报错。文章提供了在不同上下文长度下测量实际 VRAM 占用的命令：运行模型、查看 nvidia-smi、增大 OLLAMA_CONTEXT_LENGTH，然后再次测量。"
+    }
+  ],
+  "keyQuotes": [
+    "权重大小是按常见 GGUF 量化版本或 safetensors 发布版本估算的；「能装下」意味着权重加上至少 8k token 的上下文后仍有余量。",
+    "「VRAM 不足」通常表现为模型**变慢**，而不是崩溃——llama.cpp/Ollama 会将部分层卸载到 CPU，而不是直接报错。",
+    "对于许多独立开发者来说，5090 是实用的升级选择：32 GB 显存让「32B Q4 加 8k 上下文，几乎没有余量」变成舒适的配置，而且不必升级到 80 GB 显卡。",
+    "使用 Adam 进行 FP16 全量微调约需每个参数 16 bytes（权重 + 梯度 + 优化器状态）：8B 模型需要 128 GB → 多张 80 GB 显卡。QLoRA 可将需求降至量化推理显存的约 1.5-2 倍。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 工程",
+    "模型训练与推理",
+    "本地与端侧 AI",
+    "AI 硬件与芯片"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 4,
+  "score": 85,
+  "wordCount": 837,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797140611000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-13 13:43:31"
+}
