@@ -1,0 +1,52 @@
+{
+  "id": "RAW_16fb566722",
+  "title": "DuckLabs 推出 DuckDB Scales，让 DuckDB 扩展至多个节点",
+  "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/",
+  "date": "2026-12-13 23:59:00",
+  "author": "Robert Krzaczyński",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div class=\"article__data\">\n   <p>DuckLabs has introduced <a href=\"https://ducklabs.com/news/2026/12/01/duckdb-scales\">DuckDB Scales</a>, an extension that lets DuckDB run a single analytical query across many nodes while keeping DuckDB’s SQL dialect. It is available as a preview in <a href=\"https://docs.aws.amazon.com/athena/latest/ug/use-duckdb.html\">Amazon Athena</a>, with an open-source release planned for the first half of 2027.</p>\n   <p>Data is stored in object storage like Amazon S3, using formats such as DuckLake or Iceberg. A coordinator divides an optimized logical plan into stages and tracks when inputs are ready. Workers receive SQL tasks for specific input files, execute them locally using multiple threads, and exchange intermediate results as files on shared storage, avoiding direct communication. According to DuckLabs, failed tasks can be retried due to file-based exchanges. Tasks are idempotent, ensuring at least-once delivery, with the first successful attempt being committed and duplicates discarded.</p>\n   <p><img alt=\"duckdb scales\" data-src=\"https://www.infoq.com/news/2026/12/ducklabs-db-scales/news/2026/12/ducklabs-db-scales/en/resources/1Zrzut ekranu 2026-12-13 o 16.28.29-1797176399638.png\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/ducklabs-db-scales/en/resources/1Zrzut ekranu 2026-12-13 o 16.28.29-1797176399638.png\" rel=\"share\">\n    <br>\n    <em>Source: ducklabs.com</em></p>\n   <p>Speculative execution is meant to protect small queries. DuckLabs says Scales starts the full query on a single DuckDB process next to the coordinator and, a few seconds later, starts the distributed plan. Whichever finishes first wins and the other run is cancelled, so tiny work often never pays the cluster startup cost. For aggregations, workers pre-aggregate locally, write partial results into hash buckets on object storage by grouping key, then finalize each bucket in a later stage before the coordinator returns the result.</p>\n   <p>DuckLabs shared results from tests using a massive 100 TB dataset with 866 billion rows on Graviton4 EC2 servers. For an aggregation query, 64 workers took 37.5 seconds, 128 workers took 21.1 seconds, and 256 workers finished in 11.1 seconds, achieving a 3.38× speed improvement. They also reported a scanning speed of about 54 billion rows per second. Overall, using 256 workers, the average query time was 57.1 seconds, compared to 1.19 hours for a single-node setup with DuckDB the previous year.</p>\n   <p>Availability is Athena-first. DuckLabs says focusing on one managed environment lets the team harden the distributed engine before a broader release, and that Scales targets the long-tail of queries over lake datasets that can exceed a petabyte. On Reddit, one user <a href=\"https://www.reddit.com/r/dataengineering/s/ws5P2pDGpv\">wrote</a>:</p>\n   <blockquote>\n    <p>Interesting shifts happening around DuckDB and Athena. Do we think people are going to stay with Athena after the move or migrate to other platforms that are still using Trino implementations?</p>\n   </blockquote>\n   <p>The question comes up alongside Athena's current options with Trino and Spark, and now DuckDB Scales is introducing another engine choice in the serverless landscape. DuckLabs envisions Scales available wherever DuckDB operates, whether in the cloud, on-premises, or on smaller devices, with an open-source release expected in the first half of 2027.</p>\n  </div>\n  <input type=\"hidden\" name=\"\" value=\"Thank you for your review!\" id=\"cr_messages_submitSuccess\"> <input type=\"hidden\" name=\"\" value=\"Rating is required\" id=\"cr_messages_ratingRequired\"> <input type=\"hidden\" name=\"\" value=\"DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales\" id=\"cr_item_title\"> <input type=\"hidden\" name=\"\" value=\"Robert Krzaczyński\" id=\"cr_item_author\"> <input type=\"hidden\" name=\"\" value=\"http://www.infoq.com/news/2026/12/ducklabs-db-scales/\" id=\"cr_item_url\"> <input type=\"hidden\" name=\"\" value=\"news\" id=\"cr_item_ctype\"> <input type=\"hidden\" name=\"\" value=\"en\" id=\"cr_item_lang\"> <input type=\"hidden\" name=\"\" value=\"1797177540000\" id=\"cr_item_published_time\"> <input type=\"hidden\" name=\"\" value=\"4523\" id=\"cr_item_primary_topic\">\n </body>\n</html>",
+  "aiSummary": "DuckLabs 推出了 DuckDB Scales，这是一款扩展，可让 DuckDB 在多个节点上运行单条分析查询，同时保留其 SQL 方言；该扩展已在 Amazon Athena 中提供预览版，并计划于 2027 年开源。",
+  "oneSentenceSummary": "DuckLabs 推出了 DuckDB Scales，这是一款扩展，可让 DuckDB 在多个节点上运行单条分析查询，同时保留其 SQL 方言；该扩展已在 Amazon Athena 中提供预览版，并计划于 2027 年开源。",
+  "summary": "DuckDB Scales 是 DuckLabs 推出的一款新扩展，可让 DuckDB 在多个节点上执行分布式查询，利用对象存储保存数据，并通过协调器管理任务分配。该系统支持推测执行，以优化小型查询；在大规模聚合测试中也展现出显著的速度提升。完整的开源版本预计将于 2027 年上半年发布。",
+  "mainPoints": [
+    {
+      "point": "DuckDB Scales 支持分布式查询执行，同时保留 DuckDB SQL 方言。",
+      "explanation": "该扩展可让单条 DuckDB 查询在多个节点上执行，利用对象存储保存数据，并由协调器管理任务，无需修改 SQL 语法。"
+    },
+    {
+      "point": "该系统利用推测执行优化小型查询。",
+      "explanation": "为避免小型查询产生不必要的集群启动开销，系统会先在本地运行查询；如果本地执行在分布式环境准备完成前结束，就会取消分布式运行。"
+    },
+    {
+      "point": "大规模测试显示性能显著提升。",
+      "explanation": "在 100 TB 数据集上的测试显示，将工作节点数量从 64 增加到 256 后，平均查询时间从 37.5 秒降至 11.1 秒，表明分布式处理速度大幅提升。"
+    }
+  ],
+  "keyQuotes": [
+    "DuckDB Scales 是一款扩展，可让 DuckDB 在多个节点上运行单条分析查询，同时保留 DuckDB 的 SQL 方言。",
+    "对于聚合操作，工作节点会先在本地预聚合，再根据分组键将部分结果写入对象存储上的哈希桶，随后在后续阶段汇总各个桶，最后由协调器返回结果。",
+    "随着 Athena 目前已提供 Trino 和 Spark 等选项，业界也开始关注这一问题；如今，DuckDB Scales 为无服务器计算领域带来了另一种引擎选择。"
+  ],
+  "tags": [
+    "编程与工程",
+    "数据库",
+    "云原生 / DevOps",
+    "数据工程",
+    "性能优化"
+  ],
+  "topicTag": "devops",
+  "readTime": 2,
+  "score": 84,
+  "wordCount": 422,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797177540000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-13 23:59:00"
+}

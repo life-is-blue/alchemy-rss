@@ -1,0 +1,51 @@
+{
+  "id": "RAW_a984421d69",
+  "title": "旋转傅里叶代理：稳定且具备量化感知能力的 STE 替代方案",
+  "url": "https://dev.to/aimodels-fyi/rotated-fourier-surrogate-a-stable-quantization-aware-alternative-to-ste-303a",
+  "date": "2026-12-13 13:46:52",
+  "author": "aimodels-fyi",
+  "siteName": "DEV Community: machinelearning",
+  "content": "<html>\n <head></head>\n <body>\n  <p><em>This is a Plain English Papers summary of a research paper called <a href=\"https://aimodels.fyi/papers/arxiv/quantization-everywhere-rotated-fourier-surrogate?utm_source=devto&amp;utm_medium=referral&amp;utm_campaign=arxiv_papers\" target=\"_blank\" rel=\"noopener noreferrer\">Rotated Fourier Surrogate: A Stable, Quantization-Aware Alternative to STE</a>. If you like these kinds of analyses, you can find more AI and machine-learning research on <a href=\"https://aimodels.fyi?utm_source=devto&amp;utm_medium=referral&amp;utm_campaign=arxiv_papers\" target=\"_blank\" rel=\"noopener noreferrer\">AIModels.fyi</a> or follow us on <a href=\"https://x.com/aimodelsfyi\" target=\"_blank\" rel=\"noopener noreferrer\">Twitter</a>.</em></p>\n  <h2><a name=\"rfs-replaces-stes-identity-gradient-with-a-stable-quantizationaware-signal\" href=\"#rfs-replaces-stes-identity-gradient-with-a-stable-quantizationaware-signal\"> </a> RFS replaces STE’s identity gradient with a stable, quantization-aware signal</h2>\n  <p>The paper introduces Rotated Fourier Surrogate (RFS), a drop-in replacement for the Straight-Through Estimator (STE) used to train quantized neural networks. Instead of pretending rounding has an identity derivative, RFS derives a smooth gradient from the rounding operator’s structure. In a noisy quadratic test, it recovers the correct quantized solution 99.36% of the time, versus 94.60% for EWGS, while reducing quantized loss from 0.0709 to 0.0089 and false bin switches from 6.20% to 0.68%.</p>\n  <p>The practical case is broad but uneven: RFS is tested in quantization-aware training (QAT), post-training quantization (PTQ), and quantization-aware distillation (QAD), across integer and floating-point formats, weights and activations, and language and vision models. For example, on 3-bit LLaMA-3.2-1B pre-training, it reaches 59.93 ± 0.14, compared with 58.80 ± 0.63 for ParetoQ and 52.14 ± 10.71 for DSQ. The paper reports gains in many other settings, but does not provide one aggregate effect size across them. A related STE-free direction learns a local sensitivity surrogate, whereas this paper uses an analytic Fourier construction: <a href=\"https://aimodels.fyi/papers/arxiv/jacquant-ste-free-quantization-aware-training-via?utm_source=devto&amp;utm_medium=referral&amp;utm_campaign=arxiv_papers\" target=\"_blank\" rel=\"noopener noreferrer\">JacQuant</a> both target the gradient mismatch created by rounding, but take different routes.</p>\n  <h2><a name=\"a-45degree-rotation-turns-rounding-into-a-signal-that-can-be-approximated\" href=\"#a-45degree-rotation-turns-rounding-into-a-signal-that-can-be-approximated\"> </a> A 45-degree rotation turns rounding into a signal that can be approximated...</h2>\n  <hr>\n  <p><strong><a href=\"https://aimodels.fyi/papers/arxiv/quantization-everywhere-rotated-fourier-surrogate?utm_source=devto&amp;utm_medium=referral&amp;utm_campaign=arxiv_papers\" target=\"_blank\" rel=\"noopener noreferrer\">Continue reading the full paper summary on AIModels.fyi →</a></strong></p>\n </body>\n</html>",
+  "aiSummary": "旋转傅里叶代理（RFS）被提出作为直通估计器（STE）稳定且具备量化感知能力的即插即用替代方案，它以源自平滑舍入的信号取代恒等梯度，从而提升量化神经网络的性能。",
+  "oneSentenceSummary": "旋转傅里叶代理（RFS）被提出作为直通估计器（STE）稳定且具备量化感知能力的即插即用替代方案，它以源自平滑舍入的信号取代恒等梯度，从而提升量化神经网络的性能。",
+  "summary": "这篇论文提出旋转傅里叶代理（RFS），作为训练量化神经网络时直通估计器（STE）的即插即用替代方案。RFS 对舍入算子的结构进行 45 度旋转，从中构造平滑梯度，以解决标准舍入造成的梯度不匹配问题。在一项带噪声的二次函数测试中，RFS 的正确解恢复率达到 99.36%（EWGS 为 94.60%），并将错误分箱切换率从 6.20% 降至 0.68%。研究还在语言和视觉模型中，对整数和浮点格式进行了量化感知训练（QAT）、训练后量化（PTQ）和量化感知蒸馏（QAD）评估。例如，在 3-bit LLaMA-3.2-1B 预训练中，RFS 得分为 59.93，高于 ParetoQ 的 58.80。",
+  "mainPoints": [
+    {
+      "point": "RFS 以结构化且具备量化感知能力的信号取代 STE 的恒等梯度",
+      "explanation": "RFS 不像 STE 那样假设舍入具有恒等导数，而是利用解析傅里叶构造和 45 度旋转，从舍入算子中近似得到平滑梯度。"
+    },
+    {
+      "point": "在合成测试和实证测试中展现出更高的准确性与稳定性",
+      "explanation": "在一项带噪声的二次函数测试中，RFS 恢复正确量化解的概率为 99.36%，并将错误分箱切换率降至 0.68%，优于 EWGS 等基线方法。"
+    },
+    {
+      "point": "适用于多种量化方案与不同模态",
+      "explanation": "RFS 在语言和视觉模型中，针对整数和浮点格式进行了 QAT、PTQ 和 QAD 测试，并持续带来性能提升（例如在 3-bit LLaMA-3.2-1B 预训练中）。"
+    }
+  ],
+  "keyQuotes": [
+    "RFS 以稳定且具备量化感知能力的信号取代 STE 的恒等梯度",
+    "在一项带噪声的二次函数测试中，它恢复正确量化解的概率为 99.36%，而 EWGS 为 94.60%；同时，它将量化损失从 0.0709 降至 0.0089，并将错误分箱切换率从 6.20% 降至 0.68%。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "模型训练与推理",
+    "机器学习",
+    "测试与质量",
+    "量化"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 82,
+  "wordCount": 254,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797140812000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-13 13:46:52"
+}
