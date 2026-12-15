@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-15 00:35:34 | [返回首页](/README.md)
+**更新时间**: 2026-12-15 21:35:35 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18417)
+- [AI & 大模型](#ai-llm) (18463)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1059)
-- [DevOps](#devops) (929)
+- [前端与全栈](#frontend-fullstack) (1060)
+- [DevOps](#devops) (937)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7429)
+- [其他](#other) (7433)
 
 
 ---
@@ -22,6 +22,11 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [OpenAI-的-Skydive-将实时电脑操作速度提升-10x-26x-—-Latent-Space](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/) - AI 精选
+- [LLM-时代的-Go-贡献——Go-编程语言](https://go.dev/blog/llm-era) - AI 精选
+- [认识-Skydive](https://openai.com/index/meet-skydive) - AI 精选
+- [保险能解决问题吗？](https://openai.com/index/is-insurance-the-answer) - AI 精选
+- [即使移除拒绝行为，更深层的-AI-防御依然有效](https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/) - AI 精选
 - [GPT-6.3-Astra-在视频创作和-3D-建模方面表现强悍](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) - AI 精选
 - [将回测日期提前一天，最佳预测规则就可能改变](https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/) - AI 精选
 - [GPT‑6.3-Astra-正式发布](https://openai.com/index/introducing-gpt-6-3-astra) - AI 精选
@@ -37,13 +42,8 @@
 - [AlphaFold-Kinome：绘制细胞内部的连接网络](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) - AI 精选
 - [多智能体治理的政治经济学](https://www.anthropic.com/research/multi-agent-governance) - AI 精选
 - [马自达与-OpenAI-如何借助-Astra-重新构想汽车设计](https://openai.com/index/mazda-openai-automotive-design-astra) - AI 精选
-- [AI-会消耗多少水和电？](https://openai.com/index/how-much-water-and-electricity-does-ai-use) - AI 精选
-- [两次创业卖给巨头后，这个-MIT-团队用一张消费级显卡“驯服”了机械臂](https://mp.weixin.qq.com/s?__biz=MzAxMDMxOTI2NA==&mid=2649113629&idx=1&sn=697f17e43c71b9b7216abcf91802a69e) - AI 精选
-- [Nano-Banana-3-为图像带来精准的创意控制](https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/) - AI 精选
-- [我发起了一场大模型文风整顿运动](https://mp.weixin.qq.com/s?__biz=Mzk4ODYxNDE2OQ==&mid=2247490129&idx=1&sn=b1415fb3b6388422214eb1bc2b849de1) - AI 精选
-- [阶跃首席科学家张祥雨：Coding-是物理世界的一种表征](https://mp.weixin.qq.com/s?__biz=MzkyNTYxNzg5Mg==&mid=2247488457&idx=1&sn=9797a0e59514b19d50633a583e4e1676) - AI 精选
 
-- [查看全部 18417 篇...](/details/tags/ai-llm.md)
+- [查看全部 18463 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【第-3606-期】vivo-前端三剑客发展历程及原理揭秘](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277798&idx=1&sn=f595cc4365c163ce75cfc2c7572f2989) - 编程 精选
 - [从-58MB-到-2.6MB：我是如何将-React-官网性能提升-95%-的](https://juejin.cn/post/7566820121459294214) - 编程 精选
 
-- [查看全部 1059 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1060 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -130,7 +130,7 @@
 - [动态、身份感知且安全的沙盒认证](https://blog.cloudflare.com/sandbox-auth/) - 编程 精选
 - [这大概是我读过最硬核的一次-Linux-内核重构文章了](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649801153&idx=1&sn=4e89b5dd7a0f02f12a5f8b2536507b99) - 编程 精选
 
-- [查看全部 929 篇...](/details/tags/devops.md)
+- [查看全部 937 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7429 篇...](/details/tags/other.md)
+- [查看全部 7433 篇...](/details/tags/other.md)
 
 

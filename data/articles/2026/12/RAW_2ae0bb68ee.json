@@ -1,0 +1,62 @@
+{
+  "id": "RAW_2ae0bb68ee",
+  "title": "3000 人、5000 万美元，Hooker 为何反着押注 AI",
+  "url": "https://aicrunchx.com/cn/archives/6934",
+  "date": "2026-12-15 09:24:21",
+  "author": "Gavin",
+  "siteName": "AICrunchX",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"primary\">\n   <main id=\"main\">\n    <article id=\"post-6934\" itemtype=\"https://schema.org/CreativeWork\" itemscope>\n     <div>\n      <div>\n       <img src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/kaggle-talk-title-card.jpg\" alt=\"\" itemprop=\"image\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/kaggle-talk-title-card.jpg 1280w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/kaggle-talk-title-card-300x169.jpg 300w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/kaggle-talk-title-card-1024x576.jpg 1024w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/kaggle-talk-title-card-768x432.jpg 768w\" sizes=\"(max-width: 1280px) 100vw, 1280px\">\n      </div>\n      <header>\n       <div>\n        <span><time datetime=\"2026-12-15T09:24:21+08:00\" itemprop=\"datePublished\">2026年12月15日</time></span> <span>作者 <span itemprop=\"author\" itemtype=\"https://schema.org/Person\" itemscope><a href=\"https://aicrunchx.com/cn/archives/author/admin\" title=\"查看Gavin发表的所有文章\" rel=\"author\" itemprop=\"url\"><span itemprop=\"name\">Gavin</span></a></span></span>\n       </div>\n      </header>\n      <div itemprop=\"text\">\n       <p>在 Kaggle 的一场对谈里，主持人 Meg Risdal 把 Sara Hooker 称作”逆着纹理行走的研究者”。这位前 Cohere 研究副总裁、如今 Adaption Labs 联合创始人兼 CEO，用 nine years 的时间反复证明一件事：当整个行业把赌注押在”把模型做得更大”上时，真正稀缺的是愿意绕开主流路径、去问一个不同问题的人。她创办的公司刚拿到 5000 万美元种子轮、估值约 10 亿美元，押注的方向却和巨头相反——不是更大的模型，而是会实时学习、持续进化的小模型。</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/kaggle-talk-title-card.jpg\" alt=\"Kaggle Conversations 对谈 Sara Hooker 的标题卡\">\n       </figure>\n       <h2>从”问题驱动”出发：她从不给自己贴”NLP 研究者”标签</h2>\n       <p>对谈从九年前两人初识的 2017 年讲起。那是深度学习浪潮之后、各大实验室开始把研究者集中起来”放手去做梦”的年代。Hooker 回忆，那时的 DeepMind 是”世界上绝无仅有的地方”。而在她看来，突破从来不是单一因素的结果，而是”你所处的生态、你身边的人，以及被允许做梦”三者的叠加。她说，今天我们似乎又站在了这样一个时刻——很多人在做梦，但更多的赌注压在了”纯粹的规模”上。</p>\n       <p>Hooker 把自己描述成一个”问题驱动”的人。她说，研究者分两种，一种会说”我只做图像”或”我是 NLP 研究者”，但这从来不是驱动她的东西。她早期既做计算机视觉，也做大量 NLP，后来又做多模态——领域并不重要，重要的是”我想回答什么问题”，以及”如果在这个问题上取得进展，它能不能转化为真实世界的影响”。这条主线贯穿了她从 Google Brain、DeepMind 到 Cohere，再到创办 Adaption Labs 的整个职业生涯。</p>\n       <h2>Aya 项目：3000 名贡献者，把语言覆盖翻了一倍</h2>\n       <p>Hooker 在 Cohere 主导的 Aya 项目，是这条”问题驱动”路线最典型的产物。公开报道显示，这个项目汇集了来自 119 个国家的约 3000 名计算机科学家，目标是把当时任何一个模型覆盖的语言数量翻倍，并且真正服务于世界各地的人。她坦言这个项目”相当艰巨”：互联网基本由高资源语言构成，其余语言大多是”翻译得很糟的版本”。而要让这件事成立，效率是核心——因为小数据学习、跨地域可用，恰恰是当前模型最脆弱的地方。</p>\n       <p>让她骄傲的远不止”语言数量翻倍”这个数字。她说，Aya 最特别的地方在于”它不仅产出一个想法，还建立了一个生态系统”——大量参与者直接进入博士项目，把研究方向延续了下去；还有不少意想不到的用途，比如有人用它来保存濒危古文字。”技术不只是你做了什么，而是人们怎么感受它，”Hooker 说，”如果你创造了一个突破，但人们觉得它对自己没有意义，那它就是一个孤立的突破。”这句”‘技术不只是你做了什么，而是人们怎么感受它'”,也成了整场对谈的题眼。</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/hooker-speaking-closeup.jpg\" alt=\"Sara Hooker 在 Kaggle 对谈中讲述 Aya 项目与效率研究\">\n       </figure>\n       <h2>“硬件彩票”：为什么好想法会被埋没 20 年</h2>\n       <p>2020 年，Hooker 提出了著名的”硬件彩票”（Hardware Lottery）概念：一个 AI 项目的成败，往往取决于它的想法是否契合当时的硬件，而不是想法本身有多优秀。她在对谈里回顾，从 1950 年代现代计算机科学诞生至今，几乎所有重大突破、以及所有被延迟的成功，都不是由研究者珍视的”想法”决定的——”我们其实几乎没有控制权”。</p>\n       <p>她举的例子是深度神经网络：反向传播早在 1988 年之前就被三位研究者各自独立发明过，Yann LeCun 在 1989 年把它和神经网络结合，但真正的突破要等到 2012 年——中间将近 20 年的停滞，就是”硬件彩票”在作祟。更值得警惕的是，她说”我们不仅没有变好，反而让它更糟了”：今天的硬件几乎都是为深度神经网络优化的，因为它们 99% 是矩阵乘法。任何需要 CPU 和 GPU 之间大量搬运、需要自适应计算的想法，”在当前硬件上都跑得很差”——而这些恰恰可能是未来。</p>\n       <h2>排行榜幻觉：当学术榜单成了资本游戏</h2>\n       <p>Hooker 认为同样重要的，是她和合作者发表的另一篇论文《排行榜幻觉》（The Leaderboard Illusion）。研究指出，当模型发布越来越依赖一个”人人投票”的开放竞技场时，生态从”所有人都围着几个透明基准”漂移到了一个”报喜压力巨大、激励扭曲”的状态：少数供应商用大量私有变体反复试错、占据榜单优势，而其他模型并没有同样的机会；还有人利用历史数据专门”练熟”了竞技场的题目分布。</p>\n       <p>“这表明我们不再是一个研究共同体了，”她说，”太多资本和关注度涌入这个领域，一个被包装成学术排行榜的东西，最终变得相当扭曲。”她由此论证，评测需要可信的第三方和正确的激励结构；而因为 eval 一旦开源就会被拿去训练，静态基准正在失效。她引用同事 Sesh Kapoor 为第一作者的论文，呼吁进入”开放世界评测”（open world evals）的时代——尤其对智能体，必须更多维度地理解可靠性和安全性，而不是围绕一个可以被”刷分”的静态榜单 hill climbing。</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/hooker-striped-shirt-portrait.jpg\" alt=\"Sara Hooker 在 Kaggle 对谈中阐述持续学习与界面观点\">\n       </figure>\n       <h2>“扩展的缓慢终结”：小模型为什么能赢大模型</h2>\n       <p>主持人问到她那篇《扩展的缓慢终结》（The Slow Death of Scaling）：既然小模型常常在同一任务上超越大模型，为什么行业还在往曼哈顿规模的数据中心砸钱？Hooker 的回答很辩证。她说，Transformer 已经饱和——过去十年我们”几乎像硬件设计师一样，只顾着塞晶体管”；而现在大部分创新转向”如何用这个模型与世界互动”，这是一个完全不同的问题集，”最好的配方”重新比”谁有最多 GPU”更重要。</p>\n       <p>但她并不认为数据中心建设是非理性的。”即便你能用更小的模型解决问题，如果使用它的人足够多，你在测试时的推理负载也会大得多，”她解释道，创新的计算类型已经从训练转移到了测试时。真正的关键在于：前沿实验室”靠把模型做得超大”获得的那种不成比例的优势，正在消失。”所有赌注都取消了，”她说，”这就是为什么你会看到这么多逆向押注——人们意识到，我们没法再只靠训练最大的模型取胜了。”</p>\n       <h2>Adaption Labs：让模型实时学习，取消”提示杂技”</h2>\n       <p>2025 年，Hooker 与前 Cohere 推理计算负责人 Sudip Roy 联合创办 Adaption Labs，核心押注是”模型应当持续学习”。她给出的最简单版本是：如何避免”单体模型”（monolithic models）。人们直觉上认同两件事——不应该给每个人发同一个模型；如果这么做，对难题和易题用同一个模型会极其低效。Adaption 要做的，就是训练模型在看到新数据时实时调整、改变行为。技术实现上，他们做的是”无梯度学习”（gradient-free learning）：可以改变权重，但不用梯度学习——因为能否持续学习，很大程度上取决于你多快能与环境交互、多快让用户看到行为变化。</p>\n       <p>这也解释了她对”提示工程”（prompt engineering）的著名批评——她称之为”提示杂技”（prompt acrobatics）。”它被吹捧成一门学科，甚至有正式指南，”她说，”但我认为这只是底层问题的创可贴：人们对 AI 没有多少控制权。”她把”消除提示工程的进展”看作一个信号——它说明我们是否正在交付”能自动适应用户期望行为”的模型。她希望用更有意义的工具取代”读 fortune cookie 式”的玄学，”如果你要提供更强大的杠杆，它必须极其高效：让用户对模型行为有更多控制，又不必等那么久。”</p>\n       <h2>全球招聘与”最被低估的想法”：界面</h2>\n       <p>对谈最后，主持人问她什么是当今 AI 领域”最被低估的想法”。Hooker 的回答出人意料又顺理成章：是”界面”（interface）。”计算机科学家的职责范围将越来越多地包含界面，而这在过去被视为 HCI——一个人机交互的分支领域，”她说，”现在模型要与真实世界互动，你就必须关心它们如何互动。”她还强调了效率的隐藏价值：模型探索得越快，就能从世界学到越多，而人们还没有真正理解这一点为何如此重要。</p>\n       <p>从 Aya 的 3000 名贡献者，到 Adaption Labs 的 5000 万美元反规模押注，Hooker 一直在做同一件事：在所有人沿着同一条路径狂奔时，去问”是不是有一条不同的路”。当被问到这些逆向观点是否仍属少数派时，她承认组织惯性是原因——如果你押注规模十年，整个科研结构都围绕它搭建了。而她选择押注的，是那个”更好的配方”终将再次胜出的时代。</p>\n       <h2>与 Kaggle 办黑客松：一个人提交 129 个数据集</h2>\n       <p>社区始终是 Hooker 工作的主线。她与 Kaggle 联合举办了”未绘制数据挑战赛”（Uncharted Data Challenge），作为 Adaption Labs 的第一次社区互动。她解释，这个挑战赛围绕”自适应数据”展开——去发现那些还不存在、或藏在长尾里的数据，把一堆没被整理、埋在文件夹里的东西，变成 AI 系统能看见的数据。”大多数模型非常擅长常见的东西，非常不擅长不常见的东西，”她说，而持续学习的意义，正是适应未知、驾驭不确定性。她选择 Kaggle，还因为公司”从第一天起就是全球优先”，而 Kaggle 支持世界各地的建设者。</p>\n       <p>结果出乎她的意料。参赛作品里有大量医疗数据、农业数据集，竞争激烈、热情高涨，邮件源源不断。更让她意外的是，由于整套流程”自助、极快”——她的联合创始人 Sudip Roy 擅长基础设施与系统，开发者可以当天适配数据、当天拿回结果——人们开始把数据集跑一遍、优化、再跑一遍，前后对比分数，”从 D 到 B”，再把优化后的数据集放回去。有人创下了一个人提交 129 个数据集的纪录。”这很大程度上是因为它太快了，”Hooker 说，”当某件事变快，人们会尝试更多次，策略也更有趣，因为做错的代价变低了。”这正是他们把效率放在首位的信号：速度真的加速了人们探索不同的东西。</p>\n      </div>\n      <footer aria-label=\"条目 meta\">\n       <span><span></span><a href=\"https://aicrunchx.com/cn/archives/category/ai-inference\" rel=\"category tag\">AI Inference</a></span> <span><span></span><a href=\"https://aicrunchx.com/cn/archives/tag/adaption\" rel=\"tag\">Adaption</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/cohere\" rel=\"tag\">Cohere</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/sara-hooker\" rel=\"tag\">Sara Hooker</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/sudip-roy\" rel=\"tag\">Sudip Roy</a></span>\n       <nav id=\"nav-below\" aria-label=\"文章\">\n        <div>\n         <span></span><span><a href=\"https://aicrunchx.com/cn/archives/6920\" rel=\"prev\">Grok Build 101：把工作交出去，把判断留给自己</a></span>\n        </div>\n        <div>\n         <span></span><span><a href=\"https://aicrunchx.com/cn/archives/6935\" rel=\"next\">基准饱和太快，DeepMind评测团队给出三条标准</a></span>\n        </div>\n       </nav>\n      </footer>\n     </div>\n    </article>\n    <div>\n     <div id=\"comments\">\n      <div id=\"respond\">\n       <h3 id=\"reply-title\">发表评论 <small></small></h3>\n       <form action=\"https://aicrunchx.com/cn/wp-comments-post.php\" method=\"post\" id=\"commentform\">\n        <p></p>\n        <p><label for=\"wp-comment-cookies-consent\">在此浏览器中保存我的显示名称、邮箱地址和网站地址，以便下次评论时使用。</label></p>\n        <p></p>\n       </form>\n      </div>\n      <!-- #respond -->\n     </div>\n     <!-- #comments -->\n    </div>\n   </main>\n  </div>\n  <div id=\"right-sidebar\">\n   <div>\n    <aside id=\"block-2\">\n     <form role=\"search\" method=\"get\" action=\"https://aicrunchx.com/cn/\">\n      <label for=\"wp-block-search__input-1\">搜索</label>\n      <div></div>\n     </form>\n    </aside>\n    <aside id=\"block-3\">\n     <div>\n      <div>\n       <h2>近期文章</h2>\n       <ul>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6953\">「品味才是稀缺品」：HashiCorp联创谈判断力</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6952\">「数据是算力乘数」：Datology的反数据墙论</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6951\">「冲突不在代码在意图」：Tessl论并发交付</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6950\">「AI治理是定时炸弹」：Kong CEO谈连接层</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6937\">多智能体评测：复杂度和风险一起指数级上升</a></li>\n       </ul>\n      </div>\n     </div>\n    </aside>\n    <aside id=\"block-4\">\n     <div>\n      <div>\n       <h2>近期评论</h2>\n       <div>您尚未收到任何评论。</div>\n      </div>\n     </div>\n    </aside>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Sara Hooker 通过 Aya 项目、硬件彩票论述及 Adaption Labs 的持续学习布局，反向押注小模型与界面驱动，挑战行业规模主义，展示逆向思考的独特价值。",
+  "oneSentenceSummary": "Sara Hooker 通过 Aya 项目、硬件彩票论述及 Adaption Labs 的持续学习布局，反向押注小模型与界面驱动，挑战行业规模主义，展示逆向思考的独特价值。",
+  "summary": "本文聚焦 Sara Hooker 的逆向押注路径：她坚持从问题出发而非标签化研究，主导 Aya 项目汇聚 3000 名贡献者提升语言覆盖；提出硬件彩票论指出突破常受制于硬件；发表《排行榜幻觉》警惕评测扭曲；并在 Adaption Labs 押注持续学习与界面设计，反对行业纯粹追求模型规模扩张。",
+  "mainPoints": [
+    {
+      "point": "问题驱动的研究方法打破学科边界",
+      "explanation": "Hooker 不以 NLP 或计算机视觉为标签，而是聚焦具体问题及其真实世界影响，贯穿其在 Google Brain、DeepMind、Cohere 到 Adaption Labs 的整个职业轨迹。"
+    },
+    {
+      "point": "Aya 项目实现跨语言生态系统构建",
+      "explanation": "项目汇集 3000 名来自 119 国的贡献者，将语言覆盖翻倍，产出不仅是模型，更是推动博士研究延续和濒危古文字保存的生态系统。"
+    },
+    {
+      "point": "硬件彩票与排行榜幻觉揭示 AI 发展瓶颈",
+      "explanation": "硬件彩票指出 AI 突破常受制于硬件契合度，排行榜幻觉警示评测机制被资本扭曲，呼吁开放世界评测以应对智能体可靠性挑战。"
+    },
+    {
+      "point": "持续学习与界面设计是小模型胜出的关键",
+      "explanation": "Adaption Labs 的无梯度学习技术使模型能实时适应新数据，消除提示杂技，强调界面在模型与真实世界互动中的核心作用。"
+    },
+    {
+      "point": "效率驱动的社区实践加速 AI 探索",
+      "explanation": "通过 Kaggle 联合举办的「未绘制数据挑战赛」，实现数据集自助化快速适配，速度提升激发更多样化探索，体现了效率价值的重要性。"
+    }
+  ],
+  "keyQuotes": [
+    "技术不只是你做了什么，而是人们怎么感受它",
+    "硬件彩票「概念阐释了 AI 突破常受制于硬件契合度而非想法本身",
+    "当模型发布越来越依赖一个'人人投票'的开放竞技场时，生态从'所有人都围着几个透明基准'漂移到了一个'报喜压力巨大、激励扭曲'的状态",
+    "Transformer 已经饱和------过去十年我们'几乎像硬件设计师一样，只顾着塞晶体管'；而现在大部分创新转向'如何用这个模型与世界互动'",
+    "界面是当今 AI 领域最被低估的想法"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 工程",
+    "AI 编程",
+    "AI 产品与应用",
+    "AI 安全与对齐"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 16,
+  "score": 86,
+  "wordCount": 3816,
+  "domain": "aicrunchx.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d2b1011e4e",
+  "sourceName": "AICrunchX",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1797297861000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-15 09:24:21"
+}

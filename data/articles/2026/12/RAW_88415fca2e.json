@@ -1,0 +1,56 @@
+{
+  "id": "RAW_88415fca2e",
+  "title": "Azure DevOps 集成登陆 GitHub Copilot 应用",
+  "url": "https://www.infoq.com/news/2026/12/azure-devops-copilot/",
+  "date": "2026-12-15 17:00:00",
+  "author": "Matt Saunders",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div>\n   <p>Microsoft has announced the public preview of Azure DevOps integration in the GitHub Copilot app, extending the coding agents in GitHub's desktop application to teams whose repositories live in Azure Repos. Writing on the <a href=\"https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/\">Azure DevOps blog</a>, Dan Hellem, product manager for Azure DevOps, said the integration lets agent sessions work directly with Azure DevOps repositories, covering branch creation, code changes, commits and pull requests.</p>\n   <p>The Copilot app is a standalone desktop application for delegating coding tasks to AI agents. InfoQ covered its <a href=\"https://www.infoq.com/news/2026/06/github-copilot-app/\">technical preview in June</a>, when GitHub presented the app as a control centre for parallel agent work, with each session isolated in its own git worktree. Until now the app supported GitHub-hosted repositories only. The new integration applies the same session model to Azure Repos.</p>\n   <p>Within the preview, the workflow starts by connecting an Azure Repos repository to the app, as the <a href=\"https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/\">announcement explains</a>. From there a developer can ask an agent to explore the codebase, implement a change, fix a bug, or open a pull request, and several sessions can run at the same time so that different tasks progress in parallel. The app also provides a place to review code, add comments and manage pull requests.</p>\n   <p>The element with the widest reach is Agent Merge. Hellem describes it as a feature under which agents <a href=\"https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/\">\"can monitor pull requests, address review comments, resolve CI issues, and automatically merge changes when they're ready.\"</a> The <a href=\"https://github.blog/changelog/2026-11-17-github-copilot-app-microsoft-ignite-releases\">GitHub changelog</a> adds that a reviewer can click Fix on a review comment to have an agent address it, and that agent merge completes the pull request once Azure DevOps checks and policies pass.</p>\n   <p><img alt=\"Agent Merge within the Copilot App\" data-src=\"https://www.infoq.com/news/2026/12/azure-devops-copilot/news/2026/12/azure-devops-copilot/en/resources/1ca-pr-1797019034289.webp\" src=\"https://res.infoq.com/news/2026/12/azure-devops-copilot/en/resources/1ca-pr-1797019034289.webp\" rel=\"share\"></p>\n   <p>Enabling the integration is a manual step. Hellem directs users to Settings, then Experimental, to turn it on, and recommends also adding the Azure DevOps Remote MCP Server from the Customize menu. InfoQ reported in August that the <a href=\"https://www.infoq.com/news/2026/08/azure-devops-remote-mcp-ga/\">Remote MCP Server reached general availability</a>, offering a hosted endpoint into work items, pull requests, repositories and pipelines for AI assistants.</p>\n   <p>The announcement was made as one of a wider set of releases around Microsoft Ignite. Rajesh Ramamurthy, principal director of product, <a href=\"https://devblogs.microsoft.com/devops/azure-devops-and-github-start-your-agentic-journey-where-you-are/\">wrote on the Azure DevOps blog</a> that the company is bringing \"more of that agentic experience to Azure DevOps teams who keep their code in Azure Repos\". Copilot Code Review for Azure DevOps reached <a href=\"https://www.infoq.com/news/2026/09/copilot-code-review-azure-repos/\">general availability in September</a>, and Copilot Autofix for GitHub Advanced Security entered <a href=\"https://www.infoq.com/news/2026/06/azuredevops-copilot-autofix/\">public preview in June</a>. InfoQ's <a href=\"https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap/\">recap of Ignite</a> described the app as taking Azure DevOps repositories through to merge.</p>\n   <p>The documentation carries caveats that enterprise teams should consider carefully. The integration is disabled by default, and the <a href=\"https://docs.github.com/en/copilot/how-tos/github-copilot-app/manage-azure-devops-work\">GitHub docs</a> state that there is no setting to restrict it to selected repositories and no separate audit log. Actions appear in Azure DevOps under the signed-in user's name, and cloud sessions are not available for Azure DevOps repositories.</p>\n   <p>The documentation also explains what artifacts actually reach the LLM. Azure DevOps content returned to the agent can include private code, pull request descriptions and diffs, review comments and excerpts from build logs, and that content is retained in local session history. Ramamurthy's post notes that GitHub Enterprise Cloud licenses include Azure DevOps Basic usage rights, and that GitHub Enterprise Cloud now includes GitHub Copilot access at no additional seat charge, with AI usage billed separately through AI credits.</p>\n   <p>Reaction to the announcement itself has been cautious. James Snape <a href=\"https://devblogs.microsoft.com/devops/azure-devops-integration-with-the-github-copilot-app-public-preview/\">commented on the blog</a> that the integration \"doesn't seem to work for DevOps orgs where you are a B2B guest. It can't find projects and orgs.\" The gap had been visible since May, when Reddit user Lacutis <a href=\"https://www.reddit.com/r/GithubCopilot/comments/1td3neh/github_copilot_app_is_now_available_in_technical/\">responded to the app's technical preview</a> with a quote of GitHub's line that \"Your work already lives in GitHub\", adding: \"Except for those of us working from Azure DevOps.\"</p>\n   <p>Hellem closes by inviting feedback through issues in the <a href=\"https://github.com/github/app\">Copilot app's GitHub repository</a>. For teams that standardised on Azure Repos, the preview offers a way to evaluate agent-driven development without migrating repositories, and the planned work item and Projects support will show whether the app can cover the planning side as well as the code.</p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "微软宣布在 GitHub Copilot 应用中公开预览 Azure DevOps 集成功能，让编程智能体能够直接使用 Azure Repos 创建分支、修改代码、提交更改并创建拉取请求。",
+  "oneSentenceSummary": "微软宣布在 GitHub Copilot 应用中公开预览 Azure DevOps 集成功能，让编程智能体能够直接使用 Azure Repos 创建分支、修改代码、提交更改并创建拉取请求。",
+  "summary": "GitHub Copilot 应用是一款独立的桌面应用，可将编程任务委派给 AI 智能体。现在，该应用已支持与 Azure DevOps 集成。此次公开预览允许智能体与 Azure Repos 交互，并提供并行会话执行、代码审查和自动合并等功能。该集成需要手动启用；要获得更完整的功能，还可使用 Azure DevOps Remote MCP Server。",
+  "mainPoints": [
+    {
+      "point": "GitHub Copilot 应用现已集成 Azure DevOps，智能体可以使用 Azure Repos。",
+      "explanation": "开发者可以通过 Copilot 应用中的智能体会话管理 Azure DevOps 代码仓库，包括创建分支、修改代码和创建拉取请求。"
+    },
+    {
+      "point": "该集成支持并行运行智能体会话。",
+      "explanation": "多个智能体会话可以同时运行，从而并行处理代码库中的不同任务或功能。"
+    },
+    {
+      "point": "新增 Agent Merge 功能。",
+      "explanation": "Agent Merge 可让智能体监控拉取请求、处理审查意见、解决 CI 问题，并在满足条件后自动合并更改。"
+    },
+    {
+      "point": "该集成需要手动启用和配置。",
+      "explanation": "用户必须在应用设置中启用集成；为充分使用相关功能，建议添加 Azure DevOps Remote MCP Server。"
+    }
+  ],
+  "keyQuotes": [
+    "该集成让智能体会话能够直接使用 Azure DevOps 代码仓库，涵盖创建分支、修改代码、提交更改和创建拉取请求。",
+    "Copilot 应用是一款独立的桌面应用，可将编程任务委派给 AI 智能体。",
+    "Agent Merge 可让智能体监控拉取请求、处理审查意见、解决 CI 问题，并在更改准备就绪后自动合并。"
+  ],
+  "tags": [
+    "编程与工程",
+    "云原生 / DevOps",
+    "代码质量",
+    "科技新闻",
+    "AI Agent"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 3,
+  "score": 83,
+  "wordCount": 683,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797325200000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-15 17:00:00"
+}

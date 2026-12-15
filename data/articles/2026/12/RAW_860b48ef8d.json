@@ -1,0 +1,62 @@
+{
+  "id": "RAW_860b48ef8d",
+  "title": "「品味才是稀缺品」：HashiCorp 联创谈判断力",
+  "url": "https://aicrunchx.com/cn/archives/6953",
+  "date": "2026-12-15 10:02:14",
+  "author": "Gavin",
+  "siteName": "AICrunchX",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"primary\">\n   <main id=\"main\">\n    <article id=\"post-6953\" itemtype=\"https://schema.org/CreativeWork\" itemscope>\n     <div>\n      <div>\n       <img src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/mitchell-hashimoto-peterman-pod.png\" alt=\"\" itemprop=\"image\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/mitchell-hashimoto-peterman-pod.png 790w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/mitchell-hashimoto-peterman-pod-300x222.png 300w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/mitchell-hashimoto-peterman-pod-768x569.png 768w\" sizes=\"(max-width: 790px) 100vw, 790px\">\n      </div>\n      <header>\n       <div>\n        <span><time datetime=\"2026-12-15T10:02:14+08:00\" itemprop=\"datePublished\">2026年12月15日</time></span> <span>作者 <span itemprop=\"author\" itemtype=\"https://schema.org/Person\" itemscope><a href=\"https://aicrunchx.com/cn/archives/author/admin\" title=\"查看Gavin发表的所有文章\" rel=\"author\" itemprop=\"url\"><span itemprop=\"name\">Gavin</span></a></span></span>\n       </div>\n      </header>\n      <div itemprop=\"text\">\n       <p>Ryan Peterman 在《The Peterman Pod》里问了 Mitchell Hashimoto 一个所有工程师都关心的问题：模型都这么强了，你还读代码、还写代码吗？Hashimoto 的回答是”读，也写，但大幅减少了”——这并不是一个非黑即白的开关，而是一条建立在”规格清晰度与可验证性”上的光谱。作为 HashiCorp 的联合创始人、Vagrant/Terraform/Consul/Vault 的缔造者，以及终端模拟器 Ghostty 和新工具 Rex 的作者，Hashimoto 在这场 2026 年 12 月的对谈里，把”AI 时代怎样才算一个好工程师”拆成了几个非常具体的判断：品味、验证、判断力校准，以及一种他称之为”AI 精神病”的失控状态。</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/mitchell-hashimoto-peterman-pod.png\" alt=\"Mitchell Hashimoto 在技术大会舞台演讲\">\n        <figcaption>HashiCorp 联创 Mitchell Hashimoto 谈 AI 时代的工程师判断力</figcaption>\n       </figure>\n       <h2>品味是稀缺品：生产变得廉价，判断变得昂贵</h2>\n       <p>理解 Hashimoto 的工程师观，绕不开他反复讲的”品味”（taste）。他在《Defining Taste》一文里给出的定义是：品味是在没有客观指标的地方，持续做出高质量定性判断的能力。它很难被创造，但成果极易被复制——一旦有人做出一个有品味的决定，别人几乎立刻就能照抄。常见的反驳是”看，我这么容易就复制了你的作品”，但 Hashimoto 的反驳更锋利：你之所以能复制，是因为先有人做出了值得复制的东西。品味的价值恰恰在于它定义了别人选择复制什么。当把想法变成现实的成本急剧下降，生产正在被快速商品化，而品味反而成为关键分野。在他看来，”创造定性上全新的判断”目前仍是人类独有的能力。</p>\n       <p>这也解释了他对模型的评价。他点名 Fable 和 Opus 这类模型”技术上非常资深，却缺乏对用户和现实权衡的共情”——它们倾向用难以配置、增加上手步骤的方式解决问题，像非黑即白的学术思维，而真实工程是灰色的。工具的产出可以复制，但”该往哪个方向做”的判断不行。他把这种判断力视为工程师在 AI 时代最不该外包的东西。</p>\n       <h2>验证光谱：什么时候可以不读代码，什么时候必须逐行看</h2>\n       <p>“还读代码吗”这个问题，Hashimoto 用一条光谱来回答，而不是一个固定规则。分界线是规格是否清晰、结果是否容易验证。Rex 的 Swift 绑定他不逐行审阅，因为它可以和已经评审过的参考实现、以及 Ghostty 的行为对齐验证；beta 阶段约 10 万用户，绑定相关的 bug 率很低。即便出问题，那些 bug 在参考实现里也存在，修正参考实现、重跑自动修复就解决了。但像 LibGhostty 这类底层代码，他会全部审阅，因为 AI 写的代码”几乎每次都能找出一个逻辑问题”——他口头给的说法是”命中率接近 100%”。常见的问题和人会犯的错一模一样：重复劳动、忘了 Windows、用特判绕过 bug 而不是解决根因。</p>\n       <p>这个区分的关键在于：不是”用不用 AI”，而是”这段代码的可验证性有多高”。规格清晰、有测试、有参考实现的部分，可以放心交给机器再验证结果；规格模糊、底层、没有明确对错标准的部分，就必须人盯着。他把这看成一种学习性的委派——就像优秀的管理者知道哪些事必须亲自关注，哪些可以交出去。”AI 正迫使每个人变成管理者，而成为管理者是一个学习过程。”</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/mitchell-hashimoto-interview-closeup.jpg\" alt=\"Mitchell Hashimoto 在 HashiConf 舞台（Vault/Terraform 标志前）\">\n        <figcaption>Hashimoto 把「AI 精神病」定义为判断校准的丧失</figcaption>\n       </figure>\n       <h2>“AI 精神病”：失去校准的团队</h2>\n       <p>对谈里最独特的概念，是 Hashimoto 说的”AI 精神病”（AI psychosis）。它不是某种玄学，而是判断校准的丧失：团队误判了平均恢复时间（MTTR）和平均故障间隔（MTBF）之间的权衡，过度追求”做出来”而不是”做得好”，被发版冲昏头脑，以为 demo 里跑起来的垃圾代码就等于质量。他把这种状态看作一种集体性的判断失准——速度带来的兴奋掩盖了质量成本，而真正专业的工程判断，恰恰要在没人盯着的时候依然守住标准。</p>\n       <p>他对”AI slop”（未经审阅的粗制滥造代码）的态度因此显得很辩证。在概念验证和 demo 阶段，slop 是好事：以前要花三周的东西现在立刻能做出来，快速验证想法非常有价值。但真正交付给用户的生产代码，需要更多时间和审阅。他把它概括为”用速度换掉一次性工作，但不降低已交付系统的标准”。换句话说，AI 值得被用在那些本来就会被扔掉的地方，而不是用在需要长期维护的地方——这条界线，靠的仍然是人的判断。</p>\n       <h2>软件工厂与对抗式评审：结果容易，结果机器很难</h2>\n       <p>Hashimoto 描述了自己的当前工作流：一个”软件工厂”。编排器把大任务拆成人类可评审的提交单元，调度几十个智能体跨 Mac、Windows、Linux、FreeBSD 机器并行工作；被接受的产出再经过对抗式评审后才合并。他的判断很清醒：AI 让”单个结果”变得容易，但构建一台能持续产出高质量软件的”结果机器”仍然很难。这句话和很多人”有了 AI 就不需要工程流程”的乐观形成了鲜明对照——流水线、评审、验证这些工程纪律，不但没有过时，反而因为产量放大而更重要。</p>\n       <p>他还提出”环境中工程化防错”（Harness Engineering）的概念：每当你发现智能体犯了某个错误，就花时间改造环境，让它永远不再犯同样的错。做法包括在 AGENTS.md 里记录智能体的错误模式、编写验证工具让它自我检查。这与他 2026 年 2 月博客《My AI Adoption Journey》里的表述一致：”任何时候你发现智能体犯错，就花时间设计一个解决方案，让这个错误不再发生。”同期 OpenAI 的类似实验让这个词成了行业术语，但 Hashimoto 的版本更强调”把每一次教训固化进环境”，而不是依赖提示词。</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/mitchell-hashimoto-ghostty-terminal-demo.jpg\" alt=\"Mitchell Hashimoto 肖像（Code Story 播客）\">\n        <figcaption>Hashimoto 选择把 Ghostty 迁到 Tangled 自托管，自己掌握可用性</figcaption>\n       </figure>\n       <h2>离开 GitHub：把可用性握在自己手里</h2>\n       <p>对谈中还谈到 Ghostty 为什么迟迟不从 GitHub 迁走、最终又决定离开。Hashimoto 给出的理由很实际：GitHub 每周都会出现故障，阻塞发版，而他更愿意在 Tangled 上自托管、自己掌握可用性。这个决定和他对”拥有”的偏好一脉相承——无论是模型、代码托管还是工具链，他倾向于把关键的东西攥在自己手里，而不是把命运交给一个自己控制不了的平台。他也谈到重返个人贡献者（IC）角色，是为了产品质量而不是权力；第二次接受风险投资，看中的是信号作用、坦诚的挑战和员工的财务上行空间。这些选择串起来，是一个成熟工程领导者对”什么值得牢牢握住”的持续判断。</p>\n       <h2>开源从”默认信任”转向”默认拒绝”</h2>\n       <p>对谈里另一个引发讨论的观点，是开源治理的变化。Hashimoto 认为开源正在从”默认信任”转向”默认拒绝”——因为 AI 让制造”看起来合理、实际错误”的贡献变得极其容易。这不是空谈：Ghostty 官方仓库的 CONTRIBUTING.md 写明了担保人（vouch）制度，首次贡献者须先申请、由维护者输入 !vouch 批准后才能提 PR，未获担保的 PR 会被自动关闭；另有公开的”谴责”（denouncement）名单，反复提交低质量工作的人会被加入，其他信任维护者判断的项目也能自动屏蔽。AI_POLICY.md 要求披露所用工具与程度、禁止 AI 生成媒体、要求提交者能解释所有边界情况，并直言”问题是用 AI 的人，不是工具”。这些规则只约束外部贡献者，维护者豁免——因为他认为维护者已经用行动证明了自己能运用好判断。</p>\n       <h2>给新工程师的建议：第一性原理，以及把”驱动智能体”练到极致</h2>\n       <p>Hashimoto 选 Zig 而不是 Rust，是个人偏好；他认为 LLM 让语言选择的重要性进一步下降，因为学习和切换语言都更快了。但有个例外：经验不足的开发者应该偏向生态大、训练数据多的语言。更基础的东西是计算机、硬件、网络和操作系统的第一性原理。他在招聘中发现，招到的最好工程师背景往往”很普通”——没有社交媒体、没有 GitHub 贡献图、朝九晚五、晚上不写代码，上下文切换最少的人往往最优秀。他借《星际争霸》这类策略游戏理解”全局与局部”（macro/micro）的差异，认为技术天赋与社交能力结合最好，单腿走路会尴尬。</p>\n       <p>他还提到一个容易被忽略的细节：每天结束前花三十分钟启动智能体做调研、比较库、分诊；关掉桌面通知；先自己手工做一遍，再让智能体独立做一遍，以此摸清它的能力边界；每天早上先看智能体的分诊结果，再进入深度工作。这些习惯说明，所谓”驱动智能体”并不是把任务扔出去就不管，而是一种需要刻意练习、不断校准的工作方式。你得知道它在哪里可靠、在哪里会翻车，才能达到那种”可以放心不读代码”的验证状态。</p>\n       <p>节目末段的主题标题就是”判断最重要”（Judgment Matters Most）。他给新工程师的建议可以浓缩成两条：理解计算机、网络、操作系统的第一性原理；并且把”驱动 AI 智能体”练到非常擅长。这两条看似一旧一新，其实指向同一件事——当你知道系统会怎样真正运作，你才有能力判断智能体给出的结果到底对不对。在一个生产变得廉价、品味变得昂贵的时代，这或许正是工程师还能牢牢握住的那部分价值。</p>\n      </div>\n      <footer aria-label=\"条目 meta\">\n       <span><span></span><a href=\"https://aicrunchx.com/cn/archives/category/ai-agents\" rel=\"category tag\">AI Agents</a></span> <span><span></span><a href=\"https://aicrunchx.com/cn/archives/tag/anthropic\" rel=\"tag\">Anthropic</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/ghostty\" rel=\"tag\">Ghostty</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/github\" rel=\"tag\">GitHub</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/hashicorp\" rel=\"tag\">HashiCorp</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/mitchell-hashimoto\" rel=\"tag\">Mitchell Hashimoto</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/openai\" rel=\"tag\">OpenAI</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/tangled\" rel=\"tag\">Tangled</a></span>\n       <nav id=\"nav-below\" aria-label=\"文章\">\n        <div>\n         <span></span><span><a href=\"https://aicrunchx.com/cn/archives/6952\" rel=\"prev\">「数据是算力乘数」：Datology的反数据墙论</a></span>\n        </div>\n       </nav>\n      </footer>\n     </div>\n    </article>\n    <div>\n     <div id=\"comments\">\n      <div id=\"respond\">\n       <h3 id=\"reply-title\">发表评论 <small></small></h3>\n       <form action=\"https://aicrunchx.com/cn/wp-comments-post.php\" method=\"post\" id=\"commentform\">\n        <p></p>\n        <p><label for=\"wp-comment-cookies-consent\">在此浏览器中保存我的显示名称、邮箱地址和网站地址，以便下次评论时使用。</label></p>\n        <p></p>\n       </form>\n      </div>\n      <!-- #respond -->\n     </div>\n     <!-- #comments -->\n    </div>\n   </main>\n  </div>\n  <div id=\"right-sidebar\">\n   <div>\n    <aside id=\"block-2\">\n     <form role=\"search\" method=\"get\" action=\"https://aicrunchx.com/cn/\">\n      <label for=\"wp-block-search__input-1\">搜索</label>\n      <div></div>\n     </form>\n    </aside>\n    <aside id=\"block-3\">\n     <div>\n      <div>\n       <h2>近期文章</h2>\n       <ul>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6953\">「品味才是稀缺品」：HashiCorp联创谈判断力</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6952\">「数据是算力乘数」：Datology的反数据墙论</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6951\">「冲突不在代码在意图」：Tessl论并发交付</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6950\">「AI治理是定时炸弹」：Kong CEO谈连接层</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6937\">多智能体评测：复杂度和风险一起指数级上升</a></li>\n       </ul>\n      </div>\n     </div>\n    </aside>\n    <aside id=\"block-4\">\n     <div>\n      <div>\n       <h2>近期评论</h2>\n       <div>您尚未收到任何评论。</div>\n      </div>\n     </div>\n    </aside>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "HashiCorp 联创 Mitchell Hashimoto 在《The Peterman Pod》中阐述 AI 时代工程师的核心竞争力在于「品味」与判断力，提出「AI 精神病」概念，强调在生产变廉、判断变贵的时代，人类对「该往哪个方向做」的判断仍是不可复制的稀缺价值。",
+  "oneSentenceSummary": "HashiCorp 联创 Mitchell Hashimoto 在《The Peterman Pod》中阐述 AI 时代工程师的核心竞争力在于「品味」与判断力，提出「AI 精神病」概念，强调在生产变廉、判断变贵的时代，人类对「该往哪个方向做」的判断仍是不可复制的稀缺价值。",
+  "summary": "本文聚焦 HashiCorp 联合创始人 Mitchell Hashimoto 在《The Peterman Pod》中的观点：AI 时代的工程师核心竞争力从「写代码」转向「判断力」与「品味」。Hashimoto 定义「品味」为在无客观指标下持续做出高质量定性判断的能力，这种判断决定了他人选择复制什么。他指出，AI 让「做出来」变得容易，但「做得好」仍需人类判断。文章阐释了「AI 精神病」概念——团队因过度追求速度而失去判断校准，误判 MTTR 与 MTBF 权衡。Hashimoto 描述了自己的「软件工厂」工作流：编排器拆解任务，调度智能体并行工作，接受产出后经对抗式评审合并。他强调工程纪律（流水线、评审、验证）因产量放大而更重要。文章还探讨了 Ghostty 迁离 GitHub 的实际考量、开源治理从「默认信任」转向「默认拒绝」的趋势，以及给新工程师的建议：掌握计算机、网络、操作系统的第一性原理，并把「驱动 AI 智能体」练到极致。",
+  "mainPoints": [
+    {
+      "point": "品味是 AI 时代工程师最稀缺的竞争力",
+      "explanation": "在「生产变廉、判断变贵」的时代，品味定义了他人选择复制什么，AI 可以复制结果，但无法复制「该往哪个方向做」的判断，这种创造性判断仍是人类独有能力。"
+    },
+    {
+      "point": "「AI 精神病」是判断校准的丧失",
+      "explanation": "团队因过度追求「做出来」而忽视「做得好」的质量标准，误判 MTTR 与 MTBF 权衡，被发版冲昏头脑，以为 demo 中的代码就等于质量，这是一种集体性的判断失准。"
+    },
+    {
+      "point": "软件工厂工作流通过编排与对抗式评审实现高质量产出",
+      "explanation": "编排器将大任务拆解为可评审的提交单元，调度数十个智能体跨平台并行工作，接受产出后经对抗式评审合并，AI 让「单个结果」变得容易，但构建持续产出高质量软件的「结果机器」仍需工程纪律。"
+    },
+    {
+      "point": "开源治理正从「默认信任」转向「默认拒绝」",
+      "explanation": "AI 让制造「看起来合理、实际错误」的贡献变得极其容易，因此 Ghostty 在 CONTRIBUTING.md 中设立担保人制度，首次贡献者需经维护者 !vouch 批准才能提 PR，未获担保的 PR 自动关闭，反之亦然。"
+    },
+    {
+      "point": "工程师应掌握第一性原理并练就驱动 AI 智能体的能力",
+      "explanation": "理解计算机、硬件、网络和操作系统的第一性原理，才能判断 AI 智能体给出的结果是否可靠。每天结束前练习启动智能体做调研，关掉桌面通知，先手工再让 AI 独立，以此摸清能力边界，达到「可以放心不读代码」的验证状态。"
+    }
+  ],
+  "keyQuotes": [
+    "所谓「品味」，是在没有客观指标的地方，持续做出高质量定性判断的能力。",
+    "当把想法变成现实的成本急剧下降，生产正在被快速商品化，而品味反而成为关键分野。",
+    "「AI 精神病」是判断校准的丧失：团队误判了平均恢复时间（MTTR）和平均故障间隔（MTBF）之间的权衡，过度追求「做出来」而不是「做得好」。",
+    "AI 让「单个结果」变得容易，但构建一台能持续产出高质量软件的「结果机器」仍然很难。",
+    "开源正在从「默认信任」转向「默认拒绝」，因为 AI 让制造「看起来合理、实际错误」的贡献变得极其容易。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI Agent",
+    "AI 编程",
+    "决策思维",
+    "创始人故事"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 15,
+  "score": 86,
+  "wordCount": 3553,
+  "domain": "aicrunchx.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d2b1011e4e",
+  "sourceName": "AICrunchX",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1797300134000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-15 10:02:14"
+}

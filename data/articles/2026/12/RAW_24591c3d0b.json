@@ -1,0 +1,62 @@
+{
+  "id": "RAW_24591c3d0b",
+  "title": "Cognition：把 Devin 当第二大脑，告别肉身中继",
+  "url": "https://aicrunchx.com/cn/archives/6919",
+  "date": "2026-12-15 08:24:05",
+  "author": "Gavin",
+  "siteName": "AICrunchX",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"primary\">\n   <main id=\"main\">\n    <article id=\"post-6919\" itemtype=\"https://schema.org/CreativeWork\" itemscope>\n     <div>\n      <div>\n       <img src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/cognition-engineer-stage-talk.jpg\" alt=\"\" itemprop=\"image\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/cognition-engineer-stage-talk.jpg 1280w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/cognition-engineer-stage-talk-300x169.jpg 300w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/cognition-engineer-stage-talk-1024x576.jpg 1024w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/cognition-engineer-stage-talk-768x432.jpg 768w\" sizes=\"(max-width: 1280px) 100vw, 1280px\">\n      </div>\n      <header>\n       <div>\n        <span><time datetime=\"2026-12-15T08:24:05+08:00\" itemprop=\"datePublished\">2026年12月15日</time></span> <span>作者 <span itemprop=\"author\" itemtype=\"https://schema.org/Person\" itemscope><a href=\"https://aicrunchx.com/cn/archives/author/admin\" title=\"查看Gavin发表的所有文章\" rel=\"author\" itemprop=\"url\"><span itemprop=\"name\">Gavin</span></a></span></span>\n       </div>\n      </header>\n      <div itemprop=\"text\">\n       <p>“我不再是那个肉身中继（meat proxy）了。”在 AI Engineer 的 Code Summit 工作坊上，Cognition 的一名安全工程师 Charlie 这样描述自己的工作变化。他现在是 Slack 里一个叫 “Charlie Devin” 的频道的”宿主”——一个拥有持久记忆、能代替他读消息、审代码、回问题的 Agent 化身。同一场活动里，Cognition 研究团队的 Giovanni D’Antonio 则揭晓了支撑这一切的新模型 SWE-2 Flash：一个只有大哥十分之一大小、却快三倍的”全美国制造”编程模型。</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/cognition-engineer-stage-talk.jpg\" alt=\"Cognition 工程师在 AI Engineer Code Summit 工作坊上分享 Devin 工作流\">\n       </figure>\n       <h2>把 Agent 放进 Slack：从”肉身中继”到”任务队列管家”</h2>\n       <p>Charlie 的官方头衔是”special projects engineer”，实际上负责 Cognition 的安全产品——代码扫描、SCA、SAST、DAST、验证，以及更前沿的红队测试。但这次他想展示的，是自己如何在 Slack 里用 Agent 工作。他的痛点很具体：加入公司后，每天早上醒来是一大堆 Slack 消息，完全淹没，却没有一个分诊的地方。别人各有各的频道模式，他却觉得”东西散得到处都是”。</p>\n       <p>他的解法是开一个公开的 Slack 频道，让 Agent 成为”自己的延伸”——人和 Agent 都能来了解他的观点、了解他在做什么，他也能据此高效分诊。他对这个 Devin 说：每天早上十点，帮我 kick off 一个自动化，告诉我今天我脑子里该想什么。于是这个 Agent 维护着一个不断更新的待办清单和阻塞项清单，提醒他哪些事昨天没做完、哪些快过了截止日期。他甚至可以用”最潦草的英语”说一句”提醒我去做某事”，Agent 就把它加进任务队列。关键在于，这是一个拥有持久记忆的顶层 Agent——它记得这个从六月就存在的 Slack 频道的全部历史，你问它任何一个线程，它立刻就有上下文。</p>\n       <h2>从”转发者”到”拥有结果”：Agent 接手闭环</h2>\n       <p>Charlie 反复强调的分水岭，是把人从”肉身中继”里解放出来。过去一个 bug 报告进来，他要把 PR 合并的消息再手动发回频道、让人去生产环境验证；现在 Agent 直接做完。”我不再做那种肉身转发——PR 合并了，我再去频道里说一句’PR 合并了，你去验证下’？不，我的 Agent 直接就做了。”</p>\n       <p>他给出了一套输入到结果的映射：bug 报告进来，理想结果是修复被部署，然后回到发起的人或回到 Sentry 标记为已解决；一个通用问题，Agent 会参考他在其他频道的回答——”我注意到你之前这样回答过一个人，这个模式匹配上了”，于是在他本人去看之前就先给出正确答案；功能请求、调查、分诊，都是同理。他只需第一次定义好映射，然后告诉 Agent”以后大体按这个思路优化流程”，Agent 就产出结果。他因此把时间腾出来，思考 Agent 不擅长的那部分——”我该不该做这个功能？它符合产品方向吗？”。</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/devin-slack-workflow-slide.jpg\" alt=\" Charlie 展示在 Slack 中与 Devin Agent 协作的工作流演示画面\">\n       </figure>\n       <h2>记忆与”做梦”：让 Agent 越用越聪明</h2>\n       <p>这套系统有两个关键。第一是 Slack 里存在全部上下文，他只要把线程链接丢给 Agent，它就拥有整个线程；第二是共享记忆。Agent 底下有一个持久记忆系统，可以增删内容，每天结束时还会做一件事——他称之为”memory and dreaming”（记忆与做梦）：回顾当天在 Slack 线程里做的所有工作，发现若干模式后把线程关联起来、整合记忆，避免臃肿、便于搜索。</p>\n       <p>机制上，他在 Slack 频道上设置了自动分诊：每一条消息都会启动一个 Devin 会话，这个自动化带一个所有 Agent 都能读写的持久文件存储，那就是记忆。被创建的 Devin 拿的是一个”服务用户/个人访问令牌”，可以以他的身份行动——他授予权限的东西 Agent 也能做，从而既可治理（不能去看他不该看的线程），又能真正”扮演他”。这解释了为什么”它获得越多访问权限，就越聪明”。</p>\n       <p>他把最看重的 PR 审查流程也做成了一个 skill。他会”脑暴式”倒出自己关心的东西——高代码质量、不要重复自己（DRY）、保持简单——并意识到公共 API 的改动”爆炸半径”可能是数百万用户的糟糕体验，于是要求对新增端点做 fuzz 测试、避免回归和安全漏洞。现在他只要说一句”严格审查（scrutinous review）”并甩一个 PR 链接，Agent 就用 Opus 5 和 Astra 各起一个子 Agent 独立审查、合并去重、告诉他重点。这让”把东西丢进 DM 让你 review、你却毫无上下文”的窘境大幅降低风险——往往它先抓到一个明显问题，帮你省下 30 分钟去喝杯咖啡。</p>\n       <h2>赋能非技术人员：让别人的 Agent 来”借用你的大脑”</h2>\n       <p>Charlie 演示里最有意思的一部分，是这套系统如何让不懂技术的人也能用他的”大脑”。一位非技术同事 Santiago 在 preview 环境里发现”request payment”按钮点不动了——过去这会变成一条让他无从下手的模糊 DM，现在 Agent 自动接手调查、给出初稿，他甚至懒得打字，直接对着手机语音说，Agent 就读他的语音继续。还有一些例子：实习生提交了一个三万行的 diff PR，他本能地想直接打回，但他给实习生配的 review skill 提醒他——这个实习生其实很聪明，那只是一些数据库迁移，他”反应过度了”。</p>\n       <p>更妙的是”Agent 对 Agent”的协作：有人带着自己的 Agent（比如 Ashwin 的）跳进 Charlie Devin 频道，替他来要某个 PR，形成一场”离体体验”式的协作。Charlie 还展示了让非技术同事改前端、写博客、改 Sanity CMS 内容——过去要么起一整套实例、要么专门占用一个开发者，现在只要一句”帮我本地启动这个应用”，大家就在同一个 Slack 线程里协作，而他因为注入了自己关心的全部标准，”如果一个东西被发布出来，我有相当高的把握那是我会喜欢的 PR”。</p>\n       <h2>SWE-2 Flash：销售提的三个要求，两周做出来的模型</h2>\n       <p>话题转到研究团队。Giovanni D’Antonio 说，Cognition 研究团队的目标，是训练并给上层应用的人提供”非常聪明又非常便宜的 token”。SWE-2 Flash 的由来很接地气：某天他打开 Slack，销售同学说”我们需要这个模型——要比你们之前做的便宜得多、快得多，而且要完全美国制造”。他笑说”这不是模型训练该有的样子，但我们想办法做到了”。</p>\n       <p>这个模型的底座是 Thinking Machines Lab 的 Inkling-Small——一个 2760 亿总参数、120 亿激活参数的稀疏 MoE 模型，是他选的”当时美国本土前沿的小模型”。SWE-2 Flash 只有大哥 SWE-2 的十分之一大小，性能却相当接近：在 Terminal-Bench 4.0 上，从底座的 0.9% 提升到 20.0%，FrontierCode 2.0 从 3.2% 提升到 24.0%；官方称它在领先评测上胜过所有美国的开放权重模型，甚至包括大三倍的模型。推理速度经过优化至少是 SWE-2 的三倍（约 200 token/秒对 60），价格只有五分之一。他强调在 Slack、PR review 这类场景里，”等 token 出现在屏幕上”本身就是最糟糕的体验，所以快就是价值。</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/swe2-flash-benchmark-slide.jpg\" alt=\" Cognition 展示 SWE-2 Flash 模型在各项编程基准上的跑分幻灯片\">\n       </figure>\n       <h2>中训（mid-training）：补上”预训练给知识、后训调权重”之间的空白</h2>\n       <p>技术上的核心创新，是第一次在强化学习之前加入了一个”中训”（mid-training，也叫 extended pre-training）阶段。Giovanni 用一个心智模型解释：预训练是给模型知识，知识对模型而言”都一样重要”；后训练是让某些知识更重要、某些更不重要。但如果模型一开始就没有某项知识，你做再多后训练也没用。他们的做法是回到起点，用相同的 principal components 做一轮新的预训练来扩展知识，再教它新能力（比如 bug 审查、如何处理 Slack），然后再做后训练，明确告诉它”Slack 很重要、bug 修复很重要”。</p>\n       <p>有人追问：重复预训练会不会让数据重复、把模型训傻？他的回答是”是也不是”——你需要对原始预训练有个大致了解（比如它有没有音频、视频、代码），但第二次预训练”通常不会去互联网上抓”，而是用专有数据，所以重复同样数据的可能性很低。中训比后训练高效得多。更关键的洞察来自另一个提问：既然 Thinking Machines 也很聪明，你的模型凭什么更好？Giovanni 说：”训模型时，聪明不如你能拿到什么数据重要。”他打了个比方——一个一辈子做餐厅的人，会比旧金山象牙塔里的 AI 研究员更能做出好的菜谱模型。数据是品味问题，数学是公开的（技术报告、Kimi、Moonshot 都摆在明面上）。</p>\n       <h2>“全美国制造”与闭源权重：网络能力的两难</h2>\n       <p>为什么强调”全美国制造”？Giovanni 给的理由不是民族主义，而是数据谱系。他说监管者面临的一个难题，是很难追溯一个模型训练数据经历了哪些来源；Thinking Machines 把谱系写得非常清楚，因此他们能确定”这里面没有奇怪的东西”。他说你可以通过后训练清理，但那耗时太久——他们为 SWE-2 做彻底清理花了五个月，而这个模型两周就发布了，时间紧，所以”从零时刻起谁可信”就成了选择标准。至于这会不会成为未来标准，他说这该由监管者决定，并直言这场竞赛”有些方面是向上竞速，有些是向下竞速”，训练数据和安全并未被所有参与者同等重视。</p>\n       <p>更微妙的是安全。他们做了大量网络安全训练，主要是防御目的，但”你打开那个词、打开潘多拉盒子，它就能被双向使用”。于是他们选择不公开权重——闭源，但建立一个向特定团队、初创公司和企业安全共享权重和流程的计划。他们把 ExploitBench 分数从 11.3% 提到 34.8%，目的是帮防御者，但同样的能力也能被攻击者利用。Charlie 补充了 Cognition 的防守实践：用最好的模型攻击自己，做未授权访问测试、给 Agent 测试账号找跨租户查询、横向移动、权限提升，甚至把整个 SBOM 画成威胁模型图。至于”AI 辅助的评测设计能不能信”，Giovanni 很实在：”现在任何模型都不能全信，从最聪明到最不聪明的都一样。”评验证器极难，公司内部仍有大量人工审查，招聘时也特别看”对细节的注意力”——这一点还无法委托给模型。</p>\n       <p>演示环节里，Giovanni 展示了 SWE-2 Flash 用一句话生成讲解视频、把 Charlie 做成一页 PDF 并调侃他常用的口头禅、几分钟内创作插画——”这东西成本只有几美分”。他对想入场的开发者的建议是：拥有自己的专有数据，做一阶段中训和后训，就可能”极其有效”。这个只有十分之一大小的模型，或许正预告了一个方向：当模型足够小、足够便宜，每个人都能拥有属于自己的”聪明 token”，而工程师的角色，则从写代码的人，变成编排这些 Agent 的人。</p>\n      </div>\n      <footer aria-label=\"条目 meta\">\n       <span><span></span><a href=\"https://aicrunchx.com/cn/archives/category/ai-inference\" rel=\"category tag\">AI Inference</a></span> <span><span></span><a href=\"https://aicrunchx.com/cn/archives/tag/charlie-meyer\" rel=\"tag\">Charlie Meyer</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/cognition\" rel=\"tag\">Cognition</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/devin\" rel=\"tag\">Devin</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/giovanni-dantonio\" rel=\"tag\">Giovanni D'Antonio</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/thinking-machines-lab\" rel=\"tag\">Thinking Machines Lab</a></span>\n       <nav id=\"nav-below\" aria-label=\"文章\">\n        <div>\n         <span></span><span><a href=\"https://aicrunchx.com/cn/archives/6918\" rel=\"prev\">「代码终值归零」：Rogo如何给华尔街造数据护城河</a></span>\n        </div>\n        <div>\n         <span></span><span><a href=\"https://aicrunchx.com/cn/archives/6920\" rel=\"next\">Grok Build 101：把工作交出去，把判断留给自己</a></span>\n        </div>\n       </nav>\n      </footer>\n     </div>\n    </article>\n    <div>\n     <div id=\"comments\">\n      <div id=\"respond\">\n       <h3 id=\"reply-title\">发表评论 <small></small></h3>\n       <form action=\"https://aicrunchx.com/cn/wp-comments-post.php\" method=\"post\" id=\"commentform\">\n        <p></p>\n        <p><label for=\"wp-comment-cookies-consent\">在此浏览器中保存我的显示名称、邮箱地址和网站地址，以便下次评论时使用。</label></p>\n        <p></p>\n       </form>\n      </div>\n      <!-- #respond -->\n     </div>\n     <!-- #comments -->\n    </div>\n   </main>\n  </div>\n  <div id=\"right-sidebar\">\n   <div>\n    <aside id=\"block-2\">\n     <form role=\"search\" method=\"get\" action=\"https://aicrunchx.com/cn/\">\n      <label for=\"wp-block-search__input-1\">搜索</label>\n      <div></div>\n     </form>\n    </aside>\n    <aside id=\"block-3\">\n     <div>\n      <div>\n       <h2>近期文章</h2>\n       <ul>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6953\">「品味才是稀缺品」：HashiCorp联创谈判断力</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6952\">「数据是算力乘数」：Datology的反数据墙论</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6951\">「冲突不在代码在意图」：Tessl论并发交付</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6950\">「AI治理是定时炸弹」：Kong CEO谈连接层</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6937\">多智能体评测：复杂度和风险一起指数级上升</a></li>\n       </ul>\n      </div>\n     </div>\n    </aside>\n    <aside id=\"block-4\">\n     <div>\n      <div>\n       <h2>近期评论</h2>\n       <div>您尚未收到任何评论。</div>\n      </div>\n     </div>\n    </aside>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Cognition 通过在 Slack 中部署拥有持久记忆的 Devin Agent，实现从肉身中继到任务管家的工作模式变革，同时推出性能接近大哥但仅 1/10 参数的 SWE-2 Flash 模型，展示了中训技术与全美国制造的创新实践。",
+  "oneSentenceSummary": "Cognition 通过在 Slack 中部署拥有持久记忆的 Devin Agent，实现从肉身中继到任务管家的工作模式变革，同时推出性能接近大哥但仅 1/10 参数的 SWE-2 Flash 模型，展示了中训技术与全美国制造的创新实践。",
+  "summary": "本文聚焦 Cognition 安全工程师 Charlie 如何在 Slack 中部署 Devin Agent 化身，实现从肉身中继到任务队列管家的工作模式变革。该 Agent 拥有持久记忆，能自动化处理 bug 修复、消息分诊、PR 审查等任务，甚至支持非技术人员通过语音与 Agent 协作。文章进一步介绍 Cognition 研究团队推出的 SWE-2 Flash 模型——仅为 SWE-2 的 1/10 参数却性能提升显著，采用首次加入的中训（mid-training）技术，实现从「数据驱动训练」到「意图驱动编写」的范式转变。模型强调「全美国制造」与闭源权重共享计划，旨在应对监管与安全挑战。",
+  "mainPoints": [
+    {
+      "point": "Devin Agent 在 Slack 中实现从肉身中继到任务管家的自动化工作流",
+      "explanation": "Charlie 通过在 Slack 频道部署 Devin Agent，让其拥有持久记忆和自动化任务处理能力，能够自动化完成 bug 修复、消息分诊、PR 审查等工作，显著提升工作效率并释放人类思考空间。"
+    },
+    {
+      "point": "Agent 记忆与「做梦」机制提升协作效率与准确性",
+      "explanation": "Devin Agent 通过共享持久记忆系统，每天结束时进行「记忆与做梦」，回顾当天工作并整合模式，避免信息臃肿，同时通过自动化分诊和语音交互，让非技术人员也能高效使用其「大脑」功能。"
+    },
+    {
+      "point": "SWE-2 Flash 模型采用中训技术，实现高性能低参数化",
+      "explanation": "该模型仅为 SWE-2 的 1/10 参数，却在 Terminal-Bench 和 FrontierCode 2.0 上实现显著性能提升，关键创新在于首次在强化学习前加入中训阶段，用专有数据扩展知识，再进行后训练，提升效率与适用性。"
+    },
+    {
+      "point": "「全美国制造」与闭源权重共享应对监管与安全风险",
+      "explanation": "Cognition 选择不公开模型权重，而是建立向特定团队、初创公司和企业的安全共享计划，通过清晰的数据谱系和防御性网络安全训练，提升 ExploitBench 分数，同时控制潘多拉盒子风险。"
+    },
+    {
+      "point": "Agent 对 Agent 的协作拓展了 AI 在团队协作中的应用边界",
+      "explanation": "通过让不同用户的 Agent 在同一 Slack 频道协作，实现「离体体验」，并支持非技术人员进行前端修改、博客写作等任务，展示了 AI Agent 在跨角色、跨技能协作中的潜力。"
+    }
+  ],
+  "keyQuotes": [
+    "我不再是那个肉身中继（meat proxy）了。",
+    "所谓「权重空间编程」，指的是让一个强大的大模型直接去操作另一个较小神经网络内部的参数------不是喂给它数据、让它通过训练慢慢收敛，而是由大模型「手工」把一个个权重写进去，像调音师直接拨动旋钮，而不是等着乐器自己跑调、再反复校准。",
+    "大模型在这里扮演的角色，从「执行任务的工具」变成了「制造工具的工厂」------它不再只是回答问题，而是在生产下一代可运行的小模型。",
+    "这种「模型造模型」的分层结构，可能正是未来大量轻量、专用、可解释的智能体的诞生方式。",
+    "当「造一个有性格的智能体」变得像写一段脚本一样简单，我们与 AI 的相处方式，或许才刚刚开始。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI Agent",
+    "AI 编程",
+    "模型训练与推理",
+    "大语言模型 (LLM)"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 17,
+  "score": 82,
+  "wordCount": 4071,
+  "domain": "aicrunchx.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d2b1011e4e",
+  "sourceName": "AICrunchX",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1797294245000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-15 08:24:05"
+}

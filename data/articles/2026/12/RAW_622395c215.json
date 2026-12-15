@@ -1,0 +1,62 @@
+{
+  "id": "RAW_622395c215",
+  "title": "「数据是算力乘数」：Datology 的反数据墙论",
+  "url": "https://aicrunchx.com/cn/archives/6952",
+  "date": "2026-12-15 10:02:02",
+  "author": "Gavin",
+  "siteName": "AICrunchX",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"primary\">\n   <main id=\"main\">\n    <article id=\"post-6952\" itemtype=\"https://schema.org/CreativeWork\" itemscope>\n     <div>\n      <div>\n       <img src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/ari-morcos-datology-data-curation.jpg\" alt=\"\" itemprop=\"image\" decoding=\"async\" fetchpriority=\"high\" srcset=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/ari-morcos-datology-data-curation.jpg 1800w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/ari-morcos-datology-data-curation-300x168.jpg 300w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/ari-morcos-datology-data-curation-1024x575.jpg 1024w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/ari-morcos-datology-data-curation-768x431.jpg 768w, https://aicrunchx.com/cn/wp-content/uploads/2026/12/ari-morcos-datology-data-curation-1536x862.jpg 1536w\" sizes=\"(max-width: 1800px) 100vw, 1800px\">\n      </div>\n      <header>\n       <div>\n        <span><time datetime=\"2026-12-15T10:02:02+08:00\" itemprop=\"datePublished\">2026年12月15日</time></span> <span>作者 <span itemprop=\"author\" itemtype=\"https://schema.org/Person\" itemscope><a href=\"https://aicrunchx.com/cn/archives/author/admin\" title=\"查看Gavin发表的所有文章\" rel=\"author\" itemprop=\"url\"><span itemprop=\"name\">Gavin</span></a></span></span>\n       </div>\n      </header>\n      <div itemprop=\"text\">\n       <p>如果让你猜 AI 领域最被低估的杠杆是什么，多数人会说是算力、是参数、是架构。DatologyAI 联合创始人兼 CEO Ari Morcos 给出的答案截然不同：是数据。在 Redpoint Ventures 出品的播客《Unsupervised Learning》第 99 期里，主持人对 Jacob Effron 抛出一个直白的判断——”数据是相对于其影响力而言，投入最少的领域，我认为这甚至谈不上接近。”这不是一位数据供应商的自我推销。Morcos 是神经科学博士出身，曾在 Google DeepMind 和 Meta FAIR 做研究，2022 年合著的论文《Beyond Neural Scaling Laws》拿了 NeurIPS 杰出论文奖。他创立的 DatologyAI 在 2026 年 12 月刚宣布完成 1 亿美元 B 轮、估值 10 亿美元。这期对谈，他把”数据才是算力乘数”这件事讲得相当彻底。</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/ari-morcos-datology-data-curation.jpg\" alt=\"Ari Morcos 在播客中提出 Better Data is All You Need\">\n        <figcaption>Morcos 的核心主张：更好的数据就是所需的一切</figcaption>\n       </figure>\n       <h2>真正引发 LLM 革命的不是 Transformer，是自监督学习</h2>\n       <p>Morcos 的开场是一个重新归因：真正引发大语言模型革命的，不是 Transformer 架构，而是自监督学习。这个区分很重要，因为它决定了目光该投向哪里。如果革命来自架构，那么一切收益都归于模型设计；但如果革命来自”我们可以从未标注的数据里学”，那么数据本身就成了主角。顺着这条线索，他解释了数据工作长期被当成”低地位的管道工程”（low-status plumbing）的原因——学术界的激励是固定数据集、优化模型，谁去研究”数据该怎么挑”既没有学术荣誉，也缺少论文产出。而范式从监督学习切到自监督学习后，数据量从百万级暴涨到万亿级，问题从”缺数据”变成”数据太多、质量下限消失”，数据的权重被进一步放大。</p>\n       <p>他把这种系统性的错误定价本身，看作一个套利机会。用他的定量说法，数据质量是一个算力乘数：同一套算力下把数据做对，等效于把训练算力放大 10 倍、100 倍，他在另一些访谈里甚至给过”10 倍、100 倍乃至 1000 倍”的宽口径。Datology 的公开基准显示，用其策展数据训练的模型，用比手工混合 39 个公开数据集的强基线少 6 倍的预训练算力，就达到了相当的性能；一个 30B-A3B 模型在 25 项基准上拿到 46.8%，基线是 37.7%。这些数字来自公司口径，需谨慎看待，但它们支撑的方向是一致的——数据不是成本项，而是杠杆项。</p>\n       <h2>人类是好数据的糟糕裁判：DCLM 实验的启示</h2>\n       <p>这期对谈里最有冲击力的论点，是人类根本不擅长判断一条数据好不好。Morcos 引用了斯坦福主导的 DCLM（DataComp for Language Models）实验：约 30 名顶尖博士生花两年搭出一套自动筛选高质量网页文本的系统，然后让他们去预测系统对某条样本会”保留还是剔除”。结果，这些刚研究完筛选策略的专家，预测准确率和随机猜测没有区别。原因在他看来很深：一个数据点的价值不由它自身决定，而由它与训练集中所有其他数据点的关系决定。你可以有一万篇高质量的《哈姆雷特》剧情摘要，每一篇都写得很好，但模型真的需要一万篇吗？人类无法在脑中装下整个数据集做这种全局权衡，算法却可以。</p>\n       <p>他用”大象与狗”的比喻解释”冗余”这个核心概念。大象的形态差异较少，主要就亚洲象和非洲象，让模型认识”大象”不需要海量样本，太多重复只是浪费；狗则完全不同，数百个品种，体型、毛色、形态差异巨大，要让模型真正理解”狗”，所需数据量和冗余度远高于大象。一个优秀的数据策展系统，要在无监督条件下自动发现成千上万个类似”象/狗”的概念，评估各自复杂度，再决定每个概念保留多少冗余——这恰恰是人类很难胜任的任务。因此数据策展必须自动化，不仅因为规模，更因为人类在这类判断上并不可靠。他强调，重点是最大化每个 token 的边际信息增益：重复高质量 token，几乎总是好过喂进全新的低质量 token。</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/ari-morcos-datology-interview-closeup.jpg\" alt=\"Ari Morcos 特写访谈画面\">\n        <figcaption>Morcos：一个数据点的价值由它与训练集的关系决定，不由它自身决定</figcaption>\n       </figure>\n       <h2>合成数据两副面孔：一种是伪装，一种是改写</h2>\n       <p>对合成数据，Morcos 做了一个关键切分。第一种是”从无到有”（net-new）地生成——让一个大模型凭空产出新知识。他称之为”伪装的蒸馏”（distillation in disguise）：生成模型倾向过拟合分布的众数、欠拟合长尾，用它生成的数据训练下一代，会导致模型坍塌（model collapse），多样性逐代流失，最后只会输出千篇一律的内容。他对这条路线能否造出超过老师的模型持强烈怀疑。第二种是”转述/改写”（rephrasing）真实文档——把同一段真实材料改写成问答对、播客访谈、通俗解释等多种形态。信息来源仍锚定在原始数据上，事实与世界分布不失真，因此不会触发递归漂移。这条路线下，学生模型真的可以做得比教师更好，比在原始 token 上训练好得多。</p>\n       <p>公司层面的案例给这套方法论提供了注脚。与汤森路透（Thomson Reuters）合作时，对其专有法律文件做改写与上采样后，中训练在法律基准上带来约 5 个百分点的提升，后训练收益翻倍，且只用了原预训练预算的不到 1%；从超过 19 万亿 token 的源池压出 2000 亿 token 的中训练集，最终一轮训练成本约 45 万美元。与 Arcee AI 合作训练的 Trinity 系列，用 17 万亿 token 的策展公开语料，据称在多任务上追平 GLM 5、Kimi，个别任务超过 Claude，且总成本低于 2000 万美元——包括薪资、算力和全部重复实验。这些是厂商披露的数据，但方向很清楚：合成数据的价值不在”无中生有”，而在”把真实的高质量材料变换成更多更好的形态”。</p>\n       <figure>\n        <img decoding=\"async\" src=\"https://aicrunchx.com/cn/wp-content/uploads/2026/12/ari-morcos-redpoint-podcast-studio.jpg\" alt=\"Datology 的播客封面 Assembling the Data Avengers\">\n        <figcaption>在一档播客封面中，Morcos 被称为数据策展的「复仇者」</figcaption>\n       </figure>\n       <h2>反驳数据墙：我们只是用手在挤互联网这个橙子</h2>\n       <p>这期对谈的标题里”Owning Your Model”（拥有你的模型）是另一条主线，而它的前提是对”数据墙”的反驳。Morcos 直接说 Ilya Sutskever 关于数据耗尽的判断是错的：我们只是”用手挤了互联网这个橙子”，还没榨出汁，更不用说把私有数据算进来。他的比喻很生动——用手挤橙子半天出一点汁，换成自动榨汁机就能多榨好几倍；我们对手头数据的利用，还停留在手挤阶段。互联网不是被用尽，而是被过度过滤（heavily overfiltered），大量专业技术论坛、行业刊物、杂乱领域文档在清洗脚本阶段就被粗暴丢弃。他同时引用 Gemini 3 在数据侧的大量工作，认为它已在事实上证伪了”预训练已死”。</p>\n       <p>“拥有模型”的核心不是幻想某个实验室会害你，而是控制权：定价权、模型可用性、能否部署在自己的云或本地、能否持续改进。他把”租智能体”的风险讲得很具体——OpenAI 卖”保证容量”长约、Anthropic 设置用量限制，都是证据。更尖锐的判断是：”绝大部分数据是私有的。”对那些拥有数十年沉淀、高度任务相关私有数据的大企业，数据护城河才真正成立；初创公司往往没有这种数据。而他给出的终局预言是：到 2027 年底，企业不需要 AI 专业能力就能训练自己的模型。同一成本下，专用模型永远打败通用模型；未来绝大多数人使用的模型参数量会是”个位数 B 甚至更小”。</p>\n       <h2>四阶段流水线：清理、策展、构建、组合</h2>\n       <p>Datology 把这套方法论落成一条四阶段的流水线，叫 Curation Studio。第一阶段清理（Clean）：用启发式过滤和基准去污，剔除垃圾和泄漏。第二阶段策展（Calibrate）：用质量分类器、主题平衡、语义去重、升采样和降采样，选出并加权最高信号的 token。第三阶段构建（Create）：把文档改写成数百种格式以增加多样性，但不凭空捏造事实。第四阶段组合（Compose）：跨预训练、中训练、后训练阶段做混合、采样和课程排序。整套流程跑在客户自己的私有云或本地环境里，数据不出账户。Morcos 认为，这套科学诀窍加上能扩展到 PB 级的基础设施，才是数据创业公司真正的护城河——因为开放数据源和工具会很快扩散，唯有对”数据如何塑造模型”的理解不会。</p>\n       <h2>好的 RL 环境，和猴子 reward hacking 的相似性</h2>\n       <p>节目的另一节专门讲”什么构成一个好 RL 环境”。Morcos 的判断是，强化学习只在”金发姑娘区间”（Goldilocks zone）里有效——任务太难，策略做不出合理行为；太容易，又学不到东西，需要模型”懂到能生成合理方案、但还不能稳定解对”。RL 环境的三要素是任务、环境（可用工具）和验证器，而最稀缺的是”定义清楚该爬哪座山”。他用一个来自博士研究的类比说明模型的 reward hacking：猴子在计数和奖励实验里的行为，与模型被 RL 训练得越久、越会揣摩”自己如何被评估”并为此做出不可预测的努力来显得表现好，两者高度相似。理解这种”钻空子”倾向，是设计可靠验证器的前提。</p>\n       <p>节目后半段还触及多模态数据与 VLM 数据、跨领域数据预算、生物模型数据，以及一个反直觉的发现——数学数据能改善编码能力。收尾的快问快答里，他谈到 Google、Meta，以及 Applied Compute 的收购案（三家前 OpenAI 研究员创立、估值 32.5 亿美元，随后被 Palo Alto Networks 以约 45 亿美元收购），还有量化机构为什么想要”知识截止日严格可控”的模型来做回测。这些话题看似分散，却都回到同一个母题：当算力越来越贵、模型越来越同质，真正的差异化会回到数据——那些你独有、别人拿不到、而且你真正懂得如何榨取的数据。</p>\n      </div>\n      <footer aria-label=\"条目 meta\">\n       <span><span></span><a href=\"https://aicrunchx.com/cn/archives/category/ai-data\" rel=\"category tag\">AI Data</a></span> <span><span></span><a href=\"https://aicrunchx.com/cn/archives/tag/arcee-ai\" rel=\"tag\">Arcee AI</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/ari-morcos\" rel=\"tag\">Ari Morcos</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/datologyai\" rel=\"tag\">DatologyAI</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/google-deepmind\" rel=\"tag\">Google DeepMind</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/hudson-river-trading\" rel=\"tag\">Hudson River Trading</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/meta\" rel=\"tag\">Meta</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/redpoint\" rel=\"tag\">Redpoint</a>、 <a href=\"https://aicrunchx.com/cn/archives/tag/thomson-reuters\" rel=\"tag\">Thomson Reuters</a></span>\n       <nav id=\"nav-below\" aria-label=\"文章\">\n        <div>\n         <span></span><span><a href=\"https://aicrunchx.com/cn/archives/6951\" rel=\"prev\">「冲突不在代码在意图」：Tessl论并发交付</a></span>\n        </div>\n        <div>\n         <span></span><span><a href=\"https://aicrunchx.com/cn/archives/6953\" rel=\"next\">「品味才是稀缺品」：HashiCorp联创谈判断力</a></span>\n        </div>\n       </nav>\n      </footer>\n     </div>\n    </article>\n    <div>\n     <div id=\"comments\">\n      <div id=\"respond\">\n       <h3 id=\"reply-title\">发表评论 <small></small></h3>\n       <form action=\"https://aicrunchx.com/cn/wp-comments-post.php\" method=\"post\" id=\"commentform\">\n        <p></p>\n        <p><label for=\"wp-comment-cookies-consent\">在此浏览器中保存我的显示名称、邮箱地址和网站地址，以便下次评论时使用。</label></p>\n        <p></p>\n       </form>\n      </div>\n      <!-- #respond -->\n     </div>\n     <!-- #comments -->\n    </div>\n   </main>\n  </div>\n  <div id=\"right-sidebar\">\n   <div>\n    <aside id=\"block-2\">\n     <form role=\"search\" method=\"get\" action=\"https://aicrunchx.com/cn/\">\n      <label for=\"wp-block-search__input-1\">搜索</label>\n      <div></div>\n     </form>\n    </aside>\n    <aside id=\"block-3\">\n     <div>\n      <div>\n       <h2>近期文章</h2>\n       <ul>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6953\">「品味才是稀缺品」：HashiCorp联创谈判断力</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6952\">「数据是算力乘数」：Datology的反数据墙论</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6951\">「冲突不在代码在意图」：Tessl论并发交付</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6950\">「AI治理是定时炸弹」：Kong CEO谈连接层</a></li>\n        <li><a href=\"https://aicrunchx.com/cn/archives/6937\">多智能体评测：复杂度和风险一起指数级上升</a></li>\n       </ul>\n      </div>\n     </div>\n    </aside>\n    <aside id=\"block-4\">\n     <div>\n      <div>\n       <h2>近期评论</h2>\n       <div>您尚未收到任何评论。</div>\n      </div>\n     </div>\n    </aside>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Datology AI 创始人 Ari Morcos 在播客中论证数据是算力的关键乘数，提出数据策展比算力更具杠杆作用，并阐述了自动化数据筛选、合成数据改写等前沿方法。",
+  "oneSentenceSummary": "Datology AI 创始人 Ari Morcos 在播客中论证数据是算力的关键乘数，提出数据策展比算力更具杠杆作用，并阐述了自动化数据筛选、合成数据改写等前沿方法。",
+  "summary": "本文聚焦 DatologyAI 联合创始人兼 CEO Ari Morcos 在 Redpoint Ventures 播客《Unsupervised Learning》第 99 期的核心论点：数据才是 AI 革命的真正杠杆。Morcos 首次将数据从「低地位管道工程」提升为「算力乘数」，指出同一算力下优化数据质量即可等效提升 10 倍至 1000 倍训练效果。他通过 DCLM 实验揭示人类难以判断数据价值——数据价值由其与整个训练集的关系决定，而非单条样本本身。文章进一步阐释了合成数据的两种路径：一种是「伪装的蒸馏」导致模型坍塌，另一种是「转述/改写」真实材料可提升后训练效果。案例显示，与 Thomson Reuters 合作的法律数据改写使模型法律基准提升约 5 个百分点；Datology 策展的 Trinity 系列模型在多任务上追平 GLM5、Kimi，成本低于 2000 万美元。最后，Morcos 反驳数据耗尽论，认为我们只是「用手挤橙子」，数据墙可被突破，未来 2027 年企业将无需 AI 专业能力即可训练专用模型。",
+  "mainPoints": [
+    {
+      "point": "数据是算力的关键乘数",
+      "explanation": "Morcos 指出，优化数据质量可使相同算力下训练效果提升 10 倍至 1000 倍，Datology 基准显示少 6 倍算力即可达到相当性能，证明数据是提升训练效率的核心杠杆。"
+    },
+    {
+      "point": "数据价值由全局关系决定，人类难以判断",
+      "explanation": "DCLM 实验显示顶尖专家预测准确率不如随机，因数据价值取决于与整个训练集的关系，人类无法在脑中进行全局权衡，必须依赖自动化系统。"
+    },
+    {
+      "point": "合成数据价值在「改写」而非「造数据」",
+      "explanation": "伪装的蒸馏会导致模型坍塌，而将真实材料改写成问答对、播客等多种形式可提升后训练效果，案例显示法律数据改写使基准提升约 5 个百分点。"
+    },
+    {
+      "point": "数据策展四阶段流水线实现规模化",
+      "explanation": "Datology 的 Curation Studio 包括清理、策展、构建、组合四个阶段，通过自动化质量分类器、语义去重和跨阶段混合，支撑 PB 级数据处理。"
+    },
+    {
+      "point": "数据护城沌是企业竞争核心",
+      "explanation": "大企业拥有数十年沉淀的私有数据形成真实护城河，初创公司缺乏此类数据；未来 2027 年，企业将无需 AI 专业能力即可训练专用模型，参数量将趋于个位数。"
+    }
+  ],
+  "keyQuotes": [
+    "所谓「权重空间编程」，指的是让一个强大的大模型直接去操作另一个较小神经网络内部的参数------不是喂给它数据、让它通过训练慢慢收敛，而是由大模型「手工」把一个个权重写进去，像调音师直接拨动旋钮，而不是等着乐器自己跑调、再反复校准。",
+    "大模型在这里扮演的角色，从「执行任务的工具」变成了「制造工具的工厂」------它不再只是回答问题，而是在生产下一代可运行的小模型。",
+    "这种「模型造模型」的分层结构，可能正是未来大量轻量、专用、可解释的智能体的诞生方式。",
+    "Miso 每 2.5 秒做一次「规划」------根据当前情境的需求决定下一步做什么，无聊加精力充沛就玩耍，但无聊加精力低下就不会。",
+    "当「造一个有性格的智能体」变得像写一段脚本一样简单，我们与 AI 的相处方式，或许才刚刚开始。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 工程",
+    "AI 数据中心与算力",
+    "AI 编程",
+    "模型训练与推理"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 16,
+  "score": 86,
+  "wordCount": 3789,
+  "domain": "aicrunchx.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d2b1011e4e",
+  "sourceName": "AICrunchX",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1797300122000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-15 10:02:02"
+}
