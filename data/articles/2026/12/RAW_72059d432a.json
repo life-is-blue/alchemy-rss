@@ -1,0 +1,62 @@
+{
+  "id": "RAW_72059d432a",
+  "title": "Marissa Mayer 再创业：相册变成 AI 助理",
+  "url": "https://aicrunchx.com/cn/archives/6971",
+  "date": "2026-12-16 08:18:53",
+  "author": "Gavin",
+  "siteName": "AICrunchX",
+  "content": null,
+  "aiSummary": "前雅虎 CEO Marissa Mayer 创立 Dazzle，以手机相册而非提示词驱动 AI 个人助理，19 人团队全靠智能体编写代码，主张“照片优先”且不手写代码。",
+  "oneSentenceSummary": "前雅虎 CEO Marissa Mayer 创立 Dazzle，以手机相册而非提示词驱动 AI 个人助理，19 人团队全靠智能体编写代码，主张“照片优先”且不手写代码。",
+  "summary": "2026 年 9 月 29 日，前雅虎 CEO、Google 第 20 号员工 Marissa Mayer 发布 AI 个人助理 Dazzle，口号为“Pictures， Not Prompts”。产品不读邮件和日历，而是从手机相册和截图中识别用户偏好与待办事项，包含“Get It Done”“Ideas”“Chat”三个模块，并提供 MCP 接口供外部智能体调用。Mayer 披露，19 人团队已不手写代码，每个工程师带领约十个智能体，产出相当于百人公司。她强调工程师仍需扎实计算机科学基础来拆解任务与编排智能体，复杂或高金额任务保留人工兜底。文章还分享了她关于 AI 转型拐点、跨领域类比能力、CEO 时间管理以及“不管竞争、先解决大问题”的创业观点。",
+  "mainPoints": [
+    {
+      "point": "Dazzle 基于相册而非提示词的 AI 助理",
+      "explanation": "产品包含“Get It Done”“Ideas”“Chat”三个模块，能从照片中识别颜色、电器、孩子球鞋等信息，主动询问是否需要代办，并通过 MCP 接口让 Claude、Codex 等外部智能体借用照片理解能力。"
+    },
+    {
+      "point": "十九人团队不手写代码，智能体成为主力程序员",
+      "explanation": "每个工程师带领约十个智能体，实际产出相当于百人公司；Mayer 认为手写代码将像手工编织一样变成爱好，但工程师仍需扎实 CS 基础来拆解任务和编排智能体。"
+    },
+    {
+      "point": "人在环兜底与判断校准",
+      "explanation": "大多数任务由智能体完成，但复杂、精细或金额大的事项会转给人工，如“玻璃桌面”与“窗户玻璃”被弄混的案例；系统还基于置信度分数发现异常并转人工处理。"
+    },
+    {
+      "point": "创业者自我管理与跨领域类比",
+      "explanation": "Mayer 主张“别让紧急淹没重要”，每天反思议程是否因重要而非紧急；她认为“跨领域类比”是 AI 最晚超过的技能，模型通常只盯着当前问题，不主动跨领域取经。"
+    },
+    {
+      "point": "先解决大问题，不惧巨头竞争",
+      "explanation": "Mayer 表示不担心 Meta、OpenAI、Anthropic 等对手，主张先去做最大、最重要、最令人兴奋的问题，且大概不会退休，想一直待在热爱的事物旁边。"
+    }
+  ],
+  "keyQuotes": [
+    "我们已经不手写代码了，代码全部是智能体写的。十个工程师，每人带十个智能体，你其实就是一个百人公司。",
+    "你的所有员工都已经在用了。如果没有，那他们是不是不够聪明、不该在这儿工作？",
+    "AI 智能体非常能干，我们会不断加更多智能体，但有些时刻，多一双眼睛是好的。今天那双眼睛是人，将来也许是智能体检查智能体。",
+    "别让紧急淹没重要",
+    "先别管竞争，先去解决那个最大的问题。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI Agent",
+    "AI 产品与应用",
+    "职业成长",
+    "AI 工作流"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 15,
+  "score": 86,
+  "wordCount": 3605,
+  "domain": "aicrunchx.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d2b1011e4e",
+  "sourceName": "AICrunchX",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1797380333000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-16 08:18:53"
+}

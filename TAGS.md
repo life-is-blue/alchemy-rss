@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-15 21:35:35 | [返回首页](/README.md)
+**更新时间**: 2026-12-16 14:53:27 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18463)
+- [AI & 大模型](#ai-llm) (18515)
 - [软件架构](#architecture) (27)
 - [前端与全栈](#frontend-fullstack) (1060)
-- [DevOps](#devops) (937)
+- [DevOps](#devops) (938)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7433)
+- [其他](#other) (7442)
 
 
 ---
@@ -22,28 +22,28 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [使用-vLLM-在-AMD-Instinct-MI355X-上通过多节点解耦式推理扩展-Kimi-K3.1-Pro](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x) - AI 精选
+- [相同-GPU，速度提升-2.7-倍：Snap-如何借助-GKE-加速推荐系统强化学习](https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/) - AI 精选
+- [在前沿-AI-公司中嵌入独立评估机构的政策原则](https://www.anthropic.com/news/policy-principles-embedded-evaluators) - AI 精选
+- [Lyria-4：让音乐生成迈向共同制作](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) - AI 精选
+- [判断力泡沫](https://openai.com/index/the-judgement-bubble) - AI 精选
+- [你能为太阳申请专利吗？为什么-AI-必须保持开放科学，尤其是在当下](https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must) - AI 精选
+- [Gemini-4-如何帮助科学家加速研究](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) - AI 精选
+- [多奖励强化学习，一定要加权求和吗？Harmony：和而不同](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247522040&idx=2&sn=fe239fbf66c417507da06fcffe8a7851) - AI 精选
+- [Ash-使用-8-GB-Jetson-驱动真实机械臂，技能全部在模拟环境中习得](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) - AI 精选
+- [构建稳健且适应领域的表格基础模型](https://huggingface.co/blog/ibm-research/rad-tfm) - AI 精选
+- [Anthropic-经济指数报告：潜流](https://www.anthropic.com/research/economic-index-december-2026-report) - AI 精选
 - [OpenAI-的-Skydive-将实时电脑操作速度提升-10x-26x-—-Latent-Space](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/) - AI 精选
 - [LLM-时代的-Go-贡献——Go-编程语言](https://go.dev/blog/llm-era) - AI 精选
-- [认识-Skydive](https://openai.com/index/meet-skydive) - AI 精选
 - [保险能解决问题吗？](https://openai.com/index/is-insurance-the-answer) - AI 精选
+- [认识-Skydive](https://openai.com/index/meet-skydive) - AI 精选
 - [即使移除拒绝行为，更深层的-AI-防御依然有效](https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/) - AI 精选
 - [GPT-6.3-Astra-在视频创作和-3D-建模方面表现强悍](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) - AI 精选
 - [将回测日期提前一天，最佳预测规则就可能改变](https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/) - AI 精选
 - [GPT‑6.3-Astra-正式发布](https://openai.com/index/introducing-gpt-6-3-astra) - AI 精选
 - [借助-CANOS-PST-和-CANOS-Switch-缓解电网拥堵](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/) - AI 精选
-- [我们让-26-个-AI-智能体在真实网站上工作，结果这些地方出了问题](https://www.unite.ai/running-26-ai-agents-in-production/) - AI 精选
-- [我测试了-40-款翻译系统：本地-LLM-在应对难题前都能跟上](https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/) - AI 精选
-- [人人都觉得自己能识别-AI-写作。但这些所谓的特征并不靠谱](https://theslowai.substack.com/p/how-to-tell-if-chatgpt-wrote-something) - AI 精选
-- [Nemotron-模型背后的开放数据](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models) - AI 精选
-- [为什么开放模型很重要，团队何时应该对其进行定制](https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models) - AI 精选
-- [面向真实场景音频的精准、稳健转录](https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/) - AI 精选
-- [使用-Google-Cloud-TPU-训练下一代-Olmo](https://huggingface.co/blog/allenai/google-cloud-neurips) - AI 精选
-- [安全决策模型：Gemini-表现领先，Jev-存在漏洞，Clef-成本翻倍-—-Latent-Space](https://latent.space/p/decision-models-security/) - AI 精选
-- [AlphaFold-Kinome：绘制细胞内部的连接网络](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) - AI 精选
-- [多智能体治理的政治经济学](https://www.anthropic.com/research/multi-agent-governance) - AI 精选
-- [马自达与-OpenAI-如何借助-Astra-重新构想汽车设计](https://openai.com/index/mazda-openai-automotive-design-astra) - AI 精选
 
-- [查看全部 18463 篇...](/details/tags/ai-llm.md)
+- [查看全部 18515 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -130,7 +130,7 @@
 - [动态、身份感知且安全的沙盒认证](https://blog.cloudflare.com/sandbox-auth/) - 编程 精选
 - [这大概是我读过最硬核的一次-Linux-内核重构文章了](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649801153&idx=1&sn=4e89b5dd7a0f02f12a5f8b2536507b99) - 编程 精选
 
-- [查看全部 937 篇...](/details/tags/devops.md)
+- [查看全部 938 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7433 篇...](/details/tags/other.md)
+- [查看全部 7442 篇...](/details/tags/other.md)
 
 

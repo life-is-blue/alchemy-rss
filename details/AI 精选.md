@@ -1,47 +1,125 @@
-> **更新时间**: 2026-12-15 21:35:35 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-16 14:53:27 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## AI 精选
 
 
 
 
+### [使用-vLLM-在-AMD-Instinct-MI355X-上通过多节点解耦式推理扩展-Kimi-K3.1-Pro](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x)
+
+2026-12-16 08:00:00 | 标签: AI 与智能应用, LLM 推理优化, 混合专家模型, AI 硬件与芯片, 性能优化
+
+> 本文介绍使用上游 vLLM 在 AMD Instinct MI355X 上为 Kimi K3.1 Pro 实现多节点解耦式推理（DI）。结果显示，在不同节点间拆分预填充与解码，可将每 GPU 吞吐量和每美元生成的 tokens 提高 +21.9% 至 +48.4%，超越单节点 MI355X；在 2P3D c264 配置下，总计达到 63.08M tokens/$，并在吞吐量和交互体验方面突破单节点限制。该模型为 2.8T 参数（约 104B 激活参数）、支持 1M 上下文的混合 MoE 模型，包含 93 层，采用 Kimi Delta Attention、Gated DeepSeek Spar...
+
+
+
+### [相同-GPU，速度提升-2.7-倍：Snap-如何借助-GKE-加速推荐系统强化学习](https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/)
+
+2026-12-16 08:00:00 | 标签: AI 与智能应用, 强化学习, 推荐系统, 性能优化, 云原生 / DevOps
+
+> Snap 提升了其视频推荐模型在 Google Kubernetes Engine 上进行强化学习训练的计算效率。Snap 使用 Qwen3-0.6B 为候选视频生成 3-token 语义 ID，并在 veRL 框架上运行 GRPO，每一步生成 32 个候选项并相互评分。在相同的 8-GPU H100 节点上进行性能分析后，团队发现 GPU 空闲是因为输入计算重复，以及 Ray 头节点 CPU 受到限制。两项改进使端到端速度提升 2.68 倍：通过 veRL 的 PrefixGrouper 复用共享输入计算，并将 micro-batch 扩大 8 倍，训练速度提升 5.1 倍；在 Ray 头节...
+
+
+
+### [在前沿-AI-公司中嵌入独立评估机构的政策原则](https://www.anthropic.com/news/policy-principles-embedded-evaluators)
+
+2026-12-16 05:35:30 | 标签: AI 与智能应用, AI安全与伦理, 模型评测与基准, Anthropic, AI 智能体
+
+> Anthropic 认为，随着 AI 模型日益强大，公众不能只依赖开发者对安全性的说法。该公司呼吁强制在 AI 公司内部嵌入独立评估机构（IVO），让外部专家持续访问内部系统和数据。七项原则勾勒出所需的法律框架：(1) 聚焦一组明确界定的灾难性风险，例如失去控制、递归自我改进、生物武器、进攻性网络行动以及模型权重保护；(2) IVO 应审查开发者的安全实践并独立评估风险，在缺乏标准时采用结构化主张或政府设定的问题；(3) 政府必须有权根据 IVO 的发现采取行动，在执法前给予开发者回应机会，并在紧急情况下拥有快速处理权限；(4) IVO 应获得与内部安全团队相当的访问权限，同时采取措施保护敏感...
+
+
+
+### [Lyria-4：让音乐生成迈向共同制作](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/)
+
+2026-12-16 02:00:11 | 标签: AI 与智能应用, AI 音乐, 音乐文化, AI 产品与应用, AI 工作流
+
+> Google DeepMind 的 Lyria 4 是一款全新的音乐生成模型，让 AI 从根据提示词生成短片段，转变为工作室中的协作伙伴。它会先构建一份带时间戳的结构化歌曲方案，确定各个段落、BPM、乐器编排和歌词，再生成音频；用户可以逐段或逐轨编辑。用户可以导入自己的录音，例如鼓点、吉他旋律、演唱录音或哼唱的旋律，让模型叠加新乐器或人声、制作翻唱，或重新混搭曲风，同时保留已有内容。Lyria 4 支持富有表现力的多语言歌词，并能以 48kHz 的音质生成最长 5 分钟的曲目。该模型已在 Google Flow Music、Gemini API、AI Studio 和 Gemini 应用中推出...
+
+
+
+### [判断力泡沫](https://openai.com/index/the-judgement-bubble)
+
+2026-12-16 02:00:00 | 标签: AI 与智能应用, AI 安全与对齐, AI 工作流, 个人效率, AI 前沿研究
+
+> Hemanth Asirvatham 和 Elliott Mokski 在文章《判断力泡沫》中探讨了为什么即使是超级智能 AI，也无法彻底取代人类决策。文章将「判断力泡沫」定义为一个受保护的空间：在这里，获取建议所带来的阻力超过了建议本身的收益，因此自行判断反而更高效。作者认为，经济成本和沟通成本为委派决策设定了明确上限。对于代码库、报税或医疗诊断等异步任务，AI 可以缩小这个泡沫；但对于实时庭审作证、患者护理或育儿等节奏快、情境信息丰富的活动，这个泡沫依然稳固。文章还提出，在人类缺乏专业知识的领域，AI 可能扩大判断力泡沫，让人们能够在掌握充分信息的基础上自行决策。归根结底，判断力泡沫是人类...
+
+
+
+### [你能为太阳申请专利吗？为什么-AI-必须保持开放科学，尤其是在当下](https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must)
+
+2026-12-16 01:55:03 | 标签: AI 与智能应用, 开放权重模型, 科学前沿, 历史, AI 政策与监管
+
+> 李飞飞将 AI 与人类基因组计划相提并论，指出 AI 必须保持开放科学，而不应由少数前沿实验室掌控。她回顾了 AI 领域一系列共享突破的历史，从感知机、反向传播到 ImageNet 和 Transformer，并警告称，领先实验室的透明度评分不断下降，可能威胁广泛的科学进步。李飞飞提出分层开放方案：开放学术数据集，提供权重和代码开放的中型模型，对敏感模型实行经过审核的访问，并对前沿系统进行独立测试。她也谈到了安全问题，指出开放有助于接受审查，但仍须评估边际风险；此外，她呼吁通过国家 AI 研究资源等项目，以公共资金投入算力和数据。
+
+
+
+### [Gemini-4-如何帮助科学家加速研究](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/)
+
+2026-12-16 01:52:59 | 标签: AI 与智能应用, 科学前沿, AI 工作流, AI Agent, Google DeepMind
+
+> Google DeepMind 的 Gemini 4 通过 Antigravity AI 智能体平台提供服务，助力研究人员应对重大的科学挑战。案例研究展示了它的影响：构建经过形式化验证的 3D 被动量子存储器模型；在 15 个 CASP17 靶标上将 AlphaFold 3 的 TM-score 从 0.66 提升至 0.84；设计 800 多种酶，包括活性更高的酯酶、可降解 DEHP 的变体和细菌 Rubisco，活性最高提升 2.6×；并使 9 款开源模拟引擎的运行时间最多缩短 54%，相当于每年新增数十亿 CPU 核心小时的算力。来自 100 多个国家、1，800 家机构的 10，000...
+
+
+
+### [多奖励强化学习，一定要加权求和吗？Harmony：和而不同](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247522040&idx=2&sn=fe239fbf66c417507da06fcffe8a7851)
+
+2026-12-16 00:00:00 | 标签: AI 与智能应用, 强化学习, 后训练, 模型训练与推理, 扩散模型
+
+> 本文系统介绍了 Harmony 多奖励强化学习框架。作者指出，传统加权求和假设不同 reward 之间存在固定汇率，但 reward 量纲、分布和相关性各异，线性规则会导致偏科样本互相补偿、落后 reward 难以追赶。Harmony 仅替换 advantage 计算步骤，分三步完成：组内百分位消除量纲，百分位相乘实现弱项感知，正态分数保持对称性；Harmony-λ 进一步用拉格朗日约束设定硬目标，替代手动调权重。实验覆盖 SD3.5-M 文生图（DiffusionNFT、Flow-GRPO-Fast）和 Safe RLHF 语言模型，结果显示 Harmony 在全部设置中平均排名第一，且在保...
+
+
+
+### [Ash-使用-8-GB-Jetson-驱动真实机械臂，技能全部在模拟环境中习得](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
+
+2026-12-15 23:47:52 | 标签: AI 与智能应用, 具身智能, 模型训练与推理, 数字孪生, 机器人学
+
+> 本文展示了 Ash-Droid 这款拥有 1.51B 个参数的机器人模型，如何成功部署在低功耗边缘设备 Jetson Orin Nano Super 上。模型能够执行多步骤操作任务，例如把笔放进杯子里、将零食棒递给用户；这些技能通过通用微调与针对特定任务的模拟训练相结合而习得。模拟流程包含数字孪生、脚本化专家和照片级真实感重新渲染，证明了从虚拟世界向物理世界迁移知识的有效性。此外，文章还对比分析了该模型与原始 π0.5 模型在速度和内存效率方面的表现。
+
+
+
+### [构建稳健且适应领域的表格基础模型](https://huggingface.co/blog/ibm-research/rad-tfm)
+
+2026-12-15 23:13:08 | 标签: AI 与智能应用, 机器学习, 合成数据, 性能优化, 模型训练与推理
+
+> 本文提出 RAD-TFM，这是一种利用对抗搜索寻找合成数据集的方法，旨在发现表格基础模型（TFM）相较于基线模型表现较差的场景。通过针对这些具有挑战性且与领域对齐的配置进行训练，可以提升模型的稳健性和性能。实验显示，TabPFN V2 在多个基准测试中的表现显著提升；研究还发现 Kumo 在处理依赖于取值的缺失数据时存在特定弱点，而针对性训练成功弥补了这一不足。
+
+
+
+### [Anthropic-经济指数报告：潜流](https://www.anthropic.com/research/economic-index-december-2026-report)
+
+2026-12-15 18:00:13 | 标签: AI 与智能应用, 劳动与就业, 增长营销, 个人效率, Anthropic
+
+> Anthropic 经济指数报告全面评估了 AI 对美国劳动力市场的经济影响。报告显示，AI 暴露度较高的行业劳动生产率增长显著更快，自 2025 年以来增速加快约 6 个百分点，而失业率和工资差距没有变化。调查数据显示，绝大多数劳动者，尤其是从事 AI 暴露度较高岗位的劳动者，都认为 AI 大幅提升了自己的生产效率；在高暴露度职业中，认为 AI「提升很多」或「提升极大」的比例从 73% 上升到 84%。报告还记录了职业趋势的变化，包括计算机相关专业的入学人数下降约 20%，以及企业内部更广泛的任务重新分配。尽管 AI 带来了可衡量的生产率提升，但预计其对整体生产率增长的贡献较为有限，每年为 ...
+
+
+
 ### [OpenAI-的-Skydive-将实时电脑操作速度提升-10x-26x-—-Latent-Space](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/)
 
-2026-12-15 15:03:53 | 标签: AI 与智能应用, AI 工程, 模型训练与推理, AI 产品与应用, 多模态 AI
-
-> OpenAI 推出了 Skydive，这是一种实时电脑操作系统，可将整个桌面作为实时视频流传输，并将语音输入作为音频 token 处理，让模型能够同时观察和行动。与此前的电脑操作方法相比，这种架构在 Default 档位实现了 17x 的响应速度提升，在 Fastest 档位则提升了 26x。OSWorld 2.1 测试显示，在准确度相近的情况下，任务完成时间从 11 分钟缩短至约 2 分钟。该系统采用 WebRTC 传输，并运行在基于 6.1 Terra 的连续流模型上，每分钟可完成约 300 次点击。Vals AI 和 ThursdAI 的独立测试在 Minecraft 导航和 GeoGu...
+2026-12-15 15:03:53
 
 
 
 ### [LLM-时代的-Go-贡献——Go-编程语言](https://go.dev/blog/llm-era)
 
-2026-12-15 14:18:45 | 标签: 编程与工程, 编程语言, AI 编程, 开源项目, 大语言模型 (LLM)
-
-> 过去 3 个月，Go 项目的变更列表数量增加了一倍以上，随意提交的贡献增加至 3 倍，但接受率降至 30%。这主要是因为缺乏项目背景的贡献者借助 LLM 生成代码。团队指出，Go 这类基础软件应用于安全、银行和医疗领域，因此人工审查对于确保代码简洁、易于维护且安全仍不可或缺。团队明确了贡献要求：贡献者必须自行审查并充分理解每一行代码，确保风格一致，在变更列表描述中用自己的文字解释改动，且不得将 AI 列为共同作者。错误报告必须说明问题在现实世界中的影响。违规内容可能不经审查便被关闭，贡献者也可能被封禁。这项政策旨在通过协调贡献者与维护者的激励机制，重建开源社区的社会契约；同时，团队也承认，只要...
-
-
-
-### [认识-Skydive](https://openai.com/index/meet-skydive)
-
-2026-12-15 02:00:00 | 标签: AI 与智能应用, AI 产品与应用, 模型发布, 多模态 AI, AI 工程
-
-> OpenAI 发布了 Skydive，这是一款革命性的界面，能以比 ChatGPT 以往电脑操作能力快 10x 以上的速度，将文字指令转化为电脑上的操作。Skydive 基于 GPT-6 模型系列构建，通过持续传输实时视频和音频来实现桌面实时控制；用户可以通过语音或文字下达指令，并即时观看指令执行。与现有实现相比，该系统的响应速度快 17-26x，完成任务约需 2 分钟，而过去需要 11 分钟。Skydive 在保持高准确率的同时，还提供了新的协作模式，包括屏幕叠加层、注释，以及会话期间在文字和语音之间切换。其安全系统经过重新设计，可在高速运行时提供保护；隐私机制则确保使用过程中不会保存图像或...
+2026-12-15 14:18:45
 
 
 
 ### [保险能解决问题吗？](https://openai.com/index/is-insurance-the-answer)
 
-2026-12-15 02:00:00 | 标签: AI 与智能应用, AI 安全与对齐, 模型发布, AI 工程, AI 治理
+2026-12-15 02:00:00
 
-> 本文探讨了保险市场作为前沿 AI 治理机制的潜力，尤其是如何管理内部部署带来的失控风险。作者认为，保险能创造直接的经济激励，促使各方准确评估风险，并鼓励开发者在安全与创新之间取得平衡。由保险公司聘请独立技术评估人员，可以减少行业俘获和政治偏见。文章还讨论了保险如何影响 AI 的发展节奏：如果保险公司认为某些智能体风险过高、不予承保，相关部署实际上就会停止。作者承认，保险无法解决所有 AI 风险，例如滥用风险或对就业的影响，但认为它可以在行业自律与政府强力管控之间提供一种稳健的折中方案。作者强调，这套机制需要配套监管，以确保评估人员的独立性和市场诚信。
+
+
+### [认识-Skydive](https://openai.com/index/meet-skydive)
+
+2026-12-15 02:00:00
 
 
 
 ### [即使移除拒绝行为，更深层的-AI-防御依然有效](https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/)
 
-2026-12-15 01:01:05 | 标签: AI 与智能应用, AI 安全与对齐, 模型训练与推理, 模型评测与基准, AI Agent
-
-> 本文介绍了针对移除拒绝行为攻击的 AI 安全防御研究。微软 Azure 的研究人员开发了 Sparbliterate 工具包，利用 Claude Opus 5.5 找出高度定向的权重编辑方案，仅修改 0.04-0.39% 的权重，就能去除 Qwen3-14B 和 Qwen3.5-27B 模型的拒绝行为，同时保持基准测试表现。名为 Fool's Gold 的防御机制通过训练模型对有害请求给出含有关键缺陷的回答，而不是直接拒绝；事实证明，它能够抵御这些攻击。针对七种模型的测试显示，Sparbliterate 的攻击成功率达到 71.7-93.7%，且修改的权重远少于现有方法。编辑后，Fool's ...
+2026-12-15 01:01:05
 
 
 
@@ -519,13 +597,13 @@
 
 
 
-### [Natura-1-发布：从百万小时人类经验中学会零样本泛化与灵巧操作](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=1&sn=fa2d7404984d41c4d2e1e61c8caa24af)
+### [苹果-LensVLM：长上下文压缩成图片，模型边看边「放大」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=3&sn=7b77525c43945b4e5a775f0d78cb4cbd)
 
 2026-10-14 16:01:00
 
 
 
-### [苹果-LensVLM：长上下文压缩成图片，模型边看边「放大」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=3&sn=7b77525c43945b4e5a775f0d78cb4cbd)
+### [Natura-1-发布：从百万小时人类经验中学会零样本泛化与灵巧操作](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=1&sn=fa2d7404984d41c4d2e1e61c8caa24af)
 
 2026-10-14 16:01:00
 
@@ -1221,13 +1299,13 @@
 
 
 
-### [AI-时代，一个人要怎么做才能不被变成工具](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=1&sn=124176be0170df2e88896e6669a82b5b)
+### [2000-万人花-200-美元/年陪一个-AI-聊天：这不是疯了，是怕孤单](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=2&sn=efa688172d332a418713690048965018)
 
 2026-07-10 17:00:00
 
 
 
-### [2000-万人花-200-美元/年陪一个-AI-聊天：这不是疯了，是怕孤单](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=2&sn=efa688172d332a418713690048965018)
+### [AI-时代，一个人要怎么做才能不被变成工具](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=1&sn=124176be0170df2e88896e6669a82b5b)
 
 2026-07-10 17:00:00
 
@@ -1245,13 +1323,13 @@
 
 
 
-### [ChatGPT-现在是你最具雄心工作的合作伙伴](https://openai.com/index/chatgpt-for-your-most-ambitious-work)
+### [GPT-5.6：随你的雄心壮志扩展的前沿智能](https://openai.com/index/gpt-5-6)
 
 2026-07-09 18:00:00
 
 
 
-### [GPT-5.6：随你的雄心壮志扩展的前沿智能](https://openai.com/index/gpt-5-6)
+### [ChatGPT-现在是你最具雄心工作的合作伙伴](https://openai.com/index/chatgpt-for-your-most-ambitious-work)
 
 2026-07-09 18:00:00
 
@@ -1629,13 +1707,13 @@
 
 
 
-### [通过-Responses-API-中的-WebSockets-加速智能体工作流](https://openai.com/index/speeding-up-agentic-workflows-with-websockets)
+### [ChatGPT-中引入工作区智能体](https://openai.com/index/introducing-workspace-agents-in-chatgpt)
 
 2026-04-22 10:00:00
 
 
 
-### [ChatGPT-中引入工作区智能体](https://openai.com/index/introducing-workspace-agents-in-chatgpt)
+### [通过-Responses-API-中的-WebSockets-加速智能体工作流](https://openai.com/index/speeding-up-agentic-workflows-with-websockets)
 
 2026-04-22 10:00:00
 
@@ -1833,13 +1911,13 @@
 
 
 
-### [ADeLe：预测并解释跨任务的-AI-性能---微软研究院](https://www.microsoft.com/en-us/research/blog/adele-predicting-and-explaining-ai-performance-across-tasks/)
+### [Claude-Code-源码逆向工程与系统性分析：Harness-Engineering-完全指南](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247513815&idx=1&sn=bfa7e1a0c0accdb65d1def80d6b28be7)
 
 2026-04-01 16:01:00
 
 
 
-### [Claude-Code-源码逆向工程与系统性分析：Harness-Engineering-完全指南](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247513815&idx=1&sn=bfa7e1a0c0accdb65d1def80d6b28be7)
+### [ADeLe：预测并解释跨任务的-AI-性能---微软研究院](https://www.microsoft.com/en-us/research/blog/adele-predicting-and-explaining-ai-performance-across-tasks/)
 
 2026-04-01 16:01:00
 
@@ -3129,13 +3207,13 @@
 
 
 
-### [Claude-技能：为你的工作流程定制-AI](https://www.anthropic.com/news/skills)
+### [Veo-3.1：Flow-带来高级功能，革新-AI-视频创作](https://deepmind.google/discover/blog/introducing-veo-3-1-and-advanced-creative-capabilities/)
 
 2025-10-15 16:00:00
 
 
 
-### [Veo-3.1：Flow-带来高级功能，革新-AI-视频创作](https://deepmind.google/discover/blog/introducing-veo-3-1-and-advanced-creative-capabilities/)
+### [Claude-技能：为你的工作流程定制-AI](https://www.anthropic.com/news/skills)
 
 2025-10-15 16:00:00
 
@@ -3267,13 +3345,7 @@
 
 
 
-### [中国科学院信工所发布首篇-LLM-智能体幻觉综述！梳理-5-类幻觉、18-大诱因与-10-种缓解方案，300+论文资源开源](https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247554700&idx=1&sn=a1111aaf763d2d26ec89cb6c55b8c03a)
-
-2025-09-28 16:00:00
-
-
-
-### [Claude-开发者平台：上下文管理新方案](https://www.anthropic.com/news/context-management)
+### [Claude-Sonnet-4.5-正式推出](https://www.anthropic.com/news/claude-sonnet-4-5)
 
 2025-09-28 16:00:00
 
@@ -3285,7 +3357,13 @@
 
 
 
-### [Claude-Sonnet-4.5-正式推出](https://www.anthropic.com/news/claude-sonnet-4-5)
+### [Claude-开发者平台：上下文管理新方案](https://www.anthropic.com/news/context-management)
+
+2025-09-28 16:00:00
+
+
+
+### [中国科学院信工所发布首篇-LLM-智能体幻觉综述！梳理-5-类幻觉、18-大诱因与-10-种缓解方案，300+论文资源开源](https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247554700&idx=1&sn=a1111aaf763d2d26ec89cb6c55b8c03a)
 
 2025-09-28 16:00:00
 
@@ -3543,13 +3621,13 @@
 
 
 
-### [Jina-Code-Embeddings:-为高质量代码搜索而生的-0.5B/1.5B-向量模型](https://mp.weixin.qq.com/s/I2U7eLUxk08oyAxAqfZEIQ)
+### [Kimi-K2-模型更新，带来更强的代码能力、更快的-API](https://mp.weixin.qq.com/s/Lac1gHCmuQ1mxTCWnSmuEA)
 
 2025-09-05 00:00:00
 
 
 
-### [Kimi-K2-模型更新，带来更强的代码能力、更快的-API](https://mp.weixin.qq.com/s/Lac1gHCmuQ1mxTCWnSmuEA)
+### [Jina-Code-Embeddings:-为高质量代码搜索而生的-0.5B/1.5B-向量模型](https://mp.weixin.qq.com/s/I2U7eLUxk08oyAxAqfZEIQ)
 
 2025-09-05 00:00:00
 
@@ -3909,13 +3987,13 @@
 
 
 
-### [2025-全球大模型应用报告：红海混战「忠诚度」瓦解，用户脚踏-4.7-条船！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=3&sn=8ffb126853f84859b3e26e9d7e2125c0)
+### [41-个榜单-SOTA！智谱最新开源-GLM-4.5V-实测：看图猜地址、视频秒变代码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=1&sn=e002da6dc84406331fd499374e6ee262)
 
 2025-08-11 14:22:00
 
 
 
-### [41-个榜单-SOTA！智谱最新开源-GLM-4.5V-实测：看图猜地址、视频秒变代码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=1&sn=e002da6dc84406331fd499374e6ee262)
+### [2025-全球大模型应用报告：红海混战「忠诚度」瓦解，用户脚踏-4.7-条船！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=3&sn=8ffb126853f84859b3e26e9d7e2125c0)
 
 2025-08-11 14:22:00
 
@@ -4107,13 +4185,13 @@
 
 
 
-### [超详细提示词教程｜玩转-Wan2.2](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=2&sn=837efe78d54b6429bbb8392f15d08369)
+### [Wan2.2-开源：让每个像素都懂电影美学](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=1&sn=a0a7e3a443ff55fb51f11e0f6954fbf1)
 
 2025-07-28 13:15:00
 
 
 
-### [Wan2.2-开源：让每个像素都懂电影美学](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=1&sn=a0a7e3a443ff55fb51f11e0f6954fbf1)
+### [超详细提示词教程｜玩转-Wan2.2](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=2&sn=837efe78d54b6429bbb8392f15d08369)
 
 2025-07-28 13:15:00
 
@@ -4143,13 +4221,13 @@
 
 
 
-### [上下文工程（Context-Engineering）综述：大模型的下一个前沿](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650449579&idx=3&sn=79bd28fda8f98c71c01c143cb4a69d03)
+### [六万字长文一次性说清-LLM-的后训练技术](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650449579&idx=1&sn=e3f2c639a67bf0c192ccb914811d8ea1)
 
 2025-07-26 15:08:00
 
 
 
-### [六万字长文一次性说清-LLM-的后训练技术](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650449579&idx=1&sn=e3f2c639a67bf0c192ccb914811d8ea1)
+### [上下文工程（Context-Engineering）综述：大模型的下一个前沿](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650449579&idx=3&sn=79bd28fda8f98c71c01c143cb4a69d03)
 
 2025-07-26 15:08:00
 
@@ -4431,13 +4509,13 @@
 
 
 
-### [机器人异步推理：解耦动作预测与执行](https://huggingface.co/blog/async-robot-inference)
+### [ScreenEnv：部署你的全功能桌面代理](https://huggingface.co/blog/screenenv)
 
 2025-07-10 00:00:00
 
 
 
-### [ScreenEnv：部署你的全功能桌面代理](https://huggingface.co/blog/screenenv)
+### [机器人异步推理：解耦动作预测与执行](https://huggingface.co/blog/async-robot-inference)
 
 2025-07-10 00:00:00
 
@@ -5115,13 +5193,7 @@
 
 
 
-### [ScreenSuite---最全面的-GUI-Agent-评估套件！](https://huggingface.co/blog/screensuite)
-
-2025-06-06 00:00:00
-
-
-
-### [图像编辑模型-SeedEdit-3.0-发布！更强保持力，更高可用率](https://mp.weixin.qq.com/s/kFeUSeC6U0L2wkWXjYzREA)
+### [Qwen-家族再上新！](https://mp.weixin.qq.com/s/utRrkFADVdW25I_KpBtngA)
 
 2025-06-06 00:00:00
 
@@ -5133,7 +5205,13 @@
 
 
 
-### [Qwen-家族再上新！](https://mp.weixin.qq.com/s/utRrkFADVdW25I_KpBtngA)
+### [图像编辑模型-SeedEdit-3.0-发布！更强保持力，更高可用率](https://mp.weixin.qq.com/s/kFeUSeC6U0L2wkWXjYzREA)
+
+2025-06-06 00:00:00
+
+
+
+### [ScreenSuite---最全面的-GUI-Agent-评估套件！](https://huggingface.co/blog/screensuite)
 
 2025-06-06 00:00:00
 
@@ -5553,13 +5631,13 @@
 
 
 
-### [谷歌发-76-页智能体白皮书！你的「AI-替身」已上线](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=3&sn=0f3eaddbbab7aad9b43473bd4d88817e&subscene=0)
+### [黄仁勋放话：英伟达全员拥抱智能体！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=2&sn=78043090438b28ecc36dba721e9aec29&subscene=0)
 
 2025-05-11 04:34:00
 
 
 
-### [黄仁勋放话：英伟达全员拥抱智能体！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=2&sn=78043090438b28ecc36dba721e9aec29&subscene=0)
+### [谷歌发-76-页智能体白皮书！你的「AI-替身」已上线](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=3&sn=0f3eaddbbab7aad9b43473bd4d88817e&subscene=0)
 
 2025-05-11 04:34:00
 
@@ -5739,13 +5817,13 @@
 
 
 
-### [深夜突袭，阿里-Qwen3-登顶全球开源王座！暴击-DeepSeek-R1，2-小时狂揽-17k-星](https://mp.weixin.qq.com/s/t-3O-1lnSronDuLkcQ97aQ)
+### [Qwen3-重磅开源！](https://mp.weixin.qq.com/s/NrS8SR9_FMq5GW-SJQPn8w)
 
 2025-04-29 00:00:00
 
 
 
-### [Qwen3-重磅开源！](https://mp.weixin.qq.com/s/NrS8SR9_FMq5GW-SJQPn8w)
+### [深夜突袭，阿里-Qwen3-登顶全球开源王座！暴击-DeepSeek-R1，2-小时狂揽-17k-星](https://mp.weixin.qq.com/s/t-3O-1lnSronDuLkcQ97aQ)
 
 2025-04-29 00:00:00
 
@@ -5883,13 +5961,13 @@
 
 
 
-### [国产-Vidu-Q1-出道即顶流，登顶-VBench！吉卜力、广告大片、科幻特效全包了](https://mp.weixin.qq.com/s/uv0FEYBrZ7iPXi4TthK9yA)
+### [142-页长文揭秘-DeepSeek-R1「思维大脑」！开启全新「思维链学」研究](https://mp.weixin.qq.com/s/6eVSwap0tZzoruzkMGWwQA)
 
 2025-04-22 04:55:08
 
 
 
-### [142-页长文揭秘-DeepSeek-R1「思维大脑」！开启全新「思维链学」研究](https://mp.weixin.qq.com/s/6eVSwap0tZzoruzkMGWwQA)
+### [国产-Vidu-Q1-出道即顶流，登顶-VBench！吉卜力、广告大片、科幻特效全包了](https://mp.weixin.qq.com/s/uv0FEYBrZ7iPXi4TthK9yA)
 
 2025-04-22 04:55:08
 
@@ -5943,13 +6021,13 @@
 
 
 
-### [最新万字长文！强化学习之父联合谷歌-RL-副总裁：未来不是靠强化学习算法而是「经验流」](https://mp.weixin.qq.com/s/Pa21gCiG571j9fHBrENp1w)
+### [通义万相-2.1-首尾帧模型开源！细节真实生动+过渡丝滑，指令遵循表现出色！](https://mp.weixin.qq.com/s/ijzb-uRFgQb9e8FYDuJqeA)
 
 2025-04-18 00:00:00
 
 
 
-### [通义万相-2.1-首尾帧模型开源！细节真实生动+过渡丝滑，指令遵循表现出色！](https://mp.weixin.qq.com/s/ijzb-uRFgQb9e8FYDuJqeA)
+### [最新万字长文！强化学习之父联合谷歌-RL-副总裁：未来不是靠强化学习算法而是「经验流」](https://mp.weixin.qq.com/s/Pa21gCiG571j9fHBrENp1w)
 
 2025-04-18 00:00:00
 
@@ -5985,13 +6063,7 @@
 
 
 
-### [ModelScope-魔搭-25-年-4-月发布月报](https://mp.weixin.qq.com/s/EMMDDD1SnaG3bgS8gpRn_w)
-
-2025-04-17 00:00:00
-
-
-
-### [开源！](https://mp.weixin.qq.com/s/vLaWADGarHRBpSqa5UkM0A)
+### [OpenAI-震撼发布-o3/o4-mini，直逼视觉推理巅峰！首用图像思考，十倍算力爆表](https://mp.weixin.qq.com/s/g4dvXbt5a0dR4wBLOKLMAA)
 
 2025-04-17 00:00:00
 
@@ -6003,7 +6075,13 @@
 
 
 
-### [OpenAI-震撼发布-o3/o4-mini，直逼视觉推理巅峰！首用图像思考，十倍算力爆表](https://mp.weixin.qq.com/s/g4dvXbt5a0dR4wBLOKLMAA)
+### [开源！](https://mp.weixin.qq.com/s/vLaWADGarHRBpSqa5UkM0A)
+
+2025-04-17 00:00:00
+
+
+
+### [ModelScope-魔搭-25-年-4-月发布月报](https://mp.weixin.qq.com/s/EMMDDD1SnaG3bgS8gpRn_w)
 
 2025-04-17 00:00:00
 
@@ -6033,13 +6111,13 @@
 
 
 
-### [Gradio：超越传统-UI-库的-17-个理由](https://huggingface.co/blog/why-gradio-stands-out)
+### [Introducing-HELMET:-综合评估长文本语言模型](https://huggingface.co/blog/helmet)
 
 2025-04-16 00:00:00
 
 
 
-### [Introducing-HELMET:-综合评估长文本语言模型](https://huggingface.co/blog/helmet)
+### [Gradio：超越传统-UI-库的-17-个理由](https://huggingface.co/blog/why-gradio-stands-out)
 
 2025-04-16 00:00:00
 

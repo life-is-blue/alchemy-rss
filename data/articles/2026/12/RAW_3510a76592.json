@@ -1,0 +1,62 @@
+{
+  "id": "RAW_3510a76592",
+  "title": "使用 Cloud CDN 让网站适配 AI 爬虫",
+  "url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
+  "date": "2026-12-16 08:00:00",
+  "author": "Vinod Muralidhar, Mike Hansen",
+  "siteName": "Google Cloud Blog",
+  "content": null,
+  "aiSummary": "本文介绍网站如何通过发布预渲染的 Markdown 版本，并利用 Google Cloud CDN、负载均衡和 Service Extensions，在边缘节点识别并服务机器人流量，同时不改动面向人类访客的 HTML。",
+  "oneSentenceSummary": "本文介绍网站如何通过发布预渲染的 Markdown 版本，并利用 Google Cloud CDN、负载均衡和 Service Extensions，在边缘节点识别并服务机器人流量，同时不改动面向人类访客的 HTML。",
+  "summary": "本文指出，AI 问答引擎直接摄取网页内容，而非索引链接，打破了传统 SEO 契约。这意味着 AI 爬虫无法解析的网站会变得不可见。文章列出三种常见故障：JavaScript 单页应用渲染出空页面、AI 解析器剔除或弄乱内容，以及机器人流量成本高昂。解决方案是发布网页的预渲染 Markdown 版本。Markdown 文件比 HTML 小得多，也更便于 AI 系统提取内容；同时可提供类似 sitemap.xml 的 llms.txt 索引。借助 Google Cloud，团队可以离线生成 Markdown，通过 User-Agent、IP 地址范围或内容协商在网络边缘识别 AI 爬虫，并通过 Cloud CDN 和 Cloud Load Balancing 发送缓存后的 Markdown，无需改动应用服务器。文章强调，应保持面向人类访客的 HTML 不变，避免伪装，并确保整个方案以增量方式部署且可撤销。最后，文章给出实用的入门步骤，并介绍了用于实现该方案的开源 Terraform 模块 AICO。",
+  "mainPoints": [
+    {
+      "point": "AI 爬虫直接摄取内容，打破了 SEO 契约，无法解析的网站会变得不可见。",
+      "explanation": "传统机器人会索引链接以生成搜索结果，而 AI 问答引擎会总结网页内容，并向用户给出一个答案。因此，如果爬虫无法读取网页，该网站就不会出现在回答中，也不会有排名惩罚来提醒你出了问题。"
+    },
+    {
+      "point": "三种常见故障会阻碍 AI 爬虫：JavaScript 单页应用渲染出空页面、内容提取不受控，以及机器人流量成本高昂。",
+      "explanation": "许多 AI 爬虫不会执行客户端框架，通用解析器可能会丢弃表格或弄乱价格信息，而且每次完整页面的 AI 请求都会产生数据传输和源站计算成本。"
+    },
+    {
+      "point": "预渲染的 Markdown 页面加上 llms.txt 索引，能让网站掌控 AI 系统如何读取其内容。",
+      "explanation": "Markdown 能以远小于 HTML 的体积表达内容结构；llms.txt 则像 sitemap.xml 一样，为 AI 爬虫提供索引，发布成本几乎为零。"
+    },
+    {
+      "point": "Google Cloud 可以在边缘节点生成、识别并传送适配 AI 的内容，无需修改应用服务器。",
+      "explanation": "Markdown 会预先离线生成并存储在 Cloud Storage 中；系统通过 User-Agent、IP 地址范围或 Accept 标头在边缘节点识别爬虫，再由 Cloud CDN 提供体积小且经过缓存的响应，同时保持面向人类访客的 HTML 不变。"
+    },
+    {
+      "point": "实施方案应以增量方式部署、可撤销，并保持面向人类访客的内容不变，以避免伪装。",
+      "explanation": "人类访客仍会收到与之前相同的 HTML；机器人路由会在现有路由之外新增，移除这套方案后，一切也会恢复原状。"
+    }
+  ],
+  "keyQuotes": [
+    "这种契约正在瓦解。",
+    "如果这些爬虫无法解析你的网页，你的产品或内容就不会出现在回答中。你不会收到排名惩罚来提醒你，别人只是看不到你。",
+    "为每个页面发布你自己的预渲染 Markdown 版本。",
+    "llms.txt 这一约定对 AI 爬虫的作用，就像 sitemap.xml 对搜索引擎的作用。",
+    "面向人类的内容应保持原样。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 工程",
+    "性能优化",
+    "增长营销",
+    "云原生 / DevOps"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 9,
+  "score": 88,
+  "wordCount": 2089,
+  "domain": "cloud.google.com",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_bc3236",
+  "sourceName": "Google Cloud Blog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797379200000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-16 08:00:00"
+}
