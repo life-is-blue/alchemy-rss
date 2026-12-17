@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-17 09:14:16 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-17 15:56:02 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## DevOps
 
@@ -710,9 +710,7 @@
 
 ### [GitHub-推出智能体主机协议，支持跨设备-AI-智能体会话](https://www.infoq.com/news/2026/12/github-agent-host-protocol/)
 
-2026-12-16 22:56:00 | 标签: 编程与工程, 系统设计, 云原生 / DevOps, 分布式系统, 开发者工具
-
-> GitHub 宣布推出智能体主机协议（AHP），这是一项开放协议，旨在让 AI 智能体会话能够在不同的编辑器、应用、移动设备和云环境之间继续运行。此前，GitHub 的 Copilot 智能体与 VS Code 扩展紧密耦合，编辑器关闭后，会话也会停止。AHP 使用 URI 标识的通道（root、session、chat、terminals、MCP、OpenTelemetry），并通过基于 reducer 的状态管理，将智能体会话与单个客户端分离。客户端向作为权威端的主机发送有序操作；网络中断后，客户端会重放排队中的操作。GitHub 构建了两种彼此独立的主机实现——使用 TypeScript...
+2026-12-16 22:56:00
 
 
 
