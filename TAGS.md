@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-17 02:32:11 | [返回首页](/README.md)
+**更新时间**: 2026-12-17 09:14:16 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18515)
+- [AI & 大模型](#ai-llm) (18540)
 - [软件架构](#architecture) (27)
 - [前端与全栈](#frontend-fullstack) (1060)
-- [DevOps](#devops) (938)
+- [DevOps](#devops) (939)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7442)
+- [其他](#other) (7449)
 
 
 ---
@@ -22,8 +22,10 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
-- [使用-vLLM-在-AMD-Instinct-MI355X-上通过多节点解耦式推理扩展-Kimi-K3.1-Pro](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x) - AI 精选
+- [借助-Gemini-Live-1-和-Gemini-Live-Duplex-1-推进自然对话的前沿](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) - AI 精选
+- [JEPA-世界模型是什么？孙俊涵声明与机器人未来-|-AI---XBSTACK](https://www.xbstack.com/ai/jepa-world-model/) - AI 精选
 - [相同-GPU，速度提升-2.7-倍：Snap-如何借助-GKE-加速推荐系统强化学习](https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/) - AI 精选
+- [使用-vLLM-在-AMD-Instinct-MI355X-上通过多节点解耦式推理扩展-Kimi-K3.1-Pro](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x) - AI 精选
 - [在前沿-AI-公司中嵌入独立评估机构的政策原则](https://www.anthropic.com/news/policy-principles-embedded-evaluators) - AI 精选
 - [Lyria-4：让音乐生成迈向共同制作](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) - AI 精选
 - [判断力泡沫](https://openai.com/index/the-judgement-bubble) - AI 精选
@@ -35,15 +37,13 @@
 - [Anthropic-经济指数报告：潜流](https://www.anthropic.com/research/economic-index-december-2026-report) - AI 精选
 - [OpenAI-的-Skydive-将实时电脑操作速度提升-10x-26x-—-Latent-Space](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/) - AI 精选
 - [LLM-时代的-Go-贡献——Go-编程语言](https://go.dev/blog/llm-era) - AI 精选
-- [保险能解决问题吗？](https://openai.com/index/is-insurance-the-answer) - AI 精选
 - [认识-Skydive](https://openai.com/index/meet-skydive) - AI 精选
+- [保险能解决问题吗？](https://openai.com/index/is-insurance-the-answer) - AI 精选
 - [即使移除拒绝行为，更深层的-AI-防御依然有效](https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/) - AI 精选
 - [GPT-6.3-Astra-在视频创作和-3D-建模方面表现强悍](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) - AI 精选
 - [将回测日期提前一天，最佳预测规则就可能改变](https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/) - AI 精选
-- [GPT‑6.3-Astra-正式发布](https://openai.com/index/introducing-gpt-6-3-astra) - AI 精选
-- [借助-CANOS-PST-和-CANOS-Switch-缓解电网拥堵](https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/) - AI 精选
 
-- [查看全部 18515 篇...](/details/tags/ai-llm.md)
+- [查看全部 18540 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -130,7 +130,7 @@
 - [动态、身份感知且安全的沙盒认证](https://blog.cloudflare.com/sandbox-auth/) - 编程 精选
 - [这大概是我读过最硬核的一次-Linux-内核重构文章了](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649801153&idx=1&sn=4e89b5dd7a0f02f12a5f8b2536507b99) - 编程 精选
 
-- [查看全部 938 篇...](/details/tags/devops.md)
+- [查看全部 939 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 - [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7442 篇...](/details/tags/other.md)
+- [查看全部 7449 篇...](/details/tags/other.md)
 
 

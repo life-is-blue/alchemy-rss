@@ -1,0 +1,61 @@
+{
+  "id": "RAW_5213867e4b",
+  "title": "Pixel：用于构建像素级精准图形应用的 React 工具包，可直接在终端中运行",
+  "url": "https://www.infoq.com/news/2026/12/pixel-react-terminal/",
+  "date": "2026-12-16 23:38:00",
+  "author": "Daniel Curtis",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div>\n   <p>zenbu-labs, the San Francisco developer-tools startup behind the terminal-browser project, has released Pixel, an open-source toolkit for building graphical applications that run directly inside a terminal. Published on npm as <code>@zenbu-labs/pixel</code>and documented at <a href=\"https://pixelgui.com\">pixelgui.com</a>, the library pitches itself as a way to break the long-held assumption that terminals can only render characters.</p>\n   <p>Pixel exposes a TypeScript React API backed by a native Rust rendering engine that targets the <a href=\"https://sw.kovidgoyal.net/kitty/graphics-protocol/\">kitty graphics protocol</a>, allowing a program running in a terminal to display actual pixels rather than ASCII approximations. It ships with a built-in Chromium WebView component, so applications can embed real web surfaces beside their own UI. The site claims 120 fps pixel-perfect rendering and advertises what zenbu-labs calls agent-friendly dev tools, aimed at coding assistants that now treat the terminal as their control surface.</p>\n   <p>Projects are scaffolded with a single command, with npm, pnpm and bun all shown as supported package managers:</p>\n   <pre>\r\n<code class=\"language-bash\">npm create @zenbu-labs/pixel@latest\r\n</code></pre>\n   <p>macOS on Apple Silicon and Intel is supported alongside Linux on arm64 and x64. Native Windows support is still a work in progress, with WSL offered as the current workaround. The toolkit targets terminals that implement the kitty graphics protocol, with <a href=\"https://ghostty.org\">Ghostty</a>, iTerm2, Konsole, WezTerm, Warp, VS Code and Cursor explicitly listed on the project site.</p>\n   <p>Pixel is the library that sits underneath zenbu-labs' better-known <a href=\"https://github.com/zenbu-labs/terminal-browser\">terminal-browser</a>, which renders Chromium inside a terminal pane and has gathered several thousand GitHub stars since its launch earlier this year. Rob Pruzan, the founder of zenbu-labs and a former engineer on Vercel's Next.js team, uses the same repository to demonstrate what Pixel can carry, alongside the browser, the same primitives power terminal-code, a VS Code instance that runs inside the terminal, and Zed example applications.</p>\n   <p>Developers using coding assistants increasingly keep the terminal as their primary workspace, and Pixel lets those agents open a visual preview without leaving it. An SSH mode runs the browser locally while proxying network requests through a remote host, avoiding the port-forwarding dance that previously stood between a developer and a running staging site, and only pixels that actually change are sent down the wire.</p>\n   <p><a href=\"https://x.com/RobKnight__/status/2112210866020245615?s=46\">The post on x</a> drew over 2.5k likes and over 60 comments with lots of enthusiasm towards the project. One user asked:</p>\n   <blockquote>\n    <p>now we just need RDP in the terminal</p>\n    <p>and for it to work of SSH</p>\n    <p>so much <q>what could possibility go wrong?</q> is waiting around the corner for us… as well as awesomeness</p>\n   </blockquote>\n   <p>To which Rob Pruzan replied:</p>\n   <blockquote>\n    <p>pixel actually already works over ssh. It sends changed pixels as base64 through the PTY and the terminal composites everything together</p>\n   </blockquote>\n   <p>Teams weighing Pixel against alternatives should look at <a href=\"https://github.com/opentui/opentui\">OpenTUI</a>, which uses a Zig rendering core and now powers OpenCode, and the long-established <a href=\"https://github.com/vadimdemedes/ink\">Ink</a> that GitHub Copilot CLI and Cloudflare Wrangler already ship on. Pixel differs from both by rendering real raster images rather than character cells, and the <a href=\"https://github.com/zenbu-labs/terminal-browser/tree/main/pixel\">repository docs</a> are the recommended starting point for teams coming from either.</p>\n   <p>Pixel is an open-source toolkit developed by zenbu-labs, a San Francisco-based developer-tools startup in the Y Combinator Spring 2026 batch. It brings the familiar TypeScript React programming model to the terminal, letting developers build pixel-perfect graphical applications that render through the kitty graphics protocol rather than through character cells. Pixel underpins zenbu-labs' own terminal-browser and terminal-code projects, and is available for macOS and Linux today, with Windows support through WSL while native support is in progress.</p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Pixel 是一款开源 React 工具包，借助 kitty 图形协议和 Rust 渲染引擎，可构建直接在终端中运行的像素级精准图形应用。",
+  "oneSentenceSummary": "Pixel 是一款开源 React 工具包，借助 kitty 图形协议和 Rust 渲染引擎，可构建直接在终端中运行的像素级精准图形应用。",
+  "summary": "zenbu-labs 发布了 Pixel，这是一款用于创建终端图形应用的开源工具包。该库提供 TypeScript React API，并搭载原生 Rust 渲染引擎，支持 kitty 图形协议，因此能够渲染真实像素，而不是用 ASCII 字符近似呈现图像。它内置 Chromium WebView 组件，并宣称可实现 120 fps 的像素级精准渲染。Pixel 支持 macOS（Apple Silicon 和 Intel）及 Linux（arm64 和 x64）；Windows 用户目前可通过 WSL 作为替代方案。该工具包可通过 npm 搭建项目，适用于实现 kitty 图形协议的终端，例如 Ghostty、iTerm2、Konsole、WezTerm、Warp、VS Code 和 Cursor。Pixel 也是 zenbu-labs 的 terminal-browser 和 terminal-code 项目的底层工具，旨在支持适合智能体的开发环境，让编程助手能够在终端中工作。",
+  "mainPoints": [
+    {
+      "point": "Pixel 借助 kitty 图形协议，让终端能够运行像素级精准的图形应用。",
+      "explanation": "传统终端 UI 库以字符单元进行渲染，而 Pixel 使用 Rust 渲染引擎输出实际像素，让应用可以直接在兼容的终端中显示栅格图形。"
+    },
+    {
+      "point": "该工具包提供 TypeScript React API，并由原生 Rust 引擎提供高性能支持。",
+      "explanation": "开发者可以沿用熟悉的 React 开发模式，同时受益于高性能 Rust 渲染后端；项目宣称可实现 120 fps 渲染。"
+    },
+    {
+      "point": "内置 Chromium WebView 可在终端应用中嵌入真实网页内容。",
+      "explanation": "应用可以在自身 UI 中集成实际的网页内容，因此 Pixel 适合构建终端与网页结合的体验，例如 terminal-browser 项目。"
+    },
+    {
+      "point": "该工具包面向智能体友好的开发环境，并通过 SSH 模式支持远程开发工作流。",
+      "explanation": "SSH 模式会通过远程主机代理网络请求，并且只传输发生变化的像素，无需进行端口转发，便于高效地进行远程终端开发。"
+    },
+    {
+      "point": "支持原生 macOS 和 Linux，并可通过 WSL 在 Windows 上运行。",
+      "explanation": "支持 Apple Silicon 和 Intel 版 macOS，以及 arm64 和 x64 版 Linux；原生 Windows 支持仍在开发中，目前可使用 WSL 作为替代方案。"
+    }
+  ],
+  "keyQuotes": [
+    "Pixel 提供 TypeScript React API，并由原生 Rust 渲染引擎提供支持，渲染引擎面向 kitty 图形协议，使终端中运行的程序能够显示实际像素，而非 ASCII 近似图像。",
+    "它内置 Chromium WebView 组件，因此应用可以在自身 UI 旁嵌入真实的网页内容。",
+    "该网站宣称 Pixel 可实现 120 fps 的像素级精准渲染，并将其称为适合智能体的开发工具，面向如今将终端视为操作界面的编程助手。",
+    "Pixel 实际上已经可以通过 SSH 工作。它会通过 PTY 以 Base64 格式发送变化的像素，再由终端将所有内容合成在一起。"
+  ],
+  "tags": [
+    "编程与工程",
+    "开发者工具",
+    "系统设计",
+    "命令行与终端",
+    "开源项目"
+  ],
+  "topicTag": "other",
+  "readTime": 3,
+  "score": 87,
+  "wordCount": 567,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797435480000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-16 23:38:00"
+}

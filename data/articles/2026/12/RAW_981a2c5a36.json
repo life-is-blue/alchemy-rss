@@ -1,0 +1,57 @@
+{
+  "id": "RAW_981a2c5a36",
+  "title": "GitHub 推出智能体主机协议，支持跨设备 AI 智能体会话",
+  "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/",
+  "date": "2026-12-16 22:56:00",
+  "author": "Leela Kumili",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div>\n   <p>GitHub has introduced the&nbsp;<a href=\"https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/\">Agent Host Protocol (AHP), an open protocol</a> that enables AI agent sessions to continue across editors, applications, mobile devices, and cloud environments. Initially developed in Visual Studio Code (VS Code), AHP separates agent sessions from individual clients, allowing developers to interact with the same session from different devices. It addresses a limitation in which agents running inside editor extensions could stop when the editor window closed or restarted.</p>\n   <p>GitHub's earlier Copilot implementation bundled its agent harness within the VS Code extension, tying the agent lifecycle to the editor. Meanwhile, the Copilot app and GitHub mobile apps required separate integrations with cloud agents. A shared protocol provides a common interface across these clients without requiring individual integrations for each combination.</p>\n   <p>AHP uses URI-identified channels to represent functionality. Required channels include root, session, and chat, while optional channels support terminals, Model Context Protocol (MCP) additions, and OpenTelemetry reporting. Each channel maintains reducer-based state. Clients send ordered actions to the host, which acts as the authority for state changes and broadcasts updates. After a network interruption, clients replay queued actions and wait for the host to reconcile and acknowledge them.</p>\n   <p><img alt=\"\" data-src=\"https://www.infoq.com/news/2026/12/github-agent-host-protocol/news/2026/12/github-agent-host-protocol/en/resources/1Screenshot 2026-12-03 at 9.43.13 PM-1796364454752.png\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/github-agent-host-protocol/en/resources/1Screenshot 2026-12-03 at 9.43.13 PM-1796364454752.png\" rel=\"share\"></p>\n   <p><em>How clients and agent hosts share state (Source:&nbsp;<a href=\"https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/\">GitHub Blog Post</a><span style=\"text-decoration:underline;\">)</span></em></p>\n   <p>Adopting AHP in VS Code required a new agent harness and stack. The existing Copilot Chat extension had grown to more than 400,000 lines of TypeScript, excluding tests, and depended on the VS Code extension API and window lifecycle. GitHub used the Copilot SDK as the foundation for the new agent stack.</p>\n   <p>GitHub developed two independent host implementations: VS Code's host in TypeScript and GitHub's cloud-oriented host in Rust. Comparing them exposed protocol gaps, including how to represent shell output not backed by a pseudo-terminal (PTY) and assumptions about session URI structures. GitHub used these differences to improve interoperability between clients and hosts.</p>\n   <p>The workflow described by GitHub demonstrates one session moving across clients: a developer starts Fix the flaky login test in the Copilot app, approves a tool call on a phone, reviews the diff in VS Code and has a cloud agent create a pull request.</p>\n   <p><img alt=\"\" data-src=\"https://www.infoq.com/news/2026/12/github-agent-host-protocol/news/2026/12/github-agent-host-protocol/en/resources/1Screenshot 2026-12-03 at 9.44.43 PM-1796364454752.png\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/github-agent-host-protocol/en/resources/1Screenshot 2026-12-03 at 9.44.43 PM-1796364454752.png\" rel=\"share\"></p>\n   <p><em>One agent session continued across surfaces (source: <a href=\"https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/\">GitHub Blog Post</a><span style=\"text-decoration:underline;\">)</span></em></p>\n   <p>The LinkedIn discussion around GitHub's announcement also raised questions about accountability and preserving task intent.<a href=\"https://lnkd.in/p/g-ja26xq\"> </a></p>\n   <p><a href=\"https://lnkd.in/p/g-ja26xq\">Musab Khiri</a>, founder of Mk AOE Three For Technology Solutions, <a href=\"https://lnkd.in/p/gR73vD83\">wrote</a>:</p>\n   <blockquote>\n    <p>Sessions that continue across devices must carry their receipts with them; otherwise continuity of work becomes discontinuity of accountability.</p>\n   </blockquote>\n   <p><a href=\"https://lnkd.in/p/gN2txreF\">Nicolas Payette</a> <a href=\"https://lnkd.in/p/gY52d9dD\">highlighted</a> the challenge of preserving task intent in long-running sessions</p>\n   <blockquote>\n    <p>What drifts over 36 hours is the intent the session started with: the acceptance criteria someone typed on Monday that nobody re-reads by Wednesday.</p>\n   </blockquote>\n   <p>AHP libraries are available in Rust, TypeScript, Kotlin, Swift, .NET, and Go. GitHub has published the protocol as an open standard, with its&nbsp;<a href=\"https://microsoft.github.io/agent-host-protocol/\">documentation</a> and&nbsp;<a href=\"https://github.com/microsoft/agent-host-protocol\">GitHub repository</a> available to developers building compatible clients and hosts.</p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "GitHub 推出了智能体主机协议（AHP），这是一项开放标准，可将智能体状态与单个客户端解耦，让 AI 智能体会话能够在编辑器、移动设备和云环境之间持续运行。",
+  "oneSentenceSummary": "GitHub 推出了智能体主机协议（AHP），这是一项开放标准，可将智能体状态与单个客户端解耦，让 AI 智能体会话能够在编辑器、移动设备和云环境之间持续运行。",
+  "summary": "GitHub 宣布推出智能体主机协议（AHP），这是一项开放协议，旨在让 AI 智能体会话能够在不同的编辑器、应用、移动设备和云环境之间继续运行。此前，GitHub 的 Copilot 智能体与 VS Code 扩展紧密耦合，编辑器关闭后，会话也会停止。AHP 使用 URI 标识的通道（root、session、chat、terminals、MCP、OpenTelemetry），并通过基于 reducer 的状态管理，将智能体会话与单个客户端分离。客户端向作为权威端的主机发送有序操作；网络中断后，客户端会重放排队中的操作。GitHub 构建了两种彼此独立的主机实现——使用 TypeScript 编写的 VS Code 主机，以及面向云环境的 Rust 主机——以暴露协议中的不足并提升互操作性。借助这一工作流，开发者可以在 Copilot 应用中启动任务、在手机上批准工具调用、在 VS Code 中查看差异，同时由云端智能体创建拉取请求。AHP 提供 Rust、TypeScript、Kotlin、Swift、.NET 和 Go 语言库，并作为开放标准发布，附有文档和 GitHub 仓库。",
+  "mainPoints": [
+    {
+      "point": "AHP 将 AI 智能体会话与单个客户端解耦，使会话能够在编辑器、移动设备和云环境之间持续运行。",
+      "explanation": "该协议解决了运行在编辑器扩展中的智能体会在编辑器关闭或重启时停止的问题，让工作可以从 VS Code 无缝延续到移动应用和云端主机。"
+    },
+    {
+      "point": "AHP 通过 URI 标识的通道和基于 reducer 的状态管理来运作，并由主机作为状态变更的权威端。",
+      "explanation": "客户端向主机发送有序操作，由主机广播更新；网络中断后，客户端会重放排队中的操作并等待协调，从而确保一致性和可靠性。"
+    },
+    {
+      "point": "GitHub 使用 TypeScript 和 Rust 构建了两种彼此独立的主机实现，以发现协议不足并提升互操作性。",
+      "explanation": "对比两种实现后，团队发现了若干问题，例如如何在没有 PTY 支持的情况下表示 shell 输出，以及对会话 URI 结构存在的假设，并据此改进协议，使其更加健壮。"
+    },
+    {
+      "point": "AHP 已作为开放标准发布，并提供 Rust、TypeScript、Kotlin、Swift、.NET 和 Go 等多种语言的库。",
+      "explanation": "这使开发者能够构建兼容的客户端和主机，促进生态系统发展，并提升 AI 智能体工作流的跨平台兼容性。"
+    }
+  ],
+  "keyQuotes": [
+    "GitHub 推出了智能体主机协议（AHP），这是一项开放协议，可让 AI 智能体会话在编辑器、应用、移动设备和云环境之间持续运行。",
+    "AHP 使用 URI 标识的通道来表示不同功能。必需通道包括 root、session 和 chat；可选通道则支持终端、Model Context Protocol（MCP）扩展以及 OpenTelemetry 报告。",
+    "客户端向主机发送有序操作。主机作为状态变更的权威端，并负责广播更新。网络中断后，客户端会重放排队中的操作，并等待主机协调和确认。",
+    "AHP 提供 Rust、TypeScript、Kotlin、Swift、.NET 和 Go 语言库。"
+  ],
+  "tags": [
+    "编程与工程",
+    "系统设计",
+    "云原生 / DevOps",
+    "分布式系统",
+    "开发者工具"
+  ],
+  "topicTag": "devops",
+  "readTime": 2,
+  "score": 87,
+  "wordCount": 476,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797432960000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-16 22:56:00"
+}
