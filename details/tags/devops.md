@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-18 09:06:54 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-18 15:31:17 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## DevOps
 
@@ -26,9 +26,7 @@
 
 ### [通过客户端与中继协作实现-MASQUE-流优先级调度](https://blog.apnic.net/2026/12/17/prioritizing-masque-flows-with-client-relay-cooperation/)
 
-2026-12-17 12:03:58 | 标签: 编程与工程, 系统设计, 云原生 / DevOps, 性能优化, 安全
-
-> 本文通过案例研究介绍如何利用 MASQUE（基于 QUIC 加密的多路复用应用基底）实现客户端与中继协作，为流量设置优先级。文中描述了相关实验：MASQUE 客户端使用 HTTP 的可扩展优先级方案（EPS）发送调度偏好，控制流的紧急程度与增量多路复用。研究表明，在可靠传输中合理设置优先级，可以缩短高优先级流的完成时间；而在多种网络路径（6G、卫星、Wi-Fi）上进行多路径调度，则有助于优化性能。作者还展示了一个实际部署案例：使用自托管 MASQUE 中继，并采用后量子加密保护隐私。这说明 MASQUE 能够为旧协议加装先进的 QUIC 特性，同时无需修改承载的流量。
+2026-12-17 12:03:58
 
 
 
@@ -394,9 +392,7 @@
 
 ### [使用-Cloud-Workflows-自动化故障实验](https://cloud.google.com/blog/products/devops-sre/automate-fault-experiments-with-cloud-workflows/)
 
-2026-12-18 08:00:00 | 标签: 编程与工程, 云原生 / DevOps, 可观测性, 测试与质量, Google Cloud
-
-> Google Cloud 介绍一种用 Cloud Workflows 编排定时故障实验的方法。工作流检查初始稳态，注入预设故障，持续观察指标，触及停止条件时撤销故障，并确认服务恢复。正文用 Compute Engine 实例组隔离和应用负载均衡器故障演示两种配置，并建议根据 SLO 设置阈值、避开高峰和收紧权限。
+2026-12-18 08:00:00
 
 
 
