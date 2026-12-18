@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-18 04:09:24 | [返回首页](/README.md)
+**更新时间**: 2026-12-18 09:06:54 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18540)
+- [AI & 大模型](#ai-llm) (18579)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1060)
-- [DevOps](#devops) (939)
+- [前端与全栈](#frontend-fullstack) (1062)
+- [DevOps](#devops) (941)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7449)
+- [其他](#other) (7455)
 
 
 ---
@@ -22,28 +22,28 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [在-GKE-上扩展-Agent-Substrate：28-秒内启动-100-万个-RL-沙箱](https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/) - AI 精选
+- [微调-NVIDIA-Nemotron-3.5-Decision，实现智能体模型交接](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) - AI 精选
+- [GS-Caltex-基于智能体的-MLOps，第-2-部分-|-Amazon-Web-Services](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/) - AI 精选
+- [Granite-Switch-4.1.2：通过-Granite-Switch-增强前沿模型](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) - AI 精选
+- [为了参观博物馆，我搭建了一座-3D-博物馆](https://blog.jaclynkonzelmann.com/p/i-built-a-3d-museum-to-prep-for-a) - AI 精选
+- [如何在-GPU-节点间拆分大型模型，第-2-部分：推理-|-Amazon-Web-Services](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/) - AI 精选
+- [Freehand-在-11-项前沿模型对比中全部胜出，却在-3-个更便宜的模型上落败](https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/) - AI 精选
+- [只要把所有东西都判成猫，未经训练的分类器也能得-50%](https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/) - AI 精选
+- [Gemini-Decision-2-与-Nemotron-3.5-Decision：决策风险研究](https://www.xbstack.com/ai/gemini-nemotron-decision-models/) - AI 精选
+- [Hy-Image3.5-发布：支持-Agentic-创作的专业图像生成模型](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499324&idx=1&sn=9086302a142ab7759cc1b1683baa838e) - AI 精选
 - [借助-Gemini-Live-1-和-Gemini-Live-Duplex-1-推进自然对话的前沿](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) - AI 精选
 - [JEPA-世界模型是什么？孙俊涵声明与机器人未来-|-AI---XBSTACK](https://www.xbstack.com/ai/jepa-world-model/) - AI 精选
-- [相同-GPU，速度提升-2.7-倍：Snap-如何借助-GKE-加速推荐系统强化学习](https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/) - AI 精选
 - [使用-vLLM-在-AMD-Instinct-MI355X-上通过多节点解耦式推理扩展-Kimi-K3.1-Pro](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x) - AI 精选
+- [相同-GPU，速度提升-2.7-倍：Snap-如何借助-GKE-加速推荐系统强化学习](https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/) - AI 精选
 - [在前沿-AI-公司中嵌入独立评估机构的政策原则](https://www.anthropic.com/news/policy-principles-embedded-evaluators) - AI 精选
 - [Lyria-4：让音乐生成迈向共同制作](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) - AI 精选
 - [判断力泡沫](https://openai.com/index/the-judgement-bubble) - AI 精选
 - [你能为太阳申请专利吗？为什么-AI-必须保持开放科学，尤其是在当下](https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must) - AI 精选
 - [Gemini-4-如何帮助科学家加速研究](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) - AI 精选
 - [多奖励强化学习，一定要加权求和吗？Harmony：和而不同](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247522040&idx=2&sn=fe239fbf66c417507da06fcffe8a7851) - AI 精选
-- [Ash-使用-8-GB-Jetson-驱动真实机械臂，技能全部在模拟环境中习得](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) - AI 精选
-- [构建稳健且适应领域的表格基础模型](https://huggingface.co/blog/ibm-research/rad-tfm) - AI 精选
-- [Anthropic-经济指数报告：潜流](https://www.anthropic.com/research/economic-index-december-2026-report) - AI 精选
-- [OpenAI-的-Skydive-将实时电脑操作速度提升-10x-26x-—-Latent-Space](https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/) - AI 精选
-- [LLM-时代的-Go-贡献——Go-编程语言](https://go.dev/blog/llm-era) - AI 精选
-- [认识-Skydive](https://openai.com/index/meet-skydive) - AI 精选
-- [保险能解决问题吗？](https://openai.com/index/is-insurance-the-answer) - AI 精选
-- [即使移除拒绝行为，更深层的-AI-防御依然有效](https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/) - AI 精选
-- [GPT-6.3-Astra-在视频创作和-3D-建模方面表现强悍](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) - AI 精选
-- [将回测日期提前一天，最佳预测规则就可能改变](https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/) - AI 精选
 
-- [查看全部 18540 篇...](/details/tags/ai-llm.md)
+- [查看全部 18579 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -81,6 +81,8 @@
 
 
 - [2025-年顶级-Web-测试和数据提取的-9-大浏览器自动化工具](https://www.firecrawl.dev/blog/browser-automation-tools-comparison-2025) - AI 精选
+- [Safari-27.3-中的线程化动画](https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/) - 编程 精选
+- [稳定性建设之路：金融客服工作台-1v100-背后的性能攻坚与架构升级](https://mp.weixin.qq.com/s?__biz=MzU1MzE2NzIzMg==&mid=2247503582&idx=1&sn=5caec63dec6cfc45063aba06a29af7d0) - 编程 精选
 - [全球最大品牌通过-Optimizely-遭恶意软件感染](https://blog.report-uri.com/worlds-largest-brands-infected-with-malware-via-optimizely/) - 编程 精选
 - [在-GitHub-Copilot-应用中渲染巨大的拉取请求](https://github.blog/engineering/user-experience/rendering-huge-pull-requests-in-the-github-copilot-app/) - 编程 精选
 - [使用单个-Parquet-文件实现快速下钻仪表盘](https://www.hamiltonulmer.com/customer-dashboards-r2-hyparquet/) - 编程 精选
@@ -98,10 +100,8 @@
 - [从-58MB-到-2.6MB：我是如何将-React-官网性能提升-95%-的](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247546906&idx=1&sn=d2a66d7a5de6ab4bacb238ef85edd381) - 编程 精选
 - [【早阅】Web-性能之旅的-7-个层级](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277901&idx=1&sn=333e2375349d1bdd871553a85abb2541) - 编程 精选
 - [JavaScript-事件驱动架构开发者手册](https://www.freecodecamp.org/news/event-based-architectures-in-javascript-a-handbook-for-devs/) - 编程 精选
-- [【第-3606-期】vivo-前端三剑客发展历程及原理揭秘](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277798&idx=1&sn=f595cc4365c163ce75cfc2c7572f2989) - 编程 精选
-- [从-58MB-到-2.6MB：我是如何将-React-官网性能提升-95%-的](https://juejin.cn/post/7566820121459294214) - 编程 精选
 
-- [查看全部 1060 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1062 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -112,6 +112,7 @@
 - [Amazon-Bedrock-+-Whisper：构建高效无服务器音频摘要方案-|-亚马逊云科技](https://aws.amazon.com/blogs/machine-learning/build-a-serverless-audio-summarization-solution-with-amazon-bedrock-and-whisper/) - AI 精选
 - [Docker-万字教程：从入门到掌握](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247705250&idx=1&sn=80139792160e38252609a4a46cc8bf95&subscene=0) - AI 精选
 - [在-Hugging-Face-上部署语音转语音模型](https://mp.weixin.qq.com/s/7LjioA4FlUR3GPR-FjL0AA) - AI 精选
+- [通过客户端与中继协作实现-MASQUE-流优先级调度](https://blog.apnic.net/2026/12/17/prioritizing-masque-flows-with-client-relay-cooperation/) - 编程 精选
 - [赶在截止日期前：Cloudflare-如何升级你的域名加密](https://blog.cloudflare.com/pq-your-domain/) - 编程 精选
 - [基于概率组件实现可靠决策：分布保证与封存决策清单](https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/) - 编程 精选
 - [Google-开源-ABFS，加速大型-Git-仓库的开发](https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/) - 编程 精选
@@ -128,9 +129,8 @@
 - [保护非人类身份：自动化吊销、OAuth-与范围化权限](https://blog.cloudflare.com/improved-developer-security/) - 编程 精选
 - [动态-Workers-中的持久对象：为每个-AI-生成的应用提供专属数据库](https://blog.cloudflare.com/durable-object-facets-dynamic-workers/) - 编程 精选
 - [动态、身份感知且安全的沙盒认证](https://blog.cloudflare.com/sandbox-auth/) - 编程 精选
-- [这大概是我读过最硬核的一次-Linux-内核重构文章了](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649801153&idx=1&sn=4e89b5dd7a0f02f12a5f8b2536507b99) - 编程 精选
 
-- [查看全部 939 篇...](/details/tags/devops.md)
+- [查看全部 941 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -166,6 +166,7 @@
 
 
 
+- [三个名为-_ro-的角色无法读取-1，917-张表。谁能改写权限账本？](https://dev.to/soccerdream_ai/three-roles-named-ro-can-read-zero-of-1917-tables-here-is-who-can-rewrite-the-ledger-3629) - AI 精选
 - [直播观察（三）：谁在直播间当榜一大哥，他们为什么掏钱？](https://yage.ai/live-streaming-3.html) - AI 精选
 - [Milvus-HNSW-量化索引选型指南：从-SQ、PQ、PRQ-到-Refine-实测](https://mp.weixin.qq.com/s?__biz=MzUzMDI5OTA5NQ==&mid=2247513657&idx=1&sn=988996100bb006008540b1c5880c4d87) - AI 精选
 - [RAG-中的噪声文本：拼写错误、OCR-和经典拼写检查的局限](https://towardsdatascience.com/noisy-text-in-rag-typos-ocr-and-the-gap-classical-spell-check-leaves/) - AI 精选
@@ -185,8 +186,7 @@
 - [Claude-Cowork-初体验：Anthropic-的通用智能体](https://simonwillison.net/2026/Jan/12/claude-cowork/#atom-everything) - AI 精选
 - [唐杰、杨植麟、姚顺雨、林俊旸罕见同台分享，这-3-个小时的信息密度实在太高了。](https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647678570&idx=1&sn=f68b4a141b817b8d65d8e3b4f4954be8) - AI 精选
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
-- [Qwen-Image-2512-开源发布！](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499285&idx=1&sn=87e1dd1dd0377b057d11aec5a45774e0) - AI 精选
 
-- [查看全部 7449 篇...](/details/tags/other.md)
+- [查看全部 7455 篇...](/details/tags/other.md)
 
 

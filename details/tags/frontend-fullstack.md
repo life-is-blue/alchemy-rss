@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-18 04:09:24 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-18 09:06:54 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## 前端与全栈
 
@@ -9,6 +9,22 @@
 ### [2025-年顶级-Web-测试和数据提取的-9-大浏览器自动化工具](https://www.firecrawl.dev/blog/browser-automation-tools-comparison-2025)
 
 2025-04-01 20:05:02
+
+
+
+### [Safari-27.3-中的线程化动画](https://webkit.org/blog/18684/threaded-animations-in-safari-27-3/)
+
+2026-12-17 21:00:44 | 标签: 编程与工程, 开发者工具, 前端与 Web, 性能优化, Apple
+
+> Safari 27.3 通过线程化动画大幅提升动画性能。这套新系统将动画计算从 Core Animation 转移到 WebKit 自有的加速动画栈中，使此前不受支持的功能也能在 GPU 上流畅运行，包括使用 offset 属性实现运动路径的动画、自定义播放速率、复合操作（add/accumulate），以及取值超出标准 0-1 范围的 cubic-bezier 缓动函数。该系统统一处理基于时间和由滚动驱动的动画，在保持能效的同时，确保以 60Hz/120Hz 稳定渲染。Safari Technology Preview 还将支持范围扩展到了 linear() 和 steps() 缓动函数。此...
+
+
+
+### [稳定性建设之路：金融客服工作台-1v100-背后的性能攻坚与架构升级](https://mp.weixin.qq.com/s?__biz=MzU1MzE2NzIzMg==&mid=2247503582&idx=1&sn=5caec63dec6cfc45063aba06a29af7d0)
+
+2026-12-17 20:46:00 | 标签: 编程与工程, 前端与 Web, 可观测性, 性能优化, 系统设计
+
+> 本文聚焦京东科技金融客服工作台的性能攻坚与架构升级实践。该 Web 前端项目基于 React/TypeScript 构建，覆盖在线、语音、企微三条业务线，累计代码超 20 万行。面对双十一大促 1v100 场景，文章从服务化改造、性能治理和灰度验证三个维度展开。服务化改造通过分层解耦，将公共能力沉淀为基础能力层、领域服务和业务编排层，降低架构耦合度，提升复用效率。性能治理聚焦消息通道稳定性、内存控制和状态更新优化，最终将运行时长从 53 分钟提升至 7 小时以上，内存维持在 1.5-3G 浮动，卡顿崩溃数显著降低。灰度验证通过白名单试点和百分比灰度控制，确保变更安全落地。
 
 
 
@@ -402,7 +418,7 @@
 
 
 
-### [Cloudflare-Workers-+-Hyperdrive：构建高性能全球-MySQL-应用](https://blog.cloudflare.com/building-global-mysql-apps-with-cloudflare-workers-and-hyperdrive/)
+### [使用-Cloudflare-适配器在-Cloudflare-Workers-上部署-Next.js-应用](https://blog.cloudflare.com/deploying-nextjs-apps-to-cloudflare-workers-with-the-opennext-adapter/)
 
 2025-04-08 14:00:00
 
@@ -414,7 +430,7 @@
 
 
 
-### [使用-Cloudflare-适配器在-Cloudflare-Workers-上部署-Next.js-应用](https://blog.cloudflare.com/deploying-nextjs-apps-to-cloudflare-workers-with-the-opennext-adapter/)
+### [Cloudflare-Workers-+-Hyperdrive：构建高性能全球-MySQL-应用](https://blog.cloudflare.com/building-global-mysql-apps-with-cloudflare-workers-and-hyperdrive/)
 
 2025-04-08 14:00:00
 

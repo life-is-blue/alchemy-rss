@@ -1,0 +1,57 @@
+{
+  "id": "RAW_442a4bc970",
+  "title": "「用户是唯一诚实的评判者」：Swiggy 内部人士揭示 Bolt 成功、Snacc 失败的原因 - BusinessToday",
+  "url": "https://www.businesstoday.in/latest/corporate/story/the-user-is-the-only-honest-judge-swiggy-insider-reveals-why-bolt-succeeded-and-snacc-failed-573991-2026-12-17",
+  "date": "2026-12-17 20:31:35",
+  "author": "businesstoday.in",
+  "siteName": "businesstoday.in",
+  "content": null,
+  "aiSummary": "一位 Swiggy 内部人士揭示了 Bolt 如何成功而 Snacc 为何失败，说明在竞争激烈的即时零售领域，决定产品成败的是用户是否采纳，而非团队付出了多少努力。",
+  "oneSentenceSummary": "一位 Swiggy 内部人士揭示了 Bolt 如何成功而 Snacc 为何失败，说明在竞争激烈的即时零售领域，决定产品成败的是用户是否采纳，而非团队付出了多少努力。",
+  "summary": "Swiggy 设计负责人 Prakash 回顾了两项即时食品配送业务的平行开发历程：Snacc 是一款独立应用，面向深夜零食和咖啡需求；Bolt 则是在应用内推出的快速配送功能，利用现有餐厅资源。Bolt 拓展至 500 多个城市，并获得 Swiggy 的年度变革者奖；Snacc 则因消费者需求无法持续，于 2026 年 2 月关闭。文章探讨了微型厨房模式面临的运营挑战、速度提升如何改变消费者预期，以及更广泛的启示：用户才是判断产品与市场是否契合的最终裁判。",
+  "mainPoints": [
+    {
+      "point": "Bolt 通过优化 Swiggy 现有生态取得成功，而 Snacc 尽管获得强有力的内部支持，仍因用户采纳不足而失败。",
+      "explanation": "Bolt 利用 Swiggy 的餐厅网络和配送合作伙伴提供快速送餐，业务规模拓展至 500+ 个城市。Snacc 虽得到管理层支持，并在部分市场取得运营成效，却始终未能让消费者养成习惯性使用，最终因此关闭。"
+    },
+    {
+      "point": "在即时零售领域，速度已从惊喜变成预期，彻底改变了消费者行为。",
+      "explanation": "随着更快的配送服务陆续出现，用户的预期也随之变化：曾经令人惊喜的速度成了新的基准，而任何更慢的体验都会让人觉得出了问题，迫使企业不断创新。"
+    },
+    {
+      "point": "微型厨房模式需要足够高的订单密度才能实现经济可行，而 Snacc 未能维持这一水平。",
+      "explanation": "Swiggy 的 FY26 股东信指出，Snacc 的独立厨房模式需要在局部区域形成足够密集的需求，才能抵消其运营复杂性，但市场需求未能达到这一门槛。"
+    },
+    {
+      "point": "决定产品成败的是用户行为，而非团队的努力或内部信念。",
+      "explanation": "Snacc 和 Bolt 都源于同一个洞察，团队投入的努力也不相上下；两者结果不同，取决于产品上线后用户实际如何使用。"
+    }
+  ],
+  "keyQuotes": [
+    "用户是唯一诚实的评判者。其他一切都只是排练。",
+    "速度会从惊喜变成预期。一开始，它让你惊喜；然后，它变得习以为常；再后来，任何更慢的体验都会让人觉得出了问题。",
+    "Bolt 获了奖，Snacc 被关闭了。两者都源于对客户行为的同一个观察，也都有投入同等强度工作的团队。它们的差别不在于努力、才能或信念，而在于产品摆到用户面前之后，用户做了什么。",
+    "每一款成功产品的背后，都堆积着更多未能成功的产品；成功产品只是冰山一角。"
+  ],
+  "tags": [
+    "商业与创业",
+    "产品管理",
+    "数字化转型",
+    "消费与零售",
+    "增长营销"
+  ],
+  "topicTag": "other",
+  "readTime": 6,
+  "score": 90,
+  "wordCount": 1422,
+  "domain": "businesstoday.in",
+  "category": "Business_Tech",
+  "mainDomain": "Business_Tech",
+  "sourceId": "SRC_44070c259e",
+  "sourceName": "businesstoday.in",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797510695000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-17 20:31:35"
+}
