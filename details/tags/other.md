@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-19 04:15:10 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-19 08:59:41 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## 其他
 
@@ -725,13 +725,13 @@
 
 
 
-### [Introducing-HELMET:-综合评估长文本语言模型](https://huggingface.co/blog/helmet)
+### [Gradio：超越传统-UI-库的-17-个理由](https://huggingface.co/blog/why-gradio-stands-out)
 
 2025-04-16 00:00:00
 
 
 
-### [Gradio：超越传统-UI-库的-17-个理由](https://huggingface.co/blog/why-gradio-stands-out)
+### [Introducing-HELMET:-综合评估长文本语言模型](https://huggingface.co/blog/helmet)
 
 2025-04-16 00:00:00
 
@@ -1034,6 +1034,22 @@
 ### [16-张-H100-训-26-分钟，超越-o1-preview！李飞飞等用-1K-样本，揭秘测试时-Scaling](https://mp.weixin.qq.com/s/iGi20QGI8KFn-WPtBL5JCw)
 
 2025-02-06 04:55:42
+
+
+
+### [把-&lt;’lifetimes&gt;-用在-&lt;’what&gt;-上](https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/)
+
+2026-12-18 19:00:00 | 标签: 编程与工程, 开发者工具, 编程语言, Rust, 系统设计
+
+> TrueLayer 的 Ethan Brierley 以一种基于 Polonius 的创新借用追踪视角，深入讲解 Rust 生命周期。演讲从引用与解引用的基本概念入手，说明 Rust 的所有权模型如何通过共享引用和独占引用确保内存安全。核心创新在于，不把生命周期视为引用有效的作用域，而是将其视为该引用所有可能来源（借用项）的集合。这种基于 Polonius 的视角，有助于理解那些无法通过传统编译器检查的程序。演讲介绍了函数签名中的生命周期参数，并展示如何通过并集和子集关系表达输入与输出生命周期之间的关系。随后，演讲结合生命周期探讨变型（协变、逆变、不变），说明共享引用是协变的（可以增加借用项）...
+
+
+
+### [大型-JSON-负载与异步扇出如何在性能测试中引发-GC-峰值](https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/)
+
+2026-12-18 17:00:00 | 标签: 编程与工程, 测试与质量, 性能优化, 后端开发, 系统设计
+
+> 从 WebSphere 迁移到 Tomcat 容器期间，团队在持续负载下遇到了严重的 GC 停顿（约 500ms+）和波动剧烈的 p99 响应时间。调查发现，在没有显式指定执行器的情况下使用 CompletableFuture.supplyAsync() 进行异步扇出，再加上约 2MB 的大型 JSON 负载，造成了内存压力。团队发现了 3 个相互叠加的问题：使用默认的 ForkJoinPool.commonPool()、未能妥善处理池化线程上的 MDC 上下文，以及使用非线程安全的 HashSet 跟踪任务。解决方案是将异步任务移至专用 ThreadPoolExecutor，在 finall...
 
 
 
@@ -2909,6 +2925,46 @@
 
 
 
+### [为什么在肯尼亚，Uber-现金车费对司机更有价值](https://techcabal.com/2026/12/18/uber-cash-and-card-ride-kenya/)
+
+2026-12-18 22:28:10 | 标签: 商业与创业, 金融科技, 商业模式, 数字支付, 劳动与就业
+
+> 文章探讨了肯尼亚 Uber 司机面临的不同支付方式所带来的财务影响。银行卡支付虽然方便乘客，却常常让司机手头缺少运营所需的现金。司机需要及时收到车费，用于支付燃油和维修费用；而银行卡交易要扣除佣金，且结算延迟，可能导致账户余额为负、运营陷入困难，因此现金和移动支付成为司机更青睐的选择。
+
+
+
+### [非洲-2026-年气候科技热潮由少数大型交易撑起](https://techcabal.com/2026/12/18/a-handful-of-deals-drove-climatetech-boom/)
+
+2026-12-18 18:15:38 | 标签: 商业与创业, 商业模式与战略, 金融科技, 创业, 气候与环境
+
+> 2026 年上半年，非洲初创企业融资出现历史性转变，气候科技融资额达到 $688 million，首次超过金融科技。不过，这一增长高度集中：Spiro 一家公司就占该行业融资总额近一半。这一趋势反映出市场正转向拥有实体资产、经常性收入和成熟商业模式的公司，而这类公司往往通过债务而非股权融资。Spiro 和 M-KOPA 等公司展现了换电和太阳能模式的潜力，但 KOKO Networks 的倒闭则警示人们，依赖碳信用等外部收入来源存在风险。该行业的未来取决于这些重资产企业能否在管理汇率风险、证明单位经济效益可持续的同时，从开发性融资转向商业资本。
+
+
+
+### [Troy-Hunt-谈-Have-I-Been-Pwned-如何收费](https://www.saasmag.com/we-charge-those-with-the-means-troy-hunt-have-i-been-pwned/)
+
+2026-12-18 18:00:00 | 标签: 商业与创业, B2B销售, 创始人故事, 产品管理, 安全
+
+> Have I Been Pwned 的创始人 Troy Hunt 谈到了这项数据泄露通知服务的商业化历程。他解释说，2023 年初，服务大型企业域名的成本已难以为继，因此决定推出付费层级。该服务对 60% 的域名查询免费，其余 40% 则根据组织规模划分为 4 个定价层级。Hunt 强调，2019 年推出的首项付费功能纯粹是为了防止滥用，而非创造收入。结合自己在 Pfizer 的经历，他批评企业采购流程官僚主义过重，并指出 Stripe 的 EFT 支持让澳大利亚公司能够通过银行转账付款。Hunt 坚决反对向消费者收费，理由是这项服务的使命是帮助数据泄露受害者。他还强调了 AI 对运营的变革作...
+
+
+
+### [Kanal，布鲁塞尔：未完成美学正当时](https://www.architectsjournal.co.uk/buildings/kanal-brussels-unfinished-a-la-mode)
+
+2026-12-18 16:05:58 | 标签: 创意文化, 建筑与室内设计, 文化遗产, 可持续与绿色, 视觉艺术
+
+> Kanal Brussels 是一项变革性的文化项目，将原 Citroën 车库——这座宽 100m、长 200m 的装饰艺术风格地标建筑——改造为欧洲最大的现代与当代艺术博物馆。项目由 Sergison Bates、EM2N 和 noAarchitecten 设计，在保留大量既有工业建筑肌理的同时，加入三个新空间体量：一座 11，300m² 的现代与当代艺术博物馆、布鲁塞尔建筑中心，以及名为「Rassembleur」的多功能空间。设计以「未完成性」为理念，拥抱建筑原始质朴的特质，保留历史表面的裸露状态，并仅在结构、气候或声学条件有需要时才进行新的改造。渐进式的三级气候策略打造出一个「季节性有...
+
+
+
+### [少卖-482-万辆车之后，车企不抢千万级冠名了](https://mp.weixin.qq.com/s?__biz=MzU3Mjk1OTQ0Ng==&mid=2247540817&idx=2&sn=d73701e2a0f437a845babf33fe73e024)
+
+2026-12-18 12:26:00 | 标签: 商业与创业, 商业模式与战略, 汽车行业, 品牌建设, 消费与零售
+
+> 晚点 Auto 统计了 2017 年以来车企冠名或担任首席赞助商的节目、晚会和中国大陆赛事。名单中的车企从 15 家减为 10 家；主赞助项目从 2018 年峰值 20 个降至近两年均为 14 个。报道说，2026 年前 11 个月国内乘用车零售量比上年同期少 482 万辆。文章结合从业者访谈和车企财报，区分长期品牌曝光支出、明星代言和面向成交的促销预算。
+
+
+
 ### [「用户是唯一诚实的评判者」：Swiggy-内部人士揭示-Bolt-成功、Snacc-失败的原因---BusinessToday](https://www.businesstoday.in/latest/corporate/story/the-user-is-the-only-honest-judge-swiggy-insider-reveals-why-bolt-succeeded-and-snacc-failed-573991-2026-12-17)
 
 2026-12-17 20:31:35
@@ -2921,13 +2977,13 @@
 
 
 
-### [“艺术名品”美育公开课-No.107｜八大山人《鱼鸟图卷》导览](http://mp.weixin.qq.com/s?__biz=MzcwMDE4MzU3MQ==&mid=2247551612&idx=1&sn=634d7d7a409ee4cff7fd238192766b8d&chksm=f5fcc37d60d72c37590d93127ed50046fd967a056c6a0117c821994363d25b047a1b91acf7f4)
+### [设计不可度量之物：走进-AD—WO-关于土地、种族与记忆的创作](https://www.archdaily.com/1190143/designing-the-immeasurable-inside-ad-wos-work-on-land-race-and-memory)
 
 2026-12-17 12:00:00
 
 
 
-### [设计不可度量之物：走进-AD—WO-关于土地、种族与记忆的创作](https://www.archdaily.com/1190143/designing-the-immeasurable-inside-ad-wos-work-on-land-race-and-memory)
+### [“艺术名品”美育公开课-No.107｜八大山人《鱼鸟图卷》导览](http://mp.weixin.qq.com/s?__biz=MzcwMDE4MzU3MQ==&mid=2247551612&idx=1&sn=634d7d7a409ee4cff7fd238192766b8d&chksm=f5fcc37d60d72c37590d93127ed50046fd967a056c6a0117c821994363d25b047a1b91acf7f4)
 
 2026-12-17 12:00:00
 
@@ -44729,11 +44785,11 @@
 
 
 
-### [Codex-的野心，MCP-和-Skill-的下一步](https://baoyu.io/blog/2026-05-11/skill-next-codex)
+### [AI-时代到底该怎么管一个工程团队](https://baoyu.io/blog/2026-05-12/running-an-ai-native-engineering-org)
 
-2026-05-11T00:00:00.000Z
+2026-05-12T00:00:00.000Z
 
-> Codex 右侧工作区的演进不只是 UI 变化，而是在为插件生态铺路。
+> Fiona Fung 以 Claude Code 团队实践说明，AI 时代的软件工程不再卡在写代码，而是卡在验证、评审、跨职能协作和安全边界。真正需要重构的是流程、组织结构、知识共享方式和衡量指标。
 
 
 

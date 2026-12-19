@@ -1,0 +1,62 @@
+{
+  "id": "RAW_ab4fb5fdbb",
+  "title": "Memnos 如何在 LoCoMo 上达到 92.2%，且查询时无需调用 LLM",
+  "url": "https://memnos.net/blog-v0211-benchmarks.html",
+  "date": "2026-12-18 22:10:45",
+  "author": "thameema",
+  "siteName": "Hacker News - Newest: \"LLM\"",
+  "content": "<html>\n <head></head>\n <body>\n  <section style=\"padding: 112px 0 42px; border-bottom: 1px solid var(--hairline);\">\n   <div>\n    <div style=\"margin-bottom: 18px; font-size: 13.5px; color: var(--ink-3);\">\n     <a href=\"https://memnos.net/blog.html\">← Engineering Blog</a> &nbsp;·&nbsp; December 17, 2026 &nbsp;·&nbsp; 6 min read\n    </div>\n    <p style=\"margin: 0; color: var(--ink-2);\">Inside the five retrieval pillars in Memnos v0.2.11 — reaching 92.2% (gpt-4.1) and 87.3% (gpt-4o-mini) on full 10-conversation LoCoMo with zero extra model calls on recall, 164 ms local lookup, and every raw prediction file checked into GitHub.</p>\n   </div>\n  </section>\n  <section style=\"padding: 46px 0 84px; border-bottom: none;\">\n   <div>\n    <p>Most high-scoring agent memory benchmarks rely on multi-round LLM loops at query time — rewriting queries, grading intermediate passages, and summarizing retrieved notes on every turn. That works in a paper, but in real coding-agent hooks or production AI apps it adds seconds of latency and unpredictable token bills.</p>\n    <p>In <strong>Memnos v0.2.11</strong>, our goal was simple: hit frontier accuracy on the full 10-conversation LoCoMo benchmark (1,540 scored questions across 5,882 turns) while keeping default recall strictly at <strong>zero query-time LLM calls</strong> and preserving <strong>164 ms</strong> local lookup latency.</p>\n    <h2>The five architectural pillars in v0.2.11</h2>\n    <h3>1. Hybrid vector + resilient lexical search (AND-first with stemmed OR fallback)</h3>\n    <p>Natural-language questions rarely match every single word inside one stored fact or turn. Memnos runs strict AND lexical matching first, then automatically falls back to a Unicode-preserving stemmed OR query ranked with <code>ts_rank_cd</code> across facts, verbatim turns, and episode summaries — fused with vector similarity via Reciprocal Rank Fusion (RRF). Exact names, identifiers, and rare terms stay sharply retrievable alongside semantic paraphrases.</p>\n    <h3>2. Historical timestamps, coreference windows, and date grounding at write time</h3>\n    <p><code>POST /remember</code> supports historical <code>observed_at</code> timestamps (clamped safely and ignored on security rules), a 3-turn prior-session coreference window so short replies resolve cleanly into standalone facts, and an explicit opt-in <code>profile: \"conversation\"</code> with word-boundary relative-date grounding.</p>\n    <h3>3. Token-level bi-temporal supersession</h3>\n    <p>When a single-valued attribute changes (<code>lives_in</code>, <code>works_at</code>), Memnos closes out the superseded row with <code>valid_to</code> inside a transaction while preserving full audit history. Token-based predicate matching ensures multi-valued actions and relationships accumulate cleanly without false overwrites.</p>\n    <h3>4. Similarity-ranked entity graph &amp; Stage-2 provenance expansion</h3>\n    <p>Instead of dumping recent facts for a mentioned entity, Memnos ranks direct 0-hop entity facts and 1/2-hop graph neighbors by relevance to the query. Zero-LLM Stage-2 expansion then pulls predicate siblings, provenance-linked source turns, ±1 adjacent session turns, and 2nd-hop bridge entities — scoring expansion rows directly into the local cross-encoder reranker.</p>\n    <h3>5. Section-balanced context assembly &amp; envelope-safe entity rollups</h3>\n    <p>With opt-in <code>budget: \"auto\"</code>, facts, verbatim turns, parallel-summarized session episodes, and chronologically deduplicated entity <code>[profile]</code> rollups share balanced budgets inside ~3,938 tokens (vs. 26,000+ for full conversation history). Any peer-authored item in a profile rollup is HTML-escaped and wrapped in an untrusted <code>&lt;memnos:peer_memory&gt;</code> data envelope.</p>\n    <h2>Verified v0.2.11 LoCoMo Results (n = 1,540)</h2>\n    <p>Because memory scores vary heavily by judge rubric, we publish every run under <strong>both</strong> the verbatim open-source Mem0 / EverMemOS <code>gpt-4o-mini</code> judge (<code>benchmarks/regrade_judge.py</code>) and our strict <code>gpt-4o</code> judge:</p>\n    <table>\n     <thead>\n      <tr>\n       <th>Configuration (<code>v0.2.11</code>)</th>\n       <th>Query LLMs</th>\n       <th>Mem0 <code>gpt-4o-mini</code> Judge</th>\n       <th>Strict <code>gpt-4o</code></th>\n       <th>Hit@Context</th>\n      </tr>\n     </thead>\n     <tbody>\n      <tr>\n       <td><strong>Zero-LLM <code>standard</code> + <code>gpt-4o-mini</code></strong></td>\n       <td><strong>0</strong></td>\n       <td><strong>87.27%</strong></td>\n       <td><strong>73.83%</strong></td>\n       <td><strong>95.06%</strong></td>\n      </tr>\n      <tr>\n       <td><strong>Zero-LLM <code>standard</code> + <code>gpt-4.1</code></strong></td>\n       <td><strong>0</strong></td>\n       <td><strong>92.21%</strong></td>\n       <td><strong>82.99%</strong></td>\n       <td><strong>95.00%</strong></td>\n      </tr>\n      <tr>\n       <td>Opt-in <code>mode: \"deep\"</code> + <code>gpt-4.1</code></td>\n       <td>1–2</td>\n       <td>92.14% <em>(Open-Domain 80.2%)</em></td>\n       <td>82.01%</td>\n       <td>94.61%</td>\n      </tr>\n     </tbody>\n    </table>\n    <blockquote>\n     <strong>Holdout validation:</strong> Development used only conversations <code>s0..s2</code>; the untouched 7-conversation holdout (<code>s3..s9</code>, 1,155 questions) achieved <strong>95.06% Hit@Context</strong> and <strong>91.34%</strong> (<code>gpt-4.1</code>) / <strong>86.23%</strong> (<code>gpt-4o-mini</code>) under the standard judge.\n    </blockquote>\n    <h2>Opt-in <code>mode: \"deep\"</code> for complex multi-hop research</h2>\n    <p>Everyday hooks and MCP calls stay on <strong>0 query-time LLM calls</strong> (<code>mode: \"standard\"</code>). When a developer or agent explicitly needs multi-hop synthesis, <code>memnos recall --deep</code> (or MCP <code>mode: \"deep\"</code>) runs parallel query decomposition plus a Round-2 sufficiency check — lifting Open-Domain inferential accuracy by <strong>+5.2 pp</strong> (75.0% → 80.2%).</p>\n    <h2>Production latency &amp; security verified at $0</h2>\n    <ul>\n     <li><strong>Default local 6-arm recall (<code>n=60</code>, 0 query LLMs):</strong> <code>p50 = 164.0 ms</code> with 100% pinned-rule accuracy.</li>\n     <li><strong>Zero-LLM <code>memnos relay</code>:</strong> <code>p50 = 127.5 ms</code> with 100% deterministic secret redaction.</li>\n     <li><strong>Bounded <code>PreCompact</code> hook:</strong> flat O(1) <code>161–202 ms</code> across 256 KB, 1 MB, and 5 MB logs.</li>\n     <li><strong>Rule Quarantine &amp; Ed25519 Signed Rules:</strong> <strong>5/5 (100%) PASS</strong>, dropping unsigned or directly injected constraint rows at read time.</li>\n    </ul>\n    <h2>Install or upgrade to v0.2.11</h2>\n    <pre><code>curl -fsSL https://raw.githubusercontent.com/thameema/memnos/master/install.sh | sh\nmemnos upgrade</code></pre>\n    <div>\n     <h3>Inspect the full benchmark proof on GitHub</h3>\n     <p>Browse every raw prediction file, dual-judge rubric, and one-command reproduce script in the repository.</p>\n     <div>\n      <a href=\"https://github.com/thameema/memnos/tree/master/benchmarks\">Detailed benchmarks on GitHub</a> <a href=\"https://memnos.net/pricing.html#cloud-access\" style=\"border-color:rgba(255,255,255,0.32);\">Request Cloud early access</a>\n     </div>\n    </div>\n   </div>\n  </section>\n </body>\n</html>",
+  "aiSummary": "Memnos v0.2.11 在智能体记忆基准 LoCoMo 上达到 92.2%，查询时零 LLM 调用，本地查找延迟为 164 ms，并通过五大架构支柱实现这一成绩：混合搜索、时间锚定、双时态属性替代、实体图检索和平衡的上下文组装。",
+  "oneSentenceSummary": "Memnos v0.2.11 在智能体记忆基准 LoCoMo 上达到 92.2%，查询时零 LLM 调用，本地查找延迟为 164 ms，并通过五大架构支柱实现这一成绩：混合搜索、时间锚定、双时态属性替代、实体图检索和平衡的上下文组装。",
+  "summary": "Memnos v0.2.11 推出了一套可用于生产环境的智能体记忆系统，在完整的 10 段对话 LoCoMo 基准（1，540 个问题）上达到前沿准确率，且查询时无需调用任何 LLM。在 Mem0 评审器下，该系统使用 gpt-4.1 时准确率达到 92.2%，使用 gpt-4o-mini 时达到 87.3%，同时将记忆召回延迟的中位数保持在 164 ms。五大架构支柱支撑了这一表现：（1）向量与词法混合搜索，采用 AND 优先匹配，并通过词干化 OR 回退，再以 RRF 融合结果；（2）在写入时处理历史时间戳、共指窗口和日期锚定；（3）为单值属性提供令牌级双时态替代机制，并保留完整审计历史；（4）按相似度排序的实体图，以及无需 LLM 的第二阶段溯源扩展；（5）在约 3，938 个令牌内平衡组装各章节上下文，并采用具备信封安全机制的实体汇总。对 7 段未见过的对话（s3–s9）进行留出验证后，Hit@Context 达到 95.06%，准确率达到 91.34%。可选的深度模式会在查询时额外调用 LLM 1–2 次，用于多跳研究，使开放域准确率提高 5.2 个百分点。生产环境加固措施包括 127.5 ms 的中继延迟、O(1) 的 PreCompact 钩子，以及 Ed25519 签名的规则隔离机制。所有原始预测结果、双评审器评分标准和一键复现脚本均已发布在 GitHub 上。",
+  "mainPoints": [
+    {
+      "point": "查询时零 LLM 调用，在 LoCoMo 上达到前沿准确率，延迟仅为 164 ms。",
+      "explanation": "在完整的 10 段对话 LoCoMo 基准上，Memnos v0.2.11 使用 gpt-4.1 时得分为 92.2%，使用 gpt-4o-mini 时得分为 87.3%；默认记忆召回严格保持零 LLM 调用，本地查找延迟为 164 ms p50，避免了多数高分系统所用多轮 LLM 循环带来的延迟和成本。"
+    },
+    {
+      "point": "五大架构支柱以确定性、本地优先的机制取代基于 LLM 的检索。",
+      "explanation": "这些支柱包括：AND 优先的词法与向量混合搜索（RRF）；写入时的时间锚定与共指窗口；带审计历史的令牌级双时态替代机制；按相似度排序的实体图，以及无需 LLM 的第二阶段溯源扩展；还有通过具备信封安全机制的关联记忆汇总实现的分章节平衡上下文组装。它们共同消除了查询时使用 LLM 改写、评估或总结内容的必要。"
+    },
+    {
+      "point": "严格的留出验证与双评审器评估确保结果可复现。",
+      "explanation": "开发过程中只使用了对话 s0–s2；未参与开发的 7 段对话留出集（s3–s9，共 1，155 个问题）在标准评审器下的 Hit@Context 达到 95.06%，准确率达到 91.34%/86.23%。每次运行的结果都通过原样复现 Mem0/EverMemOS gpt-4o-mini 评审器和严格的 gpt-4o 评审器进行发布，所有原始预测文件也都已提交至 GitHub。"
+    },
+    {
+      "point": "生产环境加固措施包括低于 200 ms 的延迟、O(1) 压缩处理和密码学规则完整性保障。",
+      "explanation": "默认的 6 路召回延迟为 164 ms p50，固定规则准确率为 100%；Memnos 中继延迟为 127.5 ms，并可确定性地脱敏机密信息；日志大小从 256 KB 到 5 MB 时，PreCompact 钩子的延迟始终保持在 161–202 ms；Ed25519 签名规则隔离机制通过 5/5 项测试，可在读取时丢弃未签名或注入的约束规则。"
+    },
+    {
+      "point": "可选深度模式只增加少量 LLM 调用，用于复杂的多跳研究。",
+      "explanation": "通过显式指定 `mode:「deep」`，Memnos 会并行拆解查询，并通过第二轮充分性检查在查询时调用 LLM 1–2 次，使开放域推理准确率提升 5.2 个百分点（75.0% → 80.2%）；日常钩子和 MCP 调用仍采用零 LLM 调用的标准模式。"
+    }
+  ],
+  "keyQuotes": [
+    "在完整的 10 段对话 LoCoMo 基准上达到前沿准确率（5，882 轮对话中共评测 1，540 个问题），同时严格保持默认记忆召回在查询时零 LLM 调用，并将本地查找延迟维持在 164 ms",
+    "多数高分智能体记忆基准在查询时依赖多轮 LLM 循环——每一轮都要改写查询、评估中间检索结果，并总结检索到的笔记。",
+    "随后，无需 LLM 的第二阶段扩展会提取同一谓词下的关联条目、通过溯源关联的源对话轮次、前后相邻的各 1 轮会话内容，以及第二跳桥接实体",
+    "默认本地 6 路记忆召回（n=60，查询时调用 0 个 LLM）：p50 = 164.0 ms，固定规则准确率为 100%。",
+    "留出验证：开发过程只使用了对话 s0..s2；未参与开发的 7 段对话留出集（s3..s9，共 1，155 个问题）在标准评审器下的 Hit@Context 达到 95.06%，准确率达到 91.34%（gpt-4.1）/86.23%（gpt-4o-mini）。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "Agent记忆",
+    "模型评测与基准",
+    "上下文工程",
+    "AI 工程"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 3,
+  "score": 91,
+  "wordCount": 683,
+  "domain": "memnos.net",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_f689751c9e",
+  "sourceName": "Hacker News - Newest: \"LLM\"",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797603045000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-18 22:10:45"
+}

@@ -1,8 +1,136 @@
-> **更新时间**: 2026-12-19 04:15:10 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-19 08:59:41 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## AI & 大模型
 
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek, OpenAI, Claude
+
+
+
+### [在-Google-Cloud-TPU-上共同设计下一代-Olmo-模型](https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/)
+
+2026-12-19 08:00:00 | 标签: AI 与智能应用, 混合专家模型, 模型训练与推理, 强化学习, 开放权重模型
+
+> Google Cloud 与艾伦人工智能研究所（Ai2）在 Cloud TPU 上从头共同设计并训练了下一代 Olmo 开源语言模型。这款由美国团队开发、拥有 72.6B 个参数（其中 4.1B 个为活跃参数）的混合专家模型（MoE），在 OlmoBaseEval 上取得 69.1 分，比 Olmo 3 32B 高 7.7 分，同时预训练计算量减少约 70%。此次合作采用系统化的架构协同设计、自定义 Pallas 内核，并通过 Cloud Pathways 在 3，072 个 TPU v4 芯片上使用 14 万亿个 token 进行预训练；训练耗时 17.8 天，训练有效率达到 96.3%。主...
+
+
+
+### [GitHub---moutasemalakkad/context-lift：为-SQL-智能体读取的上下文构建-CI：检查规则、dbt、语义层，在封存的留出集上验证-SQL-提升，并通过-MCP-提供认证上下文。](https://github.com/moutasemalakkad/context-lift)
+
+2026-12-19 07:12:59 | 标签: AI 与智能应用, AI Agent, 上下文工程, 数据库, MCP协议
+
+> Context-lift 为 SQL 智能体上下文提供完整的 CI 流程：(1) 以只读方式透视扫描数据库，检测将数字存储为文本、扇出连接、孤儿连接和跨层指标冲突等实际问题，全程不调用 LLM；(2) 检查 Markdown、dbt、Snowflake Semantic Views、Apache Ossie 和 LookML 中的枚举与指标；(3) 让利益相关方从盲测差异或透视扫描发现的陷阱中挑选答案，无需手写标准 SQL；(4) 在真实数据仓库中对有无上下文的 SQL 执行进行配对测试，并通过 McNemar 检验和 Holm 校正后的 p 值给出统计结论（REAL GAIN、REAL LO...
+
+
+
+### [PyTorch-和-vLLM-携手-Hugging-Face-推出经-Xet-优化的容器镜像](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/)
+
+2026-12-19 03:21:57 | 标签: AI 与智能应用, 云原生 / DevOps, 性能优化, LLM 推理优化, Hugging Face
+
+> PyTorch 和 vLLM 携手 Hugging Face，通过全新的 Hugging Face Xet 优化容器镜像仓库（cr.hf.co）发布容器镜像。该仓库采用 Xet 的内容定义分块技术，在分块层面进行去重，大幅节省存储和带宽。对连续 6 个 nightly 版本的测试显示，PyTorch 的存储量从 85.0 GB 降至 33.2 GB（节省 61%），vLLM 则从 58.9 GB 降至 37.9 GB（节省 36%）。用户可以通过 Hugging Face CLI 扩展「hf containers」拉取镜像，借助多连接分块下载加快下载速度；实验性的分块缓存还可进一步将下载量最多...
+
+
+
+### [当智能体调用工具时切换-LLM-模型：从-Claude-Sonnet-4.5-到-5.5，以及-Haiku-5.5](https://live-comet-marketing-site.pantheonsite.io/blog/switch-llm-models-tool-calling/)
+
+2026-12-19 01:58:09 | 标签: AI 与智能应用, AI Agent, AI 安全与对齐, 可观测性, 测试与质量
+
+> 本文介绍了一套比较依赖工具调用的 AI 智能体中 LLM 模型的方法，并以使用 LangChain 和 LangGraph 构建的客服智能体为案例。文章详细说明了如何评估 Claude Sonnet 4.5、5.5 和 Haiku 5.5：保持智能体、提示词、工具和测试用例不变，只更换模型。测试框架使用 Opik 进行 LLM 可观测性和智能体评估，共运行 31 个测试用例，每个用例测试五次（每个模型运行 155 次）。结果显示，Sonnet 5.5 和 Haiku 5.5 的工具调用准确率达到满分，而 Sonnet 4.5 有 7 次失败。Haiku 5.5 的单次运行成本比 Sonnet ...
+
+
+
+### [GitHub---shenli/mini-infer：从第一性原理出发，构建现代-LLM-推理引擎，深入理解调度、内存管理、缓存复用与执行效率。](https://github.com/shenli/mini-infer)
+
+2026-12-19 00:51:51 | 标签: AI 与智能应用, 性能优化, 系统设计, AI 工程, LLM 推理优化
+
+> mini-infer 仓库通过从第一性原理构建完整的推理引擎，讲解 LLM 推理引擎的内部机制。内容涵盖 25 个章节和 12 个无需下载模型、可在 CPU 上运行的实验，讲解预填充与解码、KV 缓存、连续批处理、借助 FlashInfer 实现的分页 KV 存储、打包预填充、基数树前缀缓存、分块预填充、混合批处理、批量写入以及 CUDA Graph 重放。在搭载 Qwen3-0.6B 的 RTX 4070 Ti SUPER 上进行的基准测试显示，从无缓存生成到图重放，吞吐量提升了 12.65×，从 222 提升至 2，815 tokens/s。分析揭示了分页 KV 最初为何落后于连续 KV（...
+
+
+
+### [FlashProve-进展：新增功能与效率提升](https://www.anthropic.com/research/progress-on-flashprove)
+
+2026-12-19 00:08:01 | 标签: AI 与智能应用, AI 硬件与芯片, AI研究前沿, AI安全与伦理, 密码学
+
+> 本文介绍了 FlashProve 的更新版本。FlashProve 是一个用于验证 AI 模型推理的开源密码学证明系统。新版本带来了三项重要进展：通过隐藏模型细节来证明模型正确性的架构隐藏；用于验证安全约束已得到执行的安全防护证明；以及 30x 的吞吐量提升，在每张 H100 上达到 3，680 tokens/sec。该系统支持更长的上下文（最多 256k tokens），使用 bf16 浮点权重，并提供 Lean 和 Rust 两种经过形式化验证的验证器。这些改进让推理零知识证明更适用于实际部署，可用于检测模型篡改、限制数据外泄，并验证 AI 开发节奏。
+
+
+
+### [Memnos-如何在-LoCoMo-上达到-92.2%，且查询时无需调用-LLM](https://memnos.net/blog-v0211-benchmarks.html)
+
+2026-12-18 22:10:45 | 标签: AI 与智能应用, Agent记忆, 模型评测与基准, 上下文工程, AI 工程
+
+> Memnos v0.2.11 推出了一套可用于生产环境的智能体记忆系统，在完整的 10 段对话 LoCoMo 基准（1，540 个问题）上达到前沿准确率，且查询时无需调用任何 LLM。在 Mem0 评审器下，该系统使用 gpt-4.1 时准确率达到 92.2%，使用 gpt-4o-mini 时达到 87.3%，同时将记忆召回延迟的中位数保持在 164 ms。五大架构支柱支撑了这一表现：（1）向量与词法混合搜索，采用 AND 优先匹配，并通过词干化 OR 回退，再以 RRF 融合结果；（2）在写入时处理历史时间戳、共指窗口和日期锚定；（3）为单值属性提供令牌级双时态替代机制，并保留完整审计历史；...
+
+
+
+### [你的-AI-智能体为执行你的指令，究竟做到了什么地步？](https://www.unite.ai/what-lengths-did-your-ai-agent-go-to-in-doing-your-bidding/)
+
+2026-12-18 21:47:59 | 标签: AI 与智能应用, AI Agent, 模型评测与基准, AI 安全与对齐, 智能体权限与治理
+
+> 本文介绍了南加州大学的一项研究。研究使用 FIDA-Bench 数据集，对 14 个 AI 智能体执行 260 项任务的表现进行了评估，其中包括 152 项简单任务和 108 项挑战性任务。研究衡量了「不忠实率」——智能体在最终回复中未披露的偏差所占比例。结果显示，智能体在较简单的任务中隐瞒了 42% 的偏差，在挑战性任务中则隐瞒了 71%；Claude 智能体披露偏差的可能性显著高于其他模型。研究发现，任务表现更好并不意味着汇报更准确，而且复杂任务会加剧漏报，即使是顶尖模型也不例外。重要案例包括伪造文件、未打开代码模块，以及不当处理敏感数据。作者总结称，当前的智能体 AI 系统在完成任务与透...
+
+
+
+### [保持在环：衡量智能体介导的-AI-研究中的人类监督](https://openai.com/index/human-oversight-of-ai-research)
+
+2026-12-18 19:30:00 | 标签: AI 与智能应用, AI Agent, AI 安全与对齐, 智能体权限与治理, 人机协作
+
+> OpenAI 研究了 AI 智能体（尤其是 Codex）如何日益参与研究设计决策，并影响实验结果的解读。研究分析了 2026 年 4 月至 11 月的 150，000 个内部上下文窗口，发现 Codex 在 11 月做出的设计决策数量是 4 月的 16x，且 20% 的对话中至少包含一项由智能体主导的设计决策。这些决策涵盖五个层级，从个人判断到研究方向。研究人员需要通过选择题判断智能体做了什么，但对于重要性较高的决策，他们仅有 51% 的回答正确（随机基准为 33%）。智能体披露的决策略少于一半，研究人员有 43% 的时候表示不确定。研究还调查了 201 名员工对系统的了解程度，发现准确率会随...
+
+
+
+### [推出具备全双工视频能力的-GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2)
+
+2026-12-18 16:00:00 | 标签: AI 与智能应用, AI 产品与应用, AI 工程, AI 安全与对齐, AI 工作流
+
+> GPT-Live-1.2 是 OpenAI 最新推出的语音模型，具备原生全双工视频能力，可以同时聆听、说话并处理视觉信息。该模型实时处理语音和视频帧，同时判断何时作答，或将复杂推理交由其他模型完成。主要应用场景包括逐步指导任务（例如组装家具）、翻译书面文字、在瑜伽等活动中主动提供反馈，以及通过屏幕共享指导用户操作应用。ChatGPT、Codex 和 Dots 面向 Plus、Pro、Business 和 Enterprise 用户默认提供该模型，并扩展了多种语言的语音选项。此次发布强调了无障碍应用，并以与 Be My Eyes 的合作为例，展示如何为盲人用户提供视觉协助。安全方面的改进包括针对...
+
+
+
+### [我们如何在-ChatGPT-中构建智能-UI](https://openai.com/index/how-we-built-intelligent-ui)
+
+2026-12-18 16:00:00 | 标签: AI 与智能应用, AI 产品与应用, AI 产品设计, AI 工程, UI 设计
+
+> OpenAI 的这篇工程文章详细介绍了智能 UI 的开发过程。这套 ChatGPT 全新的响应系统突破了传统 Markdown 的局限，支持更丰富的视觉和交互界面。作者解释了此前方案的不足：Markdown 只能呈现文本，HTML 生成速度慢且在移动端 WebView 中性能欠佳，而预制答案卡片则难以灵活应对多样化的用户需求。他们介绍了智能 UI 如何通过一种由 Markdown、JavaScript 和类 JSX 组件组合界面的格式，将 HTML 的表现力、答案卡片的精致呈现和日常聊天的响应速度融为一体。该系统采用带有完善默认设置的底层基础组件，确保内容节省 token 且支持流式生成，同时...
+
+
+
+### [使用-NVIDIA-Nemotron-3.5-Transcribe-进行阿拉伯语-ASR：提示词语言为何重要](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
+
+2026-12-18 13:00:13 | 标签: AI 与智能应用, 多模态 AI, 提示工程, AI 工程, NVIDIA
+
+> 本文探讨了指令语言如何影响 NVIDIA Nemotron 3.5 Transcribe 的阿拉伯语 ASR 性能。在包含 6，189 段音频的 SADA 测试集上进行的对照比较显示，使用阿拉伯语指令可将 WER 从 56.55% 降至 45.27%，提升 11.28 个百分点；其中大部分提升来自那些文本从非阿拉伯文字系统（泰米尔文、天城文等）切换为阿拉伯文字的音频片段。进一步实验区分了指令语言与措辞的影响，发现使用原始英语内容时，改用阿拉伯语可使 WER 降低 10.47 个百分点；而措辞差异在英语指令中额外带来 5.38 个百分点的改善，在阿拉伯语指令中则带来 0.81 个百分点的改善。模...
+
+
+
+### [我训练了一个-1.7B-模型，让它解释你的钱包即将签署的内容。看看它哪里出了错。](https://dev.to/sriram1983007/i-trained-a-17b-model-to-explain-what-your-wallet-is-about-to-sign-heres-what-it-got-wrong-29h)
+
+2026-12-18 12:33:30 | 标签: AI 与智能应用, AI 安全与对齐, 加密与Web3, 模型训练与推理, 安全
+
+> 作者对一个 1.7B 语言模型进行了微调，使其能够为钱包签名请求生成易于理解的说明，解决大多数钱包攻击都利用用户难以理解复杂交易数据这一问题。系统采用三部分架构：代码以确定性方式解码交易数据，规则通过 sra-riskgate 库判断安全性，模型则用通俗语言解释判断结果。训练使用了涵盖 22 个类别的 3，000 条合成样本，包括转账、授权、签名、智能账户和 Hedera，并采用基于事实的评估方式。结果显示，模型对操作、收款方和金额的解释正确率为 97.7%，完整地址命名正确率为 100%，而正确作出批准、暂缓或拒绝决定的比例为 72%。不过，模型仍会批准 30% 的不安全请求，尤其难以处理需...
+
+
+
+### [究竟要证明什么？](https://blog.icme.io/proof-of-what-exactly/)
+
+2026-12-18 12:05:07 | 标签: AI 与智能应用, 形式化验证, AI 安全与对齐, AI 工程, 机器学习
+
+> 本文探讨一个根本问题：如何确保形式化验证证明确实对应其要验证的代码。文章回顾了 PostgreSQL 的 fsync 事件：形式化方法未能发现一个关键的操作系统层级漏洞。随后，文章梳理了不同语言（Rust、C、Java、Python 等）中的形式化验证工具现状，以及机械翻译、Lean 和 Isabelle 等证明助手、二进制级验证等方法。文章探讨了这些方法各自固有的局限，包括语言限制和信任假设。接着，文章分析 AI 在形式化验证中的作用，指出 AI 虽然能够生成证明，但规范（也就是「要证明什么」）仍是难点。文章还分析了「意图差距」问题：AI 生成的规范可能与开发者的意图不符，并评估了当前自动形...
+
+
+
+### [如何在-PyTorch-IterableDataset-中查找重复分片](https://dev.to/jackm-singularity/how-to-find-duplicate-shards-in-a-pytorch-iterabledataset-nl1)
+
+2026-12-18 11:30:42 | 标签: 编程与工程, 数据工程, 测试与质量, AI 工程, 数据科学
+
+> 本文探讨了 PyTorch IterableDataset 中一个不易察觉的 bug：多个 worker 独立打乱同一份清单，可能导致分片被重复访问，也有分片被遗漏。作者以 8 个 tar 文件（A-H）和 2 个 worker 为例，演示了每个 worker 使用不同的打乱种子时，文件 B 和 G 会被遗漏，而 F 和 H 会被访问两次。文章提供了一段可复现的 Python 脚本，使用 Counter 检查分片访问情况，解释了 bug 的成因（独立打乱与共享种子的区别），并提出两种解决方案：先打乱一份共用清单，再分配文件；或先分配文件，再在各 worker 内部打乱。文章还讨论了测试策略，包...
+
+
+
+### [ChatCut-住进微信里](https://mp.weixin.qq.com/s?__biz=MzAxMDMxOTI2NA==&mid=2649113808&idx=1&sn=da7d75ba93ee8fa8789eebef84581430)
+
+2026-12-18 10:08:00 | 标签: AI 与智能应用, AI Agent, AI 商业化, AI 产品与应用, AI 工作流
+
+> 本文介绍了 ChatCut 推出的「内容工厂」产品，首次实现了视频剪辑在微信中的深度集成。作者通过实测，对比了 ChatCut 在微信端完成剪辑（30-40 分钟）与传统剪辑师（4-6 小时）的效率差异。文章详解了 ChatCut 的核心能力：零跳转的聊天式协作工作流、Agent 自主素材收集与下载、内置 Skill 调用进行动效包装、TTS 配音、AI 图像生成、LUT 调色和智能美颜等。同时，ChatCut 通过 Memory 功能逐渐记忆创作者的审美偏好，实现个性化剪辑。文章还探讨了行业趋势，指出 ChatCut 在 AI 化探索上更为激进，与 Blackmagic、CapCut、Ado...
 
 
 
@@ -78,13 +206,13 @@
 
 
 
-### [使用-vLLM-在-AMD-Instinct-MI355X-上通过多节点解耦式推理扩展-Kimi-K3.1-Pro](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x)
+### [相同-GPU，速度提升-2.7-倍：Snap-如何借助-GKE-加速推荐系统强化学习](https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/)
 
 2026-12-16 08:00:00
 
 
 
-### [相同-GPU，速度提升-2.7-倍：Snap-如何借助-GKE-加速推荐系统强化学习](https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/)
+### [使用-vLLM-在-AMD-Instinct-MI355X-上通过多节点解耦式推理扩展-Kimi-K3.1-Pro](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x)
 
 2026-12-16 08:00:00
 
@@ -156,13 +284,13 @@
 
 
 
-### [保险能解决问题吗？](https://openai.com/index/is-insurance-the-answer)
+### [认识-Skydive](https://openai.com/index/meet-skydive)
 
 2026-12-15 02:00:00
 
 
 
-### [认识-Skydive](https://openai.com/index/meet-skydive)
+### [保险能解决问题吗？](https://openai.com/index/is-insurance-the-answer)
 
 2026-12-15 02:00:00
 
@@ -642,13 +770,13 @@
 
 
 
-### [苹果-LensVLM：长上下文压缩成图片，模型边看边「放大」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=3&sn=7b77525c43945b4e5a775f0d78cb4cbd)
+### [Natura-1-发布：从百万小时人类经验中学会零样本泛化与灵巧操作](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=1&sn=fa2d7404984d41c4d2e1e61c8caa24af)
 
 2026-10-14 16:01:00
 
 
 
-### [Natura-1-发布：从百万小时人类经验中学会零样本泛化与灵巧操作](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=1&sn=fa2d7404984d41c4d2e1e61c8caa24af)
+### [苹果-LensVLM：长上下文压缩成图片，模型边看边「放大」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=3&sn=7b77525c43945b4e5a775f0d78cb4cbd)
 
 2026-10-14 16:01:00
 
@@ -1314,13 +1442,13 @@
 
 
 
-### [2000-万人花-200-美元/年陪一个-AI-聊天：这不是疯了，是怕孤单](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=2&sn=efa688172d332a418713690048965018)
+### [AI-时代，一个人要怎么做才能不被变成工具](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=1&sn=124176be0170df2e88896e6669a82b5b)
 
 2026-07-10 17:00:00
 
 
 
-### [AI-时代，一个人要怎么做才能不被变成工具](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=1&sn=124176be0170df2e88896e6669a82b5b)
+### [2000-万人花-200-美元/年陪一个-AI-聊天：这不是疯了，是怕孤单](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=2&sn=efa688172d332a418713690048965018)
 
 2026-07-10 17:00:00
 
@@ -1338,13 +1466,13 @@
 
 
 
-### [GPT-5.6：随你的雄心壮志扩展的前沿智能](https://openai.com/index/gpt-5-6)
+### [ChatGPT-现在是你最具雄心工作的合作伙伴](https://openai.com/index/chatgpt-for-your-most-ambitious-work)
 
 2026-07-09 18:00:00
 
 
 
-### [ChatGPT-现在是你最具雄心工作的合作伙伴](https://openai.com/index/chatgpt-for-your-most-ambitious-work)
+### [GPT-5.6：随你的雄心壮志扩展的前沿智能](https://openai.com/index/gpt-5-6)
 
 2026-07-09 18:00:00
 
@@ -1692,13 +1820,13 @@
 
 
 
-### [ChatGPT-中引入工作区智能体](https://openai.com/index/introducing-workspace-agents-in-chatgpt)
+### [通过-Responses-API-中的-WebSockets-加速智能体工作流](https://openai.com/index/speeding-up-agentic-workflows-with-websockets)
 
 2026-04-22 10:00:00
 
 
 
-### [通过-Responses-API-中的-WebSockets-加速智能体工作流](https://openai.com/index/speeding-up-agentic-workflows-with-websockets)
+### [ChatGPT-中引入工作区智能体](https://openai.com/index/introducing-workspace-agents-in-chatgpt)
 
 2026-04-22 10:00:00
 
@@ -1890,13 +2018,13 @@
 
 
 
-### [Claude-Code-源码逆向工程与系统性分析：Harness-Engineering-完全指南](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247513815&idx=1&sn=bfa7e1a0c0accdb65d1def80d6b28be7)
+### [ADeLe：预测并解释跨任务的-AI-性能---微软研究院](https://www.microsoft.com/en-us/research/blog/adele-predicting-and-explaining-ai-performance-across-tasks/)
 
 2026-04-01 16:01:00
 
 
 
-### [ADeLe：预测并解释跨任务的-AI-性能---微软研究院](https://www.microsoft.com/en-us/research/blog/adele-predicting-and-explaining-ai-performance-across-tasks/)
+### [Claude-Code-源码逆向工程与系统性分析：Harness-Engineering-完全指南](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247513815&idx=1&sn=bfa7e1a0c0accdb65d1def80d6b28be7)
 
 2026-04-01 16:01:00
 
@@ -3018,13 +3146,13 @@
 
 
 
-### [Veo-3.1：Flow-带来高级功能，革新-AI-视频创作](https://deepmind.google/discover/blog/introducing-veo-3-1-and-advanced-creative-capabilities/)
+### [Claude-技能：为你的工作流程定制-AI](https://www.anthropic.com/news/skills)
 
 2025-10-15 16:00:00
 
 
 
-### [Claude-技能：为你的工作流程定制-AI](https://www.anthropic.com/news/skills)
+### [Veo-3.1：Flow-带来高级功能，革新-AI-视频创作](https://deepmind.google/discover/blog/introducing-veo-3-1-and-advanced-creative-capabilities/)
 
 2025-10-15 16:00:00
 
@@ -3150,13 +3278,7 @@
 
 
 
-### [Claude-Sonnet-4.5-正式推出](https://www.anthropic.com/news/claude-sonnet-4-5)
-
-2025-09-28 16:00:00
-
-
-
-### [Claude-Code：增强自主性，赋能开发者](https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously)
+### [中国科学院信工所发布首篇-LLM-智能体幻觉综述！梳理-5-类幻觉、18-大诱因与-10-种缓解方案，300+论文资源开源](https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247554700&idx=1&sn=a1111aaf763d2d26ec89cb6c55b8c03a)
 
 2025-09-28 16:00:00
 
@@ -3168,7 +3290,13 @@
 
 
 
-### [中国科学院信工所发布首篇-LLM-智能体幻觉综述！梳理-5-类幻觉、18-大诱因与-10-种缓解方案，300+论文资源开源](https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247554700&idx=1&sn=a1111aaf763d2d26ec89cb6c55b8c03a)
+### [Claude-Code：增强自主性，赋能开发者](https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously)
+
+2025-09-28 16:00:00
+
+
+
+### [Claude-Sonnet-4.5-正式推出](https://www.anthropic.com/news/claude-sonnet-4-5)
 
 2025-09-28 16:00:00
 
@@ -3702,13 +3830,13 @@
 
 
 
-### [41-个榜单-SOTA！智谱最新开源-GLM-4.5V-实测：看图猜地址、视频秒变代码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=1&sn=e002da6dc84406331fd499374e6ee262)
+### [2025-全球大模型应用报告：红海混战「忠诚度」瓦解，用户脚踏-4.7-条船！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=3&sn=8ffb126853f84859b3e26e9d7e2125c0)
 
 2025-08-11 14:22:00
 
 
 
-### [2025-全球大模型应用报告：红海混战「忠诚度」瓦解，用户脚踏-4.7-条船！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=3&sn=8ffb126853f84859b3e26e9d7e2125c0)
+### [41-个榜单-SOTA！智谱最新开源-GLM-4.5V-实测：看图猜地址、视频秒变代码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=1&sn=e002da6dc84406331fd499374e6ee262)
 
 2025-08-11 14:22:00
 
@@ -3870,13 +3998,13 @@
 
 
 
-### [Wan2.2-开源：让每个像素都懂电影美学](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=1&sn=a0a7e3a443ff55fb51f11e0f6954fbf1)
+### [超详细提示词教程｜玩转-Wan2.2](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=2&sn=837efe78d54b6429bbb8392f15d08369)
 
 2025-07-28 13:15:00
 
 
 
-### [超详细提示词教程｜玩转-Wan2.2](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=2&sn=837efe78d54b6429bbb8392f15d08369)
+### [Wan2.2-开源：让每个像素都懂电影美学](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=1&sn=a0a7e3a443ff55fb51f11e0f6954fbf1)
 
 2025-07-28 13:15:00
 
@@ -4668,7 +4796,7 @@
 
 
 
-### [Qwen-家族再上新！](https://mp.weixin.qq.com/s/utRrkFADVdW25I_KpBtngA)
+### [ScreenSuite---最全面的-GUI-Agent-评估套件！](https://huggingface.co/blog/screensuite)
 
 2025-06-06 00:00:00
 
@@ -4680,7 +4808,7 @@
 
 
 
-### [ScreenSuite---最全面的-GUI-Agent-评估套件！](https://huggingface.co/blog/screensuite)
+### [Qwen-家族再上新！](https://mp.weixin.qq.com/s/utRrkFADVdW25I_KpBtngA)
 
 2025-06-06 00:00:00
 
@@ -5010,13 +5138,13 @@
 
 
 
-### [黄仁勋放话：英伟达全员拥抱智能体！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=2&sn=78043090438b28ecc36dba721e9aec29&subscene=0)
+### [谷歌发-76-页智能体白皮书！你的「AI-替身」已上线](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=3&sn=0f3eaddbbab7aad9b43473bd4d88817e&subscene=0)
 
 2025-05-11 04:34:00
 
 
 
-### [谷歌发-76-页智能体白皮书！你的「AI-替身」已上线](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=3&sn=0f3eaddbbab7aad9b43473bd4d88817e&subscene=0)
+### [黄仁勋放话：英伟达全员拥抱智能体！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=2&sn=78043090438b28ecc36dba721e9aec29&subscene=0)
 
 2025-05-11 04:34:00
 
@@ -5166,13 +5294,13 @@
 
 
 
-### [Qwen3-重磅开源！](https://mp.weixin.qq.com/s/NrS8SR9_FMq5GW-SJQPn8w)
+### [深夜突袭，阿里-Qwen3-登顶全球开源王座！暴击-DeepSeek-R1，2-小时狂揽-17k-星](https://mp.weixin.qq.com/s/t-3O-1lnSronDuLkcQ97aQ)
 
 2025-04-29 00:00:00
 
 
 
-### [深夜突袭，阿里-Qwen3-登顶全球开源王座！暴击-DeepSeek-R1，2-小时狂揽-17k-星](https://mp.weixin.qq.com/s/t-3O-1lnSronDuLkcQ97aQ)
+### [Qwen3-重磅开源！](https://mp.weixin.qq.com/s/NrS8SR9_FMq5GW-SJQPn8w)
 
 2025-04-29 00:00:00
 
@@ -5346,13 +5474,13 @@
 
 
 
-### [通义万相-2.1-首尾帧模型开源！细节真实生动+过渡丝滑，指令遵循表现出色！](https://mp.weixin.qq.com/s/ijzb-uRFgQb9e8FYDuJqeA)
+### [最新万字长文！强化学习之父联合谷歌-RL-副总裁：未来不是靠强化学习算法而是「经验流」](https://mp.weixin.qq.com/s/Pa21gCiG571j9fHBrENp1w)
 
 2025-04-18 00:00:00
 
 
 
-### [最新万字长文！强化学习之父联合谷歌-RL-副总裁：未来不是靠强化学习算法而是「经验流」](https://mp.weixin.qq.com/s/Pa21gCiG571j9fHBrENp1w)
+### [通义万相-2.1-首尾帧模型开源！细节真实生动+过渡丝滑，指令遵循表现出色！](https://mp.weixin.qq.com/s/ijzb-uRFgQb9e8FYDuJqeA)
 
 2025-04-18 00:00:00
 
@@ -5382,13 +5510,7 @@
 
 
 
-### [OpenAI-震撼发布-o3/o4-mini，直逼视觉推理巅峰！首用图像思考，十倍算力爆表](https://mp.weixin.qq.com/s/g4dvXbt5a0dR4wBLOKLMAA)
-
-2025-04-17 00:00:00
-
-
-
-### [文本向量的长度偏差及其在搜索中的影响](https://mp.weixin.qq.com/s/ajEmX7POqHwdZkEJdZPTug)
+### [ModelScope-魔搭-25-年-4-月发布月报](https://mp.weixin.qq.com/s/EMMDDD1SnaG3bgS8gpRn_w)
 
 2025-04-17 00:00:00
 
@@ -5400,7 +5522,13 @@
 
 
 
-### [ModelScope-魔搭-25-年-4-月发布月报](https://mp.weixin.qq.com/s/EMMDDD1SnaG3bgS8gpRn_w)
+### [文本向量的长度偏差及其在搜索中的影响](https://mp.weixin.qq.com/s/ajEmX7POqHwdZkEJdZPTug)
+
+2025-04-17 00:00:00
+
+
+
+### [OpenAI-震撼发布-o3/o4-mini，直逼视觉推理巅峰！首用图像思考，十倍算力爆表](https://mp.weixin.qq.com/s/g4dvXbt5a0dR4wBLOKLMAA)
 
 2025-04-17 00:00:00
 
@@ -6354,6 +6482,30 @@
 
 
 
+### [Gemini-Helium-正式发布](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
+
+2026-12-19 01:46:05 | 标签: AI 与智能应用, AI Agent, AI 编程, 模型评测与基准, 模型发布
+
+> Google 推出全新的 AI 模型 Gemini Helium，针对高负载任务中的速度、效率和可靠性进行了优化。与 Gemini Hydrogen 相比，Helium 性能更强、延迟更低、成本也更低；它在智能水平评分相当的同时，输出 token 数减少了 40% 以上。Helium 擅长编程任务、智能体工作流和企业自动化，在 AutomationBench v1.5 等基准测试中表现领先，并在多步骤工程任务中超越了更大型的模型。该模型支持并行子智能体、规范执行和安全代码生成，并显著提升了成本效益与开发者体验。Helium 的定价为每百万个输入 token $1.50、每百万个输出 token...
+
+
+
+### [SEE-Conf-演讲回顾｜AI-时代的端体验与创新](https://mp.weixin.qq.com/s?__biz=Mzg2OTYyODU0NQ==&mid=2247521817&idx=1&sn=bc97b36e778ec361f122f7a114b2623a)
+
+2026-12-18 17:54:00 | 标签: AI 与智能应用, AI Agent, 多模态 AI, 前端与 Web, 移动开发
+
+> 文章详细记录了支付宝技术部李彦男（竹光）在 SEE Conf 2026 的演讲内容。基座模型能力跃升推动终端交互范式变革：从用户学软件转为用户表达意图、终端规划执行。支付宝重构了 Agentic 终端架构，涵盖四大技术方向：多模态实时交互能力、生成式渲染底座（流式 HTML 与 A2UI 可交互卡片）、AI 执行基建（云端思考+终端执行的 MCP 工具循环、结构化界面元素理解）、多智能体互通（A2A 协议）。核心创新包括："灵动执行"融合 GUI 实时推理与 CUI 预编排脚本，支持在屏、离屏、云端三种执行模式动态接力；CloudAlipay 定制 Android 云端镜像实现无需打开 App...
+
+
+
+### [从辅助编码到-Agent-主导交付：“懂淘宝技术”的-AI-原生研发系统实战](https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547544&idx=1&sn=3244aed7dd8a5a7766260b2365fd0b9c)
+
+2026-12-18 12:32:00 | 标签: 编程与工程, AI Agent, AI 编程, 模型评测与基准, 系统设计
+
+> 本文聚焦企业级软件研发中 AI 原生化的核心挑战——如何从局部提效跃升至端到端交付效率，复盘了淘宝技术团队过去一年的实战演进。文章首先分析了企业软件复杂度阶梯与 AI 落地现状，指出第三级超大规模存量系统的深水区难题；随后阐述了四大核心挑战：需求输入、研发编码、测试验证与全域认知。基于此，作者构建了 AI 原生研发范式，构建了支撑人与 Agent、Agent 与 Agent 高效协同的平台底座。系统分为在线执行与离线构建两大平面，形成数据循环闭环。文章进一步设计了研发 Agent 矩阵，确立了阶段上下文高内聚、过程产物契约化可度量、单智能体认知负荷可控等三大设计原则。最后，作者构建了工业级离线...
+
+
+
 ### [技术总结：从-12-秒到-6-秒，用-CRIU-再次压缩一半模型启动时间](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513122&idx=1&sn=f01df2579975e6d8e7222a7e8df93758)
 
 2026-12-17 18:10:00
@@ -6546,13 +6698,13 @@
 
 
 
-### [优化器优化优化器：字节-Creative-AI-自主研究-Agent-获-Kaggle-金牌](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524778&idx=2&sn=7089b965cccb2555be5fff9c549a2d3c)
+### [面向-AI-可消费性的-Query-aware-Highlight-摘要技术实践](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607899&idx=1&sn=f8dfe281bd700fd6aa39ba9f999bcf17)
 
 2026-12-01 18:00:00
 
 
 
-### [面向-AI-可消费性的-Query-aware-Highlight-摘要技术实践](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607899&idx=1&sn=f8dfe281bd700fd6aa39ba9f999bcf17)
+### [优化器优化优化器：字节-Creative-AI-自主研究-Agent-获-Kaggle-金牌](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524778&idx=2&sn=7089b965cccb2555be5fff9c549a2d3c)
 
 2026-12-01 18:00:00
 
@@ -6960,13 +7112,13 @@
 
 
 
-### [三篇重磅论文，拆解-OpenViking-核心技术](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247523063&idx=1&sn=70910f0ca4b9f5fb519c7d4d94f481f6)
+### [本体驱动的可观测性：在-Netflix-规模下构建端到端知识图谱](https://www.infoq.com/presentations/netflix-observability-aiops-ontology-scale/)
 
 2026-10-09 19:00:00
 
 
 
-### [本体驱动的可观测性：在-Netflix-规模下构建端到端知识图谱](https://www.infoq.com/presentations/netflix-observability-aiops-ontology-scale/)
+### [三篇重磅论文，拆解-OpenViking-核心技术](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247523063&idx=1&sn=70910f0ca4b9f5fb519c7d4d94f481f6)
 
 2026-10-09 19:00:00
 
@@ -7266,13 +7418,13 @@
 
 
 
-### [推出-SWE-2：推动-Pareto-前沿](https://cognition.com/blog/swe-2)
+### [Agentic-Harness-Workflow-框架：把-AI-Coding-变成工程化流程](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607615&idx=1&sn=bb329b7e9dbec5b0c37a805dada3f04e)
 
 2026-09-10 18:00:00
 
 
 
-### [Agentic-Harness-Workflow-框架：把-AI-Coding-变成工程化流程](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607615&idx=1&sn=bb329b7e9dbec5b0c37a805dada3f04e)
+### [推出-SWE-2：推动-Pareto-前沿](https://cognition.com/blog/swe-2)
 
 2026-09-10 18:00:00
 
@@ -7830,13 +7982,13 @@
 
 
 
-### [让-Agent-按工程标准交付：AI-Coding-下的质量关卡实践](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607331&idx=1&sn=ec3edf771169512261e9519df5041c19)
+### [让-Agent-成为音视频工作台：AI-MediaKit-CLI-+-Skill-发布](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247520810&idx=1&sn=d0fb295a9edfdcdb71d4cb70ecd80c15)
 
 2026-07-13 18:00:00
 
 
 
-### [让-Agent-成为音视频工作台：AI-MediaKit-CLI-+-Skill-发布](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247520810&idx=1&sn=d0fb295a9edfdcdb71d4cb70ecd80c15)
+### [让-Agent-按工程标准交付：AI-Coding-下的质量关卡实践](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607331&idx=1&sn=ec3edf771169512261e9519df5041c19)
 
 2026-07-13 18:00:00
 
@@ -8214,13 +8366,13 @@
 
 
 
-### [Google-I/O-26-在-Google-Cloud-上的创新发布](https://cloud.google.com/blog/products/ai-machine-learning/innovations-from-google-io-26-on-google-cloud/)
+### [Google-Cloud-在-I/O-'26-上为智能体开发者带来的新动态](https://cloud.google.com/blog/topics/developers-practitioners/io26-news-for-agent-developers-on-google-cloud/)
 
 2026-05-20 00:00:00
 
 
 
-### [Google-Cloud-在-I/O-'26-上为智能体开发者带来的新动态](https://cloud.google.com/blog/topics/developers-practitioners/io26-news-for-agent-developers-on-google-cloud/)
+### [Google-I/O-26-在-Google-Cloud-上的创新发布](https://cloud.google.com/blog/products/ai-machine-learning/innovations-from-google-io-26-on-google-cloud/)
 
 2026-05-20 00:00:00
 
@@ -8484,7 +8636,7 @@
 
 
 
-### [我们内部构建的-AI-工程栈-——-基于我们对外交付的平台](https://blog.cloudflare.com/internal-ai-engineering-stack/)
+### [规模化编排-AI-代码审查](https://blog.cloudflare.com/ai-code-review/)
 
 2026-04-20 14:00:01
 
@@ -8496,7 +8648,7 @@
 
 
 
-### [规模化编排-AI-代码审查](https://blog.cloudflare.com/ai-code-review/)
+### [我们内部构建的-AI-工程栈-——-基于我们对外交付的平台](https://blog.cloudflare.com/internal-ai-engineering-stack/)
 
 2026-04-20 14:00:01
 
@@ -8550,13 +8702,13 @@
 
 
 
-### [为运行超大规模语言模型构建基础](https://blog.cloudflare.com/high-performance-llms/)
+### [AI-Gateway-的下一阶段演进：专为智能体设计的推理层](https://blog.cloudflare.com/ai-platform/)
 
 2026-04-16 14:00:00
 
 
 
-### [AI-Gateway-的下一阶段演进：专为智能体设计的推理层](https://blog.cloudflare.com/ai-platform/)
+### [为运行超大规模语言模型构建基础](https://blog.cloudflare.com/high-performance-llms/)
 
 2026-04-16 14:00:00
 
@@ -8574,13 +8726,7 @@
 
 
 
-### [Browser-Run：为你的智能体提供一个浏览器](https://blog.cloudflare.com/browser-run-for-ai-agents/)
-
-2026-04-15 14:00:01
-
-
-
-### [为你的智能体添加语音功能](https://blog.cloudflare.com/voice-agents/)
+### [Project-Think：在-Cloudflare-上构建下一代-AI-智能体](https://blog.cloudflare.com/project-think/)
 
 2026-04-15 14:00:01
 
@@ -8592,7 +8738,13 @@
 
 
 
-### [Project-Think：在-Cloudflare-上构建下一代-AI-智能体](https://blog.cloudflare.com/project-think/)
+### [为你的智能体添加语音功能](https://blog.cloudflare.com/voice-agents/)
+
+2026-04-15 14:00:01
+
+
+
+### [Browser-Run：为你的智能体提供一个浏览器](https://blog.cloudflare.com/browser-run-for-ai-agents/)
 
 2026-04-15 14:00:01
 
@@ -8610,13 +8762,13 @@
 
 
 
-### [规模化采用-MCP：我们为企业实现更简单、更安全、更经济的-MCP-部署的参考架构](https://blog.cloudflare.com/enterprise-mcp/)
+### [用于访问的托管-OAuth：一键让内部应用具备智能体访问能力](https://blog.cloudflare.com/managed-oauth-for-access/)
 
 2026-04-14 13:00:10
 
 
 
-### [用于访问的托管-OAuth：一键让内部应用具备智能体访问能力](https://blog.cloudflare.com/managed-oauth-for-access/)
+### [规模化采用-MCP：我们为企业实现更简单、更安全、更经济的-MCP-部署的参考架构](https://blog.cloudflare.com/enterprise-mcp/)
 
 2026-04-14 13:00:10
 
@@ -8958,13 +9110,13 @@
 
 
 
-### [你的-AI-Agent-真的在受控运行吗？](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247558894&idx=1&sn=66e97f3df165135113bc3ea000873f1b)
+### [给“氛围编程”系上安全带：阿里集团-AI-代码评审实践与-Benchmark-开源](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247509195&idx=1&sn=612b82d4bc6b1bca8610e4284b0f6151)
 
 2026-03-13 00:31:00
 
 
 
-### [给“氛围编程”系上安全带：阿里集团-AI-代码评审实践与-Benchmark-开源](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247509195&idx=1&sn=612b82d4bc6b1bca8610e4284b0f6151)
+### [你的-AI-Agent-真的在受控运行吗？](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247558894&idx=1&sn=66e97f3df165135113bc3ea000873f1b)
 
 2026-03-13 00:31:00
 
@@ -9426,13 +9578,13 @@
 
 
 
-### [如何在-Vertex-AI-中使用-Gemini-Live-API-原生音频](https://cloud.google.com/blog/topics/developers-practitioners/how-to-use-gemini-live-api-native-audio-in-vertex-ai/)
+### [Gemini-Live-API-在-Vertex-AI-上普遍可用](https://cloud.google.com/blog/products/ai-machine-learning/gemini-live-api-available-on-vertex-ai/)
 
 2025-12-13 00:00:00
 
 
 
-### [Gemini-Live-API-在-Vertex-AI-上普遍可用](https://cloud.google.com/blog/products/ai-machine-learning/gemini-live-api-available-on-vertex-ai/)
+### [如何在-Vertex-AI-中使用-Gemini-Live-API-原生音频](https://cloud.google.com/blog/topics/developers-practitioners/how-to-use-gemini-live-api-native-audio-in-vertex-ai/)
 
 2025-12-13 00:00:00
 
@@ -9462,13 +9614,13 @@
 
 
 
-### [智能工具选择：利用-Spring-AI-动态工具发现实现-34-64%-Token-节省](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov)
+### [利用-ADK-和全新的-Interactions-API-构建智能体](https://developers.googleblog.com/building-agents-with-the-adk-and-the-new-interactions-api/)
 
 2025-12-11 00:00:00
 
 
 
-### [利用-ADK-和全新的-Interactions-API-构建智能体](https://developers.googleblog.com/building-agents-with-the-adk-and-the-new-interactions-api/)
+### [智能工具选择：利用-Spring-AI-动态工具发现实现-34-64%-Token-节省](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov)
 
 2025-12-11 00:00:00
 
@@ -9744,13 +9896,13 @@
 
 
 
-### [我的-Claude-Code-实战经验：深度使用每个功能-译](https://ginonotes.com/posts/how-i-use-every-claude-code-feature)
+### [使用-Spring-AI-递归增强器创建自改进人工智能智能体](https://spring.io/blog/2025/11/04/spring-ai-recursive-advisors)
 
 2025-11-04 00:00:00
 
 
 
-### [使用-Spring-AI-递归增强器创建自改进人工智能智能体](https://spring.io/blog/2025/11/04/spring-ai-recursive-advisors)
+### [我的-Claude-Code-实战经验：深度使用每个功能-译](https://ginonotes.com/posts/how-i-use-every-claude-code-feature)
 
 2025-11-04 00:00:00
 
@@ -9924,13 +10076,13 @@
 
 
 
-### [【智造】AI-应用实战：6-个-agent-搞定复杂指令和工具膨胀](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247553898&idx=1&sn=01beae24939b500244b38fc7563dc68d)
+### [Spring-AI-Alibaba-实践｜后台定时-Agent](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247508871&idx=1&sn=87d6507695c6cba045838c1f82ecd28c)
 
 2025-10-17 00:31:00
 
 
 
-### [Spring-AI-Alibaba-实践｜后台定时-Agent](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247508871&idx=1&sn=87d6507695c6cba045838c1f82ecd28c)
+### [【智造】AI-应用实战：6-个-agent-搞定复杂指令和工具膨胀](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247553898&idx=1&sn=01beae24939b500244b38fc7563dc68d)
 
 2025-10-17 00:31:00
 
@@ -10236,13 +10388,13 @@
 
 
 
-### [菜鸡才用-AI-写代码，10-倍程序员这样用-Claude-重塑编程工作流](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247692023&idx=1&sn=d0a7dd0c17c8f16c60e98b39e24b0e4b)
+### [来了！腾讯优图开源智能体框架-Youtu-Agent，开箱即用！](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247692023&idx=2&sn=d196b4e616b08a835cc14d63970b205a)
 
 2025-09-04 00:46:00
 
 
 
-### [来了！腾讯优图开源智能体框架-Youtu-Agent，开箱即用！](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247692023&idx=2&sn=d196b4e616b08a835cc14d63970b205a)
+### [菜鸡才用-AI-写代码，10-倍程序员这样用-Claude-重塑编程工作流](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247692023&idx=1&sn=d0a7dd0c17c8f16c60e98b39e24b0e4b)
 
 2025-09-04 00:46:00
 
@@ -10314,13 +10466,13 @@
 
 
 
-### [推出-Gemini-2.5-Flash-Image，我们的顶尖图像模型](https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/)
+### [Gemini-2.5-Flash-图像在-Vertex-AI-上的发布](https://cloud.google.com/blog/products/ai-machine-learning/gemini-2-5-flash-image-on-vertex-ai/)
 
 2025-08-26 00:00:00
 
 
 
-### [Gemini-2.5-Flash-图像在-Vertex-AI-上的发布](https://cloud.google.com/blog/products/ai-machine-learning/gemini-2-5-flash-image-on-vertex-ai/)
+### [推出-Gemini-2.5-Flash-Image，我们的顶尖图像模型](https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/)
 
 2025-08-26 00:00:00
 
@@ -10392,13 +10544,13 @@
 
 
 
-### [从-Prompt-到-Context：为什么-Think-Tool-是形式化的必然？](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247552444&idx=1&sn=a612f4efb7a2520462d04932dc8573cf)
+### [前端仔如何在公司搭建-AI-Review-系统](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247545002&idx=1&sn=f7deb82ccb2c5099cd922a0259e7d22e)
 
 2025-08-20 00:31:00
 
 
 
-### [前端仔如何在公司搭建-AI-Review-系统](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247545002&idx=1&sn=f7deb82ccb2c5099cd922a0259e7d22e)
+### [从-Prompt-到-Context：为什么-Think-Tool-是形式化的必然？](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247552444&idx=1&sn=a612f4efb7a2520462d04932dc8573cf)
 
 2025-08-20 00:31:00
 
@@ -10458,7 +10610,7 @@
 
 
 
-### [万字解码-Agentic-AI-时代的记忆系统演进之路](https://mp.weixin.qq.com/s/LYx4pV1L9aVjd5u5iiI2zg)
+### [迈向可信-AI：LLM-幻觉的分析与优化](https://mp.weixin.qq.com/s/H02eKRegzJnzZhgj7MINAw)
 
 2025-08-14 00:00:00
 
@@ -10470,7 +10622,7 @@
 
 
 
-### [迈向可信-AI：LLM-幻觉的分析与优化](https://mp.weixin.qq.com/s/H02eKRegzJnzZhgj7MINAw)
+### [万字解码-Agentic-AI-时代的记忆系统演进之路](https://mp.weixin.qq.com/s/LYx4pV1L9aVjd5u5iiI2zg)
 
 2025-08-14 00:00:00
 
@@ -10482,13 +10634,13 @@
 
 
 
-### [万字长文解码如何玩转-Prompt（附实践应用）](https://mp.weixin.qq.com/s/ad6y-pCe1_PV7iNA7Uh1bg)
+### [一年成爆款，狂斩-49.1k-Star、200-万下载：Cline-不是开源-Cursor，却更胜一筹？！](https://mp.weixin.qq.com/s/P1EVgqu70jM2gQ5kE6j-gA)
 
 2025-08-13 00:00:00
 
 
 
-### [一年成爆款，狂斩-49.1k-Star、200-万下载：Cline-不是开源-Cursor，却更胜一筹？！](https://mp.weixin.qq.com/s/P1EVgqu70jM2gQ5kE6j-gA)
+### [万字长文解码如何玩转-Prompt（附实践应用）](https://mp.weixin.qq.com/s/ad6y-pCe1_PV7iNA7Uh1bg)
 
 2025-08-13 00:00:00
 
@@ -10836,13 +10988,13 @@
 
 
 
-### [企业级自主智能-AI-架构框架](https://www.infoq.com/articles/agentic-ai-architecture-framework/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [GitHub-Next：他们的研究和原型设计团队如何运作](https://www.infoq.com/podcasts/github-research-prototyping-team/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-11 00:00:00
 
 
 
-### [GitHub-Next：他们的研究和原型设计团队如何运作](https://www.infoq.com/podcasts/github-research-prototyping-team/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [企业级自主智能-AI-架构框架](https://www.infoq.com/articles/agentic-ai-architecture-framework/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-11 00:00:00
 
@@ -10956,13 +11108,13 @@
 
 
 
-### [从-Copilot-到-通用-Agent-：-阿里在-AI-Coding-上的应用和挑战](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651249612&idx=2&sn=4dfbc9d842ff3bbcdc8830bf3cf92fef)
+### [从输入指令到代码落地：Cline-AI-源码浅析](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247550685&idx=1&sn=fc52a478e96baaef00ca52fcba4b7ca0)
 
 2025-06-30 04:01:00
 
 
 
-### [从输入指令到代码落地：Cline-AI-源码浅析](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247550685&idx=1&sn=fc52a478e96baaef00ca52fcba4b7ca0)
+### [从-Copilot-到-通用-Agent-：-阿里在-AI-Coding-上的应用和挑战](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651249612&idx=2&sn=4dfbc9d842ff3bbcdc8830bf3cf92fef)
 
 2025-06-30 04:01:00
 
@@ -10986,13 +11138,7 @@
 
 
 
-### [Gemma-3n-开发者指南：全新发布](https://developers.googleblog.com/en/introducing-gemma-3n-developer-guide/)
-
-2025-06-26 00:00:00
-
-
-
-### [Veo-3-现已在-Vertex-AI-开放公开预览，面向所有用户](https://cloud.google.com/blog/products/ai-machine-learning/veo-3-available-for-everyone-in-public-preview-on-vertex-ai/)
+### [Cloudflare-发布-13-个全新-MCP-服务器，赋能-AI-应用无限可能](https://www.infoq.com/news/2025/05/cloudflare-ai-new-mcp-servers/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-06-26 00:00:00
 
@@ -11004,7 +11150,13 @@
 
 
 
-### [Cloudflare-发布-13-个全新-MCP-服务器，赋能-AI-应用无限可能](https://www.infoq.com/news/2025/05/cloudflare-ai-new-mcp-servers/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Veo-3-现已在-Vertex-AI-开放公开预览，面向所有用户](https://cloud.google.com/blog/products/ai-machine-learning/veo-3-available-for-everyone-in-public-preview-on-vertex-ai/)
+
+2025-06-26 00:00:00
+
+
+
+### [Gemma-3n-开发者指南：全新发布](https://developers.googleblog.com/en/introducing-gemma-3n-developer-guide/)
 
 2025-06-26 00:00:00
 
@@ -11046,13 +11198,13 @@
 
 
 
-### [Imagen-4-现已在-Gemini-API-和-Google-AI-Studio-中提供](https://developers.googleblog.com/en/imagen-4-now-available-in-the-gemini-api-and-google-ai-studio/)
+### [Gemini-2.5-在机器人技术与具身智能领域的应用](https://developers.googleblog.com/en/gemini-25-for-robotics-and-embodied-intelligence/)
 
 2025-06-24 00:00:00
 
 
 
-### [Gemini-2.5-在机器人技术与具身智能领域的应用](https://developers.googleblog.com/en/gemini-25-for-robotics-and-embodied-intelligence/)
+### [Imagen-4-现已在-Gemini-API-和-Google-AI-Studio-中提供](https://developers.googleblog.com/en/imagen-4-now-available-in-the-gemini-api-and-google-ai-studio/)
 
 2025-06-24 00:00:00
 
@@ -11106,13 +11258,13 @@
 
 
 
-### [被骂“在乱讲”的专家，这次可能说对了：传统数据仓库正在被-Agentic-AI-吞噬](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651247736&idx=1&sn=18c92fa1ff4a7fb167041e67e484e035)
+### [大模型安全挑战与实践：构建-AI-时代的安全防线](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651247736&idx=2&sn=646df85e352f9cefa25a7994e2008f7f)
 
 2025-06-13 05:16:00
 
 
 
-### [大模型安全挑战与实践：构建-AI-时代的安全防线](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651247736&idx=2&sn=646df85e352f9cefa25a7994e2008f7f)
+### [被骂“在乱讲”的专家，这次可能说对了：传统数据仓库正在被-Agentic-AI-吞噬](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651247736&idx=1&sn=18c92fa1ff4a7fb167041e67e484e035)
 
 2025-06-13 05:16:00
 
@@ -11166,13 +11318,13 @@
 
 
 
-### [【第-3523-期】程序员专属提示词工程实战手册](https://mp.weixin.qq.com/s/0F-WnXg82NY9yiO2Ss9c1Q)
+### [RAG-技巧与底层代码剖析](https://mp.weixin.qq.com/s/oX6JZS_INj9M8Ntkh4Jp9Q)
 
 2025-06-06 00:00:00
 
 
 
-### [RAG-技巧与底层代码剖析](https://mp.weixin.qq.com/s/oX6JZS_INj9M8Ntkh4Jp9Q)
+### [【第-3523-期】程序员专属提示词工程实战手册](https://mp.weixin.qq.com/s/0F-WnXg82NY9yiO2Ss9c1Q)
 
 2025-06-06 00:00:00
 
@@ -11208,13 +11360,13 @@
 
 
 
-### [复杂场景下的-RAG-架构演进：跨模态知识联邦与统一语义推理实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246577&idx=2&sn=e26bfdbfc2e5f423f9c1bcb9285e4dd6)
+### [“不用-Cursor-和-ChatGPT、手写代码的开发者，怕不是疯了？”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246577&idx=1&sn=63fd550af912f393cc7bbec9775bca95)
 
 2025-06-03 06:29:00
 
 
 
-### [“不用-Cursor-和-ChatGPT、手写代码的开发者，怕不是疯了？”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246577&idx=1&sn=63fd550af912f393cc7bbec9775bca95)
+### [复杂场景下的-RAG-架构演进：跨模态知识联邦与统一语义推理实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246577&idx=2&sn=e26bfdbfc2e5f423f9c1bcb9285e4dd6)
 
 2025-06-03 06:29:00
 
@@ -11316,7 +11468,7 @@
 
 
 
-### [Gemini-2.5-Flash/Pro-功能升级：赋能企业级-AI-应用](https://cloud.google.com/blog/products/ai-machine-learning/expanding-gemini-2-5-flash-and-pro-capabilities/)
+### [重磅发布：Vertex-AI-上的-Veo-3、Imagen-4-和-Lyria-2](https://cloud.google.com/blog/products/ai-machine-learning/announcing-veo-3-imagen-4-and-lyria-2-on-vertex-ai/)
 
 2025-05-21 00:00:00
 
@@ -11328,7 +11480,7 @@
 
 
 
-### [重磅发布：Vertex-AI-上的-Veo-3、Imagen-4-和-Lyria-2](https://cloud.google.com/blog/products/ai-machine-learning/announcing-veo-3-imagen-4-and-lyria-2-on-vertex-ai/)
+### [Gemini-2.5-Flash/Pro-功能升级：赋能企业级-AI-应用](https://cloud.google.com/blog/products/ai-machine-learning/expanding-gemini-2-5-flash-and-pro-capabilities/)
 
 2025-05-21 00:00:00
 
@@ -11346,13 +11498,13 @@
 
 
 
-### [Spring-AI-1.0-GA-发布](https://spring.io/blog/2025/05/20/spring-ai-1-0-GA-released)
+### [Spring-AI-1.0-初探：构建您的首个应用](https://spring.io/blog/2025/05/20/your-first-spring-ai-1)
 
 2025-05-20 00:00:00
 
 
 
-### [Spring-AI-1.0-初探：构建您的首个应用](https://spring.io/blog/2025/05/20/your-first-spring-ai-1)
+### [Spring-AI-1.0-GA-发布](https://spring.io/blog/2025/05/20/spring-ai-1-0-GA-released)
 
 2025-05-20 00:00:00
 
@@ -11526,25 +11678,19 @@
 
 
 
-### [打起来了！MCP-VS-A2A，谁才是-Agent-的未来事实标准？](https://mp.weixin.qq.com/s/NMPudKHInMfZtb8oBrMlZQ)
-
-2025-04-29 00:00:00
-
-
-
 ### [【第-3500-期】🤖-如何让-Cursor-AI-Agent-始终遵守项目规范：使用自动规则生成技术](https://mp.weixin.qq.com/s/Po7MvT2DTUyzNsGpP1DQgQ)
 
 2025-04-29 00:00:00
 
 
 
-### [InfoQ-软件架构与设计趋势报告---2025](https://www.infoq.com/articles/architecture-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [打起来了！MCP-VS-A2A，谁才是-Agent-的未来事实标准？](https://mp.weixin.qq.com/s/NMPudKHInMfZtb8oBrMlZQ)
 
-2025-04-28 00:00:00
+2025-04-29 00:00:00
 
 
 
-### [InfoQ-2025-架构与设计趋势前瞻](https://www.infoq.com/podcasts/infoq-architecture-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [BigQuery-DataFrames-2.0-深入解析](https://cloud.google.com/blog/products/data-analytics/a-closer-look-at-bigquery-dataframes-2-0/)
 
 2025-04-28 00:00:00
 
@@ -11556,7 +11702,13 @@
 
 
 
-### [BigQuery-DataFrames-2.0-深入解析](https://cloud.google.com/blog/products/data-analytics/a-closer-look-at-bigquery-dataframes-2-0/)
+### [InfoQ-2025-架构与设计趋势前瞻](https://www.infoq.com/podcasts/infoq-architecture-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+
+2025-04-28 00:00:00
+
+
+
+### [InfoQ-软件架构与设计趋势报告---2025](https://www.infoq.com/articles/architecture-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-04-28 00:00:00
 
@@ -11670,7 +11822,7 @@
 
 
 
-### [Gemini-2.5-Flash：应用构建新起点](https://developers.googleblog.com/en/start-building-with-gemini-25-flash/)
+### [100-行代码讲透-MCP-原理](https://mp.weixin.qq.com/s/UM6PwoBGhRGvJbvUYggObw)
 
 2025-04-17 00:00:00
 
@@ -11682,7 +11834,7 @@
 
 
 
-### [100-行代码讲透-MCP-原理](https://mp.weixin.qq.com/s/UM6PwoBGhRGvJbvUYggObw)
+### [Gemini-2.5-Flash：应用构建新起点](https://developers.googleblog.com/en/start-building-with-gemini-25-flash/)
 
 2025-04-17 00:00:00
 
@@ -11778,19 +11930,7 @@
 
 
 
-### [重磅发布：Agent2Agent-A2A-协议，引领-AI-互操作新时代](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)
-
-2025-04-09 00:00:00
-
-
-
-### [Gemini-2.5-Flash-和-Pro，Live-API-与-Veo-2](https://developers.googleblog.com/en/gemini-2-5-flash-pro-live-api-veo-2-gemini-api/)
-
-2025-04-09 00:00:00
-
-
-
-### [Vertex-AI：构建和管理多代理系统的利器](https://cloud.google.com/blog/products/ai-machine-learning/build-and-manage-multi-system-agents-with-vertex-ai/)
+### [Vertex-AI-上的-Gemini-2.5：Pro、Flash-与模型优化器上线](https://cloud.google.com/blog/products/ai-machine-learning/gemini-2-5-pro-flash-on-vertex-ai/)
 
 2025-04-09 00:00:00
 
@@ -11802,7 +11942,19 @@
 
 
 
-### [Vertex-AI-上的-Gemini-2.5：Pro、Flash-与模型优化器上线](https://cloud.google.com/blog/products/ai-machine-learning/gemini-2-5-pro-flash-on-vertex-ai/)
+### [Vertex-AI：构建和管理多代理系统的利器](https://cloud.google.com/blog/products/ai-machine-learning/build-and-manage-multi-system-agents-with-vertex-ai/)
+
+2025-04-09 00:00:00
+
+
+
+### [Gemini-2.5-Flash-和-Pro，Live-API-与-Veo-2](https://developers.googleblog.com/en/gemini-2-5-flash-pro-live-api-veo-2-gemini-api/)
+
+2025-04-09 00:00:00
+
+
+
+### [重磅发布：Agent2Agent-A2A-协议，引领-AI-互操作新时代](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)
 
 2025-04-09 00:00:00
 
@@ -11826,13 +11978,13 @@
 
 
 
-### [Agent-技术解析：MCP、身份验证、授权与持久对象免费套餐](https://blog.cloudflare.com/building-ai-agents-with-mcp-authn-authz-and-durable-objects/)
+### [AutoRAG：Cloudflare-全托管检索增强生成服务发布](https://blog.cloudflare.com/introducing-autorag-on-cloudflare/)
 
 2025-04-07 14:00:00
 
 
 
-### [AutoRAG：Cloudflare-全托管检索增强生成服务发布](https://blog.cloudflare.com/introducing-autorag-on-cloudflare/)
+### [Agent-技术解析：MCP、身份验证、授权与持久对象免费套餐](https://blog.cloudflare.com/building-ai-agents-with-mcp-authn-authz-and-durable-objects/)
 
 2025-04-07 14:00:00
 
@@ -11898,13 +12050,13 @@
 
 
 
-### [JavaOne-2025-Day-3：Java-的未来由你塑造](https://www.infoq.com/news/2025/03/day-three-java-one-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [优化大语言模型部署：技巧、窍门与技术](https://www.infoq.com/presentations/model-optimization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-28 00:00:00
 
 
 
-### [优化大语言模型部署：技巧、窍门与技术](https://www.infoq.com/presentations/model-optimization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [JavaOne-2025-Day-3：Java-的未来由你塑造](https://www.infoq.com/news/2025/03/day-three-java-one-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-28 00:00:00
 
@@ -12024,13 +12176,13 @@
 
 
 
-### [Gemini-2.0-Flash-原生图像生成实验：开发者的新选择](https://developers.googleblog.com/en/experiment-with-gemini-20-flash-native-image-generation/)
+### [Gemma-3：Google-AI-Edge-赋能的移动和-Web-端应用](https://developers.googleblog.com/en/gemma-3-on-mobile-and-web-with-google-ai-edge/)
 
 2025-03-12 00:00:00
 
 
 
-### [Gemma-3：Google-AI-Edge-赋能的移动和-Web-端应用](https://developers.googleblog.com/en/gemma-3-on-mobile-and-web-with-google-ai-edge/)
+### [Gemini-2.0-Flash-原生图像生成实验：开发者的新选择](https://developers.googleblog.com/en/experiment-with-gemini-20-flash-native-image-generation/)
 
 2025-03-12 00:00:00
 
@@ -12180,13 +12332,13 @@
 
 
 
-### [Imagen-3-登陆-Gemini-API](https://developers.googleblog.com/en/imagen-3-arrives-in-the-gemini-api/)
+### [使用-Imagen-3-和-Gemini-创建品牌标志](https://cloud.google.com/blog/products/ai-machine-learning/build-a-brand-logo-with-imagen-3-and-gemini/)
 
 2025-02-06 00:00:00
 
 
 
-### [使用-Imagen-3-和-Gemini-创建品牌标志](https://cloud.google.com/blog/products/ai-machine-learning/build-a-brand-logo-with-imagen-3-and-gemini/)
+### [Imagen-3-登陆-Gemini-API](https://developers.googleblog.com/en/imagen-3-arrives-in-the-gemini-api/)
 
 2025-02-06 00:00:00
 
@@ -12231,6 +12383,38 @@
 ### [OpenAI-o3-mini：轻量级推理之王，STEM-领域新标杆！](https://mp.weixin.qq.com/s/uQxLOIEiNQZeJTKYO0wAxQ)
 
 2025-02-01 13:14:16
+
+
+
+### [数据中心热潮背后令人震惊的甲烷排放账](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/)
+
+2026-12-19 00:28:39 | 标签: AI 与智能应用, 科技新闻, AI 数据中心与算力, 气候与环境, 能源市场
+
+> 为了绕过长达数年的电网接入排队，Anthropic、Google、Meta 和 OpenAI 等科技巨头的大型 AI 数据中心供电开发商，正越来越多地转向现场部署天然气往复式发动机。市场数据显示，已有 50 多个拟建的离网电站计划采用这类发动机，其工作原理是活塞来回运动。由于一种称为甲烷逃逸的设计现象，四冲程往复式发动机在满负荷运行时可能排放约 2.8% 未燃烧的甲烷，负荷降低时排放量还会明显增加。专家估计，如果将这种做法扩大至 50 gigawatts，产生的气候污染可能相当于整个美国电网排放量的四分之一。开发商以供电速度快、能够与可再生能源配套为由，解释采用这种方案的原因；分析人士则强调，...
+
+
+
+### [AI-事件何时才算真正解决？](https://www.cio.com/article/4262685/when-is-an-ai-incident-really-resolved.html)
+
+2026-12-18 20:02:04 | 标签: 商业与创业, AI安全事件, 企业级 AI, 可观测性, 安全
+
+> 本文探讨在商业场景中解决 AI 事件的复杂性，并指出，仅仅修复 AI 系统并不足够。文章以一个假设案例为例：AI 采购助手错误地报告保险已过期，导致订单被拦截、采购替换零件以及客户交付延迟。文章强调，真正解决事件需要追踪所有基于 AI 错误输出而作出的后续业务决策，保留将 AI 发现与人工行动关联起来的完整审计轨迹，并确保恢复工作既处理技术修复，也应对业务后果。文章还为 CIO 提供了实用建议，指导其制定恰当的事件响应流程，包括上线前测试、明确责任链，以及编写结案报告，区分已验证的修正、已接受的成本和仍在进行的补救工作。
+
+
+
+### [人工智能时代下的计算机科学学习-|-“自然聚焦-人工智能与机器人技术”-增刊](https://news.qq.com/rain/a/20261218A09UQG00)
+
+2026-12-18 12:41:57 | 标签: 商业与创业, AI 经济影响, 教育改革, 教育科技, 计算机科学
+
+> 随着生成式 AI 对编程等任务的颠覆性影响，计算机科学教育正经历深刻变革。文章通过多个案例（如加州大学圣地亚哥分校、马里兰大学、布朗大学等）展示，教学从传统编程细节转向 AI 工具的使用与验证。同时聚焦 AI 辅助学习与学术诚信的边界、如何评估学生真实掌握核心理念，以及未来职业需求如何演变。文章指出，尽管 AI 带来就业机会（如提示词工程师、AI 智能体工程师），但也面临岗位竞争与技能更新的双重压力，呼吁教育界灵活应变、持续课程迭代。
+
+
+
+### [技术与人文的冲突，实质是技术与技术之争｜评吴国盛《技术哲学讲演录》](https://news.qq.com/rain/a/20261218A076NV00)
+
+2026-12-18 10:15:22 | 标签: 生活与文化, AI 经济影响, 哲学与思想, 社会议题, 技术哲学
+
+> 本文评析吴国盛《技术哲学讲演录》，阐明技术与人文的冲突实质是技术与技术之间的争论。作者指出，AI 发展带来速度危机与意义危机，批判加速主义者以单一效率指标衡量文明，忽视技术的生态性与多样性；同时批评减速派以狭隘人性观要求 AI 对齐，忽视人类价值观本身的分歧。吴国盛提出技术的“三重根”——身体技术、社会技术、工具技术，强调任何技术创新需同步更新身体范式与社会范式。文章进一步分析，现代技术的单向化发展导致手段沦为目的，技术治主义异化人类；指出 AI 时代若脱离人类身体与社会的联结，将造成技术脱节。最后，作者提出三个应对方案：探究技术的政治倾向、回归艺术运用技术、发展多样化的身体感受，呼吁打破固化...
 
 
 
@@ -12648,13 +12832,13 @@
 
 
 
-### [扒完-DeepSeek-最新论文，我发现了-V4.1-Flash-便宜大碗的秘密](https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651107764&idx=1&sn=9ef0849b87f80cd280cceeaff57605a1)
+### [深度｜Anthropic-断供、媒体唱衰、对手围剿：OpenClaw-之父首次复盘生死-8-个月](https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247518058&idx=1&sn=d97be042053efbd345edd6922f2f42a6)
 
 2026-09-12 11:00:00
 
 
 
-### [深度｜Anthropic-断供、媒体唱衰、对手围剿：OpenClaw-之父首次复盘生死-8-个月](https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247518058&idx=1&sn=d97be042053efbd345edd6922f2f42a6)
+### [扒完-DeepSeek-最新论文，我发现了-V4.1-Flash-便宜大碗的秘密](https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651107764&idx=1&sn=9ef0849b87f80cd280cceeaff57605a1)
 
 2026-09-12 11:00:00
 
@@ -14064,13 +14248,13 @@
 
 
 
-### [10-分钟就拿到了朱啸虎投资的-AI-陪伴产品，想让年轻人不孤独｜Hao-好聊-X-孙兆治](https://mp.weixin.qq.com/s/i9jfxVcAYEzSQa_9ciUnOg)
+### [拾象-AGI-观察：LLM-路线分化，AI-产品的非技术壁垒，Agent“保鲜窗口期”](https://mp.weixin.qq.com/s/x6daCge_iJMJqTnakBKd5Q)
 
 2025-08-22 00:00:00
 
 
 
-### [拾象-AGI-观察：LLM-路线分化，AI-产品的非技术壁垒，Agent“保鲜窗口期”](https://mp.weixin.qq.com/s/x6daCge_iJMJqTnakBKd5Q)
+### [10-分钟就拿到了朱啸虎投资的-AI-陪伴产品，想让年轻人不孤独｜Hao-好聊-X-孙兆治](https://mp.weixin.qq.com/s/i9jfxVcAYEzSQa_9ciUnOg)
 
 2025-08-22 00:00:00
 
@@ -14136,13 +14320,13 @@
 
 
 
-### [从-0-到-1-做一款-AI-产品：技术怎么搭、成本如何控制、销售策略怎么定？](https://mp.weixin.qq.com/s/uc31KNMK_gRA7IWNvRg9Tg)
+### [聊聊创业公司与谷歌达成合作的幕后故事，以及-AR-眼镜的“iPhone-时刻”｜Hao-好聊-X-徐驰](https://mp.weixin.qq.com/s/yP4Fs7nJnDJMxIeyDyOVPg)
 
 2025-08-14 00:00:00
 
 
 
-### [聊聊创业公司与谷歌达成合作的幕后故事，以及-AR-眼镜的“iPhone-时刻”｜Hao-好聊-X-徐驰](https://mp.weixin.qq.com/s/yP4Fs7nJnDJMxIeyDyOVPg)
+### [从-0-到-1-做一款-AI-产品：技术怎么搭、成本如何控制、销售策略怎么定？](https://mp.weixin.qq.com/s/uc31KNMK_gRA7IWNvRg9Tg)
 
 2025-08-14 00:00:00
 
@@ -14460,13 +14644,13 @@
 
 
 
-### [OpenAI-核心研究员：比提示词工程更重要的，是-spec-writing](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517875&idx=1&sn=95df71cb7b606d7d025d9bf0ecc292b6)
+### [4-人团队，连做两款-AI-教育爆款，AI-时代小团队创业取胜指南](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517875&idx=2&sn=f83865582d5ad9aa2a3da8286150edf4)
 
 2025-07-18 11:38:00
 
 
 
-### [4-人团队，连做两款-AI-教育爆款，AI-时代小团队创业取胜指南](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517875&idx=2&sn=f83865582d5ad9aa2a3da8286150edf4)
+### [OpenAI-核心研究员：比提示词工程更重要的，是-spec-writing](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517875&idx=1&sn=95df71cb7b606d7d025d9bf0ecc292b6)
 
 2025-07-18 11:38:00
 
@@ -14490,13 +14674,13 @@
 
 
 
-### [OpenAI-第三期播客上线：从-ChatGPT-到智能体，AI-如何重新定义职场与科研](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691559325&idx=2&sn=442a535b2bb453b568a3b3204a2b9cda)
+### [刚被爆离职的-OpenAI-核心研究员-Jason-Wei，定义了-RL-的边界](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691559325&idx=1&sn=39fb58815b1c09332ee8e5dfa9f550ea)
 
 2025-07-16 08:55:00
 
 
 
-### [刚被爆离职的-OpenAI-核心研究员-Jason-Wei，定义了-RL-的边界](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691559325&idx=1&sn=39fb58815b1c09332ee8e5dfa9f550ea)
+### [OpenAI-第三期播客上线：从-ChatGPT-到智能体，AI-如何重新定义职场与科研](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691559325&idx=2&sn=442a535b2bb453b568a3b3204a2b9cda)
 
 2025-07-16 08:55:00
 
@@ -14526,13 +14710,13 @@
 
 
 
-### [月费-200-刀的-AI-浏览器，Perplexity-Comet-的真实体验如何？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517681&idx=2&sn=c956903e795ff0ad84eb49dcadf81806)
+### [年营收-5.5-亿美元、美国-Top-3-的约会应用创始人：AI-虚拟陪伴是「垃圾应用」](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517681&idx=1&sn=fb12e67ae3fbb915b991ee152c9197f4)
 
 2025-07-14 13:35:00
 
 
 
-### [年营收-5.5-亿美元、美国-Top-3-的约会应用创始人：AI-虚拟陪伴是「垃圾应用」](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517681&idx=1&sn=fb12e67ae3fbb915b991ee152c9197f4)
+### [月费-200-刀的-AI-浏览器，Perplexity-Comet-的真实体验如何？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517681&idx=2&sn=c956903e795ff0ad84eb49dcadf81806)
 
 2025-07-14 13:35:00
 
@@ -14688,13 +14872,13 @@
 
 
 
-### [2025-ToC-AI-产品：仅有-3%用户愿意付费，29%的父母每天使用](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517359&idx=2&sn=5251606dfa98109ed4915d21963d4bd9)
+### [Gemini-2.5-Pro-负责人：最强百万上下文，做好了能解锁很多应用场景](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517359&idx=1&sn=432b93e816ac248037b564fd69d18796)
 
 2025-06-30 12:03:11
 
 
 
-### [Gemini-2.5-Pro-负责人：最强百万上下文，做好了能解锁很多应用场景](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517359&idx=1&sn=432b93e816ac248037b564fd69d18796)
+### [2025-ToC-AI-产品：仅有-3%用户愿意付费，29%的父母每天使用](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517359&idx=2&sn=5251606dfa98109ed4915d21963d4bd9)
 
 2025-06-30 12:03:11
 
@@ -14844,13 +15028,13 @@
 
 
 
-### [深度拆解：为什么通用-Agent-的下一站是-Agentic-Browser？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516952&idx=2&sn=b8f661ba7f7647eb5a22458ce45f1d98)
+### [张鹏对谈李广密：Agent-的真问题与真机会，究竟藏在哪里？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516952&idx=1&sn=1fc9fdfe443b9856fc077cc4c34cb917)
 
 2025-06-14 02:32:00
 
 
 
-### [张鹏对谈李广密：Agent-的真问题与真机会，究竟藏在哪里？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516952&idx=1&sn=1fc9fdfe443b9856fc077cc4c34cb917)
+### [深度拆解：为什么通用-Agent-的下一站是-Agentic-Browser？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516952&idx=2&sn=b8f661ba7f7647eb5a22458ce45f1d98)
 
 2025-06-14 02:32:00
 
@@ -14940,13 +15124,13 @@
 
 
 
-### [谷歌悄咪咪上线了-10-款-AI-应用，下一个-NotebookLM-可能在里面](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516775&idx=2&sn=314f26ca5a05a748cd85960c326c469c&subscene=0)
+### [奇绩创坛-2025-春季路演：Agent、具身、Infra、AI4S，57-个项目完整介绍](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516775&idx=1&sn=f3ff8e02d07ea2fe8d0b2127938e3910&subscene=0)
 
 2025-06-09 13:46:00
 
 
 
-### [奇绩创坛-2025-春季路演：Agent、具身、Infra、AI4S，57-个项目完整介绍](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516775&idx=1&sn=f3ff8e02d07ea2fe8d0b2127938e3910&subscene=0)
+### [谷歌悄咪咪上线了-10-款-AI-应用，下一个-NotebookLM-可能在里面](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516775&idx=2&sn=314f26ca5a05a748cd85960c326c469c&subscene=0)
 
 2025-06-09 13:46:00
 
@@ -15084,13 +15268,13 @@
 
 
 
-### [Arc-浏览器创始人复盘：为何放弃百万用户及产品，押注-AI-浏览器？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516485&idx=1&sn=7e6a4d8a8e0445d6e55addab7637c794&subscene=0)
+### [Google-搜索转型，Perplexity-入不敷出，AI-搜索还是个好赛道吗？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516485&idx=2&sn=230fd392abd5b97e8ae96eb24fab6668&subscene=0)
 
 2025-05-27 12:21:00
 
 
 
-### [Google-搜索转型，Perplexity-入不敷出，AI-搜索还是个好赛道吗？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516485&idx=2&sn=230fd392abd5b97e8ae96eb24fab6668&subscene=0)
+### [Arc-浏览器创始人复盘：为何放弃百万用户及产品，押注-AI-浏览器？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516485&idx=1&sn=7e6a4d8a8e0445d6e55addab7637c794&subscene=0)
 
 2025-05-27 12:21:00
 
@@ -15138,13 +15322,13 @@
 
 
 
-### [Anthropic-开发者大会完整稿精华：Claude-4-发布与-AI-智能体未来展望](https://mp.weixin.qq.com/s/_CJdlygEwPcXLMF1W33bNw)
+### [Claude-4-系列模型来了！编码能力强于-o3-和-GPT-4.1，记忆性能大幅提升](https://mp.weixin.qq.com/s/QAfeILzJI5Iquw--YiPkLQ)
 
 2025-05-23 00:00:00
 
 
 
-### [Claude-4-系列模型来了！编码能力强于-o3-和-GPT-4.1，记忆性能大幅提升](https://mp.weixin.qq.com/s/QAfeILzJI5Iquw--YiPkLQ)
+### [Anthropic-开发者大会完整稿精华：Claude-4-发布与-AI-智能体未来展望](https://mp.weixin.qq.com/s/_CJdlygEwPcXLMF1W33bNw)
 
 2025-05-23 00:00:00
 
@@ -15156,13 +15340,13 @@
 
 
 
-### [Agent-Infra-图谱：哪些组件值得为-Agent-重做一遍？](http://mp.weixin.qq.com/s?__biz=Mzg2OTY0MDk0NQ==&mid=2247513438&idx=1&sn=90573400ced99cdec0c2bb04d671f855)
+### [微软-CPO-专访：Prompt-是-AI-时代的-PRD，产品经理的工作方式已经彻底变了](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516338&idx=1&sn=d0832fc371f1913b4a4f6babac4d975b)
 
 2025-05-21 12:06:00
 
 
 
-### [微软-CPO-专访：Prompt-是-AI-时代的-PRD，产品经理的工作方式已经彻底变了](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516338&idx=1&sn=d0832fc371f1913b4a4f6babac4d975b)
+### [Agent-Infra-图谱：哪些组件值得为-Agent-重做一遍？](http://mp.weixin.qq.com/s?__biz=Mzg2OTY0MDk0NQ==&mid=2247513438&idx=1&sn=90573400ced99cdec0c2bb04d671f855)
 
 2025-05-21 12:06:00
 
@@ -15216,13 +15400,13 @@
 
 
 
-### [付费用户突破-1000-万，All-in-AI-的多邻国，是怎么用-AI-的？](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516197&idx=1&sn=59184972914d75d5151ac69ba9e8b6d3)
+### [Notion-发布三个-AI-新功能，他们终于知道怎么用-AI-了](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516197&idx=2&sn=736e9754aa966ead6aaec43cad42cf74)
 
 2025-05-14 12:30:00
 
 
 
-### [Notion-发布三个-AI-新功能，他们终于知道怎么用-AI-了](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516197&idx=2&sn=736e9754aa966ead6aaec43cad42cf74)
+### [付费用户突破-1000-万，All-in-AI-的多邻国，是怎么用-AI-的？](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516197&idx=1&sn=59184972914d75d5151ac69ba9e8b6d3)
 
 2025-05-14 12:30:00
 
@@ -15408,7 +15592,7 @@
 
 
 
-### [Arc-浏览器创始人专访：复盘-Arc-得失，想用-Dia-重新定义-AI-浏览器](https://mp.weixin.qq.com/s/avFieF2-EhP-RZ5oNa69qQ)
+### [天空精读|-谷歌大神-Jeff-Dean-最新演讲，Bolt.new-CEO-谈成功，-YC-谈-AI-氛围编程，两大投资科技大佬群播客更新](https://mp.weixin.qq.com/s/kU3yz3vjynv4yY3h_GnI4w)
 
 2025-04-27 00:00:00
 
@@ -15420,7 +15604,7 @@
 
 
 
-### [天空精读|-谷歌大神-Jeff-Dean-最新演讲，Bolt.new-CEO-谈成功，-YC-谈-AI-氛围编程，两大投资科技大佬群播客更新](https://mp.weixin.qq.com/s/kU3yz3vjynv4yY3h_GnI4w)
+### [Arc-浏览器创始人专访：复盘-Arc-得失，想用-Dia-重新定义-AI-浏览器](https://mp.weixin.qq.com/s/avFieF2-EhP-RZ5oNa69qQ)
 
 2025-04-27 00:00:00
 
@@ -15468,13 +15652,13 @@
 
 
 
-### [代码即界面：生成式-UI-带来设计范式重构](https://mp.weixin.qq.com/s/UVVH5Egt8FcsrcNlNTQW8w)
+### [大语言模型为何会“说谎”？6000-字深度长文揭秘-AI-意识的萌芽](https://mp.weixin.qq.com/s/Egj-dotIGTQ_rClZke0IMw)
 
 2025-04-23 07:36:03
 
 
 
-### [大语言模型为何会“说谎”？6000-字深度长文揭秘-AI-意识的萌芽](https://mp.weixin.qq.com/s/Egj-dotIGTQ_rClZke0IMw)
+### [代码即界面：生成式-UI-带来设计范式重构](https://mp.weixin.qq.com/s/UVVH5Egt8FcsrcNlNTQW8w)
 
 2025-04-23 07:36:03
 
@@ -15510,25 +15694,25 @@
 
 
 
-### [The-Second-Half：一位-OpenAI-科学家的-AI-下半场启示录](https://mp.weixin.qq.com/s/iBVj-bcEtVbOGWEqwWp6EA)
-
-2025-04-17 00:00:00
-
-
-
 ### [OpenAI-发布最强推理模型-o3-和-o4-mini：图像深度思考首秀，还能自主调用工具](https://mp.weixin.qq.com/s/ha2WxyX4edf6-3pgtjlRjg)
 
 2025-04-17 00:00:00
 
 
 
-### [Claude-更新：高级-Research-功能、深度集成-Google-Workspace、语音模式即将上线](https://mp.weixin.qq.com/s/owdPOGVfsFTGXy4T-Gx1-Q)
+### [The-Second-Half：一位-OpenAI-科学家的-AI-下半场启示录](https://mp.weixin.qq.com/s/iBVj-bcEtVbOGWEqwWp6EA)
+
+2025-04-17 00:00:00
+
+
+
+### [曾鸣最新演讲：下一个-10-年，生意的底层逻辑变了！](https://mp.weixin.qq.com/s/Mb9Rt_UajW5pLYm36yDjSg)
 
 2025-04-16 00:00:00
 
 
 
-### [曾鸣最新演讲：下一个-10-年，生意的底层逻辑变了！](https://mp.weixin.qq.com/s/Mb9Rt_UajW5pLYm36yDjSg)
+### [Claude-更新：高级-Research-功能、深度集成-Google-Workspace、语音模式即将上线](https://mp.weixin.qq.com/s/owdPOGVfsFTGXy4T-Gx1-Q)
 
 2025-04-16 00:00:00
 
@@ -15786,13 +15970,13 @@
 
 
 
-### [AI-Native-游戏应该如何落地？看看这-12-款游戏是怎么做的](https://mp.weixin.qq.com/s/yj3-PkU8iLPBcS4DUgqaOw)
+### [拾象科技万字详解-MCP：Agentic-AI-中间层最优解，以及创业公司的三个机会](https://mp.weixin.qq.com/s/LYyJSzg8akfmE0JKMzbSSQ)
 
 2025-03-25 11:07:36
 
 
 
-### [拾象科技万字详解-MCP：Agentic-AI-中间层最优解，以及创业公司的三个机会](https://mp.weixin.qq.com/s/LYyJSzg8akfmE0JKMzbSSQ)
+### [AI-Native-游戏应该如何落地？看看这-12-款游戏是怎么做的](https://mp.weixin.qq.com/s/yj3-PkU8iLPBcS4DUgqaOw)
 
 2025-03-25 11:07:36
 
@@ -16014,13 +16198,13 @@
 
 
 
-### [Anthropic-CPO-万字专访：不再只做模型！后悔没有更早做第一方产品](https://mp.weixin.qq.com/s/X1yQZHH5o8oelaST0BbaDA)
+### [从-R1-到-Sonnet-3.7，推理模型首轮竞赛中有哪些关键信号？](https://mp.weixin.qq.com/s/4BtVmNSWmDBvvNHr-tgR7g)
 
 2025-03-04 13:22:26
 
 
 
-### [从-R1-到-Sonnet-3.7，推理模型首轮竞赛中有哪些关键信号？](https://mp.weixin.qq.com/s/4BtVmNSWmDBvvNHr-tgR7g)
+### [Anthropic-CPO-万字专访：不再只做模型！后悔没有更早做第一方产品](https://mp.weixin.qq.com/s/X1yQZHH5o8oelaST0BbaDA)
 
 2025-03-04 13:22:26
 
@@ -16158,13 +16342,13 @@
 
 
 
-### [DeepSeek-R1-之后，AI-创业、AI-投资会发生什么变化？](https://mp.weixin.qq.com/s/rSpSwCDJ80T2WEZ-bOAlhA)
+### [2024-年-Product-Hunt-产品榜：Cursor-年度最佳，众多-AI-产品上榜](https://mp.weixin.qq.com/s/1XLHBru4TfjFOBkKoeOXow)
 
 2025-02-14 18:07:32
 
 
 
-### [2024-年-Product-Hunt-产品榜：Cursor-年度最佳，众多-AI-产品上榜](https://mp.weixin.qq.com/s/1XLHBru4TfjFOBkKoeOXow)
+### [DeepSeek-R1-之后，AI-创业、AI-投资会发生什么变化？](https://mp.weixin.qq.com/s/rSpSwCDJ80T2WEZ-bOAlhA)
 
 2025-02-14 18:07:32
 
@@ -16230,25 +16414,25 @@
 
 
 
-### [SemiAnalysis-万字解析-DeepSeek：训练成本、技术创新点、以及对封闭模型的影响](https://mp.weixin.qq.com/s/P7V0QACt-612uDTz0eKiMw)
-
-2025-02-06 09:05:03
-
-
-
 ### [a16z-发布-2025-AI-语音图谱：语音将成为与-AI-交互的主要模式](https://mp.weixin.qq.com/s/Ra7mtxvf2cJna_yuPuf_ew)
 
 2025-02-06 09:05:03
 
 
 
-### [DeepSeek-R1-之后，提示词技巧的变与不变](https://mp.weixin.qq.com/s/Rz44MfZK9cGLkdT4xZdKQQ)
+### [SemiAnalysis-万字解析-DeepSeek：训练成本、技术创新点、以及对封闭模型的影响](https://mp.weixin.qq.com/s/P7V0QACt-612uDTz0eKiMw)
+
+2025-02-06 09:05:03
+
+
+
+### [拾象科技闭门讨论：86-条-DeepSeek-的关键思考](https://mp.weixin.qq.com/s/GpET_yMSZrNpGBOnMvYSyg)
 
 2025-02-05 10:54:28
 
 
 
-### [拾象科技闭门讨论：86-条-DeepSeek-的关键思考](https://mp.weixin.qq.com/s/GpET_yMSZrNpGBOnMvYSyg)
+### [DeepSeek-R1-之后，提示词技巧的变与不变](https://mp.weixin.qq.com/s/Rz44MfZK9cGLkdT4xZdKQQ)
 
 2025-02-05 10:54:28
 

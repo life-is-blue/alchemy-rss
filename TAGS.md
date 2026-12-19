@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-19 04:15:10 | [返回首页](/README.md)
+**更新时间**: 2026-12-19 08:59:41 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18579)
+- [AI & 大模型](#ai-llm) (18602)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1062)
+- [前端与全栈](#frontend-fullstack) (1063)
 - [DevOps](#devops) (941)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7455)
+- [其他](#other) (7462)
 
 
 ---
@@ -22,28 +22,28 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [在-Google-Cloud-TPU-上共同设计下一代-Olmo-模型](https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/) - AI 精选
+- [GitHub---moutasemalakkad/context-lift：为-SQL-智能体读取的上下文构建-CI：检查规则、dbt、语义层，在封存的留出集上验证-SQL-提升，并通过-MCP-提供认证上下文。](https://github.com/moutasemalakkad/context-lift) - AI 精选
+- [PyTorch-和-vLLM-携手-Hugging-Face-推出经-Xet-优化的容器镜像](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/) - AI 精选
+- [当智能体调用工具时切换-LLM-模型：从-Claude-Sonnet-4.5-到-5.5，以及-Haiku-5.5](https://live-comet-marketing-site.pantheonsite.io/blog/switch-llm-models-tool-calling/) - AI 精选
+- [GitHub---shenli/mini-infer：从第一性原理出发，构建现代-LLM-推理引擎，深入理解调度、内存管理、缓存复用与执行效率。](https://github.com/shenli/mini-infer) - AI 精选
+- [FlashProve-进展：新增功能与效率提升](https://www.anthropic.com/research/progress-on-flashprove) - AI 精选
+- [Memnos-如何在-LoCoMo-上达到-92.2%，且查询时无需调用-LLM](https://memnos.net/blog-v0211-benchmarks.html) - AI 精选
+- [你的-AI-智能体为执行你的指令，究竟做到了什么地步？](https://www.unite.ai/what-lengths-did-your-ai-agent-go-to-in-doing-your-bidding/) - AI 精选
+- [保持在环：衡量智能体介导的-AI-研究中的人类监督](https://openai.com/index/human-oversight-of-ai-research) - AI 精选
+- [推出具备全双工视频能力的-GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2) - AI 精选
+- [我们如何在-ChatGPT-中构建智能-UI](https://openai.com/index/how-we-built-intelligent-ui) - AI 精选
+- [使用-NVIDIA-Nemotron-3.5-Transcribe-进行阿拉伯语-ASR：提示词语言为何重要](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) - AI 精选
+- [我训练了一个-1.7B-模型，让它解释你的钱包即将签署的内容。看看它哪里出了错。](https://dev.to/sriram1983007/i-trained-a-17b-model-to-explain-what-your-wallet-is-about-to-sign-heres-what-it-got-wrong-29h) - AI 精选
+- [究竟要证明什么？](https://blog.icme.io/proof-of-what-exactly/) - AI 精选
+- [如何在-PyTorch-IterableDataset-中查找重复分片](https://dev.to/jackm-singularity/how-to-find-duplicate-shards-in-a-pytorch-iterabledataset-nl1) - AI 精选
+- [ChatCut-住进微信里](https://mp.weixin.qq.com/s?__biz=MzAxMDMxOTI2NA==&mid=2649113808&idx=1&sn=da7d75ba93ee8fa8789eebef84581430) - AI 精选
 - [在-GKE-上扩展-Agent-Substrate：28-秒内启动-100-万个-RL-沙箱](https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/) - AI 精选
 - [微调-NVIDIA-Nemotron-3.5-Decision，实现智能体模型交接](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) - AI 精选
 - [GS-Caltex-基于智能体的-MLOps，第-2-部分-|-Amazon-Web-Services](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/) - AI 精选
 - [Granite-Switch-4.1.2：通过-Granite-Switch-增强前沿模型](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) - AI 精选
-- [为了参观博物馆，我搭建了一座-3D-博物馆](https://blog.jaclynkonzelmann.com/p/i-built-a-3d-museum-to-prep-for-a) - AI 精选
-- [如何在-GPU-节点间拆分大型模型，第-2-部分：推理-|-Amazon-Web-Services](https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/) - AI 精选
-- [Freehand-在-11-项前沿模型对比中全部胜出，却在-3-个更便宜的模型上落败](https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/) - AI 精选
-- [只要把所有东西都判成猫，未经训练的分类器也能得-50%](https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/) - AI 精选
-- [Gemini-Decision-2-与-Nemotron-3.5-Decision：决策风险研究](https://www.xbstack.com/ai/gemini-nemotron-decision-models/) - AI 精选
-- [Hy-Image3.5-发布：支持-Agentic-创作的专业图像生成模型](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499324&idx=1&sn=9086302a142ab7759cc1b1683baa838e) - AI 精选
-- [借助-Gemini-Live-1-和-Gemini-Live-Duplex-1-推进自然对话的前沿](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/) - AI 精选
-- [JEPA-世界模型是什么？孙俊涵声明与机器人未来-|-AI---XBSTACK](https://www.xbstack.com/ai/jepa-world-model/) - AI 精选
-- [使用-vLLM-在-AMD-Instinct-MI355X-上通过多节点解耦式推理扩展-Kimi-K3.1-Pro](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x) - AI 精选
-- [相同-GPU，速度提升-2.7-倍：Snap-如何借助-GKE-加速推荐系统强化学习](https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/) - AI 精选
-- [在前沿-AI-公司中嵌入独立评估机构的政策原则](https://www.anthropic.com/news/policy-principles-embedded-evaluators) - AI 精选
-- [Lyria-4：让音乐生成迈向共同制作](https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/) - AI 精选
-- [判断力泡沫](https://openai.com/index/the-judgement-bubble) - AI 精选
-- [你能为太阳申请专利吗？为什么-AI-必须保持开放科学，尤其是在当下](https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must) - AI 精选
-- [Gemini-4-如何帮助科学家加速研究](https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/) - AI 精选
-- [多奖励强化学习，一定要加权求和吗？Harmony：和而不同](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247522040&idx=2&sn=fe239fbf66c417507da06fcffe8a7851) - AI 精选
 
-- [查看全部 18579 篇...](/details/tags/ai-llm.md)
+- [查看全部 18602 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【早阅】Web-性能之旅的-7-个层级](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277901&idx=1&sn=333e2375349d1bdd871553a85abb2541) - 编程 精选
 - [JavaScript-事件驱动架构开发者手册](https://www.freecodecamp.org/news/event-based-architectures-in-javascript-a-handbook-for-devs/) - 编程 精选
 
-- [查看全部 1062 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1063 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -187,6 +187,6 @@
 - [唐杰、杨植麟、姚顺雨、林俊旸罕见同台分享，这-3-个小时的信息密度实在太高了。](https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647678570&idx=1&sn=f68b4a141b817b8d65d8e3b4f4954be8) - AI 精选
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 
-- [查看全部 7455 篇...](/details/tags/other.md)
+- [查看全部 7462 篇...](/details/tags/other.md)
 
 

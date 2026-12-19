@@ -1,0 +1,52 @@
+{
+  "id": "RAW_2d6a06a418",
+  "title": "PyTorch 和 vLLM 携手 Hugging Face 推出经 Xet 优化的容器镜像",
+  "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+  "date": "2026-12-19 03:21:57",
+  "author": "PyTorch, vLLM and Hugging Face - With Huy Do (PyTorch Maintainer), Andrey Talman (PyTorch Maintainer), Kevin Luu (vLLM Maintainer), Simon Mo (vLLM Maintainer)",
+  "siteName": "PyTorch",
+  "content": "<html>\n <head></head>\n <body>\n  <div>\n   <section aria-label=\"Featured projects\">\n    <div>\n     <span style=\"font-family: Georgia, &quot;Noto Serif SC&quot;, &quot;Songti SC&quot;, SimSun, serif; font-size: 1.5em; font-weight: 600; letter-spacing: -0.025em;\">TL;DR</span>\n    </div>\n   </section>\n   <p>PyTorch and vLLM are partnering with Hugging Face on the release of the Hugging Face Xet-optimized container registry, <code>cr.hf.co</code>, which is now available to all. PyTorch’s nightly, CI and CD images and vLLM’s release and nightly images are already available there, in addition to Docker Hub and GitHub Container Registry.</p>\n   <h2>Container images are big, and they change every day</h2>\n   <p>A PyTorch nightly image with CUDA is around 15 GB compressed. We publish a new one every day, and for several CUDA versions. But most of the image is the same from one day to the next: CUDA, cuDNN, NCCL and the Python environment don’t really change. The main thing that changes is PyTorch itself.</p>\n   <p>The problem is that classic registries don’t see this. For them, a layer is either exactly the same as before, or it is completely new. And layers are rebuilt very often: a new base image, a build step in a different order, or one file that changed is enough. Then the full layer is uploaded, stored and downloaded again. In late October, the PyTorch nightlies were rebuilt from scratch every night, and the vLLM nightlies were too during November. So for a classic registry, almost everything was new every day.</p>\n   <h2>What Xet does differently</h2>\n   <p>The Hugging Face registry uses Xet, the same storage that is behind the Hugging Face Hub. Xet cuts each layer into small chunks based on their content, and it keeps each chunk only once. So two nightlies of the same environment share most of their storage, even if none of their layers are exactly the same.</p>\n   <p>For this to work, layers are stored uncompressed. Gzip mixes the bytes so much that two almost identical layers look totally different after compression. Xet compresses the chunks itself, after removing the duplicates.</p>\n   <p>The registry uses the standard OCI protocol, so docker, podman and other OCI clients work like with any registry. There is also a <code>hf containers</code> extension for the Hugging Face CLI. It does the chunking on your machine, so a push or a pull only sends the chunks that the other side doesn’t have yet.</p>\n   <h2>What it changes for PyTorch and vLLM</h2>\n   <p>To see the difference, we pushed six nightlies in a row of each project to an empty repository with <code>hf containers push</code>. Then we compared it with the gzip layers that a classic registry would receive for the same images.</p>\n   <table>\n    <thead>\n     <tr>\n      <th></th>\n      <th>PyTorch (cuda13.4-cudnn9-devel)</th>\n      <th>vLLM</th>\n     </tr>\n    </thead>\n    <tbody>\n     <tr>\n      <td>Uploaded for each new nightly</td>\n      <td>5.3 GB instead of 14.2 GB (−62%)</td>\n      <td>6.2 GB instead of 9.8 GB (−36%)</td>\n     </tr>\n     <tr>\n      <td>Stored for six nightlies</td>\n      <td>33.2 GB instead of 85.0 GB (−61%)</td>\n      <td>37.9 GB instead of 58.9 GB (−36%)</td>\n     </tr>\n    </tbody>\n   </table>\n   <p>On both sides we count compressed bytes. The nice thing is that we didn’t need to change anything in how the images are built: the nightlies had almost no identical layers, and we still ended up saving a lot, both in upload bandwidth and storage.</p>\n   <h2>What it changes for users</h2>\n   <p>The easiest way to get the images is with <code>hf containers pull</code>, from the <code>hf containers</code> extension of the Hugging Face CLI. You get the same images as on Docker Hub and GitHub Container Registry, and they end up in your local Docker like with <code>docker pull</code>.</p>\n   <p>The main advantage is speed. Behind most classic registries there is S3 or a similar object storage, and the client opens one connection per layer. One connection has a limited speed, so a big layer takes a long time to download, whatever your bandwidth is. The Xet client downloads each layer in chunks, over many connections at the same time.</p>\n   <p>For example, on a laptop with a home fiber connection, pulling a PyTorch nightly (CUDA 13.5, devel) took 9.6 minutes with <code>docker pull</code> from GitHub Container Registry, and less than 3 minutes with <code>hf containers pull</code>.</p>\n   <p><code>docker pull cr.hf.co/...</code> also works, like with any other registry. But it is slower: layers are stored uncompressed, so Docker downloads more data, still over one connection per layer. To get the speed, use <code>hf containers pull</code>.</p>\n   <h3>Going further: the chunk cache (experimental)</h3>\n   <p>The <code>hf containers</code> extension also has a local chunk cache. It is still experimental and off by default. The cache keeps the chunks you already downloaded, so when a layer is rebuilt, you only get the parts that are new. When we followed the nightlies with the cache on, we downloaded around 25% less than from a classic registry:</p>\n   <table>\n    <thead>\n     <tr>\n      <th>Downloaded for each new nightly</th>\n      <th>PyTorch</th>\n      <th>vLLM</th>\n     </tr>\n    </thead>\n    <tbody>\n     <tr>\n      <td>Classic registry (<code>docker pull</code>)</td>\n      <td>10.2 GB</td>\n      <td>10.0 GB</td>\n     </tr>\n     <tr>\n      <td><code>hf containers pull</code></td>\n      <td>10.0 GB</td>\n      <td>13.4 GB</td>\n     </tr>\n     <tr>\n      <td><code>hf containers pull</code> with the chunk cache</td>\n      <td>7.8 GB (−24%)</td>\n      <td>7.2 GB (−28%)</td>\n     </tr>\n    </tbody>\n   </table>\n   <p>It helps the most when an image is fully rebuilt. In our test, one PyTorch nightly had no layer in common with the day before. It was 15.3 GB from GitHub Container Registry, and 11.0 GB from Hugging Face with the cache. Without the cache, the download size is about the same as a classic registry, a bit more for vLLM because Xet’s compression (LZ4) is lighter than gzip.</p>\n   <p>The cost is local disk. Images are kept uncompressed on disk, and the cache keeps its own copy of the chunks, so the same nightlies take more space:</p>\n   <table>\n    <thead>\n     <tr>\n      <th>Local disk after all the pulls</th>\n      <th>PyTorch (4 nightlies)</th>\n      <th>vLLM (6 nightlies)</th>\n     </tr>\n    </thead>\n    <tbody>\n     <tr>\n      <td>Classic registry</td>\n      <td>114 GB</td>\n      <td>211 GB</td>\n     </tr>\n     <tr>\n      <td><code>hf containers pull</code></td>\n      <td>139 GB</td>\n      <td>305 GB</td>\n     </tr>\n     <tr>\n      <td><code>hf containers pull</code> with the chunk cache</td>\n      <td>193 GB</td>\n      <td>405 GB</td>\n     </tr>\n    </tbody>\n   </table>\n   <p>To turn the cache on, set <code>HF_CONTAINER_CHUNK_CACHE_BYTES</code> to its maximum size before running <code>hf containers pull</code>.</p>\n   <h2>How to try it</h2>\n   <pre><code class=\"language-bash\">hf extensions install hf-containers\nhf containers pull cr.hf.co/pytorch/pytorch-nightly:&lt;tag&gt;\nhf containers pull cr.hf.co/vllm/vllm:latest   # or vllm-rocm, vllm-cpu, vllm-xpu\n\n# Experimental: enable the chunk cache (here up to 100 GB)\nexport HF_CONTAINER_CHUNK_CACHE_BYTES=100000000000\n\n# Any OCI client works too\ndocker pull cr.hf.co/pytorch/pytorch-nightly:&lt;tag&gt;\n</code></pre>\n   <h2>Next steps</h2>\n   <p>For now, the images are copied from Docker Hub and GitHub Container Registry. PyTorch and vLLM are adding steps to their CI to push the images directly to the Hugging Face registry when they are built. PyTorch, vLLM, and Hugging Face will keep collaborating to ensure images and containers are always as optimized as they can through the HF registry.</p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "PyTorch 和 vLLM 携手 Hugging Face 推出经 Xet 优化的容器镜像，通过内容定义分块技术，使 PyTorch nightly 版本的上传和存储量减少 61%，vLLM 减少 36%。",
+  "oneSentenceSummary": "PyTorch 和 vLLM 携手 Hugging Face 推出经 Xet 优化的容器镜像，通过内容定义分块技术，使 PyTorch nightly 版本的上传和存储量减少 61%，vLLM 减少 36%。",
+  "summary": "PyTorch 和 vLLM 携手 Hugging Face，通过全新的 Hugging Face Xet 优化容器镜像仓库（cr.hf.co）发布容器镜像。该仓库采用 Xet 的内容定义分块技术，在分块层面进行去重，大幅节省存储和带宽。对连续 6 个 nightly 版本的测试显示，PyTorch 的存储量从 85.0 GB 降至 33.2 GB（节省 61%），vLLM 则从 58.9 GB 降至 37.9 GB（节省 36%）。用户可以通过 Hugging Face CLI 扩展「hf containers」拉取镜像，借助多连接分块下载加快下载速度；实验性的分块缓存还可进一步将下载量最多减少 28%。",
+  "mainPoints": [
+    {
+      "point": "基于 Xet 的镜像仓库通过内容定义分块，为 PyTorch 节省 61% 存储空间，为 vLLM 节省 36%",
+      "explanation": "传统镜像仓库将整个层视为不可拆分的单元，而 Xet 会将层拆分为基于内容的分块，并在不同版本间去重。存储连续 6 个版本时，PyTorch nightly 镜像可节省 51.8 GB，vLLM 可节省 21.0 GB。"
+    },
+    {
+      "point": "多连接分块下载的拉取速度比 Docker Hub 快 3 倍",
+      "explanation": "Xet 客户端通过多个连接并行下载分块，而不是按层依次下载。在家庭光纤网络上，PyTorch nightly 版本的拉取时间从 9.6 分钟缩短至不到 3 分钟。"
+    },
+    {
+      "point": "实验性分块缓存可将完全重建镜像的下载量最多减少 28%",
+      "explanation": "启用后，本地分块缓存会保留已下载的分块，因此再次拉取重建后的镜像时，只需下载新增分块。与传统镜像仓库的拉取方式相比，PyTorch nightly 版本的下载量减少 24%，vLLM 减少 28%。"
+    }
+  ],
+  "keyQuotes": [
+    "「Xet 会根据内容将每一层切分成小块，并且每个分块只保存一次。因此，同一环境的两个 nightly 版本可以共享大部分存储空间，即便它们的层没有任何一层完全相同。」",
+    "「速度是它的主要优势。大多数传统镜像仓库背后使用的是 S3 或类似的对象存储，而客户端会为每一层打开一个连接。单个连接的速度有限，因此无论你的带宽有多大，下载一个大层都要花很长时间。Xet 客户端会通过多个连接同时下载每一层中的各个分块。」",
+    "「在采用 EP64 的 64-GPU MoE 配方中，这项改动消除了一个 6.17 GiB 的连续内存分配；此前，这项分配会导致第一步就因内存不足而失败。」"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "云原生 / DevOps",
+    "性能优化",
+    "LLM 推理优化",
+    "Hugging Face"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 5,
+  "score": 93,
+  "wordCount": 1024,
+  "domain": "pytorch.org",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_ce7a2a9bd7",
+  "sourceName": "PyTorch",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797621717000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-19 03:21:57"
+}
