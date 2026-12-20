@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-20 08:18:17 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-20 15:21:53 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## 前端与全栈
 
@@ -824,9 +824,7 @@
 
 ### [GitHub-迁移至-CSS-Modules，Primer-基准中的-SSR-时间缩短-55%](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651299728&idx=3&sn=9d3e8b83962b5e28369e6dde94cdfb67)
 
-2026-12-19 10:34:00 | 标签: 编程与工程, 前端与 Web, 性能优化, 代码质量, 系统设计
-
-> InfoQ 发表深度报告，记录 GitHub 历时三年将 github.com 从 CSS‑in‑JS 迁移至 CSS Modules 的全过程。报告显示 SSR 时间下降 55%，组件初始化提升 25%，并通过功能开关、视觉回归测试和内部 codemod 工具分阶段推广，最终覆盖所有用户。
+2026-12-19 10:34:00
 
 
 
