@@ -1,0 +1,56 @@
+{
+  "id": "RAW_e89493f526",
+  "title": "我在 27 个公开排行榜上进行了精确配对检验：84% 的相邻排名无法区分",
+  "url": "https://dev.to/lokesh_yarlagadda_014ce3d/i-ran-an-exact-paired-test-on-27-public-leaderboards-84-of-adjacent-ranks-cant-be-told-apart-4e6g",
+  "date": "2026-12-19 08:30:39",
+  "author": "Lokesh Yarlagadda",
+  "siteName": "DEV Community: machinelearning",
+  "content": "<html>\n <head></head>\n <body>\n  <p>When model A sits one place above model B on a leaderboard, most readers take it to mean A is better. I wanted to know how often the data actually supports that.</p>\n  <p>So I took per-question pass/fail results for 27 public benchmarks, from the <a href=\"https://github.com/all-the-noises/eval-arena\" target=\"_blank\" rel=\"noopener noreferrer\">eval-arena</a> dataset that Sida Wang and collaborators released with <em>Measuring all the noises of LLM Evals</em>. For every pair of neighbouring models, I ran an exact paired test.</p>\n  <h2><a name=\"the-result\" href=\"#the-result\"> </a> The result</h2>\n  <ul>\n   <li><strong>854 of 1,016 adjacent pairs (84%) are not statistically resolved</strong> at the 5% level.</li>\n   <li>On <strong>14 of 27 benchmarks, #1 is not distinguishable from #2.</strong></li>\n   <li><strong>50 unresolved pairs have gaps of 2 points or more.</strong> The largest is 9 points on Terminal-Bench 2.0 (89 tasks), and 7.3 points on HumanEval (164 problems).</li>\n  </ul>\n  <div>\n   <table>\n    <thead>\n     <tr>\n      <th>Benchmark</th>\n      <th style=\"text-align: right\">Questions</th>\n      <th style=\"text-align: right\">Models</th>\n      <th style=\"text-align: right\">Adjacent pairs unresolved</th>\n      <th style=\"text-align: right\">#1 vs #2 p</th>\n     </tr>\n    </thead>\n    <tbody>\n     <tr>\n      <td>SWE-bench Verified</td>\n      <td style=\"text-align: right\">500</td>\n      <td style=\"text-align: right\">131</td>\n      <td style=\"text-align: right\">126 / 130</td>\n      <td style=\"text-align: right\">0.46</td>\n     </tr>\n     <tr>\n      <td>SWE-bench Lite</td>\n      <td style=\"text-align: right\">300</td>\n      <td style=\"text-align: right\">84</td>\n      <td style=\"text-align: right\">82 / 83</td>\n      <td style=\"text-align: right\">1.00</td>\n     </tr>\n     <tr>\n      <td>HumanEval</td>\n      <td style=\"text-align: right\">164</td>\n      <td style=\"text-align: right\">49</td>\n      <td style=\"text-align: right\">48 / 48</td>\n      <td style=\"text-align: right\">0.85</td>\n     </tr>\n     <tr>\n      <td>MBPP+</td>\n      <td style=\"text-align: right\">378</td>\n      <td style=\"text-align: right\">59</td>\n      <td style=\"text-align: right\">58 / 58</td>\n      <td style=\"text-align: right\">0.90</td>\n     </tr>\n     <tr>\n      <td>GSM8K</td>\n      <td style=\"text-align: right\">1,319</td>\n      <td style=\"text-align: right\">37</td>\n      <td style=\"text-align: right\">24 / 36</td>\n      <td style=\"text-align: right\">0.25</td>\n     </tr>\n     <tr>\n      <td>MMLU</td>\n      <td style=\"text-align: right\">14,042</td>\n      <td style=\"text-align: right\">36</td>\n      <td style=\"text-align: right\">15 / 35</td>\n      <td style=\"text-align: right\">&lt;0.001</td>\n     </tr>\n    </tbody>\n   </table>\n  </div>\n  <h2><a name=\"why-the-size-of-the-benchmark-doesnt-decide-it\" href=\"#why-the-size-of-the-benchmark-doesnt-decide-it\"> </a> Why the size of the benchmark doesn't decide it</h2>\n  <p>When two models answer the same questions, the questions they both get right, or both get wrong, carry no information about which model is better. Only the questions where they <strong>disagree</strong> do. That's the McNemar test.</p>\n  <p>At the top of SWE-bench Verified, #1 and #2 score 78.8% and 77.4%. They disagree on just 65 of 500 tasks, and those split 36 to 29. That's about what a coin would give you (p = 0.46). Five hundred tasks sounds like a lot, but the comparison really rests on 65.</p>\n  <p>A reader in the comments on my <a href=\"https://dev.to/lokesh_yarlagadda_014ce3d/your-llm-eval-improvement-might-be-noise-on-small-passfail-sets-a-95-bootstrap-interval-can-be-4ff4\">last post</a> made this point better than I had: report the discordant count, not just n.</p>\n  <h2><a href=\"#method\"> </a> Method</h2>\n  <ul>\n   <li>Keep models with 0/1 scores only, and restrict each benchmark to the questions every model answered, so every comparison is on identical items.</li>\n   <li>For each adjacent pair, run an exact McNemar test plus Newcombe's paired score interval. A pair counts as <strong>resolved</strong> if p &lt; 0.05 and the interval excludes 0.</li>\n   <li>No multiple-comparison correction. Adding one would make even more pairs unresolved, so 84% is conservative.</li>\n   <li>A paired bootstrap agrees with the exact test on all but 5 pairs at these sizes. The two methods only drift apart on small eval sets, which was the subject of my last post.</li>\n  </ul>\n  <h2><a name=\"caveats\" href=\"#caveats\"> </a> Caveats</h2>\n  <ul>\n   <li>Each model is a single run. Run-to-run noise isn't included, so the real uncertainty is larger than this shows.</li>\n   <li>\"Unresolved\" doesn't mean \"equal\". It means the published data can't tell the two apart.</li>\n   <li>Ranks are computed on the common-question subset, so they can differ a little from the official boards.</li>\n  </ul>\n  <h2><a name=\"what-id-ask-of-leaderboards\" href=\"#what-id-ask-of-leaderboards\"> </a> What I'd ask of leaderboards</h2>\n  <p>Next to each score, show the interval for the gap to the model one place below, or simply mark tied groups. Every per-question dataset already has what's needed to do that.</p>\n  <h2><a name=\"reproduce-it\" href=\"#reproduce-it\"> </a> Reproduce it</h2>\n  <p>The code, per-pair results (discordant counts, p-values, intervals) and full write-up are here: <a href=\"https://github.com/orridian/osel/tree/main/research/leaderboard-audit\" target=\"_blank\" rel=\"noopener noreferrer\">github.com/orridian/osel/tree/main/research/leaderboard-audit</a>. It runs in about 2 minutes in pure Python.</p>\n  <p>The test is the same one that <a href=\"https://github.com/orridian/osel\" target=\"_blank\" rel=\"noopener noreferrer\">osel</a> (an MIT-licensed tool I maintain) runs when you compare two of your own eval runs: <code>osel compare --paired-method auto</code>.</p>\n  <p><em>Data: eval-arena, release data-12-25-25. All credit for collecting it goes to its authors. Any errors in this analysis are mine.</em></p>\n </body>\n</html>",
+  "aiSummary": "对 27 个公开排行榜进行的精确配对检验显示，84% 的相邻模型排名差异在 5% 显著性水平上无法得到统计学确认。",
+  "oneSentenceSummary": "对 27 个公开排行榜进行的精确配对检验显示，84% 的相邻模型排名差异在 5% 显著性水平上无法得到统计学确认。",
+  "summary": "文章介绍了一项针对 27 个公开 LLM 排行榜开展的精确配对统计检验，对 1，016 对排名相邻的模型进行了评估。结果发现，使用 McNemar 检验和 Newcombe 区间时，这些模型对中有 84%（1，016 对中的 854 对）在 5% 显著性水平上无法区分，说明大多数相邻模型的得分在统计学上难以区分。分析表明，基准测试的规模并不能决定差异是否可判定；关键在于答案不一致的问题数量，而许多大型基准测试实际上只有少数任务会产生不一致。方法上，研究仅比较模型共同作答的问题，采用精确检验且不进行多重比较校正，同时指出了单次运行模型和共同问题子集等局限。代码和完整结果均已公开，作者还建议排行榜在分数旁显示置信区间或并列标记。这些发现凸显了 LLM 评估需要更严谨的统计报告，也为今后的审计提供了可复现的框架。",
+  "mainPoints": [
+    {
+      "point": "84% 的相邻模型排名差异在 5% 显著性水平上无法得到统计学确认。",
+      "explanation": "精确配对 McNemar 检验显示，排行榜上大多数相邻模型的表现区间重叠；其 p 值表明，没有足够证据认定它们确实存在差异。"
+    },
+    {
+      "point": "基准测试规模本身并不能决定统计显著性；关键在于模型答案不一致的问题数量。",
+      "explanation": "McNemar 检验关注不一致的配对。即使是 SWE-bench Verified 这样的大型基准测试，不一致任务也可能很少，从而限制检验发现差异的能力。"
+    },
+    {
+      "point": "分析采用精确 McNemar 检验和 Newcombe 区间，且不进行多重比较校正，因此 84% 的未判定比例较为保守。",
+      "explanation": "这种方法确保只有明确的统计差异才会被视为已判定，因此较高的未判定比例反映的是真实的不确定性，而非统计显著性被夸大。"
+    },
+    {
+      "point": "研究仅采用单次运行结果，并只比较共同问题子集，因此真实的不确定性更高；未能判定的模型对在实际表现中仍可能存在差异。",
+      "explanation": "由于每个模型只进行了一次推理运行，且比较范围仅限于模型共同作答的问题，报告中的不确定性低估了真实变异；排名无法判定并不意味着模型完全相同。"
+    }
+  ],
+  "keyQuotes": [
+    "「1，016 对相邻模型中有 854 对（84%）在 5% 显著性水平上无法得到统计学确认。」",
+    "「当两个模型回答相同的问题时，它们共同答对或共同答错的问题，都无法提供关于哪个模型更好的信息。只有它们答案不一致的问题才有用。」",
+    "「在每个分数旁，显示该模型与排名低一位的模型之间差距的区间，或者直接标出并列组。」"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "模型评测与基准",
+    "数据科学",
+    "研究方法与学术",
+    "大语言模型"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 3,
+  "score": 92,
+  "wordCount": 560,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797640239000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-19 08:30:39"
+}

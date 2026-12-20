@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-20 04:53:07 | [返回首页](/README.md)
+**更新时间**: 2026-12-20 08:18:17 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18602)
+- [AI & 大模型](#ai-llm) (18646)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1063)
-- [DevOps](#devops) (941)
+- [前端与全栈](#frontend-fullstack) (1064)
+- [DevOps](#devops) (942)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7462)
+- [其他](#other) (7469)
 
 
 ---
@@ -22,6 +22,11 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [SonoForge：由心脏科医生打造的开源超声心动图平台](https://dev.to/areatu/sonoforge-an-open-source-echocardiography-platform-built-by-a-cardiologist-425d) - AI 精选
+- [U1-PrintSight-Eval：一种用于从腔室摄像头画面中识别-3D-打印故障的确定性基准](https://dev.to/papajams/u1-printsight-eval-a-deterministic-benchmark-for-catching-3d-print-failures-from-chamber-camera-5bkj) - AI 精选
+- [第-38-天：大规模测试灰度发布计算逻辑](https://aieworks.substack.com/p/day-38-testing-rollout-math-at-scale) - AI 精选
+- [别读代码](https://vanja.io/anthropic-rattle/) - AI 精选
+- [我在-27-个公开排行榜上进行了精确配对检验：84%-的相邻排名无法区分](https://dev.to/lokesh_yarlagadda_014ce3d/i-ran-an-exact-paired-test-on-27-public-leaderboards-84-of-adjacent-ranks-cant-be-told-apart-4e6g) - AI 精选
 - [在-Google-Cloud-TPU-上共同设计下一代-Olmo-模型](https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/) - AI 精选
 - [GitHub---moutasemalakkad/context-lift：为-SQL-智能体读取的上下文构建-CI：检查规则、dbt、语义层，在封存的留出集上验证-SQL-提升，并通过-MCP-提供认证上下文。](https://github.com/moutasemalakkad/context-lift) - AI 精选
 - [PyTorch-和-vLLM-携手-Hugging-Face-推出经-Xet-优化的容器镜像](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/) - AI 精选
@@ -31,19 +36,14 @@
 - [Memnos-如何在-LoCoMo-上达到-92.2%，且查询时无需调用-LLM](https://memnos.net/blog-v0211-benchmarks.html) - AI 精选
 - [你的-AI-智能体为执行你的指令，究竟做到了什么地步？](https://www.unite.ai/what-lengths-did-your-ai-agent-go-to-in-doing-your-bidding/) - AI 精选
 - [保持在环：衡量智能体介导的-AI-研究中的人类监督](https://openai.com/index/human-oversight-of-ai-research) - AI 精选
-- [推出具备全双工视频能力的-GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2) - AI 精选
 - [我们如何在-ChatGPT-中构建智能-UI](https://openai.com/index/how-we-built-intelligent-ui) - AI 精选
+- [推出具备全双工视频能力的-GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2) - AI 精选
 - [使用-NVIDIA-Nemotron-3.5-Transcribe-进行阿拉伯语-ASR：提示词语言为何重要](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) - AI 精选
 - [我训练了一个-1.7B-模型，让它解释你的钱包即将签署的内容。看看它哪里出了错。](https://dev.to/sriram1983007/i-trained-a-17b-model-to-explain-what-your-wallet-is-about-to-sign-heres-what-it-got-wrong-29h) - AI 精选
 - [究竟要证明什么？](https://blog.icme.io/proof-of-what-exactly/) - AI 精选
 - [如何在-PyTorch-IterableDataset-中查找重复分片](https://dev.to/jackm-singularity/how-to-find-duplicate-shards-in-a-pytorch-iterabledataset-nl1) - AI 精选
-- [ChatCut-住进微信里](https://mp.weixin.qq.com/s?__biz=MzAxMDMxOTI2NA==&mid=2649113808&idx=1&sn=da7d75ba93ee8fa8789eebef84581430) - AI 精选
-- [在-GKE-上扩展-Agent-Substrate：28-秒内启动-100-万个-RL-沙箱](https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s/) - AI 精选
-- [微调-NVIDIA-Nemotron-3.5-Decision，实现智能体模型交接](https://huggingface.co/blog/nvidia/nemotron-decide-handoff) - AI 精选
-- [GS-Caltex-基于智能体的-MLOps，第-2-部分-|-Amazon-Web-Services](https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/) - AI 精选
-- [Granite-Switch-4.1.2：通过-Granite-Switch-增强前沿模型](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) - AI 精选
 
-- [查看全部 18602 篇...](/details/tags/ai-llm.md)
+- [查看全部 18646 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【早阅】Web-性能之旅的-7-个层级](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277901&idx=1&sn=333e2375349d1bdd871553a85abb2541) - 编程 精选
 - [JavaScript-事件驱动架构开发者手册](https://www.freecodecamp.org/news/event-based-architectures-in-javascript-a-handbook-for-devs/) - 编程 精选
 
-- [查看全部 1063 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1064 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -130,7 +130,7 @@
 - [动态-Workers-中的持久对象：为每个-AI-生成的应用提供专属数据库](https://blog.cloudflare.com/durable-object-facets-dynamic-workers/) - 编程 精选
 - [动态、身份感知且安全的沙盒认证](https://blog.cloudflare.com/sandbox-auth/) - 编程 精选
 
-- [查看全部 941 篇...](/details/tags/devops.md)
+- [查看全部 942 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [唐杰、杨植麟、姚顺雨、林俊旸罕见同台分享，这-3-个小时的信息密度实在太高了。](https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647678570&idx=1&sn=f68b4a141b817b8d65d8e3b4f4954be8) - AI 精选
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 
-- [查看全部 7462 篇...](/details/tags/other.md)
+- [查看全部 7469 篇...](/details/tags/other.md)
 
 

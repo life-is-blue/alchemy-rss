@@ -1,0 +1,57 @@
+{
+  "id": "RAW_c22ba76b4e",
+  "title": "Cloudflare 为 Workers 和 Durable Objects 推出支出限额",
+  "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/",
+  "date": "2026-12-19 18:29:00",
+  "author": "Renato Losio",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div>\n   <p><a href=\"https://blog.cloudflare.com/spend-management/\">Cloudflare has recently introduced Spend Management in beta</a>, allowing pay-as-you-go customers to set spending limits and receive alerts when usage approaches predefined thresholds. Initially available for Workers and Durable Objects, the feature can automatically pause billable activity once a limit is reached, helping prevent unexpected costs.</p>\n   <p>When a spending cap is reached, Cloudflare blocks new billable invocations for the affected product, while non-billable services, such as static asset delivery, continue operating. Service can be restored by increasing the spending limit, disabling or deleting the policy, or waiting until the next billing cycle. Celso Martinho, Sid Chatterjee, Brendan Irvine-Broque, Zunayed Ali, and André Cruz explain how the feature was implemented:</p>\n   <blockquote>\n    <p>Each invocation produces usage measurements: requests, CPU time, execution duration, or storage operations, depending on the product. But transporting and processing this volume of raw data all the way from the sources down to the rating engine would not scale or be efficient. So what we do is we collect and aggregate the measurements as close to the source as possible using a two-stage metering pipeline that combines events into usage aggregates, so the engine sees accumulated usage rather than having to process all the events one by one.</p>\n   </blockquote>\n   <p>Cloudflare processes usage data through a two-stage aggregation pipeline. The first stage converts raw events into typically one-minute usage measurements, while the second merges them into five-minute aggregates and archives the results for analytics and reconciliation. This reduces the volume of data sent to the Usage Engine for spend calculations and enforcement.</p>\n   <p><em><img alt=\"\" data-src=\"https://www.infoq.com/news/2026/12/cloudflare-spending-limits/news/2026/12/cloudflare-spending-limits/en/resources/1cloudflare-spending-limits-1-1795210570210.jpg\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/cloudflare-spending-limits/en/resources/1cloudflare-spending-limits-1-1795210570210.jpg\" rel=\"share\"></em></p>\n   <p><em>Source: Cloudflare blog</em></p>\n   <p>In a <a href=\"https://www.reddit.com/r/CloudFlare/comments/1xv94ef/introducing_spend_management_spending_limits_and/\">popular Reddit thread</a>, reactions were overwhelmingly positive, with developers welcoming spending caps as a way to address a long-standing concern: unexpected bills caused by runaway usage or bot attacks. Reddit user <em>Mallissin</em> <a href=\"https://www.reddit.com/r/CloudFlare/s/rbgpRSGKbc\">comments</a>:</p>\n   <blockquote>\n    <p>Thank you for doing this. I might be able to sleep at night now.</p>\n   </blockquote>\n   <p>User <em>DazzlingRecover5037</em> warns:</p>\n   <blockquote>\n    <p>It's per product, and the beta covers Workers and Durable Objects only (...) Spend shows up with a lag of up to about 10 minutes and enforcement is asynchronous, so a fast attack can run past the number before the block lands. Set the cap with some headroom below what you can actually afford.</p>\n   </blockquote>\n   <p><img alt=\"\" data-src=\"https://www.infoq.com/news/2026/12/cloudflare-spending-limits/news/2026/12/cloudflare-spending-limits/en/resources/1cloudflare-spending-limits-2-1795210599411.jpg\" src=\"https://imgopt.infoq.com/fit-in/3000x4000/filters:quality(85)/filters:no_upscale()/news/2026/12/cloudflare-spending-limits/en/resources/1cloudflare-spending-limits-2-1795210599411.jpg\" rel=\"share\"></p>\n   <p><em>Source: Cloudflare blog</em></p>\n   <p>Martinho, Chatterjee, Irvine-Broque, Ali, and Cruz add:</p>\n   <blockquote>\n    <p>While near real time under 10 minutes is a great benchmark, we’re not satisfied with it, and being the stubborn engineers we are, we have pretty good ideas on how to reduce that time even further. Expect us to shorten the gap between measurement and enforcement over time, hopefully to under a minute.</p>\n   </blockquote>\n   <p>Cloudflare is not the only provider working on better spending limits, with AWS recently introducing <a href=\"https://aws.amazon.com/blogs/aws/aws-reimagines-the-getting-started-experience/\">project-level Spend Limits</a> that automatically pause resources when predefined spending thresholds are reached. In <a href=\"https://windflash.substack.com/p/a-spending-cap-is-also-an-outage\">an article on Substack</a>, Jason Guo reminds readers that a spending cap can also become an outage policy:</p>\n   <blockquote>\n    <p>Choosing a limit also means choosing when services may stop working. That decision deserves more attention when several small products share one account. The experiment you can happily pause may depend on the same infrastructure product as an app your customers need.</p>\n   </blockquote>\n   <p>According to <a href=\"https://developers.cloudflare.com/billing/manage/spend-management/\">Cloudflare documentation</a>, limits can currently be configured through the dashboard, CLI, or REST API, but only for Workers and Durable Objects. Cloudflare plans to extend these controls to additional products, but has not provided firm deadlines or further details.</p>\n   <p>Going forward, Cloudflare plans to extend spending controls to entire applications and AI agents. By tagging agent requests and tracking their resource consumption across compute, storage, databases, and AI services, the company aims to support application-level budgets and allow specific applications or agent tasks to be paused without affecting other workloads.</p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Cloudflare 推出一项支出管理功能测试版，客户可为 Workers 和 Durable Objects 设置限额，达到上限时系统会自动暂停计费用量。",
+  "oneSentenceSummary": "Cloudflare 推出一项支出管理功能测试版，客户可为 Workers 和 Durable Objects 设置限额，达到上限时系统会自动暂停计费用量。",
+  "summary": "Cloudflare 推出一项支出管理功能测试版，允许按需付费的客户为 Workers 和 Durable Objects 设置支出上限；当用量接近上限时，系统会发送提醒，达到上限后则自动暂停计费调用。系统会在用量产生的源头收集事件，记录请求、CPU 时间、执行时长或存储操作，并通过两阶段流水线进行汇总：先将一分钟的测量数据合并为五分钟的汇总数据，再发送至用量引擎，大幅减少数据量。达到上限时，系统只会阻止受影响产品的计费调用，不会中断静态资源交付等非计费服务。用户可以修改或删除策略，也可以等到下一个计费周期再恢复使用。Reddit 社区反响积极，认为这有助于控制成本；不过，也有人提醒，数据可能存在最长 10 分钟的延迟，而且异步执行限额可能让快速攻击在上限生效前造成超额用量。Cloudflare 计划将这些控制措施扩展到完整应用和 AI 智能体，支持按应用设置预算，并对用量进行更精细的暂停控制。",
+  "mainPoints": [
+    {
+      "point": "可为 Workers 和 Durable Objects 设置支出限额，以自动暂停计费活动。",
+      "explanation": "客户可以设置上限并接收提醒；达到上限后，Cloudflare 会阻止该产品新增的计费调用，同时保持非计费服务运行，从而控制成本而不中断服务。"
+    },
+    {
+      "point": "两阶段计量流水线会将用量事件汇总为一分钟和五分钟的测量数据。",
+      "explanation": "系统会在接近源头的位置收集原始事件，包括请求、CPU 时间、执行时长和存储操作，并对其进行汇总，从而减轻计费引擎的负载，并高效执行限额。"
+    },
+    {
+      "point": "达到支出上限时，系统只会阻止受影响产品的计费调用。",
+      "explanation": "限额按产品分别执行，因此静态资源交付等其他服务仍可正常运行。用户也可以手动调整或移除限额，或者等待下一个计费周期。"
+    },
+    {
+      "point": "未来计划将支出控制扩展至完整应用和 AI 智能体。",
+      "explanation": "通过标记请求并追踪计算、存储、数据库和 AI 服务的资源使用情况，Cloudflare 计划支持按应用设置预算，并允许选择性暂停智能体任务。"
+    }
+  ],
+  "keyQuotes": [
+    "每次调用都会生成用量测量数据，具体包括请求、CPU 时间、执行时长或存储操作，视产品而定。",
+    "我们会尽可能在靠近源头的位置收集并汇总测量数据，采用两阶段计量流水线将事件整合为用量汇总数据。这样一来，引擎看到的是累计用量，而不必逐一处理所有事件。",
+    "虽然实时性低于 10 分钟是个不错的基准，但我们并不满足于此。作为一群执着的工程师，我们已经有相当不错的办法来进一步缩短时间。随着时间推移，我们会努力缩短测量与执行限额之间的间隔，希望最终能控制在一分钟以内。",
+    "感谢你们推出这项功能。我现在晚上可能终于能睡个好觉了。"
+  ],
+  "tags": [
+    "编程与工程",
+    "后端开发",
+    "云原生 / DevOps",
+    "系统设计",
+    "Cloudflare"
+  ],
+  "topicTag": "devops",
+  "readTime": 3,
+  "score": 87,
+  "wordCount": 603,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797676140000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-19 18:29:00"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "RAW_211b44d424",
+  "title": "U1 PrintSight Eval：一种用于从腔室摄像头画面中识别 3D 打印故障的确定性基准",
+  "url": "https://dev.to/papajams/u1-printsight-eval-a-deterministic-benchmark-for-catching-3d-print-failures-from-chamber-camera-5bkj",
+  "date": "2026-12-20 05:07:04",
+  "author": "Papa",
+  "siteName": "DEV Community: machinelearning",
+  "content": "<html>\n <head></head>\n <body>\n  <p><strong>TL;DR</strong> — We built SolderSight \"U1 PrintSight Eval\", a reproducible benchmark that tests whether a vision model can catch print failures (spaghetti, loose filament, underextrusion) from a Snapmaker U1 chamber camera <em>before</em> an unattended print burns a whole spool. It's our submission to the Snapmaker Innovation Fund Phase 2 (U1 hardware sponsorship track). Repo: <a href=\"https://github.com/sneldao/soldersight/tree/main/u1-printsight\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/sneldao/soldersight/tree/main/u1-printsight</a></p>\n  <p><iframe src=\"https://www.youtube.com/embed/V3Bf7kFQegA\" width=\"710\" height=\"399\" allowfullscreen loading=\"lazy\">\n  </iframe></p>\n  <h2><a name=\"the-problem\" href=\"#the-problem\"> </a> The problem</h2>\n  <p>Anyone who runs unattended prints knows the 3 a.m. spaghetti monster. Chamber cameras exist on most modern printers, and vision models can obviously \"see\" — but nobody has a <em>deterministic, auditable</em> way to answer: \"is this model good enough to kill my print when something goes wrong?\" Leaderboards report accuracy; monitoring needs an <strong>operating point</strong>: false alarms (killed good prints) vs missed kills (burned filament).</p>\n  <h2><a name=\"what-we-built\" href=\"#what-we-built\"> </a> What we built</h2>\n  <ul>\n   <li><strong>Seed corpus — 61 tasks / 42 source groups</strong>, all CC-BY-4.0 / CC-BY-SA-4.0 frames pinned at an upstream dataset revision and SHA-256 verified against the manifest: 22 U1 chamber-camera frames (18 clean negatives + 4 failure frames from a loose-filament event) plus 39 SKZ platform frames (19 spaghetti, 4 underextrusion, 16 negatives). Attribution per row in <code>tasks/seed/ATTRIBUTION.md</code>.</li>\n   <li><strong>Deterministic grader</strong> — code scores defect type + severity + recommended action + confidence. No LLM-as-judge, so results are reproducible and diffable. Selftest, offline baselines, group-macro scoring (so one prolific uploader can't dominate), confusion matrices, per-task ledgers, cost/latency.</li>\n   <li><strong>Reproduces offline</strong>: <code>python selftest.py</code> and <code>python validate_tasks.py</code> pass from a clean clone; the grader on frozen ledgers reproduces every posted number exactly.</li>\n  </ul>\n  <h2><a name=\"measured-results-temperature-0-all-61-tasks\" href=\"#measured-results-temperature-0-all-61-tasks\"> </a> Measured results (temperature 0, all 61 tasks)</h2>\n  <div>\n   <table>\n    <thead>\n     <tr>\n      <th>Model</th>\n      <th>Row-exact</th>\n      <th>False alarms</th>\n      <th>Missed print-kills</th>\n      <th>Latency</th>\n      <th>Cost/run</th>\n     </tr>\n    </thead>\n    <tbody>\n     <tr>\n      <td>Nemotron Super VL</td>\n      <td><strong>0.836</strong></td>\n      <td><strong>1/34</strong></td>\n      <td>5/23</td>\n      <td>~4.8 s/frame</td>\n      <td>~$0.110</td>\n     </tr>\n     <tr>\n      <td>GLM-5.3-Flash</td>\n      <td>0.754</td>\n      <td>6/34</td>\n      <td><strong>0/23</strong></td>\n      <td>~13.7 s/frame</td>\n      <td>~$0.059</td>\n     </tr>\n    </tbody>\n   </table>\n  </div>\n  <p>The interesting finding: the higher-accuracy model is the <em>worse</em> monitor — it misses 5 of 23 print-kill frames, which is the expensive error for unattended printing. The cheaper, slower model catches every kill but cries wolf 6 times. Monitoring is a trade-off, and a single accuracy number hides it.</p>\n  <h2><a name=\"what-the-data-audit-showed\" href=\"#what-the-data-audit-showed\"> </a> What the data audit showed</h2>\n  <p>We audited the pinned upstream U1 pool: 435 rows, 421 healthy, 7 empty-bed idle, 7 uncertain — <strong>exactly one failure-like multi-candidate group</strong>. Community-collected chamber frames are overwhelmingly healthy prints, which is precisely why we're requesting a U1 under the Innovation Fund: to capture controlled failure diversity (spaghetti, first-layer adhesion, underextrusion, layer shift) under known conditions, and grow the seed with community contributions.</p>\n  <h2><a name=\"links\" href=\"#links\"> </a> Links</h2>\n  <ul>\n   <li>Repo / eval: <a href=\"https://github.com/sneldao/soldersight/tree/main/u1-printsight\" target=\"_blank\" rel=\"noopener noreferrer\">https://github.com/sneldao/soldersight/tree/main/u1-printsight</a></li>\n   <li>Forum submission: <a href=\"https://forum.snapmaker.com/t/u1-printsight-eval-test-print-failure-ai-before-unattended-printing/44960\" target=\"_blank\" rel=\"noopener noreferrer\">https://forum.snapmaker.com/t/u1-printsight-eval-test-print-failure-ai-before-unattended-printing/44960</a></li>\n   <li>45s film: <a href=\"https://www.youtube.com/watch?v=V3Bf7kFQegA\" target=\"_blank\" rel=\"noopener noreferrer\">https://www.youtube.com/watch?v=V3Bf7kFQegA</a></li>\n   <li>Seed dataset discussion (label-audit request): <a href=\"https://huggingface.co/datasets/Alex-Ultra/3d-cli-print-monitoring-frames/discussions/2\" target=\"_blank\" rel=\"noopener noreferrer\">https://huggingface.co/datasets/Alex-Ultra/3d-cli-print-monitoring-frames/discussions/2</a></li>\n  </ul>\n  <h2><a name=\"reproduce\" href=\"#reproduce\"> </a> Reproduce</h2>\n  <div>\n   <pre><code>git clone https://github.com/sneldao/soldersight.git\n<span>cd</span> soldersight/u1-printsight\npython selftest.py        <span># all PASS</span>\npython validate_tasks.py  <span># 61 tasks, 42 groups, licenses OK</span>\n</code></pre>\n   <div>\n    <div>\n     <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20px\" height=\"20px\" viewbox=\"0 0 24 24\">\n      <title>Enter fullscreen mode</title> <path d=\"M16 3h6v6h-2V5h-4V3zM2 3h6v2H4v4H2V3zm18 16v-4h2v6h-6v-2h4zM4 19h4v2H2v-6h2v4z\"></path>\n     </svg>\n     <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"20px\" height=\"20px\" viewbox=\"0 0 24 24\">\n      <title>Exit fullscreen mode</title> <path d=\"M18 7h4v2h-6V3h2v4zM8 9H2V7h4V3h2v6zm10 8v4h-2v-6h6v2h-4zM8 15v6H6v-4H2v-2h6z\"></path>\n     </svg>\n    </div>\n   </div>\n  </div>\n  <p>We'd love feedback — especially on hard negatives, underextrusion labeling, and what you'd want measured next (temporal multi-frame detection? edge VLMs? cost-per-kill framing?). Drop a comment here or on the forum thread.</p>\n </body>\n</html>",
+  "aiSummary": "U1 PrintSight Eval 是一套可复现的基准，利用腔室摄像头画面测试视觉模型能否在无人值守打印造成损坏前检测出 3D 打印故障。",
+  "oneSentenceSummary": "U1 PrintSight Eval 是一套可复现的基准，利用腔室摄像头画面测试视觉模型能否在无人值守打印造成损坏前检测出 3D 打印故障。",
+  "summary": "本文介绍了 U1 PrintSight Eval：一套确定性基准，包含从 Snapmaker U1 腔室摄像头画面和 SKZ 平台画面中提取的 61 项任务，覆盖拉丝、耗材松脱、挤出不足等故障模式。确定性评分器会评估缺陷类型、严重程度、建议采取的行动和置信度，因此无需依赖 LLM 评判，也能实现完全可复现的评测。温度设为 0 的推理实验结果显示，两种模型各有取舍：准确率较高的 Nemotron Super VL 模型行完全准确率为 0.836，但漏检了 23 张导致打印失败的画面中的 5 张；价格较低的 GLM-5.3-Flash 模型准确率为 0.754，却产生了 6 次误报，并检出了所有导致打印失败的画面。作者审查了上游数据集，指出大多数画面展示的是正常打印，而当前数据集缺少多样化的故障样例，因此呼吁通过 Snapmaker Innovation Fund 获取更多受控数据。代码、自测和验证脚本均已公开，作者也邀请社区就困难负样本标注以及未来扩展方向提供反馈，例如基于时间序列的多帧检测。该基准旨在为监控系统提供可参考的运行点，揭示误报与漏检故障各自隐含的代价。",
+  "mainPoints": [
+    {
+      "point": "U1 PrintSight Eval 是一套确定性基准，用于测试视觉模型能否从腔室摄像头画面中检测出 3D 打印故障，避免无人值守打印造成损坏。",
+      "explanation": "该基准使用来自 Snapmaker U1 和 SKZ 画面的 61 项任务，并配有确定性评分器，用于评估缺陷类型、严重程度、建议采取的行动和置信度；无需 LLM 评判即可获得可复现的结果。"
+    },
+    {
+      "point": "实验结果揭示了模型准确率与监控可靠性之间的取舍。",
+      "explanation": "准确率较高的 Nemotron Super VL 模型（0.836）漏检了 23 张导致打印失败的画面中的 5 张；价格较低的 GLM-5.3-Flash 模型（0.754）检出了所有故障画面，但产生了 6 次误报。这表明，单一准确率指标会掩盖监控性能中的关键差异。"
+    },
+    {
+      "point": "数据审查显示，当前数据集以正常打印为主，故障样例有限。",
+      "explanation": "上游数据集包含 435 行，大多数记录是正常打印，只有一组多候选样例呈现类似故障的情况。这说明需要更多受控故障数据，才能提升基准的代表性。"
+    },
+    {
+      "point": "作者邀请社区就困难负样本、挤出不足的标注，以及基于时间序列的多帧检测等未来扩展方向提供反馈。",
+      "explanation": "作者希望借助社区反馈改进种子语料、提升标注准确性，并将更多故障模式和测量场景纳入基准。"
+    }
+  ],
+  "keyQuotes": [
+    "监控本身就是一种取舍，单一的准确率数字会掩盖这一点。",
+    "准确率更高的模型反而是更差的监控器——它漏掉了 23 张导致打印失败的画面中的 5 张；对于无人值守打印来说，这是代价高昂的错误。",
+    "社区收集的腔室画面绝大多数展示的都是正常打印，这正是我们通过 Innovation Fund 申请一台 U1 的原因：在已知条件下采集多样化的受控故障样例，包括拉丝、首层附着问题、挤出不足和层移位。",
+    "我们非常期待大家提供反馈，尤其是关于困难负样本、挤出不足的标注，以及你们希望接下来测量什么：基于时间序列的多帧检测？边缘端 VLM？按每次漏检故障计算的成本？"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "模型评测与基准",
+    "计算机视觉",
+    "AI 工程",
+    "机器学习"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 2,
+  "score": 90,
+  "wordCount": 464,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797714424000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-20 05:07:04"
+}

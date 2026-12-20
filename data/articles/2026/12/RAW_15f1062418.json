@@ -1,0 +1,56 @@
+{
+  "id": "RAW_15f1062418",
+  "title": "埃塞俄比亚的 Fideliz AI Labs 完全从零构建真正的 AI 模型，来看看吧",
+  "url": "https://dev.to/finitona/true-ai-model-built-completely-from-zero-to-end-by-african-ai-labs-in-ethiopia-fideliz-ai-labs-2j7d",
+  "date": "2026-12-20 04:40:03",
+  "author": "Finitona",
+  "siteName": "DEV Community: machinelearning",
+  "content": "<html>\n <head></head>\n <body>\n  <p>Technical Spotlight: Inside Fideliz Labs, the Ethiopian Team Building Compact Offline Foundation Models From Scratch</p>\n  <p>Across the African tech ecosystem, most local AI applications rely on API wrappers around frontier Western models or lightweight LoRA fine-tunes of English-centric checkpoints. When tested on Ethiopian languages like Amharic, those models hit a structural bottleneck: English-first tokenizers shatter Ethiopic (Ge'ez) script into byte fragments, inflating token counts and inference latency by 8× to 12×.\n   <br>\n   A closer look at the open-source releases from Fideliz Labs (Fideliz AI)—an independent research lab founded in Ethiopia in 2026 by AI Team Lead Yisak Bule—shows a fundamentally different engineering path: building compact, reasoning-native foundation models completely from scratch for 100% offline edge deployment.</p>\n  <ol>\n   <li>Architecture &amp; Tokenizer Validation</li>\n  </ol>\n  <p>Inspecting the model configurations and weights published under the fidelizML organization on Hugging Face confirms that these checkpoints are not fine-tunes of external pretrained weights. Instead, the team trained custom tokenizers and LLaMA-style architectures from zero:\n   <br>\n   • Native 24K Ethiopic SentencePiece Tokenizer: Rather than falling back to byte-level UTF-8 splitting, the tokenizer encodes common Amharic words (such as ትምህርት ቤት and መጽሐፍ) into 1–2 tokens, drastically reducing memory overhead and sequence length.\n   <br>\n   • Paired 2-Digit Numeric Tokenization (): To prevent multi-digit numbers from becoming rare out-of-vocabulary tokens, the preprocessing pipeline splits numbers into 2-digit pairs (for example, 2344 becomes ) before tokenization and restores them after decoding.\n   <br>\n   • Inspectable Reasoning Traces: Models are trained to output explicit step-by-step derivations inside ... tags before stating final answers, allowing students and educators to audit how math and science conclusions are reached.</p>\n  <ol>\n   <li>Verified Open-Weight Releases &amp; Benchmarks</li>\n  </ol>\n  <p>All core weights from Fideliz Labs are released openly under the Apache 2.0 license, allowing developers to inspect, reproduce, and deploy them locally:\n   <br>\n   • AmhariXLM-120M-v3 (121M parameters): An 8-layer LLaMA architecture (hidden_size=1024, intermediate_size=3072, 8 attention heads, 2 KV heads, 1024-token context). Quantized to ~120 MB INT8 for mobile and CPU inference, it achieves 35.4 tokens/sec on standard CPUs and scores 83% overall on a 155-question Ethiopian Grade 1–12 curriculum evaluation suite (96% Amharic–English translation, 88% science, 78% math, and 98% format compliance).\n   <br>\n   • AmhariXLM-0.5B-v2 (564M parameters): A higher-capacity bilingual model with a 768-token context window, reaching 95–100% accuracy on curated science definition benchmarks.\n   <br>\n   • Fidel Law 1 (23.9M parameters): A domain-specialized Amharic legal model trained on the Ethiopian Criminal Code and Commercial Code 2021 with a custom 8,000-token Ge'ez BPE tokenizer, recording 96% general legal article retrieval and 95.5% case-to-article mapping on internal legal benchmarks.</p>\n  <ol>\n   <li>Reproducible Inference Pipeline</li>\n  </ol>\n  <p>Developers testing AmhariXLM-120M-v3 or 0.5B-v2 locally must follow the model's exact completion format ({question}\\n without ChatML markers or prepended BOS tokens) and numeric preprocessing rules:\n   <br>\n   python\n   <br>\n   import re, torch, sentencepiece as spm\n   <br>\n   from transformers import LlamaForCausalLM\n   <br>\n   from huggingface_hub import hf_hub_download</p>\n  <p>REPO = \"fidelizML/AmhariXLM-120M-v3\"\n   <br>\n   sp = spm.SentencePieceProcessor(model_file=hf_hub_download(REPO, \"tokenizer.model\"))\n   <br>\n   model = LlamaForCausalLM.from_pretrained(REPO).eval()</p>\n  <p>def split_num(m):\n   <br>\n   s = m.group(0)\n   <br>\n   first = len(s) % 2 or 2\n   <br>\n   parts = [s[:first]] + [s[i:i+2] for i in range(first, len(s), 2)]\n   <br>\n   return \"\".join(f\"\" for p in parts)</p>\n  <p>prompt = re.sub(r\"(?&lt;!\\d)\\d+\", split_num, \"Solve: x + 9 = 21.\") + \"\\n\"\n   <br>\n   out = model.generate(torch.tensor([sp.encode(prompt)]), max_new_tokens=120, do_sample=False, repetition_penalty=1.05)\n   <br>\n   print(re.sub(r\"\", r\"\\1\", sp.decode(out[0].tolist())))\n   <br>\n   Use code with caution.</p>\n  <ol>\n   <li>Real-World Offline Edge Validation</li>\n  </ol>\n  <p>Beyond Python notebooks, Fideliz Labs has packaged quantized builds into a native C++ (llama.cpp) Android application (Fideliz Lite ~125 MB and Fideliz Pro ~240 MB). In offline testing on entry-level 2 GB RAM Android smartphones running in Airplane Mode, the engine streams bilingual Amharic and English responses locally with zero internet connectivity, zero cloud latency, and zero user data leaving the device.\n   <br>\n   Recognized within the UNDP Every Language Matters network, the lab is currently scaling context windows, expanding custom tokenizers to Afan Oromo and Hadiyyisa, and developing applied ML tools for Ethiopian legal case research, personal health tracking, and academic AI content detection.</p>\n  <p>Verify &amp; Explore the Releases</p>\n  <p>• Official Lab &amp; Benchmarks: Fideliz Labs (fidelizlabs.com)\n   <br>\n   • Open-Source Model Weights: fidelizML on Hugging Face\n   <br>\n   • Offline Android APK Releases: Fideliz AI Official Telegram\n   <br>\n   • Research &amp; Engineering Contact: <a href=\"mailto:yisakbule@fidelizlabs.com\">yisakbule@fidelizlabs.com</a></p>\n </body>\n</html>",
+  "aiSummary": "埃塞俄比亚的一家 AI 实验室从零开发了适用于离线运行的紧凑型基础模型，采用定制分词器和量化权重，在本地语言基准测试中表现出色。",
+  "oneSentenceSummary": "埃塞俄比亚的一家 AI 实验室从零开发了适用于离线运行的紧凑型基础模型，采用定制分词器和量化权重，在本地语言基准测试中表现出色。",
+  "summary": "Technical Spotlight 介绍了埃塞俄比亚的 Fideliz Labs 如何从零构建基础模型：团队设计了原生的 24K Ethiopic SentencePiece 分词器，以及用于高效处理阿姆哈拉语文本的 2 位数值分词方案。团队训练了参数量分别为 120 M、0.5 B 和 23.9 M 的 LLaMA 风格架构，并将其量化为 INT8，以支持移动设备和 CPU 推理。模型在标准 CPU 上达到每秒 35.4 个 token，并在包含 155 道题的埃塞俄比亚 1 至 12 年级课程基准测试中取得 83 % 的准确率。模型以 Apache 2.0 许可发布，提供可复现的推理脚本和 C++ Android 应用 Fideliz Lite/Pro，可在低配置设备上完全离线运行。这项工作展示了面向非洲语言的实用低资源 AI 部署方案，也为未来开发本地化模型提供了范例。",
+  "mainPoints": [
+    {
+      "point": "定制 Ethiopic 分词器通过将常见阿姆哈拉语词语编码为 1-2 个 token，减少 token 数量和延迟。",
+      "explanation": "原生的 24K SentencePiece 分词器取代了按字节拆分的方式，大幅降低内存开销和序列长度，从而提升边缘设备上的推理速度。"
+    },
+    {
+      "point": "量化后的 LLaMA 风格模型准确率高，CPU 推理速度快。",
+      "explanation": "参数量为 120 M 和 0.5 B 的模型量化后约为 120 MB INT8，在 CPU 上达到每秒 35.4 个 token，并在埃塞俄比亚课程测试中取得 83 % 的总分，表明紧凑型模型也能在本地基准测试中媲美更大的模型。"
+    },
+    {
+      "point": "开放权重发布和可复现的流程支持离线部署。",
+      "explanation": "模型以 Apache 2.0 许可发布，并提供清晰的代码和一款 C++ Android 应用，可在低配置智能手机上完全离线运行，无需互联网即可用阿姆哈拉语和英语进行双语应答。"
+    },
+    {
+      "point": "逐步推理过程提升透明度与可审计性。",
+      "explanation": "训练过程包含明确的推导标记，方便教师和学生检查结论的得出过程，从而增强可信度并支持教学应用。"
+    }
+  ],
+  "keyQuotes": [
+    "原生 24K Ethiopic SentencePiece 分词器：它没有退回到按字节拆分 UTF-8 的做法，而是将常见的阿姆哈拉语词语（例如 ትምህርት ቤት 和 መጽሐፍ）编码为 1--2 个 token，大幅降低内存开销和序列长度。",
+    "模型量化为约 120 MB INT8，适用于移动设备和 CPU 推理；在标准 CPU 上达到每秒 35.4 个 token，并在包含 155 道题的埃塞俄比亚 1--12 年级课程评测套件中取得 83% 的总分（阿姆哈拉语—英语翻译 96%、科学 88%、数学 78%、格式合规性 98%）。",
+    "在搭载 2 GB RAM 的入门级 Android 智能手机上进行离线测试时，设备处于飞行模式，推理引擎可在本地流式生成阿姆哈拉语和英语双语回答，无需互联网连接、没有云端延迟，也不会有任何用户数据离开设备。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "模型评测与基准",
+    "模型训练与推理",
+    "本地与端侧 AI",
+    "开放权重模型"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 3,
+  "score": 85,
+  "wordCount": 658,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797712803000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-20 04:40:03"
+}
