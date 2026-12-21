@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-21 06:58:55 | [返回首页](/README.md)
+**更新时间**: 2026-12-21 11:02:51 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18646)
+- [AI & 大模型](#ai-llm) (18690)
 - [软件架构](#architecture) (27)
 - [前端与全栈](#frontend-fullstack) (1064)
 - [DevOps](#devops) (942)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7469)
+- [其他](#other) (7477)
 
 
 ---
@@ -22,6 +22,12 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [react-native-learnkit-v1-今日发布：在-React-Native-中运行-scikit-learn-模型，输出与-Python-一致](https://dev.to/benjamin_rose/react-native-learnkit-v1-dropped-today-scikit-learn-models-in-react-native-with-the-same-outputs-293g) - AI 精选
+- [2026-年-AI-使用状况](https://dev.to/smakosh/the-state-of-ai-usage-in-2026-2mh6) - AI 精选
+- [我们审计了-3-个公开的智能体模板。以下是全部结论。](https://prune-agents.vercel.app/case-studies) - AI 精选
+- [镜头一切，白发父亲又年轻了？华科团队提出-Film-World-Model，让-AI-先排一遍戏，再拍电影](https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668570&idx=1&sn=b00a80e1c8758dc08671f2a2a9098306) - AI 精选
+- [华为盘古重写三大核心算子！昇腾上最高加速-3.5-倍，全开源了！](https://www.qbitai.com/2026/12/518186.html) - AI 精选
+- [论文被引超-10-万次！普林斯顿教授刘壮开源-10-年顶会写作心得](https://www.qbitai.com/2026/12/518022.html) - AI 精选
 - [SonoForge：由心脏科医生打造的开源超声心动图平台](https://dev.to/areatu/sonoforge-an-open-source-echocardiography-platform-built-by-a-cardiologist-425d) - AI 精选
 - [U1-PrintSight-Eval：一种用于从腔室摄像头画面中识别-3D-打印故障的确定性基准](https://dev.to/papajams/u1-printsight-eval-a-deterministic-benchmark-for-catching-3d-print-failures-from-chamber-camera-5bkj) - AI 精选
 - [第-38-天：大规模测试灰度发布计算逻辑](https://aieworks.substack.com/p/day-38-testing-rollout-math-at-scale) - AI 精选
@@ -36,14 +42,8 @@
 - [Memnos-如何在-LoCoMo-上达到-92.2%，且查询时无需调用-LLM](https://memnos.net/blog-v0211-benchmarks.html) - AI 精选
 - [你的-AI-智能体为执行你的指令，究竟做到了什么地步？](https://www.unite.ai/what-lengths-did-your-ai-agent-go-to-in-doing-your-bidding/) - AI 精选
 - [保持在环：衡量智能体介导的-AI-研究中的人类监督](https://openai.com/index/human-oversight-of-ai-research) - AI 精选
-- [我们如何在-ChatGPT-中构建智能-UI](https://openai.com/index/how-we-built-intelligent-ui) - AI 精选
-- [推出具备全双工视频能力的-GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2) - AI 精选
-- [使用-NVIDIA-Nemotron-3.5-Transcribe-进行阿拉伯语-ASR：提示词语言为何重要](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) - AI 精选
-- [我训练了一个-1.7B-模型，让它解释你的钱包即将签署的内容。看看它哪里出了错。](https://dev.to/sriram1983007/i-trained-a-17b-model-to-explain-what-your-wallet-is-about-to-sign-heres-what-it-got-wrong-29h) - AI 精选
-- [究竟要证明什么？](https://blog.icme.io/proof-of-what-exactly/) - AI 精选
-- [如何在-PyTorch-IterableDataset-中查找重复分片](https://dev.to/jackm-singularity/how-to-find-duplicate-shards-in-a-pytorch-iterabledataset-nl1) - AI 精选
 
-- [查看全部 18646 篇...](/details/tags/ai-llm.md)
+- [查看全部 18690 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -187,6 +187,6 @@
 - [唐杰、杨植麟、姚顺雨、林俊旸罕见同台分享，这-3-个小时的信息密度实在太高了。](https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647678570&idx=1&sn=f68b4a141b817b8d65d8e3b4f4954be8) - AI 精选
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 
-- [查看全部 7469 篇...](/details/tags/other.md)
+- [查看全部 7477 篇...](/details/tags/other.md)
 
 

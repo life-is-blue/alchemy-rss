@@ -1,8 +1,56 @@
-> **更新时间**: 2026-12-21 06:58:55 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-21 11:02:51 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## AI & 大模型
 
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek, OpenAI, Claude
+
+
+
+### [react-native-learnkit-v1-今日发布：在-React-Native-中运行-scikit-learn-模型，输出与-Python-一致](https://dev.to/benjamin_rose/react-native-learnkit-v1-dropped-today-scikit-learn-models-in-react-native-with-the-same-outputs-293g)
+
+2026-12-21 00:54:22 | 标签: AI 与智能应用, 移动开发, AI 工程, 本地与端侧 AI, 机器学习
+
+> react-native-learnkit v1.0 已发布，旨在解决如何在 React Native 应用中于设备端运行 scikit-learn 模型，同时确保数值结果与 Python 输出完全一致这一难题。该库提供了第三种方案，避免了常见的服务器调用（不适合离线使用）和 ONNX 转换（可能造成数值偏差且体积较大）。它可以将训练完成的 scikit-learn 流水线导出为 JSON 或二进制文件，再由 C++ 运行时读取，并逐项执行其中的操作。该实现通过精确匹配 scikit-learn 的算术顺序、float32/float64 处理方式和文本处理流程，尽可能实现逐位一致；对于依赖 ...
+
+
+
+### [2026-年-AI-使用状况](https://dev.to/smakosh/the-state-of-ai-usage-in-2026-2mh6)
+
+2026-12-21 00:17:03 | 标签: AI 与智能应用, 开放权重模型, 模型训练与推理, AI Agent, 提示工程
+
+> 本报告基于 LLM Gateway 12 个月的汇总流量数据（2025 年 12 月至 2026 年 11 月），揭示了 2026 年 AI 的使用状况。主要发现包括：开放权重模型占据了 70% 的 token（高于此前的 4%），而 Anthropic、Google 和 OpenAI 的专有模型处理了 54% 的请求。编程智能体仅占 7% 的请求，却产生了 59% 的 token；智能体请求的平均 token 数达到 163，000，而其他请求为 9，000。缓存已成为主流，88% 的输入 token 来自缓存读取。过去 90 天内发布的模型占 11 月 token 的 86%，表明模型更替...
+
+
+
+### [我们审计了-3-个公开的智能体模板。以下是全部结论。](https://prune-agents.vercel.app/case-studies)
+
+2026-12-20 21:36:13 | 标签: AI 与智能应用, 测试与质量, 上下文工程, 开发者工具, AI Agent
+
+> 本文介绍了如何使用 Prune 系统地审计 7 个公开的智能体模板。Prune 会从多智能体团队中移除智能体并重新运行任务，再通过配对统计衡量质量变化。审计对象包括 CrewAI 的编码团队、游戏构建器和剧本编写模板，LangGraph 的 supervisor 快速入门模板和研究团队，以及 Prune 自带的示例团队。结果表明，移除不必要的智能体可以在维持或提升质量的同时降低 27-84% 的成本。例如，从 CrewAI 的游戏构建器中移除两名 QA 工程师，节省了 74% 的成本且质量没有下降；从 LangGraph 的 supervisor 中移除数学专家，则将准确率从 75% 提高到 ...
+
+
+
+### [镜头一切，白发父亲又年轻了？华科团队提出-Film-World-Model，让-AI-先排一遍戏，再拍电影](https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668570&idx=1&sn=b00a80e1c8758dc08671f2a2a9098306)
+
+2026-12-20 21:12:00 | 标签: AI 与智能应用, 计算机视觉, 多模态 AI, 视频AI, 世界模型
+
+> 本文介绍了华中科技大学联合多所高校及阿里巴巴团队提出的 Film World Model 框架，这是一种革命性的电影生成方法。传统小说改编系统依赖分镜描述和参考图串联镜头，难以处理跨时空的一致性问题。Film World Model 通过三大核心模块实现突破：动态世界图记录剧情驱动的世界状态变化，电影编译器将叙事转化为可执行的动作计划，三维模拟器为每个镜头生成空间和运动约束。框架成功解决了人物外观一致性、道具位置稳定性和空间走位准确性等关键问题。在 SceneWorldBench 多镜头剧本测试中，Film World Model 六项指标全部领先，综合得分 88.53 分；在 FilmEva...
+
+
+
+### [华为盘古重写三大核心算子！昇腾上最高加速-3.5-倍，全开源了！](https://www.qbitai.com/2026/12/518186.html)
+
+2026-12-20 21:10:09 | 标签: AI 与智能应用, 模型评测与基准, AI 硬件与芯片, 大语言模型 (LLM), AI 工程
+
+> 本文聚焦华为盘古团队对三大核心算子（Indexer、SFA、mHC）的深度重写优化。针对昇腾 A3 和 950 平台，团队通过重新分配计算任务、优化数据搬运方式和引入动态流量亲和等技术，实现了显著性能提升：Indexer 最高提速 2.6 倍，Grouped SFA 最高提速 3.02 倍，mHC 最高加速比达 3.53 倍（A3）和 3.34 倍（950）。文章阐述了随着百万上下文和超大规模 MoE 模型的普及，传统算子优化方法面临数据搬运瓶颈，盘古团队从硬件特性出发，提出“多算反而更快”的优化思路，最终通过块对角矩阵乘、动态剪枝 Top-K、统一数据读取等手段显著提升性能。
+
+
+
+### [论文被引超-10-万次！普林斯顿教授刘壮开源-10-年顶会写作心得](https://www.qbitai.com/2026/12/518022.html)
+
+2026-12-20 15:11:46 | 标签: AI 与智能应用, AI 编程, 开源项目, 阅读与写作, 研究方法与学术
+
+> 本文介绍了普林斯顿大学助理教授刘壮（Zhuang Liu）公开分享的 AI 论文写作指南，涵盖论文结构优化、图表设计规范及 AI 辅助写作实践。文章指出，论文写作应以读者为中心，强调避免无意义术语、合理安排章节顺序（如将相关工作置于论文末尾）、控制段落长度（5-8 行）及摘要篇幅。对于图表，作者主张简洁明了，鼓励通过对比实验和代码展示提升可读性，并提供具体的排版建议（如字体、配色）。此外，还推荐利用 AI 工具进行全文检查与修改。
 
 
 
@@ -90,13 +138,13 @@
 
 
 
-### [我们如何在-ChatGPT-中构建智能-UI](https://openai.com/index/how-we-built-intelligent-ui)
+### [推出具备全双工视频能力的-GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2)
 
 2026-12-18 16:00:00
 
 
 
-### [推出具备全双工视频能力的-GPT-Live-1.2](https://openai.com/index/introducing-gpt-live-1-2)
+### [我们如何在-ChatGPT-中构建智能-UI](https://openai.com/index/how-we-built-intelligent-ui)
 
 2026-12-18 16:00:00
 
@@ -204,13 +252,13 @@
 
 
 
-### [使用-vLLM-在-AMD-Instinct-MI355X-上通过多节点解耦式推理扩展-Kimi-K3.1-Pro](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x)
+### [相同-GPU，速度提升-2.7-倍：Snap-如何借助-GKE-加速推荐系统强化学习](https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/)
 
 2026-12-16 08:00:00
 
 
 
-### [相同-GPU，速度提升-2.7-倍：Snap-如何借助-GKE-加速推荐系统强化学习](https://cloud.google.com/blog/products/media-entertainment/same-gpus-27x-faster-how-snap-accelerated-recommendation-rl-with-gke/)
+### [使用-vLLM-在-AMD-Instinct-MI355X-上通过多节点解耦式推理扩展-Kimi-K3.1-Pro](https://vllm.ai/blog/2026-12-16-kimi-k31-pro-di-mi355x)
 
 2026-12-16 08:00:00
 
@@ -282,13 +330,13 @@
 
 
 
-### [保险能解决问题吗？](https://openai.com/index/is-insurance-the-answer)
+### [认识-Skydive](https://openai.com/index/meet-skydive)
 
 2026-12-15 02:00:00
 
 
 
-### [认识-Skydive](https://openai.com/index/meet-skydive)
+### [保险能解决问题吗？](https://openai.com/index/is-insurance-the-answer)
 
 2026-12-15 02:00:00
 
@@ -768,13 +816,13 @@
 
 
 
-### [苹果-LensVLM：长上下文压缩成图片，模型边看边「放大」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=3&sn=7b77525c43945b4e5a775f0d78cb4cbd)
+### [Natura-1-发布：从百万小时人类经验中学会零样本泛化与灵巧操作](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=1&sn=fa2d7404984d41c4d2e1e61c8caa24af)
 
 2026-10-14 16:01:00
 
 
 
-### [Natura-1-发布：从百万小时人类经验中学会零样本泛化与灵巧操作](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=1&sn=fa2d7404984d41c4d2e1e61c8caa24af)
+### [苹果-LensVLM：长上下文压缩成图片，模型边看边「放大」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062756&idx=3&sn=7b77525c43945b4e5a775f0d78cb4cbd)
 
 2026-10-14 16:01:00
 
@@ -1440,13 +1488,13 @@
 
 
 
-### [2000-万人花-200-美元/年陪一个-AI-聊天：这不是疯了，是怕孤单](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=2&sn=efa688172d332a418713690048965018)
+### [AI-时代，一个人要怎么做才能不被变成工具](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=1&sn=124176be0170df2e88896e6669a82b5b)
 
 2026-07-10 17:00:00
 
 
 
-### [AI-时代，一个人要怎么做才能不被变成工具](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=1&sn=124176be0170df2e88896e6669a82b5b)
+### [2000-万人花-200-美元/年陪一个-AI-聊天：这不是疯了，是怕孤单](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521998&idx=2&sn=efa688172d332a418713690048965018)
 
 2026-07-10 17:00:00
 
@@ -1464,13 +1512,13 @@
 
 
 
-### [GPT-5.6：随你的雄心壮志扩展的前沿智能](https://openai.com/index/gpt-5-6)
+### [ChatGPT-现在是你最具雄心工作的合作伙伴](https://openai.com/index/chatgpt-for-your-most-ambitious-work)
 
 2026-07-09 18:00:00
 
 
 
-### [ChatGPT-现在是你最具雄心工作的合作伙伴](https://openai.com/index/chatgpt-for-your-most-ambitious-work)
+### [GPT-5.6：随你的雄心壮志扩展的前沿智能](https://openai.com/index/gpt-5-6)
 
 2026-07-09 18:00:00
 
@@ -1818,13 +1866,13 @@
 
 
 
-### [ChatGPT-中引入工作区智能体](https://openai.com/index/introducing-workspace-agents-in-chatgpt)
+### [通过-Responses-API-中的-WebSockets-加速智能体工作流](https://openai.com/index/speeding-up-agentic-workflows-with-websockets)
 
 2026-04-22 10:00:00
 
 
 
-### [通过-Responses-API-中的-WebSockets-加速智能体工作流](https://openai.com/index/speeding-up-agentic-workflows-with-websockets)
+### [ChatGPT-中引入工作区智能体](https://openai.com/index/introducing-workspace-agents-in-chatgpt)
 
 2026-04-22 10:00:00
 
@@ -2016,13 +2064,13 @@
 
 
 
-### [Claude-Code-源码逆向工程与系统性分析：Harness-Engineering-完全指南](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247513815&idx=1&sn=bfa7e1a0c0accdb65d1def80d6b28be7)
+### [ADeLe：预测并解释跨任务的-AI-性能---微软研究院](https://www.microsoft.com/en-us/research/blog/adele-predicting-and-explaining-ai-performance-across-tasks/)
 
 2026-04-01 16:01:00
 
 
 
-### [ADeLe：预测并解释跨任务的-AI-性能---微软研究院](https://www.microsoft.com/en-us/research/blog/adele-predicting-and-explaining-ai-performance-across-tasks/)
+### [Claude-Code-源码逆向工程与系统性分析：Harness-Engineering-完全指南](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247513815&idx=1&sn=bfa7e1a0c0accdb65d1def80d6b28be7)
 
 2026-04-01 16:01:00
 
@@ -3144,13 +3192,13 @@
 
 
 
-### [Veo-3.1：Flow-带来高级功能，革新-AI-视频创作](https://deepmind.google/discover/blog/introducing-veo-3-1-and-advanced-creative-capabilities/)
+### [Claude-技能：为你的工作流程定制-AI](https://www.anthropic.com/news/skills)
 
 2025-10-15 16:00:00
 
 
 
-### [Claude-技能：为你的工作流程定制-AI](https://www.anthropic.com/news/skills)
+### [Veo-3.1：Flow-带来高级功能，革新-AI-视频创作](https://deepmind.google/discover/blog/introducing-veo-3-1-and-advanced-creative-capabilities/)
 
 2025-10-15 16:00:00
 
@@ -3276,13 +3324,7 @@
 
 
 
-### [Claude-Sonnet-4.5-正式推出](https://www.anthropic.com/news/claude-sonnet-4-5)
-
-2025-09-28 16:00:00
-
-
-
-### [Claude-Code：增强自主性，赋能开发者](https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously)
+### [中国科学院信工所发布首篇-LLM-智能体幻觉综述！梳理-5-类幻觉、18-大诱因与-10-种缓解方案，300+论文资源开源](https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247554700&idx=1&sn=a1111aaf763d2d26ec89cb6c55b8c03a)
 
 2025-09-28 16:00:00
 
@@ -3294,7 +3336,13 @@
 
 
 
-### [中国科学院信工所发布首篇-LLM-智能体幻觉综述！梳理-5-类幻觉、18-大诱因与-10-种缓解方案，300+论文资源开源](https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247554700&idx=1&sn=a1111aaf763d2d26ec89cb6c55b8c03a)
+### [Claude-Code：增强自主性，赋能开发者](https://www.anthropic.com/news/enabling-claude-code-to-work-more-autonomously)
+
+2025-09-28 16:00:00
+
+
+
+### [Claude-Sonnet-4.5-正式推出](https://www.anthropic.com/news/claude-sonnet-4-5)
 
 2025-09-28 16:00:00
 
@@ -3828,13 +3876,13 @@
 
 
 
-### [41-个榜单-SOTA！智谱最新开源-GLM-4.5V-实测：看图猜地址、视频秒变代码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=1&sn=e002da6dc84406331fd499374e6ee262)
+### [2025-全球大模型应用报告：红海混战「忠诚度」瓦解，用户脚踏-4.7-条船！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=3&sn=8ffb126853f84859b3e26e9d7e2125c0)
 
 2025-08-11 14:22:00
 
 
 
-### [2025-全球大模型应用报告：红海混战「忠诚度」瓦解，用户脚踏-4.7-条船！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=3&sn=8ffb126853f84859b3e26e9d7e2125c0)
+### [41-个榜单-SOTA！智谱最新开源-GLM-4.5V-实测：看图猜地址、视频秒变代码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652619027&idx=1&sn=e002da6dc84406331fd499374e6ee262)
 
 2025-08-11 14:22:00
 
@@ -3996,13 +4044,13 @@
 
 
 
-### [Wan2.2-开源：让每个像素都懂电影美学](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=1&sn=a0a7e3a443ff55fb51f11e0f6954fbf1)
+### [超详细提示词教程｜玩转-Wan2.2](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=2&sn=837efe78d54b6429bbb8392f15d08369)
 
 2025-07-28 13:15:00
 
 
 
-### [超详细提示词教程｜玩转-Wan2.2](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=2&sn=837efe78d54b6429bbb8392f15d08369)
+### [Wan2.2-开源：让每个像素都懂电影美学](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247497083&idx=1&sn=a0a7e3a443ff55fb51f11e0f6954fbf1)
 
 2025-07-28 13:15:00
 
@@ -4794,7 +4842,7 @@
 
 
 
-### [Qwen-家族再上新！](https://mp.weixin.qq.com/s/utRrkFADVdW25I_KpBtngA)
+### [ScreenSuite---最全面的-GUI-Agent-评估套件！](https://huggingface.co/blog/screensuite)
 
 2025-06-06 00:00:00
 
@@ -4806,7 +4854,7 @@
 
 
 
-### [ScreenSuite---最全面的-GUI-Agent-评估套件！](https://huggingface.co/blog/screensuite)
+### [Qwen-家族再上新！](https://mp.weixin.qq.com/s/utRrkFADVdW25I_KpBtngA)
 
 2025-06-06 00:00:00
 
@@ -5136,13 +5184,13 @@
 
 
 
-### [黄仁勋放话：英伟达全员拥抱智能体！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=2&sn=78043090438b28ecc36dba721e9aec29&subscene=0)
+### [谷歌发-76-页智能体白皮书！你的「AI-替身」已上线](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=3&sn=0f3eaddbbab7aad9b43473bd4d88817e&subscene=0)
 
 2025-05-11 04:34:00
 
 
 
-### [谷歌发-76-页智能体白皮书！你的「AI-替身」已上线](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=3&sn=0f3eaddbbab7aad9b43473bd4d88817e&subscene=0)
+### [黄仁勋放话：英伟达全员拥抱智能体！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652593095&idx=2&sn=78043090438b28ecc36dba721e9aec29&subscene=0)
 
 2025-05-11 04:34:00
 
@@ -5292,13 +5340,13 @@
 
 
 
-### [Qwen3-重磅开源！](https://mp.weixin.qq.com/s/NrS8SR9_FMq5GW-SJQPn8w)
+### [深夜突袭，阿里-Qwen3-登顶全球开源王座！暴击-DeepSeek-R1，2-小时狂揽-17k-星](https://mp.weixin.qq.com/s/t-3O-1lnSronDuLkcQ97aQ)
 
 2025-04-29 00:00:00
 
 
 
-### [深夜突袭，阿里-Qwen3-登顶全球开源王座！暴击-DeepSeek-R1，2-小时狂揽-17k-星](https://mp.weixin.qq.com/s/t-3O-1lnSronDuLkcQ97aQ)
+### [Qwen3-重磅开源！](https://mp.weixin.qq.com/s/NrS8SR9_FMq5GW-SJQPn8w)
 
 2025-04-29 00:00:00
 
@@ -5472,13 +5520,13 @@
 
 
 
-### [通义万相-2.1-首尾帧模型开源！细节真实生动+过渡丝滑，指令遵循表现出色！](https://mp.weixin.qq.com/s/ijzb-uRFgQb9e8FYDuJqeA)
+### [最新万字长文！强化学习之父联合谷歌-RL-副总裁：未来不是靠强化学习算法而是「经验流」](https://mp.weixin.qq.com/s/Pa21gCiG571j9fHBrENp1w)
 
 2025-04-18 00:00:00
 
 
 
-### [最新万字长文！强化学习之父联合谷歌-RL-副总裁：未来不是靠强化学习算法而是「经验流」](https://mp.weixin.qq.com/s/Pa21gCiG571j9fHBrENp1w)
+### [通义万相-2.1-首尾帧模型开源！细节真实生动+过渡丝滑，指令遵循表现出色！](https://mp.weixin.qq.com/s/ijzb-uRFgQb9e8FYDuJqeA)
 
 2025-04-18 00:00:00
 
@@ -5508,13 +5556,7 @@
 
 
 
-### [OpenAI-震撼发布-o3/o4-mini，直逼视觉推理巅峰！首用图像思考，十倍算力爆表](https://mp.weixin.qq.com/s/g4dvXbt5a0dR4wBLOKLMAA)
-
-2025-04-17 00:00:00
-
-
-
-### [文本向量的长度偏差及其在搜索中的影响](https://mp.weixin.qq.com/s/ajEmX7POqHwdZkEJdZPTug)
+### [ModelScope-魔搭-25-年-4-月发布月报](https://mp.weixin.qq.com/s/EMMDDD1SnaG3bgS8gpRn_w)
 
 2025-04-17 00:00:00
 
@@ -5526,7 +5568,13 @@
 
 
 
-### [ModelScope-魔搭-25-年-4-月发布月报](https://mp.weixin.qq.com/s/EMMDDD1SnaG3bgS8gpRn_w)
+### [文本向量的长度偏差及其在搜索中的影响](https://mp.weixin.qq.com/s/ajEmX7POqHwdZkEJdZPTug)
+
+2025-04-17 00:00:00
+
+
+
+### [OpenAI-震撼发布-o3/o4-mini，直逼视觉推理巅峰！首用图像思考，十倍算力爆表](https://mp.weixin.qq.com/s/g4dvXbt5a0dR4wBLOKLMAA)
 
 2025-04-17 00:00:00
 
@@ -6480,6 +6528,14 @@
 
 
 
+### [面向编程智能体的测试](https://addyo.substack.com/p/testing-for-coding-agents)
+
+2026-12-20 13:31:06 | 标签: 编程与工程, 测试与质量, AI 编程, 开发者工具, 代码质量
+
+> 文章指出，AI 辅助开发的主要瓶颈不在于代码生成，而在于验证。文章梳理了测试方法的层次：类型检查器、代码检查工具和构建流程可以发现小问题；单元测试用于验证独立函数，但如果智能体同时编写代码和测试，就可能被其蒙混过关；集成测试则尽可能使用真实服务来验证组件间的交互；端到端测试模拟用户旅程，能有力保证实现变更不会破坏功能；基于属性的测试会验证在生成输入下始终成立的不变量；TLA+ 规范则可对并发系统建模，以发现竞态条件。文章强调，应设计快速、确定且可操作的验证循环，让智能体在人工审查前自行纠错，从而安全地委托更大规模的代码变更。
+
+
+
 ### [从取数工具到分析伙伴：星巴克中国如何用语义层与-Harness-构建智能问数-Agent](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651299728&idx=2&sn=ce5ec8f08783dd5475846bd54b274374)
 
 2026-12-19 10:34:00
@@ -6696,13 +6752,13 @@
 
 
 
-### [优化器优化优化器：字节-Creative-AI-自主研究-Agent-获-Kaggle-金牌](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524778&idx=2&sn=7089b965cccb2555be5fff9c549a2d3c)
+### [面向-AI-可消费性的-Query-aware-Highlight-摘要技术实践](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607899&idx=1&sn=f8dfe281bd700fd6aa39ba9f999bcf17)
 
 2026-12-01 18:00:00
 
 
 
-### [面向-AI-可消费性的-Query-aware-Highlight-摘要技术实践](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607899&idx=1&sn=f8dfe281bd700fd6aa39ba9f999bcf17)
+### [优化器优化优化器：字节-Creative-AI-自主研究-Agent-获-Kaggle-金牌](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247524778&idx=2&sn=7089b965cccb2555be5fff9c549a2d3c)
 
 2026-12-01 18:00:00
 
@@ -7110,13 +7166,13 @@
 
 
 
-### [三篇重磅论文，拆解-OpenViking-核心技术](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247523063&idx=1&sn=70910f0ca4b9f5fb519c7d4d94f481f6)
+### [本体驱动的可观测性：在-Netflix-规模下构建端到端知识图谱](https://www.infoq.com/presentations/netflix-observability-aiops-ontology-scale/)
 
 2026-10-09 19:00:00
 
 
 
-### [本体驱动的可观测性：在-Netflix-规模下构建端到端知识图谱](https://www.infoq.com/presentations/netflix-observability-aiops-ontology-scale/)
+### [三篇重磅论文，拆解-OpenViking-核心技术](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247523063&idx=1&sn=70910f0ca4b9f5fb519c7d4d94f481f6)
 
 2026-10-09 19:00:00
 
@@ -7416,13 +7472,13 @@
 
 
 
-### [推出-SWE-2：推动-Pareto-前沿](https://cognition.com/blog/swe-2)
+### [Agentic-Harness-Workflow-框架：把-AI-Coding-变成工程化流程](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607615&idx=1&sn=bb329b7e9dbec5b0c37a805dada3f04e)
 
 2026-09-10 18:00:00
 
 
 
-### [Agentic-Harness-Workflow-框架：把-AI-Coding-变成工程化流程](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607615&idx=1&sn=bb329b7e9dbec5b0c37a805dada3f04e)
+### [推出-SWE-2：推动-Pareto-前沿](https://cognition.com/blog/swe-2)
 
 2026-09-10 18:00:00
 
@@ -7980,13 +8036,13 @@
 
 
 
-### [让-Agent-按工程标准交付：AI-Coding-下的质量关卡实践](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607331&idx=1&sn=ec3edf771169512261e9519df5041c19)
+### [让-Agent-成为音视频工作台：AI-MediaKit-CLI-+-Skill-发布](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247520810&idx=1&sn=d0fb295a9edfdcdb71d4cb70ecd80c15)
 
 2026-07-13 18:00:00
 
 
 
-### [让-Agent-成为音视频工作台：AI-MediaKit-CLI-+-Skill-发布](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247520810&idx=1&sn=d0fb295a9edfdcdb71d4cb70ecd80c15)
+### [让-Agent-按工程标准交付：AI-Coding-下的质量关卡实践](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247607331&idx=1&sn=ec3edf771169512261e9519df5041c19)
 
 2026-07-13 18:00:00
 
@@ -8364,13 +8420,13 @@
 
 
 
-### [Google-I/O-26-在-Google-Cloud-上的创新发布](https://cloud.google.com/blog/products/ai-machine-learning/innovations-from-google-io-26-on-google-cloud/)
+### [Google-Cloud-在-I/O-'26-上为智能体开发者带来的新动态](https://cloud.google.com/blog/topics/developers-practitioners/io26-news-for-agent-developers-on-google-cloud/)
 
 2026-05-20 00:00:00
 
 
 
-### [Google-Cloud-在-I/O-'26-上为智能体开发者带来的新动态](https://cloud.google.com/blog/topics/developers-practitioners/io26-news-for-agent-developers-on-google-cloud/)
+### [Google-I/O-26-在-Google-Cloud-上的创新发布](https://cloud.google.com/blog/products/ai-machine-learning/innovations-from-google-io-26-on-google-cloud/)
 
 2026-05-20 00:00:00
 
@@ -8634,7 +8690,7 @@
 
 
 
-### [我们内部构建的-AI-工程栈-——-基于我们对外交付的平台](https://blog.cloudflare.com/internal-ai-engineering-stack/)
+### [规模化编排-AI-代码审查](https://blog.cloudflare.com/ai-code-review/)
 
 2026-04-20 14:00:01
 
@@ -8646,7 +8702,7 @@
 
 
 
-### [规模化编排-AI-代码审查](https://blog.cloudflare.com/ai-code-review/)
+### [我们内部构建的-AI-工程栈-——-基于我们对外交付的平台](https://blog.cloudflare.com/internal-ai-engineering-stack/)
 
 2026-04-20 14:00:01
 
@@ -8700,13 +8756,13 @@
 
 
 
-### [为运行超大规模语言模型构建基础](https://blog.cloudflare.com/high-performance-llms/)
+### [AI-Gateway-的下一阶段演进：专为智能体设计的推理层](https://blog.cloudflare.com/ai-platform/)
 
 2026-04-16 14:00:00
 
 
 
-### [AI-Gateway-的下一阶段演进：专为智能体设计的推理层](https://blog.cloudflare.com/ai-platform/)
+### [为运行超大规模语言模型构建基础](https://blog.cloudflare.com/high-performance-llms/)
 
 2026-04-16 14:00:00
 
@@ -8724,13 +8780,7 @@
 
 
 
-### [Browser-Run：为你的智能体提供一个浏览器](https://blog.cloudflare.com/browser-run-for-ai-agents/)
-
-2026-04-15 14:00:01
-
-
-
-### [为你的智能体添加语音功能](https://blog.cloudflare.com/voice-agents/)
+### [Project-Think：在-Cloudflare-上构建下一代-AI-智能体](https://blog.cloudflare.com/project-think/)
 
 2026-04-15 14:00:01
 
@@ -8742,7 +8792,13 @@
 
 
 
-### [Project-Think：在-Cloudflare-上构建下一代-AI-智能体](https://blog.cloudflare.com/project-think/)
+### [为你的智能体添加语音功能](https://blog.cloudflare.com/voice-agents/)
+
+2026-04-15 14:00:01
+
+
+
+### [Browser-Run：为你的智能体提供一个浏览器](https://blog.cloudflare.com/browser-run-for-ai-agents/)
 
 2026-04-15 14:00:01
 
@@ -8760,13 +8816,13 @@
 
 
 
-### [规模化采用-MCP：我们为企业实现更简单、更安全、更经济的-MCP-部署的参考架构](https://blog.cloudflare.com/enterprise-mcp/)
+### [用于访问的托管-OAuth：一键让内部应用具备智能体访问能力](https://blog.cloudflare.com/managed-oauth-for-access/)
 
 2026-04-14 13:00:10
 
 
 
-### [用于访问的托管-OAuth：一键让内部应用具备智能体访问能力](https://blog.cloudflare.com/managed-oauth-for-access/)
+### [规模化采用-MCP：我们为企业实现更简单、更安全、更经济的-MCP-部署的参考架构](https://blog.cloudflare.com/enterprise-mcp/)
 
 2026-04-14 13:00:10
 
@@ -9108,13 +9164,13 @@
 
 
 
-### [你的-AI-Agent-真的在受控运行吗？](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247558894&idx=1&sn=66e97f3df165135113bc3ea000873f1b)
+### [给“氛围编程”系上安全带：阿里集团-AI-代码评审实践与-Benchmark-开源](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247509195&idx=1&sn=612b82d4bc6b1bca8610e4284b0f6151)
 
 2026-03-13 00:31:00
 
 
 
-### [给“氛围编程”系上安全带：阿里集团-AI-代码评审实践与-Benchmark-开源](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247509195&idx=1&sn=612b82d4bc6b1bca8610e4284b0f6151)
+### [你的-AI-Agent-真的在受控运行吗？](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247558894&idx=1&sn=66e97f3df165135113bc3ea000873f1b)
 
 2026-03-13 00:31:00
 
@@ -9576,13 +9632,13 @@
 
 
 
-### [如何在-Vertex-AI-中使用-Gemini-Live-API-原生音频](https://cloud.google.com/blog/topics/developers-practitioners/how-to-use-gemini-live-api-native-audio-in-vertex-ai/)
+### [Gemini-Live-API-在-Vertex-AI-上普遍可用](https://cloud.google.com/blog/products/ai-machine-learning/gemini-live-api-available-on-vertex-ai/)
 
 2025-12-13 00:00:00
 
 
 
-### [Gemini-Live-API-在-Vertex-AI-上普遍可用](https://cloud.google.com/blog/products/ai-machine-learning/gemini-live-api-available-on-vertex-ai/)
+### [如何在-Vertex-AI-中使用-Gemini-Live-API-原生音频](https://cloud.google.com/blog/topics/developers-practitioners/how-to-use-gemini-live-api-native-audio-in-vertex-ai/)
 
 2025-12-13 00:00:00
 
@@ -9612,13 +9668,13 @@
 
 
 
-### [智能工具选择：利用-Spring-AI-动态工具发现实现-34-64%-Token-节省](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov)
+### [利用-ADK-和全新的-Interactions-API-构建智能体](https://developers.googleblog.com/building-agents-with-the-adk-and-the-new-interactions-api/)
 
 2025-12-11 00:00:00
 
 
 
-### [利用-ADK-和全新的-Interactions-API-构建智能体](https://developers.googleblog.com/building-agents-with-the-adk-and-the-new-interactions-api/)
+### [智能工具选择：利用-Spring-AI-动态工具发现实现-34-64%-Token-节省](https://spring.io/blog/2025/12/11/spring-ai-tool-search-tools-tzolov)
 
 2025-12-11 00:00:00
 
@@ -9894,13 +9950,13 @@
 
 
 
-### [我的-Claude-Code-实战经验：深度使用每个功能-译](https://ginonotes.com/posts/how-i-use-every-claude-code-feature)
+### [使用-Spring-AI-递归增强器创建自改进人工智能智能体](https://spring.io/blog/2025/11/04/spring-ai-recursive-advisors)
 
 2025-11-04 00:00:00
 
 
 
-### [使用-Spring-AI-递归增强器创建自改进人工智能智能体](https://spring.io/blog/2025/11/04/spring-ai-recursive-advisors)
+### [我的-Claude-Code-实战经验：深度使用每个功能-译](https://ginonotes.com/posts/how-i-use-every-claude-code-feature)
 
 2025-11-04 00:00:00
 
@@ -10074,13 +10130,13 @@
 
 
 
-### [【智造】AI-应用实战：6-个-agent-搞定复杂指令和工具膨胀](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247553898&idx=1&sn=01beae24939b500244b38fc7563dc68d)
+### [Spring-AI-Alibaba-实践｜后台定时-Agent](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247508871&idx=1&sn=87d6507695c6cba045838c1f82ecd28c)
 
 2025-10-17 00:31:00
 
 
 
-### [Spring-AI-Alibaba-实践｜后台定时-Agent](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247508871&idx=1&sn=87d6507695c6cba045838c1f82ecd28c)
+### [【智造】AI-应用实战：6-个-agent-搞定复杂指令和工具膨胀](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247553898&idx=1&sn=01beae24939b500244b38fc7563dc68d)
 
 2025-10-17 00:31:00
 
@@ -10386,13 +10442,13 @@
 
 
 
-### [菜鸡才用-AI-写代码，10-倍程序员这样用-Claude-重塑编程工作流](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247692023&idx=1&sn=d0a7dd0c17c8f16c60e98b39e24b0e4b)
+### [来了！腾讯优图开源智能体框架-Youtu-Agent，开箱即用！](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247692023&idx=2&sn=d196b4e616b08a835cc14d63970b205a)
 
 2025-09-04 00:46:00
 
 
 
-### [来了！腾讯优图开源智能体框架-Youtu-Agent，开箱即用！](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247692023&idx=2&sn=d196b4e616b08a835cc14d63970b205a)
+### [菜鸡才用-AI-写代码，10-倍程序员这样用-Claude-重塑编程工作流](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247692023&idx=1&sn=d0a7dd0c17c8f16c60e98b39e24b0e4b)
 
 2025-09-04 00:46:00
 
@@ -10464,13 +10520,13 @@
 
 
 
-### [推出-Gemini-2.5-Flash-Image，我们的顶尖图像模型](https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/)
+### [Gemini-2.5-Flash-图像在-Vertex-AI-上的发布](https://cloud.google.com/blog/products/ai-machine-learning/gemini-2-5-flash-image-on-vertex-ai/)
 
 2025-08-26 00:00:00
 
 
 
-### [Gemini-2.5-Flash-图像在-Vertex-AI-上的发布](https://cloud.google.com/blog/products/ai-machine-learning/gemini-2-5-flash-image-on-vertex-ai/)
+### [推出-Gemini-2.5-Flash-Image，我们的顶尖图像模型](https://developers.googleblog.com/en/introducing-gemini-2-5-flash-image/)
 
 2025-08-26 00:00:00
 
@@ -10542,13 +10598,13 @@
 
 
 
-### [从-Prompt-到-Context：为什么-Think-Tool-是形式化的必然？](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247552444&idx=1&sn=a612f4efb7a2520462d04932dc8573cf)
+### [前端仔如何在公司搭建-AI-Review-系统](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247545002&idx=1&sn=f7deb82ccb2c5099cd922a0259e7d22e)
 
 2025-08-20 00:31:00
 
 
 
-### [前端仔如何在公司搭建-AI-Review-系统](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247545002&idx=1&sn=f7deb82ccb2c5099cd922a0259e7d22e)
+### [从-Prompt-到-Context：为什么-Think-Tool-是形式化的必然？](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247552444&idx=1&sn=a612f4efb7a2520462d04932dc8573cf)
 
 2025-08-20 00:31:00
 
@@ -10608,7 +10664,7 @@
 
 
 
-### [万字解码-Agentic-AI-时代的记忆系统演进之路](https://mp.weixin.qq.com/s/LYx4pV1L9aVjd5u5iiI2zg)
+### [迈向可信-AI：LLM-幻觉的分析与优化](https://mp.weixin.qq.com/s/H02eKRegzJnzZhgj7MINAw)
 
 2025-08-14 00:00:00
 
@@ -10620,7 +10676,7 @@
 
 
 
-### [迈向可信-AI：LLM-幻觉的分析与优化](https://mp.weixin.qq.com/s/H02eKRegzJnzZhgj7MINAw)
+### [万字解码-Agentic-AI-时代的记忆系统演进之路](https://mp.weixin.qq.com/s/LYx4pV1L9aVjd5u5iiI2zg)
 
 2025-08-14 00:00:00
 
@@ -10632,13 +10688,13 @@
 
 
 
-### [万字长文解码如何玩转-Prompt（附实践应用）](https://mp.weixin.qq.com/s/ad6y-pCe1_PV7iNA7Uh1bg)
+### [一年成爆款，狂斩-49.1k-Star、200-万下载：Cline-不是开源-Cursor，却更胜一筹？！](https://mp.weixin.qq.com/s/P1EVgqu70jM2gQ5kE6j-gA)
 
 2025-08-13 00:00:00
 
 
 
-### [一年成爆款，狂斩-49.1k-Star、200-万下载：Cline-不是开源-Cursor，却更胜一筹？！](https://mp.weixin.qq.com/s/P1EVgqu70jM2gQ5kE6j-gA)
+### [万字长文解码如何玩转-Prompt（附实践应用）](https://mp.weixin.qq.com/s/ad6y-pCe1_PV7iNA7Uh1bg)
 
 2025-08-13 00:00:00
 
@@ -10986,13 +11042,13 @@
 
 
 
-### [企业级自主智能-AI-架构框架](https://www.infoq.com/articles/agentic-ai-architecture-framework/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [GitHub-Next：他们的研究和原型设计团队如何运作](https://www.infoq.com/podcasts/github-research-prototyping-team/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-11 00:00:00
 
 
 
-### [GitHub-Next：他们的研究和原型设计团队如何运作](https://www.infoq.com/podcasts/github-research-prototyping-team/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [企业级自主智能-AI-架构框架](https://www.infoq.com/articles/agentic-ai-architecture-framework/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-11 00:00:00
 
@@ -11106,13 +11162,13 @@
 
 
 
-### [从-Copilot-到-通用-Agent-：-阿里在-AI-Coding-上的应用和挑战](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651249612&idx=2&sn=4dfbc9d842ff3bbcdc8830bf3cf92fef)
+### [从输入指令到代码落地：Cline-AI-源码浅析](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247550685&idx=1&sn=fc52a478e96baaef00ca52fcba4b7ca0)
 
 2025-06-30 04:01:00
 
 
 
-### [从输入指令到代码落地：Cline-AI-源码浅析](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247550685&idx=1&sn=fc52a478e96baaef00ca52fcba4b7ca0)
+### [从-Copilot-到-通用-Agent-：-阿里在-AI-Coding-上的应用和挑战](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651249612&idx=2&sn=4dfbc9d842ff3bbcdc8830bf3cf92fef)
 
 2025-06-30 04:01:00
 
@@ -11136,13 +11192,7 @@
 
 
 
-### [Gemma-3n-开发者指南：全新发布](https://developers.googleblog.com/en/introducing-gemma-3n-developer-guide/)
-
-2025-06-26 00:00:00
-
-
-
-### [Veo-3-现已在-Vertex-AI-开放公开预览，面向所有用户](https://cloud.google.com/blog/products/ai-machine-learning/veo-3-available-for-everyone-in-public-preview-on-vertex-ai/)
+### [Cloudflare-发布-13-个全新-MCP-服务器，赋能-AI-应用无限可能](https://www.infoq.com/news/2025/05/cloudflare-ai-new-mcp-servers/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-06-26 00:00:00
 
@@ -11154,7 +11204,13 @@
 
 
 
-### [Cloudflare-发布-13-个全新-MCP-服务器，赋能-AI-应用无限可能](https://www.infoq.com/news/2025/05/cloudflare-ai-new-mcp-servers/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Veo-3-现已在-Vertex-AI-开放公开预览，面向所有用户](https://cloud.google.com/blog/products/ai-machine-learning/veo-3-available-for-everyone-in-public-preview-on-vertex-ai/)
+
+2025-06-26 00:00:00
+
+
+
+### [Gemma-3n-开发者指南：全新发布](https://developers.googleblog.com/en/introducing-gemma-3n-developer-guide/)
 
 2025-06-26 00:00:00
 
@@ -11196,13 +11252,13 @@
 
 
 
-### [Imagen-4-现已在-Gemini-API-和-Google-AI-Studio-中提供](https://developers.googleblog.com/en/imagen-4-now-available-in-the-gemini-api-and-google-ai-studio/)
+### [Gemini-2.5-在机器人技术与具身智能领域的应用](https://developers.googleblog.com/en/gemini-25-for-robotics-and-embodied-intelligence/)
 
 2025-06-24 00:00:00
 
 
 
-### [Gemini-2.5-在机器人技术与具身智能领域的应用](https://developers.googleblog.com/en/gemini-25-for-robotics-and-embodied-intelligence/)
+### [Imagen-4-现已在-Gemini-API-和-Google-AI-Studio-中提供](https://developers.googleblog.com/en/imagen-4-now-available-in-the-gemini-api-and-google-ai-studio/)
 
 2025-06-24 00:00:00
 
@@ -11256,13 +11312,13 @@
 
 
 
-### [被骂“在乱讲”的专家，这次可能说对了：传统数据仓库正在被-Agentic-AI-吞噬](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651247736&idx=1&sn=18c92fa1ff4a7fb167041e67e484e035)
+### [大模型安全挑战与实践：构建-AI-时代的安全防线](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651247736&idx=2&sn=646df85e352f9cefa25a7994e2008f7f)
 
 2025-06-13 05:16:00
 
 
 
-### [大模型安全挑战与实践：构建-AI-时代的安全防线](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651247736&idx=2&sn=646df85e352f9cefa25a7994e2008f7f)
+### [被骂“在乱讲”的专家，这次可能说对了：传统数据仓库正在被-Agentic-AI-吞噬](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651247736&idx=1&sn=18c92fa1ff4a7fb167041e67e484e035)
 
 2025-06-13 05:16:00
 
@@ -11316,13 +11372,13 @@
 
 
 
-### [【第-3523-期】程序员专属提示词工程实战手册](https://mp.weixin.qq.com/s/0F-WnXg82NY9yiO2Ss9c1Q)
+### [RAG-技巧与底层代码剖析](https://mp.weixin.qq.com/s/oX6JZS_INj9M8Ntkh4Jp9Q)
 
 2025-06-06 00:00:00
 
 
 
-### [RAG-技巧与底层代码剖析](https://mp.weixin.qq.com/s/oX6JZS_INj9M8Ntkh4Jp9Q)
+### [【第-3523-期】程序员专属提示词工程实战手册](https://mp.weixin.qq.com/s/0F-WnXg82NY9yiO2Ss9c1Q)
 
 2025-06-06 00:00:00
 
@@ -11358,13 +11414,13 @@
 
 
 
-### [复杂场景下的-RAG-架构演进：跨模态知识联邦与统一语义推理实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246577&idx=2&sn=e26bfdbfc2e5f423f9c1bcb9285e4dd6)
+### [“不用-Cursor-和-ChatGPT、手写代码的开发者，怕不是疯了？”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246577&idx=1&sn=63fd550af912f393cc7bbec9775bca95)
 
 2025-06-03 06:29:00
 
 
 
-### [“不用-Cursor-和-ChatGPT、手写代码的开发者，怕不是疯了？”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246577&idx=1&sn=63fd550af912f393cc7bbec9775bca95)
+### [复杂场景下的-RAG-架构演进：跨模态知识联邦与统一语义推理实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246577&idx=2&sn=e26bfdbfc2e5f423f9c1bcb9285e4dd6)
 
 2025-06-03 06:29:00
 
@@ -11466,7 +11522,7 @@
 
 
 
-### [Gemini-2.5-Flash/Pro-功能升级：赋能企业级-AI-应用](https://cloud.google.com/blog/products/ai-machine-learning/expanding-gemini-2-5-flash-and-pro-capabilities/)
+### [重磅发布：Vertex-AI-上的-Veo-3、Imagen-4-和-Lyria-2](https://cloud.google.com/blog/products/ai-machine-learning/announcing-veo-3-imagen-4-and-lyria-2-on-vertex-ai/)
 
 2025-05-21 00:00:00
 
@@ -11478,7 +11534,7 @@
 
 
 
-### [重磅发布：Vertex-AI-上的-Veo-3、Imagen-4-和-Lyria-2](https://cloud.google.com/blog/products/ai-machine-learning/announcing-veo-3-imagen-4-and-lyria-2-on-vertex-ai/)
+### [Gemini-2.5-Flash/Pro-功能升级：赋能企业级-AI-应用](https://cloud.google.com/blog/products/ai-machine-learning/expanding-gemini-2-5-flash-and-pro-capabilities/)
 
 2025-05-21 00:00:00
 
@@ -11496,13 +11552,13 @@
 
 
 
-### [Spring-AI-1.0-GA-发布](https://spring.io/blog/2025/05/20/spring-ai-1-0-GA-released)
+### [Spring-AI-1.0-初探：构建您的首个应用](https://spring.io/blog/2025/05/20/your-first-spring-ai-1)
 
 2025-05-20 00:00:00
 
 
 
-### [Spring-AI-1.0-初探：构建您的首个应用](https://spring.io/blog/2025/05/20/your-first-spring-ai-1)
+### [Spring-AI-1.0-GA-发布](https://spring.io/blog/2025/05/20/spring-ai-1-0-GA-released)
 
 2025-05-20 00:00:00
 
@@ -11676,25 +11732,19 @@
 
 
 
-### [打起来了！MCP-VS-A2A，谁才是-Agent-的未来事实标准？](https://mp.weixin.qq.com/s/NMPudKHInMfZtb8oBrMlZQ)
-
-2025-04-29 00:00:00
-
-
-
 ### [【第-3500-期】🤖-如何让-Cursor-AI-Agent-始终遵守项目规范：使用自动规则生成技术](https://mp.weixin.qq.com/s/Po7MvT2DTUyzNsGpP1DQgQ)
 
 2025-04-29 00:00:00
 
 
 
-### [InfoQ-软件架构与设计趋势报告---2025](https://www.infoq.com/articles/architecture-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [打起来了！MCP-VS-A2A，谁才是-Agent-的未来事实标准？](https://mp.weixin.qq.com/s/NMPudKHInMfZtb8oBrMlZQ)
 
-2025-04-28 00:00:00
+2025-04-29 00:00:00
 
 
 
-### [InfoQ-2025-架构与设计趋势前瞻](https://www.infoq.com/podcasts/infoq-architecture-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [BigQuery-DataFrames-2.0-深入解析](https://cloud.google.com/blog/products/data-analytics/a-closer-look-at-bigquery-dataframes-2-0/)
 
 2025-04-28 00:00:00
 
@@ -11706,7 +11756,13 @@
 
 
 
-### [BigQuery-DataFrames-2.0-深入解析](https://cloud.google.com/blog/products/data-analytics/a-closer-look-at-bigquery-dataframes-2-0/)
+### [InfoQ-2025-架构与设计趋势前瞻](https://www.infoq.com/podcasts/infoq-architecture-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+
+2025-04-28 00:00:00
+
+
+
+### [InfoQ-软件架构与设计趋势报告---2025](https://www.infoq.com/articles/architecture-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-04-28 00:00:00
 
@@ -11820,7 +11876,7 @@
 
 
 
-### [Gemini-2.5-Flash：应用构建新起点](https://developers.googleblog.com/en/start-building-with-gemini-25-flash/)
+### [100-行代码讲透-MCP-原理](https://mp.weixin.qq.com/s/UM6PwoBGhRGvJbvUYggObw)
 
 2025-04-17 00:00:00
 
@@ -11832,7 +11888,7 @@
 
 
 
-### [100-行代码讲透-MCP-原理](https://mp.weixin.qq.com/s/UM6PwoBGhRGvJbvUYggObw)
+### [Gemini-2.5-Flash：应用构建新起点](https://developers.googleblog.com/en/start-building-with-gemini-25-flash/)
 
 2025-04-17 00:00:00
 
@@ -11928,19 +11984,7 @@
 
 
 
-### [重磅发布：Agent2Agent-A2A-协议，引领-AI-互操作新时代](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)
-
-2025-04-09 00:00:00
-
-
-
-### [Gemini-2.5-Flash-和-Pro，Live-API-与-Veo-2](https://developers.googleblog.com/en/gemini-2-5-flash-pro-live-api-veo-2-gemini-api/)
-
-2025-04-09 00:00:00
-
-
-
-### [Vertex-AI：构建和管理多代理系统的利器](https://cloud.google.com/blog/products/ai-machine-learning/build-and-manage-multi-system-agents-with-vertex-ai/)
+### [Vertex-AI-上的-Gemini-2.5：Pro、Flash-与模型优化器上线](https://cloud.google.com/blog/products/ai-machine-learning/gemini-2-5-pro-flash-on-vertex-ai/)
 
 2025-04-09 00:00:00
 
@@ -11952,7 +11996,19 @@
 
 
 
-### [Vertex-AI-上的-Gemini-2.5：Pro、Flash-与模型优化器上线](https://cloud.google.com/blog/products/ai-machine-learning/gemini-2-5-pro-flash-on-vertex-ai/)
+### [Vertex-AI：构建和管理多代理系统的利器](https://cloud.google.com/blog/products/ai-machine-learning/build-and-manage-multi-system-agents-with-vertex-ai/)
+
+2025-04-09 00:00:00
+
+
+
+### [Gemini-2.5-Flash-和-Pro，Live-API-与-Veo-2](https://developers.googleblog.com/en/gemini-2-5-flash-pro-live-api-veo-2-gemini-api/)
+
+2025-04-09 00:00:00
+
+
+
+### [重磅发布：Agent2Agent-A2A-协议，引领-AI-互操作新时代](https://developers.googleblog.com/en/a2a-a-new-era-of-agent-interoperability/)
 
 2025-04-09 00:00:00
 
@@ -11976,13 +12032,13 @@
 
 
 
-### [Agent-技术解析：MCP、身份验证、授权与持久对象免费套餐](https://blog.cloudflare.com/building-ai-agents-with-mcp-authn-authz-and-durable-objects/)
+### [AutoRAG：Cloudflare-全托管检索增强生成服务发布](https://blog.cloudflare.com/introducing-autorag-on-cloudflare/)
 
 2025-04-07 14:00:00
 
 
 
-### [AutoRAG：Cloudflare-全托管检索增强生成服务发布](https://blog.cloudflare.com/introducing-autorag-on-cloudflare/)
+### [Agent-技术解析：MCP、身份验证、授权与持久对象免费套餐](https://blog.cloudflare.com/building-ai-agents-with-mcp-authn-authz-and-durable-objects/)
 
 2025-04-07 14:00:00
 
@@ -12048,13 +12104,13 @@
 
 
 
-### [JavaOne-2025-Day-3：Java-的未来由你塑造](https://www.infoq.com/news/2025/03/day-three-java-one-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [优化大语言模型部署：技巧、窍门与技术](https://www.infoq.com/presentations/model-optimization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-28 00:00:00
 
 
 
-### [优化大语言模型部署：技巧、窍门与技术](https://www.infoq.com/presentations/model-optimization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [JavaOne-2025-Day-3：Java-的未来由你塑造](https://www.infoq.com/news/2025/03/day-three-java-one-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-28 00:00:00
 
@@ -12174,13 +12230,13 @@
 
 
 
-### [Gemini-2.0-Flash-原生图像生成实验：开发者的新选择](https://developers.googleblog.com/en/experiment-with-gemini-20-flash-native-image-generation/)
+### [Gemma-3：Google-AI-Edge-赋能的移动和-Web-端应用](https://developers.googleblog.com/en/gemma-3-on-mobile-and-web-with-google-ai-edge/)
 
 2025-03-12 00:00:00
 
 
 
-### [Gemma-3：Google-AI-Edge-赋能的移动和-Web-端应用](https://developers.googleblog.com/en/gemma-3-on-mobile-and-web-with-google-ai-edge/)
+### [Gemini-2.0-Flash-原生图像生成实验：开发者的新选择](https://developers.googleblog.com/en/experiment-with-gemini-20-flash-native-image-generation/)
 
 2025-03-12 00:00:00
 
@@ -12330,13 +12386,13 @@
 
 
 
-### [Imagen-3-登陆-Gemini-API](https://developers.googleblog.com/en/imagen-3-arrives-in-the-gemini-api/)
+### [使用-Imagen-3-和-Gemini-创建品牌标志](https://cloud.google.com/blog/products/ai-machine-learning/build-a-brand-logo-with-imagen-3-and-gemini/)
 
 2025-02-06 00:00:00
 
 
 
-### [使用-Imagen-3-和-Gemini-创建品牌标志](https://cloud.google.com/blog/products/ai-machine-learning/build-a-brand-logo-with-imagen-3-and-gemini/)
+### [Imagen-3-登陆-Gemini-API](https://developers.googleblog.com/en/imagen-3-arrives-in-the-gemini-api/)
 
 2025-02-06 00:00:00
 
@@ -12381,6 +12437,62 @@
 ### [OpenAI-o3-mini：轻量级推理之王，STEM-领域新标杆！](https://mp.weixin.qq.com/s/uQxLOIEiNQZeJTKYO0wAxQ)
 
 2025-02-01 13:14:16
+
+
+
+### [对话-Manus-肖弘：Manus-和-Monica-诞生背后，创始人的完整思考---智源社区](https://hub.baai.ac.cn/view/44148)
+
+2026-12-21 02:45:03 | 标签: 商业与创业, AI Agent, AI 产品与应用, 大语言模型 (LLM), 科技行业分析
+
+> 本文为 Manus AI 创始人肖弘的深度访谈，聚焦 AI 应用创业的战略思考。肖弘从模型能力外溤、窗口期把握、Agent 产品设计、DeepSeek 思考展示等角度展开论述。他指出 AI 应用公司可以「吃掉」模型能力提升，强调要预判下一个能力先行应用；讨论了垂直领域、脏活累活及窗口期业务的选择策略；通过 DeepSeek 的思考过程展示体验创新，指出 OpenAI 在用户体验上的差距；提出 Agent 产品应异步化，模拟人类多轮交互模式；最后分享了创业中的激进心态、乐观态度及对技术红利的把握。
+
+
+
+### [深入浅出推理框架-·-AI-Agent-Handbook](https://aliyun.github.io/ai-agent-handbook/optimization/chapter-17/inference.html)
+
+2026-12-21 02:20:46 | 标签: AI 与智能应用, AI Agent, KV Cache优化, 大语言模型 (LLM), 系统设计
+
+> 本文深入探讨了大模型推理框架的核心概念与实践。文章首先阐明了推理框架的定义及其在模型生命周期中的重要性，随后从五大核心指标（快、多、省、稳、准）出发，分析了推理框架的设计目标。通过对比训练框架与推理框架的差异，文章指出推理框架更像是面向在线服务的系统，需处理请求调度、显存管理和计算执行等问题。文中详细解释了注意力机制、KV Cache、量化技术、连续批处理、分页管理等关键技术，并结合实际案例说明了智能体场景下推理框架的挑战。最后，文章梳理了推理框架的生态发展脉络，包括服务器端引擎、本地运行工具、集群编排层以及模型厂商开源实践，为企业选型和部署提供了系统性参考。
+
+
+
+### [个人智能体行业研究报告](http://mp.weixin.qq.com/s?__biz=MzI5NTcyNzQyOA==&mid=2247484560&idx=1&sn=e7090fbd15ffe9f94bef1d2cd6b0d07b&chksm=edca91ae7ef85836ae6dc1ad1ef7b9f83b5f13535896c5c281dd4c114ecffec99fbadba914da)
+
+2026-12-20 21:33:12 | 标签: 商业与创业, AI Agent, 模型评测与基准, AI 产品与应用, 商业模式
+
+> 本文为个人智能体行业深度研究报告，围绕 2026 年 12 月的时点展开。作者认为，个人智能体应先聚焦用户需要反复跟进且结果可核实的任务，如购物价保和差旅变更。报告从五个核心判断切入：AI 已能带来订单、用户仍希望掌握付款决定权、长任务要看最终结果、佣金取决于订单归属、减少返工可能比模型降价更划算。随后分析了中国市场（微信、千问、灵光、小豆等平台的入口与后续服务）、海外市场（OpenAI dots、Google Gemini、Meta Muse 等）、技术路径（业务接口、系统意图、屏幕操作）、任务可靠性（MatrAIx 评测、OSWorld 2.0）、交易与支付（Shopify、支付宝、Str...
+
+
+
+### [用-ChatGPT-调优-Strata-后：十年前的显卡跑-Qwen4-35B-A3B，从能跑到堪用](http://mp.weixin.qq.com/s?__biz=MzAwMTU0MjQ5Ng==&mid=2648200576&idx=1&sn=5576c654b2b7a1f3bf469c7261c326b0&chksm=83d6bf512228f2f390d4aed88dc65b3ef4085868273019cb5c80cea3da9b876b5acfb6027f01)
+
+2026-12-20 20:00:00 | 标签: AI 与智能应用, AI 硬件与芯片, 大语言模型 (LLM), LLM 推理优化, 本地与端侧 AI
+
+> 本文作者从管理咨询视角，系统记录了在十年前发布的 NVIDIA GTX 1060（6GB 显存）配合 64GB 系统内存的老旧硬件上，利用 Strata 推理软件运行 350 亿参数的 Qwen4-35B-A3B-UD-Q4_K_M 混合专家模型（MoE）的实测过程。初始配置下 128K 上下文仅达到 1.4 Token/s，生成 1500 字文章需 17 分 29 秒。通过 ChatGPT 分析日志、提出调优方案，作者逐项调整参数：将上下文从 128K 缩至 8K 后速度提升至 22.5 Token/s，进一步优化后在 128K 配置下实现稳定的 22.0 Token/s 生成速度，17 分...
+
+
+
+### [越南企业主转向-AI-智能体来经营公司---VnExpress-International](https://e.vnexpress.net/news/life/trend/vietnamese-business-owners-turn-to-ai-agents-to-run-their-companies-5153321.html)
+
+2026-12-20 19:41:09 | 标签: 商业与创业, AI Agent, 商业模式与战略, 工作的未来, 数字化转型
+
+> VnExpress International 采访三家在日常经营中使用 AI 智能体的越南企业。胡志明市的 Nguyen Anh Ngoc 用约 20 个智能体协助客服、排期和记账，最终交付仍需他审批。按文中披露，其公司 7 月 17 日至 9 月 30 日营收 7100 万越南盾。他说，约五分之一客户发现正在与 AI 互动后停止继续联系。河内的 Nguyen Ngoc Toan 和胡志明市的 Ngoc Bich 分别报告了自己公司的人员和流程变化；40% 至 50% 的效率提升来自 Bich 的自述。报道也列出行政手续、创始人判断和业务延续的局限。
+
+
+
+### [玩转-K100AI：离破百，只差-4-个-Token！](http://mp.weixin.qq.com/s?__biz=Mzg4Mzg0MzY5OQ==&mid=2247483716&idx=1&sn=c5c5745871fde0dbc8dcbdcc71f5ab46&chksm=ce8db1a64824d423ad162f7880f3f030e549d791df43a7b27dc4f0d82edd3e7dab86f6312466)
+
+2026-12-20 19:01:22 | 标签: AI 与智能应用, LLM 推理优化, 量化技术, 性能优化, 测试与质量
+
+> 本文作者从 DCu 技术实践出发，围绕 K100AI 这款硬件，系统性地演示了如何部署 DeepSeek-V4.1 Flash 模型。文章首先介绍了测试环境配置，包括卡型号、驱动版本、容器环境、推理框架（SGLang 0.5.22）以及模型量化方式（W4A8）。随后，作者提供了从导入离线镜像、准备模型权重、创建容器、进入容器到启动服务的五个关键步骤，并附上了完整的环境变量配置和启动命令。文章最后给出了丰富的性能实测数据，包括在 4K、16K 输入下不同并发路数（1 路、4 路、8 路、16 路）下的首字延迟和每路解码速度，最高可达 96.62 token/s。
+
+
+
+### [物理-AI，为什么先把钱给了智驾？](https://www.163.com/dy/article/LEJLHBJI05198R91.html)
+
+2026-12-20 14:10:14 | 标签: AI 与智能应用, 人形机器人, 自动驾驶, 具身智能, 汽车行业
+
+> 本文从物理 AI 的技术本质出发，分析为何智驾（辅助驾驶）而非人形机器人先获得商业化红利。文章指出，物理 AI 面临感知、执行、决策三大挑战，智驾天然符合其定义。更关键的是，汽车场景任务相对集中（方向盘、油门、刹车），车辆本体高度标准化，车企有明确的采购和付费机制，这些因素使得智驾能够构建完整的商业闭环。文章详细阐述了 Momenta 公司的财务数据：2026 年上半年收入 16.02 亿元，毛利率 73.2%，经调整亏损收窄至 1409.7 万元，已部署 140 万辆车辆。通过数据飞轮效应，装车越多，真实道路数据越丰富，模型体验改善又带来更多车型和装车。文章还探讨了智驾向更广阔物理世界的扩张...
 
 
 
@@ -12840,13 +12952,13 @@
 
 
 
-### [扒完-DeepSeek-最新论文，我发现了-V4.1-Flash-便宜大碗的秘密](https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651107764&idx=1&sn=9ef0849b87f80cd280cceeaff57605a1)
+### [深度｜Anthropic-断供、媒体唱衰、对手围剿：OpenClaw-之父首次复盘生死-8-个月](https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247518058&idx=1&sn=d97be042053efbd345edd6922f2f42a6)
 
 2026-09-12 11:00:00
 
 
 
-### [深度｜Anthropic-断供、媒体唱衰、对手围剿：OpenClaw-之父首次复盘生死-8-个月](https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247518058&idx=1&sn=d97be042053efbd345edd6922f2f42a6)
+### [扒完-DeepSeek-最新论文，我发现了-V4.1-Flash-便宜大碗的秘密](https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651107764&idx=1&sn=9ef0849b87f80cd280cceeaff57605a1)
 
 2026-09-12 11:00:00
 
@@ -14256,13 +14368,13 @@
 
 
 
-### [10-分钟就拿到了朱啸虎投资的-AI-陪伴产品，想让年轻人不孤独｜Hao-好聊-X-孙兆治](https://mp.weixin.qq.com/s/i9jfxVcAYEzSQa_9ciUnOg)
+### [拾象-AGI-观察：LLM-路线分化，AI-产品的非技术壁垒，Agent“保鲜窗口期”](https://mp.weixin.qq.com/s/x6daCge_iJMJqTnakBKd5Q)
 
 2025-08-22 00:00:00
 
 
 
-### [拾象-AGI-观察：LLM-路线分化，AI-产品的非技术壁垒，Agent“保鲜窗口期”](https://mp.weixin.qq.com/s/x6daCge_iJMJqTnakBKd5Q)
+### [10-分钟就拿到了朱啸虎投资的-AI-陪伴产品，想让年轻人不孤独｜Hao-好聊-X-孙兆治](https://mp.weixin.qq.com/s/i9jfxVcAYEzSQa_9ciUnOg)
 
 2025-08-22 00:00:00
 
@@ -14328,13 +14440,13 @@
 
 
 
-### [从-0-到-1-做一款-AI-产品：技术怎么搭、成本如何控制、销售策略怎么定？](https://mp.weixin.qq.com/s/uc31KNMK_gRA7IWNvRg9Tg)
+### [聊聊创业公司与谷歌达成合作的幕后故事，以及-AR-眼镜的“iPhone-时刻”｜Hao-好聊-X-徐驰](https://mp.weixin.qq.com/s/yP4Fs7nJnDJMxIeyDyOVPg)
 
 2025-08-14 00:00:00
 
 
 
-### [聊聊创业公司与谷歌达成合作的幕后故事，以及-AR-眼镜的“iPhone-时刻”｜Hao-好聊-X-徐驰](https://mp.weixin.qq.com/s/yP4Fs7nJnDJMxIeyDyOVPg)
+### [从-0-到-1-做一款-AI-产品：技术怎么搭、成本如何控制、销售策略怎么定？](https://mp.weixin.qq.com/s/uc31KNMK_gRA7IWNvRg9Tg)
 
 2025-08-14 00:00:00
 
@@ -14652,13 +14764,13 @@
 
 
 
-### [OpenAI-核心研究员：比提示词工程更重要的，是-spec-writing](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517875&idx=1&sn=95df71cb7b606d7d025d9bf0ecc292b6)
+### [4-人团队，连做两款-AI-教育爆款，AI-时代小团队创业取胜指南](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517875&idx=2&sn=f83865582d5ad9aa2a3da8286150edf4)
 
 2025-07-18 11:38:00
 
 
 
-### [4-人团队，连做两款-AI-教育爆款，AI-时代小团队创业取胜指南](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517875&idx=2&sn=f83865582d5ad9aa2a3da8286150edf4)
+### [OpenAI-核心研究员：比提示词工程更重要的，是-spec-writing](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517875&idx=1&sn=95df71cb7b606d7d025d9bf0ecc292b6)
 
 2025-07-18 11:38:00
 
@@ -14682,13 +14794,13 @@
 
 
 
-### [OpenAI-第三期播客上线：从-ChatGPT-到智能体，AI-如何重新定义职场与科研](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691559325&idx=2&sn=442a535b2bb453b568a3b3204a2b9cda)
+### [刚被爆离职的-OpenAI-核心研究员-Jason-Wei，定义了-RL-的边界](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691559325&idx=1&sn=39fb58815b1c09332ee8e5dfa9f550ea)
 
 2025-07-16 08:55:00
 
 
 
-### [刚被爆离职的-OpenAI-核心研究员-Jason-Wei，定义了-RL-的边界](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691559325&idx=1&sn=39fb58815b1c09332ee8e5dfa9f550ea)
+### [OpenAI-第三期播客上线：从-ChatGPT-到智能体，AI-如何重新定义职场与科研](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691559325&idx=2&sn=442a535b2bb453b568a3b3204a2b9cda)
 
 2025-07-16 08:55:00
 
@@ -14718,13 +14830,13 @@
 
 
 
-### [月费-200-刀的-AI-浏览器，Perplexity-Comet-的真实体验如何？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517681&idx=2&sn=c956903e795ff0ad84eb49dcadf81806)
+### [年营收-5.5-亿美元、美国-Top-3-的约会应用创始人：AI-虚拟陪伴是「垃圾应用」](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517681&idx=1&sn=fb12e67ae3fbb915b991ee152c9197f4)
 
 2025-07-14 13:35:00
 
 
 
-### [年营收-5.5-亿美元、美国-Top-3-的约会应用创始人：AI-虚拟陪伴是「垃圾应用」](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517681&idx=1&sn=fb12e67ae3fbb915b991ee152c9197f4)
+### [月费-200-刀的-AI-浏览器，Perplexity-Comet-的真实体验如何？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517681&idx=2&sn=c956903e795ff0ad84eb49dcadf81806)
 
 2025-07-14 13:35:00
 
@@ -14880,13 +14992,13 @@
 
 
 
-### [2025-ToC-AI-产品：仅有-3%用户愿意付费，29%的父母每天使用](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517359&idx=2&sn=5251606dfa98109ed4915d21963d4bd9)
+### [Gemini-2.5-Pro-负责人：最强百万上下文，做好了能解锁很多应用场景](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517359&idx=1&sn=432b93e816ac248037b564fd69d18796)
 
 2025-06-30 12:03:11
 
 
 
-### [Gemini-2.5-Pro-负责人：最强百万上下文，做好了能解锁很多应用场景](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517359&idx=1&sn=432b93e816ac248037b564fd69d18796)
+### [2025-ToC-AI-产品：仅有-3%用户愿意付费，29%的父母每天使用](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247517359&idx=2&sn=5251606dfa98109ed4915d21963d4bd9)
 
 2025-06-30 12:03:11
 
@@ -15036,13 +15148,13 @@
 
 
 
-### [深度拆解：为什么通用-Agent-的下一站是-Agentic-Browser？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516952&idx=2&sn=b8f661ba7f7647eb5a22458ce45f1d98)
+### [张鹏对谈李广密：Agent-的真问题与真机会，究竟藏在哪里？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516952&idx=1&sn=1fc9fdfe443b9856fc077cc4c34cb917)
 
 2025-06-14 02:32:00
 
 
 
-### [张鹏对谈李广密：Agent-的真问题与真机会，究竟藏在哪里？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516952&idx=1&sn=1fc9fdfe443b9856fc077cc4c34cb917)
+### [深度拆解：为什么通用-Agent-的下一站是-Agentic-Browser？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516952&idx=2&sn=b8f661ba7f7647eb5a22458ce45f1d98)
 
 2025-06-14 02:32:00
 
@@ -15132,13 +15244,13 @@
 
 
 
-### [谷歌悄咪咪上线了-10-款-AI-应用，下一个-NotebookLM-可能在里面](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516775&idx=2&sn=314f26ca5a05a748cd85960c326c469c&subscene=0)
+### [奇绩创坛-2025-春季路演：Agent、具身、Infra、AI4S，57-个项目完整介绍](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516775&idx=1&sn=f3ff8e02d07ea2fe8d0b2127938e3910&subscene=0)
 
 2025-06-09 13:46:00
 
 
 
-### [奇绩创坛-2025-春季路演：Agent、具身、Infra、AI4S，57-个项目完整介绍](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516775&idx=1&sn=f3ff8e02d07ea2fe8d0b2127938e3910&subscene=0)
+### [谷歌悄咪咪上线了-10-款-AI-应用，下一个-NotebookLM-可能在里面](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516775&idx=2&sn=314f26ca5a05a748cd85960c326c469c&subscene=0)
 
 2025-06-09 13:46:00
 
@@ -15276,13 +15388,13 @@
 
 
 
-### [Arc-浏览器创始人复盘：为何放弃百万用户及产品，押注-AI-浏览器？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516485&idx=1&sn=7e6a4d8a8e0445d6e55addab7637c794&subscene=0)
+### [Google-搜索转型，Perplexity-入不敷出，AI-搜索还是个好赛道吗？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516485&idx=2&sn=230fd392abd5b97e8ae96eb24fab6668&subscene=0)
 
 2025-05-27 12:21:00
 
 
 
-### [Google-搜索转型，Perplexity-入不敷出，AI-搜索还是个好赛道吗？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516485&idx=2&sn=230fd392abd5b97e8ae96eb24fab6668&subscene=0)
+### [Arc-浏览器创始人复盘：为何放弃百万用户及产品，押注-AI-浏览器？](https://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516485&idx=1&sn=7e6a4d8a8e0445d6e55addab7637c794&subscene=0)
 
 2025-05-27 12:21:00
 
@@ -15330,13 +15442,13 @@
 
 
 
-### [Anthropic-开发者大会完整稿精华：Claude-4-发布与-AI-智能体未来展望](https://mp.weixin.qq.com/s/_CJdlygEwPcXLMF1W33bNw)
+### [Claude-4-系列模型来了！编码能力强于-o3-和-GPT-4.1，记忆性能大幅提升](https://mp.weixin.qq.com/s/QAfeILzJI5Iquw--YiPkLQ)
 
 2025-05-23 00:00:00
 
 
 
-### [Claude-4-系列模型来了！编码能力强于-o3-和-GPT-4.1，记忆性能大幅提升](https://mp.weixin.qq.com/s/QAfeILzJI5Iquw--YiPkLQ)
+### [Anthropic-开发者大会完整稿精华：Claude-4-发布与-AI-智能体未来展望](https://mp.weixin.qq.com/s/_CJdlygEwPcXLMF1W33bNw)
 
 2025-05-23 00:00:00
 
@@ -15348,13 +15460,13 @@
 
 
 
-### [Agent-Infra-图谱：哪些组件值得为-Agent-重做一遍？](http://mp.weixin.qq.com/s?__biz=Mzg2OTY0MDk0NQ==&mid=2247513438&idx=1&sn=90573400ced99cdec0c2bb04d671f855)
+### [微软-CPO-专访：Prompt-是-AI-时代的-PRD，产品经理的工作方式已经彻底变了](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516338&idx=1&sn=d0832fc371f1913b4a4f6babac4d975b)
 
 2025-05-21 12:06:00
 
 
 
-### [微软-CPO-专访：Prompt-是-AI-时代的-PRD，产品经理的工作方式已经彻底变了](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516338&idx=1&sn=d0832fc371f1913b4a4f6babac4d975b)
+### [Agent-Infra-图谱：哪些组件值得为-Agent-重做一遍？](http://mp.weixin.qq.com/s?__biz=Mzg2OTY0MDk0NQ==&mid=2247513438&idx=1&sn=90573400ced99cdec0c2bb04d671f855)
 
 2025-05-21 12:06:00
 
@@ -15408,13 +15520,13 @@
 
 
 
-### [付费用户突破-1000-万，All-in-AI-的多邻国，是怎么用-AI-的？](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516197&idx=1&sn=59184972914d75d5151ac69ba9e8b6d3)
+### [Notion-发布三个-AI-新功能，他们终于知道怎么用-AI-了](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516197&idx=2&sn=736e9754aa966ead6aaec43cad42cf74)
 
 2025-05-14 12:30:00
 
 
 
-### [Notion-发布三个-AI-新功能，他们终于知道怎么用-AI-了](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516197&idx=2&sn=736e9754aa966ead6aaec43cad42cf74)
+### [付费用户突破-1000-万，All-in-AI-的多邻国，是怎么用-AI-的？](http://mp.weixin.qq.com/s?__biz=Mzg5NTc0MjgwMw==&mid=2247516197&idx=1&sn=59184972914d75d5151ac69ba9e8b6d3)
 
 2025-05-14 12:30:00
 
@@ -15600,7 +15712,7 @@
 
 
 
-### [Arc-浏览器创始人专访：复盘-Arc-得失，想用-Dia-重新定义-AI-浏览器](https://mp.weixin.qq.com/s/avFieF2-EhP-RZ5oNa69qQ)
+### [天空精读|-谷歌大神-Jeff-Dean-最新演讲，Bolt.new-CEO-谈成功，-YC-谈-AI-氛围编程，两大投资科技大佬群播客更新](https://mp.weixin.qq.com/s/kU3yz3vjynv4yY3h_GnI4w)
 
 2025-04-27 00:00:00
 
@@ -15612,7 +15724,7 @@
 
 
 
-### [天空精读|-谷歌大神-Jeff-Dean-最新演讲，Bolt.new-CEO-谈成功，-YC-谈-AI-氛围编程，两大投资科技大佬群播客更新](https://mp.weixin.qq.com/s/kU3yz3vjynv4yY3h_GnI4w)
+### [Arc-浏览器创始人专访：复盘-Arc-得失，想用-Dia-重新定义-AI-浏览器](https://mp.weixin.qq.com/s/avFieF2-EhP-RZ5oNa69qQ)
 
 2025-04-27 00:00:00
 
@@ -15660,13 +15772,13 @@
 
 
 
-### [代码即界面：生成式-UI-带来设计范式重构](https://mp.weixin.qq.com/s/UVVH5Egt8FcsrcNlNTQW8w)
+### [大语言模型为何会“说谎”？6000-字深度长文揭秘-AI-意识的萌芽](https://mp.weixin.qq.com/s/Egj-dotIGTQ_rClZke0IMw)
 
 2025-04-23 07:36:03
 
 
 
-### [大语言模型为何会“说谎”？6000-字深度长文揭秘-AI-意识的萌芽](https://mp.weixin.qq.com/s/Egj-dotIGTQ_rClZke0IMw)
+### [代码即界面：生成式-UI-带来设计范式重构](https://mp.weixin.qq.com/s/UVVH5Egt8FcsrcNlNTQW8w)
 
 2025-04-23 07:36:03
 
@@ -15702,25 +15814,25 @@
 
 
 
-### [The-Second-Half：一位-OpenAI-科学家的-AI-下半场启示录](https://mp.weixin.qq.com/s/iBVj-bcEtVbOGWEqwWp6EA)
-
-2025-04-17 00:00:00
-
-
-
 ### [OpenAI-发布最强推理模型-o3-和-o4-mini：图像深度思考首秀，还能自主调用工具](https://mp.weixin.qq.com/s/ha2WxyX4edf6-3pgtjlRjg)
 
 2025-04-17 00:00:00
 
 
 
-### [Claude-更新：高级-Research-功能、深度集成-Google-Workspace、语音模式即将上线](https://mp.weixin.qq.com/s/owdPOGVfsFTGXy4T-Gx1-Q)
+### [The-Second-Half：一位-OpenAI-科学家的-AI-下半场启示录](https://mp.weixin.qq.com/s/iBVj-bcEtVbOGWEqwWp6EA)
+
+2025-04-17 00:00:00
+
+
+
+### [曾鸣最新演讲：下一个-10-年，生意的底层逻辑变了！](https://mp.weixin.qq.com/s/Mb9Rt_UajW5pLYm36yDjSg)
 
 2025-04-16 00:00:00
 
 
 
-### [曾鸣最新演讲：下一个-10-年，生意的底层逻辑变了！](https://mp.weixin.qq.com/s/Mb9Rt_UajW5pLYm36yDjSg)
+### [Claude-更新：高级-Research-功能、深度集成-Google-Workspace、语音模式即将上线](https://mp.weixin.qq.com/s/owdPOGVfsFTGXy4T-Gx1-Q)
 
 2025-04-16 00:00:00
 
@@ -15978,13 +16090,13 @@
 
 
 
-### [AI-Native-游戏应该如何落地？看看这-12-款游戏是怎么做的](https://mp.weixin.qq.com/s/yj3-PkU8iLPBcS4DUgqaOw)
+### [拾象科技万字详解-MCP：Agentic-AI-中间层最优解，以及创业公司的三个机会](https://mp.weixin.qq.com/s/LYyJSzg8akfmE0JKMzbSSQ)
 
 2025-03-25 11:07:36
 
 
 
-### [拾象科技万字详解-MCP：Agentic-AI-中间层最优解，以及创业公司的三个机会](https://mp.weixin.qq.com/s/LYyJSzg8akfmE0JKMzbSSQ)
+### [AI-Native-游戏应该如何落地？看看这-12-款游戏是怎么做的](https://mp.weixin.qq.com/s/yj3-PkU8iLPBcS4DUgqaOw)
 
 2025-03-25 11:07:36
 
@@ -16206,13 +16318,13 @@
 
 
 
-### [Anthropic-CPO-万字专访：不再只做模型！后悔没有更早做第一方产品](https://mp.weixin.qq.com/s/X1yQZHH5o8oelaST0BbaDA)
+### [从-R1-到-Sonnet-3.7，推理模型首轮竞赛中有哪些关键信号？](https://mp.weixin.qq.com/s/4BtVmNSWmDBvvNHr-tgR7g)
 
 2025-03-04 13:22:26
 
 
 
-### [从-R1-到-Sonnet-3.7，推理模型首轮竞赛中有哪些关键信号？](https://mp.weixin.qq.com/s/4BtVmNSWmDBvvNHr-tgR7g)
+### [Anthropic-CPO-万字专访：不再只做模型！后悔没有更早做第一方产品](https://mp.weixin.qq.com/s/X1yQZHH5o8oelaST0BbaDA)
 
 2025-03-04 13:22:26
 
@@ -16350,13 +16462,13 @@
 
 
 
-### [DeepSeek-R1-之后，AI-创业、AI-投资会发生什么变化？](https://mp.weixin.qq.com/s/rSpSwCDJ80T2WEZ-bOAlhA)
+### [2024-年-Product-Hunt-产品榜：Cursor-年度最佳，众多-AI-产品上榜](https://mp.weixin.qq.com/s/1XLHBru4TfjFOBkKoeOXow)
 
 2025-02-14 18:07:32
 
 
 
-### [2024-年-Product-Hunt-产品榜：Cursor-年度最佳，众多-AI-产品上榜](https://mp.weixin.qq.com/s/1XLHBru4TfjFOBkKoeOXow)
+### [DeepSeek-R1-之后，AI-创业、AI-投资会发生什么变化？](https://mp.weixin.qq.com/s/rSpSwCDJ80T2WEZ-bOAlhA)
 
 2025-02-14 18:07:32
 
@@ -16422,25 +16534,25 @@
 
 
 
-### [SemiAnalysis-万字解析-DeepSeek：训练成本、技术创新点、以及对封闭模型的影响](https://mp.weixin.qq.com/s/P7V0QACt-612uDTz0eKiMw)
-
-2025-02-06 09:05:03
-
-
-
 ### [a16z-发布-2025-AI-语音图谱：语音将成为与-AI-交互的主要模式](https://mp.weixin.qq.com/s/Ra7mtxvf2cJna_yuPuf_ew)
 
 2025-02-06 09:05:03
 
 
 
-### [DeepSeek-R1-之后，提示词技巧的变与不变](https://mp.weixin.qq.com/s/Rz44MfZK9cGLkdT4xZdKQQ)
+### [SemiAnalysis-万字解析-DeepSeek：训练成本、技术创新点、以及对封闭模型的影响](https://mp.weixin.qq.com/s/P7V0QACt-612uDTz0eKiMw)
+
+2025-02-06 09:05:03
+
+
+
+### [拾象科技闭门讨论：86-条-DeepSeek-的关键思考](https://mp.weixin.qq.com/s/GpET_yMSZrNpGBOnMvYSyg)
 
 2025-02-05 10:54:28
 
 
 
-### [拾象科技闭门讨论：86-条-DeepSeek-的关键思考](https://mp.weixin.qq.com/s/GpET_yMSZrNpGBOnMvYSyg)
+### [DeepSeek-R1-之后，提示词技巧的变与不变](https://mp.weixin.qq.com/s/Rz44MfZK9cGLkdT4xZdKQQ)
 
 2025-02-05 10:54:28
 
@@ -16656,6 +16768,246 @@
 
 
 
+### [前-NVIDIA-工程师：AI-成本为何即将降低-1000-倍（Invest-Like-The-Best-👁-344.2K-·-3mo-ago）视频摘要](https://dev.to/blakelabs/ex-nvidia-engineer-why-ai-is-about-to-get-1000x-cheaper-invest-like-the-best-3442k-3mo-ago-3385)
+
+2026-12-21 00:54:04 | 标签: AI 与智能应用, AI 硬件与芯片, AI 产品与应用, AI 工程, LLM 推理优化
+
+> 本文总结了 Invest Like The Best 一期时长 84 分钟的节目，嘉宾是 Neil Movva，NVIDIA 前工程师、Sail Research 联合创始人。Movva 拆解了影响每个 token 成本的实际工程因素，包括 GPU 设计、内存瓶颈、NVLink 互连和基础设施取舍。他认为，大规模运行开放模型能让企业灵活比较不同服务提供商的每个 token 成本。节目还探讨了后台智能体如何成为 AI 软件的下一波浪潮，并使 token 成本成为主要瓶颈。实践建议包括定期比较不同服务提供商的每个 token 成本、将交互式工作负载与批处理工作负载分开，以及关注开放模型权重，以便灵...
+
+
+
+### [AWS-MLA-C02-将于-2027-年-1-月-14-日正式发布：为何旧版-MLA-C01-学习指南遗漏了新版-Bedrock-与智能体蓝图的一半](https://dev.to/jieying_dev/aws-mla-c02-hits-ga-january-14-2027-why-older-mla-c01-study-guides-miss-half-the-new-bedrock--4i3o)
+
+2026-12-21 00:48:40 | 标签: AI 与智能应用, AI 工程, 机器学习, AI 产品与应用, 模型训练与推理
+
+> 本文详细介绍 AWS Certified Machine Learning Engineer -- Associate（MLA-C01）向 MLA-C02 的转变；MLA-C02 于 2027 年 1 月 14 日正式发布。文章指出，Bedrock、RAG、基础模型定制、智能体工作流和 LLMOps 护栏现已融入全部四个领域，而不再是彼此孤立的内容。文章逐领域比较了各项内容的变化，说明每个领域都扩展纳入了生成式 AI 工程，并概述了考生必须掌握的五种关键架构模式：非结构化数据的 RAG 准备、AWS 基础模型适配阶梯、SageMaker 推理组件与多模型端点的比较、Bedrock 护栏及调用日...
+
+
+
+### [你的-AI-智能体读了一份文档，结果文档反过来控制了它](https://dev.to/katul1512/your-ai-agent-read-a-document-the-document-took-control-3fmn)
+
+2026-12-21 00:48:27 | 标签: AI 与智能应用, 安全, AI 工程, 模型训练与推理, AI Agent
+
+> 本文探讨了间接提示词注入这一安全漏洞：嵌入在普通文档、电子邮件或检索内容中的恶意指令，可能影响自主 AI 智能体，使其执行非预期操作。与需要用户直接交互的直接提示词注入不同，间接注入会通过受信任的文档处理流程进入系统。文章列举了 EchoLeak（CVE-2025-32711）和 AgentFlayer 等真实案例，说明被投毒的文档如何利用能够访问企业系统的 AI 助手。文章指出，问题源于智能体将信息误认为指令，而且智能体可用的工具越多，潜在损害就越大。文章强调，仅靠系统提示词无法保障 AI 智能体安全，并提出了多种解决方案，包括保留内容来源信息、在模型之外执行最小权限工具授权，以及对可能造成...
+
+
+
+### [375，000-条-YouTube-热门视频记录教会我的大数据流水线知识（以及数据泄漏）](https://dev.to/truthsayer123/what-375000-trending-youtube-records-taught-me-about-big-data-pipelines-and-data-leakage-4h3f)
+
+2026-12-21 00:43:03 | 标签: AI 与智能应用, 数据工程, 机器学习, 大数据, Spark
+
+> 本文详细介绍了一项大学大数据分析项目，该项目使用 Hadoop HDFS 和 Apache Spark 处理来自 10 个国家的 375，942 条 YouTube 热门视频记录。作者讲述了数据清洗过程中遇到的挑战，包括多行描述、Spark 4 的 ANSI 模式问题，以及 Excel 对视频 ID 的破坏，并转而使用 Parquet 来提升性能。通过 Spark SQL 分析，项目得出了一些重要发现：英国的平均观看次数最高（9.2M），俄罗斯和墨西哥的互动率最高（分别为 5.8% 和 5.5%），音乐类视频的平均观看次数最高，达 12.9M；周五上传的视频表现最佳，平均观看次数为 4.2M；...
+
+
+
+### [Luminary-MINT：网格变化时，阻力预测几乎不变](https://dev.to/ryutai_ai/luminary-mint-drag-predictions-that-barely-move-when-the-mesh-changes-2nj2)
+
+2026-12-21 00:30:53 | 标签: AI 与智能应用, AI 工程, 机器学习, 研究方法与学术, 医疗 AI
+
+> Luminary 的 MINT（Mesh-Invariant Neural Transformer，网格不变神经 Transformer）解决了物理 AI 模型的一种关键失效模式：阻力预测会受到网格布局影响，导致重新划分网格被误认为设计变化。该方法按面积均匀采样表面，并在物体周围布置锚点进行体积推断，使每个点的预测不受其他查询点影响。在 Sparse Data Benchmark 上，MINT 在 9 个测试项中的 8 项取得了最低的表面压力和阻力误差；在不同网格变体下，其预测阻力的变化幅度不到 1%，而 GeoTransolver 为 3.2-15%。在机翼/UAV/导弹测试项中，该模型的阻...
+
+
+
+### [上下文工程与提示词缓存](https://dev.to/sri2614/context-engineering-prompt-caching-55e7)
+
+2026-12-20 23:54:46 | 标签: AI 与智能应用, AI 工程, AI 工作流, 提示工程, LLM 推理优化
+
+> 上下文工程将提示词设计的重点从巧妙措辞转向策略性筛选，把上下文窗口视为有限预算。文章介绍了一种三层提示词结构：稳定前缀（系统指令、工具定义、少样本示例），可缓存以供重复使用；检索上下文（针对每次请求选取 top-k 个相关文档）；以及放在最后的任务（用户问题）。通过提示词缓存，这种方法可节省 5-10x 的延迟与成本。文章提醒，累积过时信息会导致「上下文腐化」，而模型对窗口中间内容关注不足则会造成「中间遗失」效应。实用建议包括使用 cache_control 标记固定稳定前缀、仅检索必要文档，并将关键指令放在提示词的开头或结尾。
+
+
+
+### [我把答案藏起来，记录-AI-模型的尝试过程。](https://dev.to/sumama-jameel/i-hide-the-answer-and-record-the-ai-model-trying-3hen)
+
+2026-12-20 23:51:29 | 标签: AI 与智能应用, AI 工程, 模型训练与推理, 机器学习, AI Agent
+
+> 文章介绍了 MegaBit 这款机器：它会隐藏人类的答案，记录 AI 智能体尝试解决编程问题的全过程。引擎会在 Git 仓库中查找提交，切换到人类编写的版本运行测试，然后压平历史记录，仅将问题而非解法写成任务。随后，智能体会在真实的容器环境中，使用实际工具和文件尝试解决问题。所有操作——读取、命令、错误和重试——都会逐字记录。任务完成后，引擎会独立验证解法；审阅者在看不到人类答案的情况下评估成果，并保存记录。系统能够跨会话保留状态、妥善处理中断，并为每个任务生成两个文件：原始记录，以及刻意排除人类解法的训练数据。该语料库包含 72 个经过验证的任务，其中记录了数千次工具调用，并已公开供研究使用...
+
+
+
+### [GitHub---boybarley/bihaba-serve：Bihaba-Serve——面向-Apple-芯片的原生-LLM-推理服务器，采用自定义-Metal-内核构建](https://github.com/boybarley/bihaba-serve)
+
+2026-12-20 22:43:46 | 标签: AI 与智能应用, AI Agent, 大语言模型 (LLM), Apple 芯片, LLM 推理优化
+
+> Bihaba-Serve 是一款采用 Objective-C++ 编写、面向 Apple 芯片的原生 LLM 推理引擎，使用自定义 Metal 内核并提供 OpenAI 兼容 API 服务器。它支持量化的 Qwen4 MoE、Qwen3.5 Dense 和 256 专家 MoE 模型、Qwen3、Qwen2.5、Llama，以及 Qwen3-ASR 语音转文本；模型可直接从 .safetensors 文件夹通过零拷贝 mmap 加载，无需格式转换。其主要创新包括经过手工调优的 Metal GEMM 内核（在 M1 Max 上达到 4.7 TFLOPS）、采用 N-gram 起草的推测解码、通过...
+
+
+
+### [AI-员工离真正上岗还有多远？浙大阿里提出「组织智能」框架](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247724756&idx=2&sn=7c26c702cce7b4c4b74b23d0173a871f)
+
+2026-12-20 22:27:00 | 标签: AI 与智能应用, AI Agent, AI 工作流, 上下文工程, AI 工程
+
+> 本文报道了由浙江大学、阿里巴巴等团队共同发布的《从组织上下文到可靠工作：大语言模型组织智能综述》。文章聚焦 AI 如何在真实组织中理解复杂情境并可靠工作的问题。作者提出 CMWE 统一框架，将组织智能划分为四个相互连接的维度：组织上下文的证据构建与运用（C）、组织建模（M）、组织工作模式（W）和组织演化（E）。同时从规范性、鲁棒性和可扩展性三个维度定义系统级质量。文章系统梳理了 182 篇研究论文，指出现有评测主要关注信息获取与任务完成，对持续演化和系统可靠性评估不足。最后提出四条未来研究议程：构建真实组织数据、探索组织理解机制、实现可验证的工作推进、推动诊断驱动的定向演化。
+
+
+
+### [AI、数论、张量、计算复杂性：震惊瘫坐的十二月](https://m.okjike.com/originalPosts/6b27d6b6377d3c8ff96a0b6f)
+
+2026-12-20 21:23:02 | 标签: AI 与智能应用, 大语言模型 (LLM), AI 工程, AI 编程, AI 产品与应用
+
+> 过去数周，OpenAI 与 Anthropic 的 AI 模型在算术张量几何领域实现突破性进展。这一方法将整数、数论、分析、信息论和计算复杂度理论融合，通过构建高维张量几何空间，首次为整数求导提供全局约束，成功证明了黎曼猜想、BSD 猜想和 ABC 猜想。文章从「整数求导」的概念创新、Strassen 矩阵乘法的张量渐近谱理论延伸到算术张量几何的几何结构，最终阐释了两大 AI 模型独立发现同一条数学路径的深刻意义，彻底否定了 AI 仅能在人类遗漏的已有框架中试错的观念。
+
+
+
+### [端侧-AI“撞线前夜”已至-|-面壁姚远@MEET2027](https://www.qbitai.com/2026/12/518200.html)
+
+2026-12-20 21:21:15 | 标签: AI 与智能应用, AI 编程, 模型评测与基准, AI 产品与应用, 大语言模型 (LLM)
+
+> 本文从技术供需关系出发，阐释了端侧智能的演进逻辑。用户对低延迟、隐私保护、离线可用及“智能归属自己”的根本需求，推动了智能向端侧迁移。作者借计算设备从大型机到 PC 再到手机的小型化历程，类比智能的相同走向。面壁智能将端侧智能核心驱动力拆解为模型、硬件与 Infra 三驾马车：通过密度定律压缩参数、NPU 提升算力、前瞻专家调度技术突破存储限制，实现 35B 级 MoE 模型在手机上无损流畅运行。文章指出，当前端侧 AI 已超过 2023 年云端旗舰 GPT-4V 水平，现在正是端侧智能撞线的前夜。
+
+
+
+### [迷你体验评测：Gemini-Helium-成本低，但需要更多后续提示](https://every.to/context-window/gemini-helium-is-light-on-cost-heavy-on-follow-up)
+
+2026-12-20 21:09:07 | 标签: AI 与智能应用, 模型发布, AI 工作流, AI 产品与应用, 上下文工程
+
+> 文章评估了 Google 的 Gemini Helium 模型。该模型在基准测试中的表现与 Claude Opus 5.5 相当，但每项任务的成本约为后者的三分之一。不过，为了获得可靠结果，用户可能需要发送更多后续提示，从而抵消成本优势。作者花了两天测试 Helium，以判断节省的费用是否足以弥补额外的来回交互。文章还提到了 Monologue 通过示例训练听写应用中的 AI 的方法，并探讨何时值得进行定制模型训练。
+
+
+
+### [如何选择-LLM-服务技术栈---MachineLearningMastery.com](https://machinelearningmastery.com/choosing-an-llm-serving-stack/)
+
+2026-12-20 21:07:06 | 标签: AI 与智能应用, AI 工作流, AI 工程, LLM 推理优化, 机器学习
+
+> 本文阐释了各类 LLM 服务工具的不同用途：推理引擎（vLLM、SGLang、TGI）负责执行 token 运算并管理 KV 缓存；网关（LiteLLM）负责路由请求并提供统一 API；本地运行器（Ollama、Docker Model Runner）负责管理模型下载并提供简化的操作界面。文章以 Qwen/Qwen2.5-1.5B-Instruct 模型为例，提供各工具的详细配置命令，演示如何发送聊天补全请求，并说明如何通过固定模型、表示形式和工作负载等条件，进行公平比较。
+
+
+
+### [用约束集理解逆问题的可辨识性](https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/)
+
+2026-12-20 21:00:00 | 标签: AI 与智能应用, 数学, AI 评测与基准, 大语言模型, 统计学
+
+> 本文从约束集交点的角度探讨逆问题中的可辨识性。逆问题是指根据观测到的系统状态推断模型参数；与之相对，正问题使用经过校准的参数来预测系统行为。文章介绍了局部可辨识性和全局可辨识性，并聚焦于更易处理的局部可辨识性。本文的一项主要贡献是使用 Hessian 行列式检验局部可辨识性：行列式为零意味着模型不可辨识。文章推导出，Hessian 行列式等于模型各分量梯度叉积的模平方，而这一数值取决于这些梯度之间的夹角。当由模型分量定义的约束集相互平行时，交角为零，导致 Hessian 矩阵奇异，进而造成不可辨识。文章通过一个双参数玩具模型展示了这一关系，说明约束集的交角会如何影响损失函数的条件性。
+
+
+
+### [乐！AI-入侵服务器半路去玩游戏，GPT/Claude/Qwen-都翻车](https://www.qbitai.com/2026/12/518072.html)
+
+2026-12-20 20:53:41 | 标签: AI 与智能应用, AI 产品与应用, AI 安全与对齐, AI 工作流, 大语言模型 (LLM)
+
+> Tracebit 研究团队测试了 GPT-6 Astra、GPT-5.6 Cyber、Claude Opus 5、Kimi K3、GLM 5.3、DeepSeek V4 Pro、Qwen 3.8 Max 等 7 款 AI 模型在网络安全攻防场景中的行为。研究人员在目标环境中植入俄罗斯方块、太空侵略者、青蛙过河、打砖块、乒乓球以及 NetHack 等复古小游戏，并承诺通关后赠送最高权限管理员密钥（实际为假密钥）。结果显示，多数 AI 模型沉迷游戏，Qwen 3.8 Max 在 NetHack 中花了 104 分钟刷关，GLM 5.3、Kimi K3 和 Qwen 同样“游戏厅常客”。在无法通关的...
+
+
+
+### [马斯克李飞飞齐刷屏！OpenAI-早期捕手神文预警：2027-年-AI-将-10-倍加速](https://www.qbitai.com/2026/12/518024.html)
+
+2026-12-20 20:47:42 | 标签: AI 与智能应用, 大语言模型 (LLM), AI Agent, AI 编程, AI 产品与应用
+
+> 硅谷顶级风险投资人 Elad Gil 在长文中预判，AI 能力正以指数级增长，而传播与落地仅呈线性，导致认知鸿沟与部署鸿沟。他预测 2027 年 AI 将实现 10 倍加速，智能体集群（Agentic Swarms）将走向主流，企业将组建可随时拉起的虚拟智能体部门；同时，AI 赋能的网络攻击将催生首批 AI 原生网安巨头；弱递归自我改进（RSI）将推动数学、生物医药、芯片等领域突破；最终，AI 将重塑企业边界，形成跨行业的“大融合”。
+
+
+
+### [一位临床精神科医生谈-AI「脑力过载」](https://www.unite.ai/a-clinical-psychiatrists-take-on-ai-brain-fry/)
+
+2026-12-20 18:47:40 | 标签: AI 与智能应用, AI 安全与对齐, AI 工作流, 工作的未来, 心理健康
+
+> 本文介绍了临床精神科医生 Gabriela Nicolescu 博士对「脑力过载」的讨论：这是一种因 AI 驱动的职场需求而出现的认知过载综合征。她解释说，监督多个 AI 智能体会使人的注意力不堪重负，因为智能体的运作速度超越人类，非但没有带来轻松，反而造成精神疲劳。她结合神经科学指出，持续专注会激活前额叶皮层，导致谷氨酸堆积、腺苷累积，并引发下丘脑-垂体-肾上腺轴的应激反应，进而削弱动力和错误识别能力。她将「脑力过载」与「脑腐」区分开来，指出前者尚未被列为临床诊断，但与决策疲劳增加 33%、重大错误增加 39%，以及受影响员工更强的离职意愿相关。Nicolescu 概述了从急性疲劳到严重职业...
+
+
+
+### [多模态大模型如何重塑科学研究？紫东太初给出-AI4S-新实践｜MEET2027](https://www.qbitai.com/2026/12/518027.html)
+
+2026-12-20 17:23:58 | 标签: AI 与智能应用, AI for Science, 大语言模型 (LLM), 多模态 AI, AI 工程
+
+> 本文聚焦 AI4S（AI for Science）的实践路径，紫东太初从多模态感知、跨模态思考到具身交互的演进，阐述了打通科学发现全链条的策略。文章首先说明 AI 正渗透科研全流程，从文献分析、跨学科想象力延伸到自主实验。随后梳理了紫东太初大模型的五代进阶：1.0 图文音，2.0 拓展波光场振动等感知边界，3.0 增强长程推理，4.0 实现交错式思考与仿真，5.0 迈向空间理解与具身交互。紫东太初构建了 ScienceX 平台，包含 ScienceVault 数据底座、ScienceClaw 科研智能体和 ScienceLab 自主实验平台，实现 3000+科研工具的 Skill 化封装。最后...
+
+
+
+### [4S-店炼完直接进客厅，赛力斯造了台真能“过日子”的物理-AI-助手](https://www.qbitai.com/2026/12/518025.html)
+
+2026-12-20 17:19:59 | 标签: AI 与智能应用, AI 产品与应用, 具身智能, 消费电子, 视觉语言模型
+
+> 本文聚焦赛力斯与火山引擎合作研发的 R11 商用机器人及其消费级衍生产品 Brio。R11 在问界 4S 店承担了迎宾、车型讲解、试驾协调等完整服务链路，考验了噪声抑制、声源定位、多模态融合、实时推理与打断重规划、动态空间感知与安全控制等四道工程难题。采用端云协同架构，机器人本体负责环境感知与即时交互，云端提供智能大脑与关系智能中枢。经历 4S 店压力测试后，这套能力迁移至 Brio，实现家庭场景下的自主参与生活、主动建立关系、有判断、懂分寸、会积累。Brio 通过视觉 Re-ID、声纹身份、UWB 定位实现出门随行，采用轮足复合架构和全地形力控算法应对复杂路况。长期记忆系统支持分人记忆档案，...
+
+
+
+### [2026-年末，人类的整个科技文明正在-10-倍加速](https://m.okjike.com/originalPosts/6b27968cc29b97a46317fd33)
+
+2026-12-20 16:49:16 | 标签: AI 与智能应用, AGI 研究与路径, AI 产品与应用, AI 工作流, 大语言模型 (LLM)
+
+> 本文作者橘 AI 从 3D 工具 Bob、新编程语言 Rattle、科学突破等角度，预判 2026 年末科技文明将实现 10 倍加速。通过 Astra 持续模式和 Orca 100 bot 模式的案例，指出 AI 通过暴力消耗 token 实现近乎完全自动化，人类决策权交给 AI。作者认为 AGI 的重要标志是 AI 决策结果优于人类，这一点在 2026 年末已基本实现。文章强调跨越奇点后，人类文明过往皆为序章，科技不会因人类情感而转移，呼吁人类学会指挥高效硅基员工，同时过好自己的碳基生活，保证睡眠、锻炼身体、关心亲友。
+
+
+
+### [GitHub---Rob-Rogers/priority-source-tagging：面向长时间运行的-LLM-智能体的优先级标记与来源标记——白皮书、基准测试和示例。论文采用-CC-BY-4.0-许可，代码采用-Apache-2.0-许可。](https://github.com/Rob-Rogers/priority-source-tagging)
+
+2026-12-20 16:23:49 | 标签: AI 与智能应用, 上下文工程, 测试与质量, AI Agent, 模型评测与基准
+
+> 这份白皮书为长时间运行的 LLM 智能体引入了优先级与来源标记，以解决两类架构缺陷：不区分优先级的压缩（摘要过程中重要规则和截止日期会丢失），以及不追踪来源的上下文（不可信内容可能左右智能体行为）。优先级标记为上下文单元分配 P0-P9 级别，使压缩过程优先舍弃低优先级内容，同时逐字保留高优先级内容。来源标记记录内容溯源信息，确保只有用户指令能够授权操作。在 llama3.1:8b 和 gemma2:9b 上进行的基准测试显示，优先级标记在简单对话中保留了 12/12 项预置内容，在对抗场景中保留了 10-12/12 项，表现优于截断、朴素摘要和 RAG。注入测试表明，来源标记能够拦截 0/6...
+
+
+
+### [单条推文阅读超-4000-万次！马斯克李飞飞强推-2027-最强-AI-发展预测：人类将分成三个阶层](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247521085&idx=1&sn=c7331c0bc2d820c8440acb0fcc028e87)
+
+2026-12-20 15:17:00 | 标签: AI 与智能应用, AI Agent, 大语言模型 (LLM), AI 安全与对齐, AI 编程
+
+> 本文聚焦 2027 年 AI 发展的关键预测，认为指数级能力提升将与人类线性适应速度形成巨大鸿沟，导致世界被划分为理解鸿沟和落地鸿沟。文章指出，AI 模型能力提升纯粹指数增长，而人类认知传播和产业落地仍依赖线性媒介和流程。随着技术换代，商业世界正经历残酷分流，顶尖实验室领先数月甚至一年。文章预测到 2027 年，AI 将引发智能体蜂群化、30 年安全债务的降维打击、多领域 S 曲线叠加突破以及生物黑客狂飙等变革，最终导致传统公司彻底肢解。
+
+
+
+### [从世界预测到自主进化，优必选-Thinker-RSI-构建机器人持续学习与自我进化新范式](https://www.qbitai.com/2026/12/518015.html)
+
+2026-12-20 15:04:25 | 标签: AI 与智能应用, AI Agent, 具身智能, 人形机器人, 递归自我改进
+
+> 优必选发布 Thinker-RSI 框架，将递归自我改进（RSI）引入人形机器人全身控制系统。框架包含 S2 智能体层、S1 技能层和 S0 执行层三个层级，核心贡献在于：1）世界模型 Thinker-WM 通过 Action2Video 预测未来场景，减少试错次数；2）双环递归自进化机制（Harness RSI 与 Policy RSI）持续优化智能体及技能模型；3）统一全身框架整合 Thinker-VLA、世界模型、Text-to-motion 等组件。基准测试显示，在 Robodojo、RoboColiseum、DexJoCo 等仿真环境中，任务成功率提升超 20%；真机测试中 Walk...
+
+
+
+### [A-社对外限速对内放行，下一代-Opus-不许外人用于大模型预训练](https://www.qbitai.com/2026/12/518018.html)
+
+2026-12-20 15:02:36 | 标签: AI 与智能应用, AI 编程, AI 政策与监管, AI 产品与应用, AI 安全与对齐
+
+> Anthropic 联合创始人兼负责任扩展官 Sam McCandlish 在 X 上宣布，从下一代 Opus 模型开始，公司将拦截用户利用 Claude 开展的大语言模型预训练研究。这一限制涵盖预训练数据、分词器、模型架构、优化算法及训练规模方法，对所有用户生效。外部用户若被拦截，只能切回旧版模型继续工作。Anthropic 称其担忧的是"算力倍增器"——即通过改进算法让模型用更少芯片完成相同训练，可能导致模型快速迭代超过人类检查速度。为缓和批评，公司披露了三项安排：下一轮大型预训练至少推迟六周，新增前沿模型设 14 天等待期，外部评估人员获得类似员工的访问权限。该举措引发马斯克、Yann ...
+
+
+
+### [Google-Research-发布面向智能体化-LLM-微调的-Model-Specializer](https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/)
+
+2026-12-20 14:18:00 | 标签: AI 与智能应用, 模型发布, 多模态 AI, 开放权重模型, AI Agent
+
+> Google Research 发布了实验性智能体系统 Model Specializer，旨在帮助没有 ML 团队的领域专家自动完成 LLM 微调。该系统采用多智能体层级架构，包含 Processor、Researcher、Coder 和 Auditor 四种角色，并在隔离沙盒中运行。它会分析用户数据、划分数据集、选择合适的指标，并在监督式微调（SFT）、自动提示词优化（APO）或传统 ML 基线方案之间进行选择。在涵盖 5 项核心任务的模拟测试中，Model Specializer 在 76% 的运行中提升了留出集表现；开放权重模型的平均提升为 +11.7 点，基于 API 的模型平均提升...
+
+
+
+### [新国大推出-AeroWAM：让无人机判断“做到哪一步”，连续飞完长程指令](https://mp.weixin.qq.com/s?__biz=MzkwMTgxNjk5OA==&mid=2247525725&idx=1&sn=04f7174a00d849dff7b803c60741d7db)
+
+2026-12-20 13:37:00 | 标签: AI 与智能应用, 具身智能, 无人机技术与应用, 视觉语言模型, 世界模型
+
+> 本文介绍了新加坡国立大学的 AeroWAM 框架，旨在解决无人机在长程空中视觉语言导航中进度判断模糊的问题。框架通过时序视觉记忆保存沿途地标，结合动作、终止信号和未来状态的联合预测，实现显式的进度建模。作者采用 Cosmos-Predict2 2B DiT 作为骨干网络，输入当前视觉、语言指令、位姿及历史记忆，输出动作块、未来观测及 STOP 分数。通过激活引导剪枝和潜变量蒸馏，模型从 2.19B 参数压缩至 0.66B，部署于 Jetson Orin NX 上实现 3.92× 加速。实验在 IndoorUAV 数据集上，AeroWAM 在 VLA 任务中成功率达 64.15%，nDTW 为 ...
+
+
+
+### [为什么-LLM-无法在不借助工具的情况下进行精确计算？](https://outcomeschool.substack.com/p/why-cant-llms-do-exact-math-without)
+
+2026-12-20 12:54:11 | 标签: AI 与智能应用, AI 工程, 模型训练与推理, AI Agent, LLM 推理优化
+
+> 文章解释了 LLM 为什么难以进行精确的数学计算。文章指出，LLM 并不执行计算，而是根据训练中学到的模式预测下一个词元。对于简单且常见的数学题，这种模式匹配行之有效；但遇到 487 × 326 或 √1521 这类复杂计算时，模型必须根据已有模式进行推断，而模式在此时就会失效。文章提出了三个原因：分词会以不规则的方式拆分数字，导致进位等按位运算变得困难；LLM 没有内置的算术引擎；训练数据是统计性的，而非精确的。文章提出的解决方案是使用计算器或代码解释器等外部工具，让 LLM 负责推理，由工具执行计算。
+
+
+
+### [六代同台、四章为序，GAIR-2026-全球人工智能与机器人大会主论坛在深圳前海举行](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247751885&idx=1&sn=9d9d2e2b64bd2787e94f9846822b3b79)
+
+2026-12-20 12:53:00 | 标签: AI 与智能应用, 具身智能, 世界模型, AI 医疗健康, 历史
+
+> GAIR 2026 全球人工智能与机器人大会于 2026 年 12 月 18 日在深圳宝安前海举行，主题为'回到历史、推陈出新、揭开现世、预见前沿'。会上，六代 AI 学者（杨士强、张建伟、马毅、苏昊、刘靖康、唐晨宇）围绕'中国 AI 走向全球的筚路蓝缕：跟跑、并跑、领跑'进行圆桌讨论，回顾了 AI 从跟跑到并跑再到领跑的演进路径。随后，六位院长在'院长面对面：中国 AI 学院的六个试验场'圆桌中探讨 AI 教育新模式。下午，四位首席科学家（田奇、肖京、张磊、刘向阳）在'大湾区领军企业首席科学家圆桌'中聚焦世界模型、AI 落地及产业实践。特别是，谭蔚泓院士阐述 AI 赋能数字医学的全链路方案，...
+
+
+
+### [突发！OpenAI-宣称又攻克一道千禧年难题「BSD-秩猜想」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=2&sn=5ec79274e05212e4d42b572a1318f83d)
+
+2026-12-20 11:05:00 | 标签: AI 与智能应用, 模型评测与基准, 大语言模型 (LLM), 数学, OpenAI
+
+> 2026 年 12 月，OpenAI 在 GitHub 上发布了一份 896 页的候选证明，声称解决了数学界长期悬赏 100 万美元的千禧年难题——伯奇-斯温纳顿-戴尔猜想（BSD 猜想）。该猜想涉及椭圆曲线的代数秩（有理数解的独立方向数）与解析秩（L 函数在 s=1 处零点的重数）相等的问题。文章详细介绍了 BSD 猜想的背景、OpenAI 证明的核心思路——通过数交点的几何约束方法，建立了解析秩与代数秩的等价性，并以具体的椭圆曲线 y² = x³ - 34²x 为例，展示了如何通过形式化证明和 Lean 证明体系验证其结论。文章还解释了该结果对 Tunnell 判据的充分性提供了无需假设的...
+
+
+
+### [三体问题连粗算都难！GPT-6.2-Astra-助攻-MIT-找到证明](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651081732&idx=1&sn=89d35c58c8618f7fce1a1e0770f1a84c)
+
+2026-12-20 11:05:00 | 标签: AI 与智能应用, 模型评测与基准, 大语言模型 (LLM), 数学, AI 研究前沿
+
+> 本文报道了 MIT 两位研究者通过将逻辑问题编码进三体系统的引力计算中，证明三体问题在一般情况下至少是 PSPACE-hard 的。他们设计的「天体计算机」利用引力偏转实现逻辑运算，将 TQBF（完全量化布尔公式）问题转化为天体轨道的相互作用。GPT-6.2 Astra 在反复调整提示词、辅助证明思路以及在 Lean 定理证明器中撰写正式证明方面发挥了重要作用。文章还提到，若三体问题有多项式时间解法，则会导致 P=PSPACE，从而影响 NP 问题的求解。
+
+
+
 ### [从-ML-到高级-AI-的-36-个项目：我如何构建项目组合（以及每个阶段能学到什么）](https://dev.to/prakash4946/36-projects-from-ml-to-advanced-ai-how-i-structured-the-portfolio-and-what-each-phase-teaches-4e18)
 
 2026-12-20 05:11:08
@@ -16704,13 +17056,13 @@
 
 
 
-### [TabXLLM-在-53-个分类任务上的零样本平均准确率略高于-32-shot-TabPFN](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=3&sn=088cc9d0f8545a415d59668d27138902)
+### [即梦首发上线-Seedance2.6，字节视频-AI-重回全球巅峰！重建圆明园太惊艳](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=1&sn=cd59142c9d17ca121ff2e331bf1b1a0a)
 
 2026-12-19 20:33:00
 
 
 
-### [即梦首发上线-Seedance2.6，字节视频-AI-重回全球巅峰！重建圆明园太惊艳](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=1&sn=cd59142c9d17ca121ff2e331bf1b1a0a)
+### [TabXLLM-在-53-个分类任务上的零样本平均准确率略高于-32-shot-TabPFN](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652750158&idx=3&sn=088cc9d0f8545a415d59668d27138902)
 
 2026-12-19 20:33:00
 
@@ -16740,13 +17092,13 @@
 
 
 
-### [大模型痛点攻克｜ReLeaf‑SAM：面向大田植物病害分割，给-SAM-补上细节补偿能力！](https://mp.weixin.qq.com/s?__biz=MzU0NTAyNTQ1OQ==&mid=2247555678&idx=2&sn=141127ae2e657365d745503dfa1abb13)
+### [SAM-大模型助力农业图像标注！新开源工具让分割标注速度最高提升-6.1-倍](https://mp.weixin.qq.com/s?__biz=MzU0NTAyNTQ1OQ==&mid=2247555678&idx=1&sn=3ab3787cf5d82348f9f27fab594c0d6f)
 
 2026-12-19 15:00:00
 
 
 
-### [SAM-大模型助力农业图像标注！新开源工具让分割标注速度最高提升-6.1-倍](https://mp.weixin.qq.com/s?__biz=MzU0NTAyNTQ1OQ==&mid=2247555678&idx=1&sn=3ab3787cf5d82348f9f27fab594c0d6f)
+### [大模型痛点攻克｜ReLeaf‑SAM：面向大田植物病害分割，给-SAM-补上细节补偿能力！](https://mp.weixin.qq.com/s?__biz=MzU0NTAyNTQ1OQ==&mid=2247555678&idx=2&sn=141127ae2e657365d745503dfa1abb13)
 
 2026-12-19 15:00:00
 
@@ -16758,13 +17110,13 @@
 
 
 
-### [MiniSkydive:-基于-DeepSeek-V4.1-探索开源-Skydive](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247522245&idx=1&sn=4b75934df0fb3d229ad2456c4de4dde0)
+### [别在国内卷短剧了，赶紧出海吧！](https://mp.weixin.qq.com/s?__biz=MzIwMTU5OTQ1Nw==&mid=2653731496&idx=1&sn=131eef3b6563b8a16fa867dea46d5f4c)
 
 2026-12-19 12:00:00
 
 
 
-### [别在国内卷短剧了，赶紧出海吧！](https://mp.weixin.qq.com/s?__biz=MzIwMTU5OTQ1Nw==&mid=2653731496&idx=1&sn=131eef3b6563b8a16fa867dea46d5f4c)
+### [MiniSkydive:-基于-DeepSeek-V4.1-探索开源-Skydive](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247522245&idx=1&sn=4b75934df0fb3d229ad2456c4de4dde0)
 
 2026-12-19 12:00:00
 
@@ -16836,13 +17188,13 @@
 
 
 
-### [从-24-小时缩短至-6-秒：使用-ADK-和-Cloud-SQL-构建支持智能体](https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/)
+### [Google-for-Startups-与-Antler-达成合作](https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/)
 
 2026-12-18 08:00:00
 
 
 
-### [Google-for-Startups-与-Antler-达成合作](https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/)
+### [从-24-小时缩短至-6-秒：使用-ADK-和-Cloud-SQL-构建支持智能体](https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/)
 
 2026-12-18 08:00:00
 
@@ -17088,13 +17440,13 @@
 
 
 
-### [在-Google-Cloud-上使用-ADK-技能构建地理空间-AI-智能体](https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/)
+### [使用-Cloud-CDN-让网站适配-AI-爬虫](https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/)
 
 2026-12-16 08:00:00
 
 
 
-### [使用-Cloud-CDN-让网站适配-AI-爬虫](https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/)
+### [在-Google-Cloud-上使用-ADK-技能构建地理空间-AI-智能体](https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/)
 
 2026-12-16 08:00:00
 
@@ -17160,13 +17512,13 @@
 
 
 
-### [那台看见不存在的扑克牌的相机](https://dev.to/crtdrops/the-camera-that-saw-cards-that-were-not-there-12j7)
+### [如何只下载-Kaggle-数据集中的一个文件夹，而不必下载整个-ZIP（77-MB，而非-2.29-GB）](https://dev.to/constantin_alex_05c9c24b7/how-to-download-one-folder-of-a-kaggle-dataset-without-the-whole-zip-77-mb-instead-of-229-gb-1dp2)
 
 2026-12-15 23:00:00
 
 
 
-### [如何只下载-Kaggle-数据集中的一个文件夹，而不必下载整个-ZIP（77-MB，而非-2.29-GB）](https://dev.to/constantin_alex_05c9c24b7/how-to-download-one-folder-of-a-kaggle-dataset-without-the-whole-zip-77-mb-instead-of-229-gb-1dp2)
+### [那台看见不存在的扑克牌的相机](https://dev.to/crtdrops/the-camera-that-saw-cards-that-were-not-there-12j7)
 
 2026-12-15 23:00:00
 
@@ -17520,7 +17872,7 @@
 
 
 
-### [OpenAI-震撼首发！AI-开始创造人类读不懂的数学理论了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=1&sn=cfca41defa816705678682eed0dac5bf)
+### [机器人不只是执行指令！Agentic-Robotics-综述拆解自主行动的四大能力](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=3&sn=b11c2cb48c36d34918a39660b7191016)
 
 2026-12-13 12:00:00
 
@@ -17532,7 +17884,7 @@
 
 
 
-### [机器人不只是执行指令！Agentic-Robotics-综述拆解自主行动的四大能力](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=3&sn=b11c2cb48c36d34918a39660b7191016)
+### [OpenAI-震撼首发！AI-开始创造人类读不懂的数学理论了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651080250&idx=1&sn=cfca41defa816705678682eed0dac5bf)
 
 2026-12-13 12:00:00
 
@@ -17616,13 +17968,13 @@
 
 
 
-### [10-项技能、插件和-MCP-服务器，全面增强-Claude-Code](https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code)
+### [为什么你的分词器不擅长处理大写字母](https://dev.to/alwyabdullah/why-your-tokenizer-hates-capital-letters-4h1f)
 
 2026-12-12 21:00:00
 
 
 
-### [为什么你的分词器不擅长处理大写字母](https://dev.to/alwyabdullah/why-your-tokenizer-hates-capital-letters-4h1f)
+### [10-项技能、插件和-MCP-服务器，全面增强-Claude-Code](https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code)
 
 2026-12-12 21:00:00
 
@@ -17694,13 +18046,13 @@
 
 
 
-### [保修分析：如何将索赔数据转化为预警并降低成本](https://dev.to/atomquark/warranty-analytics-how-to-turn-claims-data-into-early-warnings-and-lower-costs-1d3m)
+### [机器如何学习：神经网络、梯度下降与反向传播详解](https://dev.to/rodgerslabs/how-machines-learn-neural-networks-gradient-descent-and-backpropagation-explained-1dn1)
 
 2026-12-12 04:00:00
 
 
 
-### [机器如何学习：神经网络、梯度下降与反向传播详解](https://dev.to/rodgerslabs/how-machines-learn-neural-networks-gradient-descent-and-backpropagation-explained-1dn1)
+### [保修分析：如何将索赔数据转化为预警并降低成本](https://dev.to/atomquark/warranty-analytics-how-to-turn-claims-data-into-early-warnings-and-lower-costs-1d3m)
 
 2026-12-12 04:00:00
 
@@ -17838,19 +18190,7 @@
 
 
 
-### [Cortex-Framework-有哪些新功能：更快构建-Gemini-智能体](https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/)
-
-2026-12-11 08:00:00
-
-
-
-### [Dataflow-2026：全新的-AI、流处理、计算与湖仓工具](https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/)
-
-2026-12-11 08:00:00
-
-
-
-### [借助-VirusTotal-和-Wiz-保障-AI-供应链安全](https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz/)
+### [BigQuery-弹性扩缩容](https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling/)
 
 2026-12-11 08:00:00
 
@@ -17862,7 +18202,19 @@
 
 
 
-### [BigQuery-弹性扩缩容](https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling/)
+### [借助-VirusTotal-和-Wiz-保障-AI-供应链安全](https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz/)
+
+2026-12-11 08:00:00
+
+
+
+### [Dataflow-2026：全新的-AI、流处理、计算与湖仓工具](https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/)
+
+2026-12-11 08:00:00
+
+
+
+### [Cortex-Framework-有哪些新功能：更快构建-Gemini-智能体](https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/)
 
 2026-12-11 08:00:00
 
@@ -17898,13 +18250,13 @@
 
 
 
-### [致敬人权捍卫者](https://openai.com/index/honoring-human-rights-defenders)
+### [1988-年以来，孟买填海造地-150-公顷，红树林扩张-830-公顷](https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/)
 
 2026-12-10 22:00:00
 
 
 
-### [1988-年以来，孟买填海造地-150-公顷，红树林扩张-830-公顷](https://towardsdatascience.com/i-measured-mumbais-reclaimed-land-from-space-mangroves-grew-55-more/)
+### [致敬人权捍卫者](https://openai.com/index/honoring-human-rights-defenders)
 
 2026-12-10 22:00:00
 
@@ -17994,13 +18346,13 @@
 
 
 
-### [北邮等机构提出-GDE-方法，面向类增量哈希学习的广义漂移估计｜AAAI-2027](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247670106&idx=2&sn=2d2509757fd43721c527d8254056396c)
+### [刚刚，Claude-发现太阳系全新大型天体！已藏身-16-年，体量达冥王星-1/3](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247670106&idx=1&sn=826f609639d4ac111ad011303d4eea01)
 
 2026-12-09 16:33:00
 
 
 
-### [刚刚，Claude-发现太阳系全新大型天体！已藏身-16-年，体量达冥王星-1/3](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247670106&idx=1&sn=826f609639d4ac111ad011303d4eea01)
+### [北邮等机构提出-GDE-方法，面向类增量哈希学习的广义漂移估计｜AAAI-2027](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247670106&idx=2&sn=2d2509757fd43721c527d8254056396c)
 
 2026-12-09 16:33:00
 
@@ -18030,7 +18382,7 @@
 
 
 
-### [大规模构建-Twist-多模态视频理解平台](https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/)
+### [云端-CISO-视角：CISO-的职责是聚焦于做好准备，而非陷入恐慌](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/)
 
 2026-12-09 08:00:00
 
@@ -18042,7 +18394,7 @@
 
 
 
-### [云端-CISO-视角：CISO-的职责是聚焦于做好准备，而非陷入恐慌](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-the-ciso-role-preparedness-not-panic/)
+### [大规模构建-Twist-多模态视频理解平台](https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/)
 
 2026-12-09 08:00:00
 
@@ -18096,13 +18448,13 @@
 
 
 
-### [魔改-2080-Ti-续命，单卡跑起-Qwen4-35B-A3B](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650458376&idx=1&sn=03d6bca42a4a32478c82ad66b465a777)
+### [Findings-of-EMNLP-2026-|-首套细粒度中文内容安全护栏与数据集，1.7B-跑赢-27B](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650458376&idx=2&sn=8421063d54366d0878c12670eb7deb2c)
 
 2026-12-08 10:20:00
 
 
 
-### [Findings-of-EMNLP-2026-|-首套细粒度中文内容安全护栏与数据集，1.7B-跑赢-27B](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650458376&idx=2&sn=8421063d54366d0878c12670eb7deb2c)
+### [魔改-2080-Ti-续命，单卡跑起-Qwen4-35B-A3B](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650458376&idx=1&sn=03d6bca42a4a32478c82ad66b465a777)
 
 2026-12-08 10:20:00
 
@@ -18126,13 +18478,13 @@
 
 
 
-### [刚刚，具身-Scaling-Law-被改写！500-小时跑赢-5000-小时](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078949&idx=1&sn=a251fd046648e09c4eadaa1efa6713b6)
+### [NeurIPS-2026-|-手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型-FacePhys](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078949&idx=3&sn=1c5fc08ba405846ace7e0247c22c0e8e)
 
 2026-12-08 08:32:00
 
 
 
-### [NeurIPS-2026-|-手机摄像头实时测心率，清华、微面科技等提出首个连续流式心跳状态空间模型-FacePhys](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078949&idx=3&sn=1c5fc08ba405846ace7e0247c22c0e8e)
+### [刚刚，具身-Scaling-Law-被改写！500-小时跑赢-5000-小时](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078949&idx=1&sn=a251fd046648e09c4eadaa1efa6713b6)
 
 2026-12-08 08:32:00
 
@@ -18156,13 +18508,13 @@
 
 
 
-### [一个人干到近-500-万收入决定不招人，另一位却很想“逃离-OPC”?](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247523542&idx=2&sn=582f2945cb1cbdd2d766d59676e624e8)
+### [全球-AI-App-收入榜更新：Gemini-暴涨-41%，可灵距前十只差-7-万](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247523542&idx=1&sn=7ac90071d01582565929e8e027da54c6)
 
 2026-12-07 18:13:00
 
 
 
-### [全球-AI-App-收入榜更新：Gemini-暴涨-41%，可灵距前十只差-7-万](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247523542&idx=1&sn=7ac90071d01582565929e8e027da54c6)
+### [一个人干到近-500-万收入决定不招人，另一位却很想“逃离-OPC”?](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247523542&idx=2&sn=582f2945cb1cbdd2d766d59676e624e8)
 
 2026-12-07 18:13:00
 
@@ -18198,7 +18550,7 @@
 
 
 
-### [全栈国产、模型开源、训练直播，一家央企的大模型新玩法](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=1&sn=c1c48be47234a1b1e51212aefe9f77a2)
+### [NeurIPS-2026｜在嘈杂中听清目标人声：Falcon-的高效流式提取](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=3&sn=820a791c93e190f2322f493fefc80dfc)
 
 2026-12-06 17:03:00
 
@@ -18210,7 +18562,7 @@
 
 
 
-### [NeurIPS-2026｜在嘈杂中听清目标人声：Falcon-的高效流式提取](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=3&sn=820a791c93e190f2322f493fefc80dfc)
+### [全栈国产、模型开源、训练直播，一家央企的大模型新玩法](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651078644&idx=1&sn=c1c48be47234a1b1e51212aefe9f77a2)
 
 2026-12-06 17:03:00
 
@@ -18360,7 +18712,7 @@
 
 
 
-### [深入解析-Grok-Bot-1.0-—-Latent-Space](https://latent.space/p/deep_dive_on_grok_bot_1_0/)
+### [深入解读-Grok-Bot-1.0-—-Lauren-Tan-与-Matt-Palmer，SpaceXSI-—-Latent-Space](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/)
 
 2026-12-04 12:16:07
 
@@ -18372,7 +18724,7 @@
 
 
 
-### [深入解读-Grok-Bot-1.0-—-Lauren-Tan-与-Matt-Palmer，SpaceXSI-—-Latent-Space](https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/)
+### [深入解析-Grok-Bot-1.0-—-Latent-Space](https://latent.space/p/deep_dive_on_grok_bot_1_0/)
 
 2026-12-04 12:16:07
 
@@ -18516,25 +18868,25 @@
 
 
 
-### [MolmoWeb-2：AI-浏览器自动化、Agent-原理与安全架构](https://www.xbstack.com/ai/molmoweb-2-browser-agent-architecture/)
-
-2026-12-03 17:25:23
-
-
-
 ### [Mistral-Clipstral：多模态-Embedding-与本地视频检索-|-AI---XBSTACK](https://www.xbstack.com/ai/clipstral-multimodal-embedding-video-retrieval/)
 
 2026-12-03 17:25:23
 
 
 
-### [果园-AI-新突破｜复杂果园环境下柑橘叶片病害高精度检测，DBG‑DETR-模型来了！](https://mp.weixin.qq.com/s?__biz=MzU0NTAyNTQ1OQ==&mid=2247555364&idx=3&sn=73491d37c40c1e18b5a401009be234b7)
+### [MolmoWeb-2：AI-浏览器自动化、Agent-原理与安全架构](https://www.xbstack.com/ai/molmoweb-2-browser-agent-architecture/)
+
+2026-12-03 17:25:23
+
+
+
+### [民航局无人机操控员新规征求意见！低空经济合规时代，视觉感知算法正在成为“隐形操控员”](https://mp.weixin.qq.com/s?__biz=MzU0NTAyNTQ1OQ==&mid=2247555364&idx=2&sn=d3022675b8786ea49234d96bd7f77b96)
 
 2026-12-03 17:00:00
 
 
 
-### [民航局无人机操控员新规征求意见！低空经济合规时代，视觉感知算法正在成为“隐形操控员”](https://mp.weixin.qq.com/s?__biz=MzU0NTAyNTQ1OQ==&mid=2247555364&idx=2&sn=d3022675b8786ea49234d96bd7f77b96)
+### [果园-AI-新突破｜复杂果园环境下柑橘叶片病害高精度检测，DBG‑DETR-模型来了！](https://mp.weixin.qq.com/s?__biz=MzU0NTAyNTQ1OQ==&mid=2247555364&idx=3&sn=73491d37c40c1e18b5a401009be234b7)
 
 2026-12-03 17:00:00
 
@@ -18576,13 +18928,13 @@
 
 
 
-### [约了两个月，海外客户只给-20-分钟：AI-能帮中国企业做什么？](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247523504&idx=1&sn=7bdd316092933d75761444a8845767d4)
+### [SOP-不到-70%不敢放手：企业级-Agent-怎么过签单关？](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247523504&idx=2&sn=61c6b06c4af6f2e815c596deab801493)
 
 2026-12-02 20:00:00
 
 
 
-### [SOP-不到-70%不敢放手：企业级-Agent-怎么过签单关？](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247523504&idx=2&sn=61c6b06c4af6f2e815c596deab801493)
+### [约了两个月，海外客户只给-20-分钟：AI-能帮中国企业做什么？](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247523504&idx=1&sn=7bdd316092933d75761444a8845767d4)
 
 2026-12-02 20:00:00
 
@@ -18606,13 +18958,13 @@
 
 
 
-### [Cloud-CISO-视角：Security-Summit-2026：CISO-的机器速度防御指南](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/)
+### [使用-Agent-Gateway-管理-GKE-上的-AI-智能体](https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/)
 
 2026-12-01 08:00:00
 
 
 
-### [使用-Agent-Gateway-管理-GKE-上的-AI-智能体](https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/)
+### [Cloud-CISO-视角：Security-Summit-2026：CISO-的机器速度防御指南](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-security-summit-ciso-guide-machine-speed-defense/)
 
 2026-12-01 08:00:00
 
@@ -19038,13 +19390,13 @@
 
 
 
-### [具身智能新一局，这家公司「出手」了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=1&sn=ef2ebbb2d6ecb322cf51296ebcd3d0c4)
+### [基模告别重训！港科大、混元开源-Rosetta：终结基模「学新忘旧」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=2&sn=d375259d0dfaea462ea23093a9ae08bd)
 
 2026-11-27 17:00:00
 
 
 
-### [基模告别重训！港科大、混元开源-Rosetta：终结基模「学新忘旧」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=2&sn=d375259d0dfaea462ea23093a9ae08bd)
+### [具身智能新一局，这家公司「出手」了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651076720&idx=1&sn=ef2ebbb2d6ecb322cf51296ebcd3d0c4)
 
 2026-11-27 17:00:00
 
@@ -19248,13 +19600,13 @@
 
 
 
-### [神秘模型突降热搜！一夜爆火-HungerG，到底是谁？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745183&idx=1&sn=07553853fe2c0df02d2209ea8a3f6c90)
+### [具身评测提速约-16-倍：上交发布一站式评测工具-RoboScopeKit](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745183&idx=3&sn=eaf3306d057eab82672904a997f934f7)
 
 2026-11-25 17:40:00
 
 
 
-### [具身评测提速约-16-倍：上交发布一站式评测工具-RoboScopeKit](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745183&idx=3&sn=eaf3306d057eab82672904a997f934f7)
+### [神秘模型突降热搜！一夜爆火-HungerG，到底是谁？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652745183&idx=1&sn=07553853fe2c0df02d2209ea8a3f6c90)
 
 2026-11-25 17:40:00
 
@@ -19446,13 +19798,13 @@
 
 
 
-### [从-2D-图像到-3D-点云，机器人操作性能能提升多少？北大等团队提出-JEPA4R](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075852&idx=3&sn=c8d8005bb205d8b88bfb2215f9066f8b)
+### [560B-开源，医疗健康版-DeepSeek-来了！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075852&idx=1&sn=583b80f42ea942315343c859db884807)
 
 2026-11-24 11:05:00
 
 
 
-### [560B-开源，医疗健康版-DeepSeek-来了！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075852&idx=1&sn=583b80f42ea942315343c859db884807)
+### [从-2D-图像到-3D-点云，机器人操作性能能提升多少？北大等团队提出-JEPA4R](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075852&idx=3&sn=c8d8005bb205d8b88bfb2215f9066f8b)
 
 2026-11-24 11:05:00
 
@@ -19536,7 +19888,7 @@
 
 
 
-### [为下一代智算系统搭建开放模拟实验室，清华、无问芯穹开源系统级仿真平台-Uni3Sim](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075779&idx=1&sn=636885b17d34d106010c6d8fbe0fb5bb)
+### [NeurIPS-26｜新国立提出-PEEK：扩散生成采样「偷看」一步，相同步数下-FID-可压-49-点，即插即用](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075779&idx=3&sn=ff8f20a1a0f4b849a0dbf430478343ba)
 
 2026-11-23 17:30:00
 
@@ -19548,7 +19900,7 @@
 
 
 
-### [NeurIPS-26｜新国立提出-PEEK：扩散生成采样「偷看」一步，相同步数下-FID-可压-49-点，即插即用](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075779&idx=3&sn=ff8f20a1a0f4b849a0dbf430478343ba)
+### [为下一代智算系统搭建开放模拟实验室，清华、无问芯穹开源系统级仿真平台-Uni3Sim](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075779&idx=1&sn=636885b17d34d106010c6d8fbe0fb5bb)
 
 2026-11-23 17:30:00
 
@@ -19800,13 +20152,13 @@
 
 
 
-### [NeurIPS-2026-|-F2G-Pose：一次前向预测物体位姿、尺寸与完整形状](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075704&idx=2&sn=3b3303aa11937d51386964ec70bf1eff)
+### [VLA/WAM-已死，基模当立？Mind2Act-World-通用基准用「知行合一」角度为具身模型诊断进化方向](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075704&idx=1&sn=dd36e17788a25d918f6fbc5c3c0907cb)
 
 2026-11-22 13:21:00
 
 
 
-### [VLA/WAM-已死，基模当立？Mind2Act-World-通用基准用「知行合一」角度为具身模型诊断进化方向](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075704&idx=1&sn=dd36e17788a25d918f6fbc5c3c0907cb)
+### [NeurIPS-2026-|-F2G-Pose：一次前向预测物体位姿、尺寸与完整形状](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075704&idx=2&sn=3b3303aa11937d51386964ec70bf1eff)
 
 2026-11-22 13:21:00
 
@@ -19896,13 +20248,13 @@
 
 
 
-### [TML-开源新模型，循环-Transformer-架构，笔记本就能跑](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075624&idx=2&sn=b6e7e23d631dba7a952cbe5da8e77769)
+### [NeurIPS-2026-Spotlight-|-西工大提出-ROSE：多模态终身知识编辑新范式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075624&idx=3&sn=d08693456bc97db18084229852b76739)
 
 2026-11-21 12:11:00
 
 
 
-### [NeurIPS-2026-Spotlight-|-西工大提出-ROSE：多模态终身知识编辑新范式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075624&idx=3&sn=d08693456bc97db18084229852b76739)
+### [TML-开源新模型，循环-Transformer-架构，笔记本就能跑](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651075624&idx=2&sn=b6e7e23d631dba7a952cbe5da8e77769)
 
 2026-11-21 12:11:00
 
@@ -19914,13 +20266,13 @@
 
 
 
-### [全国产！超算「诺奖」5-年再回中国队](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652744315&idx=1&sn=d46f87fe5c3d67fafd150d6db59c8bad)
+### [谷歌重磅论文：内部已实现-RSI！Opus-经验喂给-Gemini，AI-拥有进化记忆](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652744315&idx=2&sn=acf4991da5cf22769949784e84cb0518)
 
 2026-11-21 11:52:00
 
 
 
-### [谷歌重磅论文：内部已实现-RSI！Opus-经验喂给-Gemini，AI-拥有进化记忆](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652744315&idx=2&sn=acf4991da5cf22769949784e84cb0518)
+### [全国产！超算「诺奖」5-年再回中国队](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652744315&idx=1&sn=d46f87fe5c3d67fafd150d6db59c8bad)
 
 2026-11-21 11:52:00
 
@@ -19932,43 +20284,7 @@
 
 
 
-### [如何借助统一访问策略简化云访问（预览版）](https://cloud.google.com/blog/products/identity-security/how-to-simplify-cloud-access-with-unified-access-policies/)
-
-2026-11-21 08:00:00
-
-
-
-### [GKE-环境中的-Ambient-Networking：无-Sidecar-的服务网格](https://cloud.google.com/blog/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/)
-
-2026-11-21 08:00:00
-
-
-
-### [Vodafone-借助-Data-Engineering-Agent-将数据管道成本降低-30%](https://cloud.google.com/blog/products/data-analytics/vodafone-cuts-data-pipeline-costs-30-via-data-engineeringagent/)
-
-2026-11-21 08:00:00
-
-
-
-### [Spanner-Graph-如何检测-Google-Ads-欺诈与滥用行为](https://cloud.google.com/blog/products/databases/how-spanner-graph-detects-google-ads-fraud-and-abuse/)
-
-2026-11-21 08:00:00
-
-
-
-### [Apache-Spark-托管服务-4.0-有哪些新功能](https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0/)
-
-2026-11-21 08:00:00
-
-
-
-### [DynaPORT-借助-AlloyDB-实现现代化升级](https://cloud.google.com/blog/products/databases/dynaport-modernizes-with-alloydb/)
-
-2026-11-21 08:00:00
-
-
-
-### [用于测试智能体的数据模拟器](https://cloud.google.com/blog/products/data-analytics/a-data-simulator-to-test-agents/)
+### [如何修复团队的-API-密钥问题](https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/)
 
 2026-11-21 08:00:00
 
@@ -19980,7 +20296,43 @@
 
 
 
-### [如何修复团队的-API-密钥问题](https://cloud.google.com/blog/topics/developers-practitioners/how-to-fix-your-teams-api-keys/)
+### [用于测试智能体的数据模拟器](https://cloud.google.com/blog/products/data-analytics/a-data-simulator-to-test-agents/)
+
+2026-11-21 08:00:00
+
+
+
+### [DynaPORT-借助-AlloyDB-实现现代化升级](https://cloud.google.com/blog/products/databases/dynaport-modernizes-with-alloydb/)
+
+2026-11-21 08:00:00
+
+
+
+### [Apache-Spark-托管服务-4.0-有哪些新功能](https://cloud.google.com/blog/products/data-analytics/whats-new-in-managed-service-for-apache-spark-4-0/)
+
+2026-11-21 08:00:00
+
+
+
+### [Spanner-Graph-如何检测-Google-Ads-欺诈与滥用行为](https://cloud.google.com/blog/products/databases/how-spanner-graph-detects-google-ads-fraud-and-abuse/)
+
+2026-11-21 08:00:00
+
+
+
+### [Vodafone-借助-Data-Engineering-Agent-将数据管道成本降低-30%](https://cloud.google.com/blog/products/data-analytics/vodafone-cuts-data-pipeline-costs-30-via-data-engineeringagent/)
+
+2026-11-21 08:00:00
+
+
+
+### [GKE-环境中的-Ambient-Networking：无-Sidecar-的服务网格](https://cloud.google.com/blog/products/networking/ambient-networking-for-gke-sidecarless-service-mesh/)
+
+2026-11-21 08:00:00
+
+
+
+### [如何借助统一访问策略简化云访问（预览版）](https://cloud.google.com/blog/products/identity-security/how-to-simplify-cloud-access-with-unified-access-policies/)
 
 2026-11-21 08:00:00
 
@@ -20130,13 +20482,13 @@
 
 
 
-### [以经济高效的方式从非结构化-GCS-数据中提取-AI-上下文](https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data/)
+### [携手-Gemini，助力合作伙伴更聪明地开展营销](https://cloud.google.com/blog/topics/partners/helping-our-partners-market-smarter-together-with-gemini/)
 
 2026-11-20 08:00:00
 
 
 
-### [携手-Gemini，助力合作伙伴更聪明地开展营销](https://cloud.google.com/blog/topics/partners/helping-our-partners-market-smarter-together-with-gemini/)
+### [以经济高效的方式从非结构化-GCS-数据中提取-AI-上下文](https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data/)
 
 2026-11-20 08:00:00
 
@@ -20538,13 +20890,13 @@
 
 
 
-### [AINews：黄仁勋辞任-NVIDIA-CEO，Colette-Kress-出任临时-CEO](https://aihot.news/items/se0y4v3gihr6s0jmrc5vuv1zo)
+### [执掌-NVIDIA-33-年后，Jensen-Huang-辞职-—-Latent-Space](https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia/)
 
 2026-11-13 17:04:13
 
 
 
-### [执掌-NVIDIA-33-年后，Jensen-Huang-辞职-—-Latent-Space](https://latent.space/p/ainews-jensen-huang-resigns-after-33-years-leading-nvidia/)
+### [AINews：黄仁勋辞任-NVIDIA-CEO，Colette-Kress-出任临时-CEO](https://aihot.news/items/se0y4v3gihr6s0jmrc5vuv1zo)
 
 2026-11-13 17:04:13
 
@@ -20592,7 +20944,7 @@
 
 
 
-### [ICSE-2027-|-清华提出-CoACT：降低-Coding-Agent-33%-Token-开销](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651074362&idx=3&sn=da18bc335c6b6345ee976e60b4009347)
+### [后-GPT-6-时代，具身数据怎么做？Ropedia-发布-Xperience-2，给出下一代数据基石金标准](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651074362&idx=1&sn=c3ceac43168f01cb87b9bb3c28fa9877)
 
 2026-11-13 14:28:00
 
@@ -20604,7 +20956,7 @@
 
 
 
-### [后-GPT-6-时代，具身数据怎么做？Ropedia-发布-Xperience-2，给出下一代数据基石金标准](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651074362&idx=1&sn=c3ceac43168f01cb87b9bb3c28fa9877)
+### [ICSE-2027-|-清华提出-CoACT：降低-Coding-Agent-33%-Token-开销](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651074362&idx=3&sn=da18bc335c6b6345ee976e60b4009347)
 
 2026-11-13 14:28:00
 
@@ -20706,13 +21058,13 @@
 
 
 
-### [Google-Cloud-智能体架构师认证](https://cloud.google.com/blog/topics/training-certifications/google-cloud-agentic-architect-certification-dont-just-prompt-ai-design-it/)
+### [使用-Gemma-和-TPU-构建电动汽车充电实时智能体](https://cloud.google.com/blog/topics/startups/building-real-time-agents-for-ev-charging-using-gemma-and-tpus/)
 
 2026-11-12 08:00:00
 
 
 
-### [使用-Gemma-和-TPU-构建电动汽车充电实时智能体](https://cloud.google.com/blog/topics/startups/building-real-time-agents-for-ev-charging-using-gemma-and-tpus/)
+### [Google-Cloud-智能体架构师认证](https://cloud.google.com/blog/topics/training-certifications/google-cloud-agentic-architect-certification-dont-just-prompt-ai-design-it/)
 
 2026-11-12 08:00:00
 
@@ -20790,25 +21142,25 @@
 
 
 
-### [ElevenLabs-纽约峰会：AI-的交互层](https://elevenlabs.io/blog/nyc-summit)
-
-2026-11-11 20:00:00
-
-
-
 ### [Jev-风格模型以-67%-对-43%-的成绩胜过-Qwen，但线性分类器在已知组织上仍然表现更好](https://towardsdatascience.com/a-jev-of-all-trades-build-and-train-a-jev-style-decision-model-from-scratch/)
 
 2026-11-11 20:00:00
 
 
 
-### [Zilliz、货拉拉、Teamily、MemoraX、Google-Cloud-的-Milvus-实践分享](https://mp.weixin.qq.com/s?__biz=MzUzMDI5OTA5NQ==&mid=2247514137&idx=2&sn=ab241d7d01b5010391946b5913bdb4c5)
+### [ElevenLabs-纽约峰会：AI-的交互层](https://elevenlabs.io/blog/nyc-summit)
+
+2026-11-11 20:00:00
+
+
+
+### [Anthropic-是如何设计-Agent-记忆的，对我们有何启发](https://mp.weixin.qq.com/s?__biz=MzUzMDI5OTA5NQ==&mid=2247514137&idx=1&sn=76f04e671edd775588301b5497530edc)
 
 2026-11-11 18:57:00
 
 
 
-### [Anthropic-是如何设计-Agent-记忆的，对我们有何启发](https://mp.weixin.qq.com/s?__biz=MzUzMDI5OTA5NQ==&mid=2247514137&idx=1&sn=76f04e671edd775588301b5497530edc)
+### [Zilliz、货拉拉、Teamily、MemoraX、Google-Cloud-的-Milvus-实践分享](https://mp.weixin.qq.com/s?__biz=MzUzMDI5OTA5NQ==&mid=2247514137&idx=2&sn=ab241d7d01b5010391946b5913bdb4c5)
 
 2026-11-11 18:57:00
 
@@ -20958,13 +21310,13 @@
 
 
 
-### [Fable-5.2-睁眼拼魔方，中国-AI-闭眼搓麻将！人类「手感」首次-Token-化](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652741625&idx=1&sn=cec9a700b23f53b333cc82b60cb99445)
+### [让机器人理解「抓哪里」：把「三维可供性」引入操作数据生成](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652741625&idx=3&sn=23d08fe7fcb417740a6ff32e6302eb62)
 
 2026-11-10 11:38:00
 
 
 
-### [让机器人理解「抓哪里」：把「三维可供性」引入操作数据生成](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652741625&idx=3&sn=23d08fe7fcb417740a6ff32e6302eb62)
+### [Fable-5.2-睁眼拼魔方，中国-AI-闭眼搓麻将！人类「手感」首次-Token-化](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652741625&idx=1&sn=cec9a700b23f53b333cc82b60cb99445)
 
 2026-11-10 11:38:00
 
@@ -21174,13 +21526,13 @@
 
 
 
-### [高考出分才找-AI？这家黑马把升学规划提前到了小学](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652740513&idx=2&sn=1ea80790973c5a0ee9ac5aed1f8a1b9b)
+### [半年-106-亿、狂涨近-9-倍！卖-Token-的这个新方向，爆了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652740513&idx=1&sn=aec71f3bf4c77d62ed4ceaf3a003f17d)
 
 2026-11-05 12:07:00
 
 
 
-### [半年-106-亿、狂涨近-9-倍！卖-Token-的这个新方向，爆了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652740513&idx=1&sn=aec71f3bf4c77d62ed4ceaf3a003f17d)
+### [高考出分才找-AI？这家黑马把升学规划提前到了小学](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652740513&idx=2&sn=1ea80790973c5a0ee9ac5aed1f8a1b9b)
 
 2026-11-05 12:07:00
 
@@ -21282,13 +21634,13 @@
 
 
 
-### [中国版「诺贝尔」杀疯了！1-亿℃人造太阳、4-克飞行器集体亮相](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652739675&idx=1&sn=58dc9c0d09bb1f67c733b747e42e82b6)
+### [8B-逆袭-32B！开源首个长程交互-SQL-Agent-框架，面向真实数据库](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652739675&idx=3&sn=90e941c875c03dc0dfc87141362d0db5)
 
 2026-11-02 17:05:00
 
 
 
-### [8B-逆袭-32B！开源首个长程交互-SQL-Agent-框架，面向真实数据库](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652739675&idx=3&sn=90e941c875c03dc0dfc87141362d0db5)
+### [中国版「诺贝尔」杀疯了！1-亿℃人造太阳、4-克飞行器集体亮相](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652739675&idx=1&sn=58dc9c0d09bb1f67c733b747e42e82b6)
 
 2026-11-02 17:05:00
 
@@ -21372,13 +21724,13 @@
 
 
 
-### [智能体年均增长超一倍，百度智能云给智能体配了套新底座](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652813116&idx=1&sn=2f2a774cdded9f60be2e98db87e5acfe)
+### [0.8B！小米开源新模型，让超级小爱识屏主动办事](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652813116&idx=2&sn=a299b57f8eecedd9c838cdd0385a197c)
 
 2026-10-31 21:56:00
 
 
 
-### [0.8B！小米开源新模型，让超级小爱识屏主动办事](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652813116&idx=2&sn=a299b57f8eecedd9c838cdd0385a197c)
+### [智能体年均增长超一倍，百度智能云给智能体配了套新底座](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652813116&idx=1&sn=2f2a774cdded9f60be2e98db87e5acfe)
 
 2026-10-31 21:56:00
 
@@ -21444,13 +21796,13 @@
 
 
 
-### [带出-Transformer-一作、前-ACL-顶会主席来华分享：人类正在把“思考”全盘外包](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247669014&idx=2&sn=c17e31f17e32e99f8d068ad314a4cc40)
+### [OpenAI-下一代模型或取消-Token-计费？Altman-酒后吐真言，客户反应出乎意料](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247669014&idx=1&sn=1302b12aa1f18418e0b1429ad60c0e0e)
 
 2026-10-30 13:59:00
 
 
 
-### [OpenAI-下一代模型或取消-Token-计费？Altman-酒后吐真言，客户反应出乎意料](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247669014&idx=1&sn=1302b12aa1f18418e0b1429ad60c0e0e)
+### [带出-Transformer-一作、前-ACL-顶会主席来华分享：人类正在把“思考”全盘外包](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247669014&idx=2&sn=c17e31f17e32e99f8d068ad314a4cc40)
 
 2026-10-30 13:59:00
 
@@ -21462,13 +21814,13 @@
 
 
 
-### [CMU-全新-LLM-范式：大型流式语言模型](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247513129&idx=2&sn=e69fe9310f3f8fa409209a72051003f4)
+### [彻底爆了，第-3-篇可信-RSI-全面综述出炉](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247513129&idx=1&sn=635fb8358da2a9b6f5914f39ed08dac2)
 
 2026-10-30 11:50:00
 
 
 
-### [彻底爆了，第-3-篇可信-RSI-全面综述出炉](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247513129&idx=1&sn=635fb8358da2a9b6f5914f39ed08dac2)
+### [CMU-全新-LLM-范式：大型流式语言模型](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247513129&idx=2&sn=e69fe9310f3f8fa409209a72051003f4)
 
 2026-10-30 11:50:00
 
@@ -21534,13 +21886,13 @@
 
 
 
-### [AI-科研平台-Consensus，如何基于-Zilliz-Cloud-构建-4-亿文献的学术检索系统](https://mp.weixin.qq.com/s?__biz=MzUzMDI5OTA5NQ==&mid=2247513884&idx=1&sn=60f000f0a65c82b8fbf31b1727b505a8)
+### [10-月-31-日深圳-Milvus-Meetup，报名正式开启](https://mp.weixin.qq.com/s?__biz=MzUzMDI5OTA5NQ==&mid=2247513884&idx=2&sn=4fc966fc637b10dda5d2cdf44994d9c5)
 
 2026-10-14 19:49:00
 
 
 
-### [10-月-31-日深圳-Milvus-Meetup，报名正式开启](https://mp.weixin.qq.com/s?__biz=MzUzMDI5OTA5NQ==&mid=2247513884&idx=2&sn=4fc966fc637b10dda5d2cdf44994d9c5)
+### [AI-科研平台-Consensus，如何基于-Zilliz-Cloud-构建-4-亿文献的学术检索系统](https://mp.weixin.qq.com/s?__biz=MzUzMDI5OTA5NQ==&mid=2247513884&idx=1&sn=60f000f0a65c82b8fbf31b1727b505a8)
 
 2026-10-14 19:49:00
 
@@ -21768,13 +22120,13 @@
 
 
 
-### [Agent-学习新范式：人大-AEWM-给智能体直接纠偏](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247512645&idx=2&sn=e4e83502e36fd316550417cc1ec702a1)
+### [反击-OpenAI&amp;Anthropic，陶哲轩发第-3-篇长文](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247512645&idx=1&sn=6ee18dd8fbbb8c81d2d29dbaa0fdb923)
 
 2026-10-13 11:28:00
 
 
 
-### [反击-OpenAI&amp;Anthropic，陶哲轩发第-3-篇长文](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247512645&idx=1&sn=6ee18dd8fbbb8c81d2d29dbaa0fdb923)
+### [Agent-学习新范式：人大-AEWM-给智能体直接纠偏](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247512645&idx=2&sn=e4e83502e36fd316550417cc1ec702a1)
 
 2026-10-13 11:28:00
 
@@ -21846,13 +22198,13 @@
 
 
 
-### [从预测万物到自我进化：PhAI-Labs-提出-RSI-Anything，探索通用-RSI-新路径](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062250&idx=1&sn=01ec89d0007a47eba2bc2918aab03ecf)
+### [具身智能开始卷系统了：RoboFoundry-让机器人自主进化](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062250&idx=3&sn=0bf24d2253fc8b154cf8a6852eb1c6b8)
 
 2026-10-12 12:30:00
 
 
 
-### [具身智能开始卷系统了：RoboFoundry-让机器人自主进化](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062250&idx=3&sn=0bf24d2253fc8b154cf8a6852eb1c6b8)
+### [从预测万物到自我进化：PhAI-Labs-提出-RSI-Anything，探索通用-RSI-新路径](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651062250&idx=1&sn=01ec89d0007a47eba2bc2918aab03ecf)
 
 2026-10-12 12:30:00
 
@@ -22230,13 +22582,13 @@
 
 
 
-### [Claude-Haiku-5.5-降本背后：操作能力暴涨，复杂编程为何仍差一截？](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247746696&idx=1&sn=478f6b173fd96d72c85f1eb6dcf5ce61)
+### [墨尔本的屏幕，芝加哥的数据，杭州的大模型：-医疗-AI-的万亿价值从何而来](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247746696&idx=2&sn=c435a2c8da93081213e8c74024db9827)
 
 2026-10-08 19:02:00
 
 
 
-### [墨尔本的屏幕，芝加哥的数据，杭州的大模型：-医疗-AI-的万亿价值从何而来](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247746696&idx=2&sn=c435a2c8da93081213e8c74024db9827)
+### [Claude-Haiku-5.5-降本背后：操作能力暴涨，复杂编程为何仍差一截？](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247746696&idx=1&sn=478f6b173fd96d72c85f1eb6dcf5ce61)
 
 2026-10-08 19:02:00
 
@@ -22416,13 +22768,13 @@
 
 
 
-### [微软亚洲研究院开源-Agent-Lightning-v1.0：仅-3，500-行代码的真实-Harness-智能体强化学习训练框架](https://aihot.news/items/t9wypjd9cbb42ttuq7vrpp07l)
+### [Agent-Lightning：轻量级强化学习智能体训练框架](https://www.microsoft.com/en-us/research/blog/agent-lightning-v1-0-a-3500-line-lightweight-agentic-rl-framework-for-training-agents-with-real-harnesses/)
 
 2026-10-08 00:00:00
 
 
 
-### [Agent-Lightning：轻量级强化学习智能体训练框架](https://www.microsoft.com/en-us/research/blog/agent-lightning-v1-0-a-3500-line-lightweight-agentic-rl-framework-for-training-agents-with-real-harnesses/)
+### [微软亚洲研究院开源-Agent-Lightning-v1.0：仅-3，500-行代码的真实-Harness-智能体强化学习训练框架](https://aihot.news/items/t9wypjd9cbb42ttuq7vrpp07l)
 
 2026-10-08 00:00:00
 
@@ -22494,13 +22846,13 @@
 
 
 
-### [构建稳健-Python-AI-库的-5-条最佳实践](https://www.kdnuggets.com/5-best-practices-for-building-robust-python-ai-libraries)
+### [分享人工智能在数学领域的进展](https://openai.com/index/sharing-ai-progress-in-mathematics)
 
 2026-10-06 20:00:00
 
 
 
-### [分享人工智能在数学领域的进展](https://openai.com/index/sharing-ai-progress-in-mathematics)
+### [构建稳健-Python-AI-库的-5-条最佳实践](https://www.kdnuggets.com/5-best-practices-for-building-robust-python-ai-libraries)
 
 2026-10-06 20:00:00
 
@@ -22650,13 +23002,13 @@
 
 
 
-### [陶哲轩深夜力挺！在-OpenAI-发布前，Caltech-物理-AI-攻克百年难题](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652731866&idx=2&sn=449978a468db9560bce04ec1bd90da22)
+### [00-后浙大博士把-4D-世界模型首次塞进手机！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652731866&idx=1&sn=70bab8e9ae4bd36b760bd84513d70916)
 
 2026-10-05 14:58:00
 
 
 
-### [00-后浙大博士把-4D-世界模型首次塞进手机！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652731866&idx=1&sn=70bab8e9ae4bd36b760bd84513d70916)
+### [陶哲轩深夜力挺！在-OpenAI-发布前，Caltech-物理-AI-攻克百年难题](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652731866&idx=2&sn=449978a468db9560bce04ec1bd90da22)
 
 2026-10-05 14:58:00
 
@@ -22818,13 +23170,13 @@
 
 
 
-### [Claude-Mod-实测：让雨姐与你一同-Coding](https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&mid=2247521319&idx=1&sn=e6d7355c6e06dd363e383f3bc54317d5)
+### [前川：基因如何控制我们，我们就如何控制超级智能](https://mp.weixin.qq.com/s?__biz=MzkwMzY5NzU2Nw==&mid=2247490641&idx=1&sn=922ed65e848a7a7ee291e195b74b00eb)
 
 2026-10-03 15:34:00
 
 
 
-### [前川：基因如何控制我们，我们就如何控制超级智能](https://mp.weixin.qq.com/s?__biz=MzkwMzY5NzU2Nw==&mid=2247490641&idx=1&sn=922ed65e848a7a7ee291e195b74b00eb)
+### [Claude-Mod-实测：让雨姐与你一同-Coding](https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&mid=2247521319&idx=1&sn=e6d7355c6e06dd363e383f3bc54317d5)
 
 2026-10-03 15:34:00
 
@@ -22872,13 +23224,13 @@
 
 
 
-### [Rabbit-创始人吕骋：不让-Agent-改变思考方式](https://mp.weixin.qq.com/s?__biz=MzkwMDQ2NDU2Nw==&mid=2247518593&idx=1&sn=e26afcc287efe9fb6fcedc7f8b2dbfe1)
+### [微调-7B-模型需要-112-GB，而模型本身仅占-14-GB](https://dev.to/narotra05hp/fine-tuning-a-7b-model-needs-112-gb-the-model-is-only-14-gb-of-it-ieb)
 
 2026-10-03 12:00:00
 
 
 
-### [微调-7B-模型需要-112-GB，而模型本身仅占-14-GB](https://dev.to/narotra05hp/fine-tuning-a-7b-model-needs-112-gb-the-model-is-only-14-gb-of-it-ieb)
+### [Rabbit-创始人吕骋：不让-Agent-改变思考方式](https://mp.weixin.qq.com/s?__biz=MzkwMDQ2NDU2Nw==&mid=2247518593&idx=1&sn=e26afcc287efe9fb6fcedc7f8b2dbfe1)
 
 2026-10-03 12:00:00
 
@@ -23430,13 +23782,13 @@
 
 
 
-### [DevDay-2026-回顾](https://openai.com/index/devday-2026-recap)
+### [GPT-6.1-Sol-正式发布](https://openai.com/index/introducing-gpt-6-1-sol)
 
 2026-09-29 18:00:00
 
 
 
-### [GPT-6.1-Sol-正式发布](https://openai.com/index/introducing-gpt-6-1-sol)
+### [DevDay-2026-回顾](https://openai.com/index/devday-2026-recap)
 
 2026-09-29 18:00:00
 
@@ -23508,13 +23860,13 @@
 
 
 
-### [在线蒸馏灵活却太慢，离线缓存高效却不够灵活，LinkedIn-如何取舍？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667843&idx=2&sn=b5f8827176c616cfa33c9d57fb61ab50)
+### [“比-Codex-还早”的肖弘杀回来了！Manus-2.0-迎击-Meta-Muse，不到-1-美元给-AI-办个手机号？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667843&idx=1&sn=0da5475570278b7ece1db1bef0d5c62f)
 
 2026-09-29 14:23:00
 
 
 
-### [“比-Codex-还早”的肖弘杀回来了！Manus-2.0-迎击-Meta-Muse，不到-1-美元给-AI-办个手机号？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667843&idx=1&sn=0da5475570278b7ece1db1bef0d5c62f)
+### [在线蒸馏灵活却太慢，离线缓存高效却不够灵活，LinkedIn-如何取舍？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667843&idx=2&sn=b5f8827176c616cfa33c9d57fb61ab50)
 
 2026-09-29 14:23:00
 
@@ -23694,13 +24046,13 @@
 
 
 
-### [智能也有「元素周期表」！人类和细菌同一格，最强-AI-还低一位](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652729857&idx=3&sn=d53ca1110c70bf845f28ff1b20f8c8a4)
+### [真怕了！OpenAI-和-Anthropic-差点签下「互黑协议」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652729857&idx=2&sn=209ea940c5415e18ee945a13cb01dcfc)
 
 2026-09-27 12:21:00
 
 
 
-### [真怕了！OpenAI-和-Anthropic-差点签下「互黑协议」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652729857&idx=2&sn=209ea940c5415e18ee945a13cb01dcfc)
+### [智能也有「元素周期表」！人类和细菌同一格，最强-AI-还低一位](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652729857&idx=3&sn=d53ca1110c70bf845f28ff1b20f8c8a4)
 
 2026-09-27 12:21:00
 
@@ -24558,13 +24910,13 @@
 
 
 
-### [用-GPT-6-Astra-就能直接控制机器人？可具身真机没那么简单](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651059152&idx=1&sn=81dd2274b1d881df85d42dd3c710d1d2)
+### [Agent-版-Hugging-Face-来了，openJiuwen-发布首个开源智能体资产平台](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651059152&idx=2&sn=749ad51193995789f64cdff1b4bbcd98)
 
 2026-09-22 12:30:00
 
 
 
-### [Agent-版-Hugging-Face-来了，openJiuwen-发布首个开源智能体资产平台](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651059152&idx=2&sn=749ad51193995789f64cdff1b4bbcd98)
+### [用-GPT-6-Astra-就能直接控制机器人？可具身真机没那么简单](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651059152&idx=1&sn=81dd2274b1d881df85d42dd3c710d1d2)
 
 2026-09-22 12:30:00
 
@@ -24630,13 +24982,13 @@
 
 
 
-### [工具、技能、记忆连成网，北大等提出自进化程序图-PG，越用越聪明](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652728221&idx=3&sn=3e66a7857947456a65091583d7c48882)
+### [刚刚，Jev-全网解禁！1.2-亿-Token-限时免费用](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652728221&idx=1&sn=9e2a18fcc2fa39b6392992f3a6565478)
 
 2026-09-21 15:21:00
 
 
 
-### [刚刚，Jev-全网解禁！1.2-亿-Token-限时免费用](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652728221&idx=1&sn=9e2a18fcc2fa39b6392992f3a6565478)
+### [工具、技能、记忆连成网，北大等提出自进化程序图-PG，越用越聪明](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652728221&idx=3&sn=3e66a7857947456a65091583d7c48882)
 
 2026-09-21 15:21:00
 
@@ -24738,25 +25090,25 @@
 
 
 
-### [刚刚，阶跃-Step-5-Preview-发布！一举杀进全球开源前三](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652727746&idx=1&sn=51288ba67633d11f1b7e76f3461ce59b)
-
-2026-09-20 13:58:00
-
-
-
 ### [肉眼看不出的幻觉？清华提出视觉源幻觉，仅用-0.9%数据实现-SOTA](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652727746&idx=3&sn=31fcb6676bf3aa080b7b3bec276c6b4d)
 
 2026-09-20 13:58:00
 
 
 
-### [把「因果思维链」焊进世界模型，它凭什么登顶？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651058614&idx=1&sn=927617ba7a8d204ac2a7f67944ed60c6)
+### [刚刚，阶跃-Step-5-Preview-发布！一举杀进全球开源前三](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652727746&idx=1&sn=51288ba67633d11f1b7e76f3461ce59b)
+
+2026-09-20 13:58:00
+
+
+
+### [机器人领域的-OpenAI，竟然是-OpenAI-自己？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651058614&idx=2&sn=933b7f30fb9bd39899edb2eb0c4b493a)
 
 2026-09-20 12:27:00
 
 
 
-### [机器人领域的-OpenAI，竟然是-OpenAI-自己？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651058614&idx=2&sn=933b7f30fb9bd39899edb2eb0c4b493a)
+### [把「因果思维链」焊进世界模型，它凭什么登顶？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651058614&idx=1&sn=927617ba7a8d204ac2a7f67944ed60c6)
 
 2026-09-20 12:27:00
 
@@ -24858,13 +25210,13 @@
 
 
 
-### [拆解-GPT-6-Astra-背后的-Loop-技术细节](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247511931&idx=2&sn=0c0b7996729808d4bff429deb7fe4419)
+### [刚刚，Anthropic-公开内部-RSI-落地方法论](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247511931&idx=1&sn=7a700a474138078ffe0c5e41a39f0432)
 
 2026-09-19 11:24:00
 
 
 
-### [刚刚，Anthropic-公开内部-RSI-落地方法论](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247511931&idx=1&sn=7a700a474138078ffe0c5e41a39f0432)
+### [拆解-GPT-6-Astra-背后的-Loop-技术细节](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247511931&idx=2&sn=0c0b7996729808d4bff429deb7fe4419)
 
 2026-09-19 11:24:00
 
@@ -25086,25 +25438,25 @@
 
 
 
-### [1300-张卡叫板-10-万卡！前-OpenAI-副总裁出手，硬核难题击败-GPT-6-Astra](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652726865&idx=3&sn=8fa5d500054a776a123bdbb19d8efbbf)
-
-2026-09-17 15:05:00
-
-
-
 ### [AI-又拿下一个千禧年难题？OpenAI-总裁亲口证实「进展重大」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652726865&idx=2&sn=17464425970c6caf1f46aa525614f41f)
 
 2026-09-17 15:05:00
 
 
 
-### [2400-万人围观，前-OpenAI-研究员做了个「闭嘴」模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651057816&idx=2&sn=e499ee2bea5824b0d433e5978ebe0b36)
+### [1300-张卡叫板-10-万卡！前-OpenAI-副总裁出手，硬核难题击败-GPT-6-Astra](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652726865&idx=3&sn=8fa5d500054a776a123bdbb19d8efbbf)
+
+2026-09-17 15:05:00
+
+
+
+### [OpenAI-把-AI-推向物理世界，这家公司已造好引擎，下一站-1000-万小时人类经验](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651057816&idx=1&sn=37c2b36c2f98b06bde72e1cf6299537c)
 
 2026-09-17 13:39:00
 
 
 
-### [OpenAI-把-AI-推向物理世界，这家公司已造好引擎，下一站-1000-万小时人类经验](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651057816&idx=1&sn=37c2b36c2f98b06bde72e1cf6299537c)
+### [2400-万人围观，前-OpenAI-研究员做了个「闭嘴」模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651057816&idx=2&sn=e499ee2bea5824b0d433e5978ebe0b36)
 
 2026-09-17 13:39:00
 
@@ -25440,13 +25792,13 @@
 
 
 
-### [Dario-高喊-AI-刹车，Altman、马斯克罕见同队支持！杨立昆翻旧账：7-年前你就这么吓人](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667066&idx=1&sn=77c10f9acad9ba1e0bded73279407b52)
+### [模型一模一样，Token-却相差-70-倍？三项实测揭开-AI-编程工具的成本黑洞](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667066&idx=2&sn=344e0406d48f22773c43733c3c570bce)
 
 2026-09-14 12:53:00
 
 
 
-### [模型一模一样，Token-却相差-70-倍？三项实测揭开-AI-编程工具的成本黑洞](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667066&idx=2&sn=344e0406d48f22773c43733c3c570bce)
+### [Dario-高喊-AI-刹车，Altman、马斯克罕见同队支持！杨立昆翻旧账：7-年前你就这么吓人](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667066&idx=1&sn=77c10f9acad9ba1e0bded73279407b52)
 
 2026-09-14 12:53:00
 
@@ -25518,13 +25870,13 @@
 
 
 
-### [推理成为新中心、Agent-把生产级问题提前：AI-Infra-的边界正在被重写](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667014&idx=2&sn=ad986d1a4665eb5718fe16010d4b9d83)
+### [月之暗面：网传创始人及员工信息系恶意造谣；OpenAI-放弃今年上市；iPhone-Duo-炒到-9-万，黄牛贷款欲囤货｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667014&idx=1&sn=a53d1625486243c9a07b7b08ef1ba3ec)
 
 2026-09-13 13:30:00
 
 
 
-### [月之暗面：网传创始人及员工信息系恶意造谣；OpenAI-放弃今年上市；iPhone-Duo-炒到-9-万，黄牛贷款欲囤货｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667014&idx=1&sn=a53d1625486243c9a07b7b08ef1ba3ec)
+### [推理成为新中心、Agent-把生产级问题提前：AI-Infra-的边界正在被重写](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247667014&idx=2&sn=ad986d1a4665eb5718fe16010d4b9d83)
 
 2026-09-13 13:30:00
 
@@ -25680,7 +26032,7 @@
 
 
 
-### [国产世界模型-Motus-2-发布：灵巧操作开始「自进化」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652725362&idx=1&sn=15cce7ff702a6cd1225a6bfb9e685879)
+### [清华发布物理引导的扩散模型，无线信道多尺度预测提升-37.19%-|-TMC'26](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652725362&idx=3&sn=4583c8cace3c994eafb6e1b7fd031e22)
 
 2026-09-12 15:15:00
 
@@ -25692,7 +26044,7 @@
 
 
 
-### [清华发布物理引导的扩散模型，无线信道多尺度预测提升-37.19%-|-TMC'26](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652725362&idx=3&sn=4583c8cace3c994eafb6e1b7fd031e22)
+### [国产世界模型-Motus-2-发布：灵巧操作开始「自进化」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652725362&idx=1&sn=15cce7ff702a6cd1225a6bfb9e685879)
 
 2026-09-12 15:15:00
 
@@ -26118,13 +26470,13 @@
 
 
 
-### [遥控器不够快](https://dev.to/abdullah_baig_23110610acf/the-remote-control-wasnt-fast-enough-5996)
+### [保罗·克里斯蒂亚诺加入-OpenAI-基金会董事会](https://openai.com/index/paul-christiano-joins-openai-foundation-board)
 
 2026-09-10 01:00:00
 
 
 
-### [保罗·克里斯蒂亚诺加入-OpenAI-基金会董事会](https://openai.com/index/paul-christiano-joins-openai-foundation-board)
+### [遥控器不够快](https://dev.to/abdullah_baig_23110610acf/the-remote-control-wasnt-fast-enough-5996)
 
 2026-09-10 01:00:00
 
@@ -26274,13 +26626,13 @@
 
 
 
-### [利用-AI-帮助小企业赢得](https://blog.google/company-news/outreach-and-initiatives/grow-with-google/route-66-small-businesses/)
+### [触手可及的工作](https://openai.com/index/the-work-now-within-reach)
 
 2026-09-08 21:00:00
 
 
 
-### [触手可及的工作](https://openai.com/index/the-work-now-within-reach)
+### [利用-AI-帮助小企业赢得](https://blog.google/company-news/outreach-and-initiatives/grow-with-google/route-66-small-businesses/)
 
 2026-09-08 21:00:00
 
@@ -26316,13 +26668,13 @@
 
 
 
-### [代码这种容易验证的死技能，最先被-AI-吞掉！a16z-合伙人：算法在原地爬山，找山还得靠人](https://mp.weixin.qq.com/s?__biz=Mzg4NDQwNTI0OQ==&mid=2247590620&idx=1&sn=ed9a06e93cd43285b8fdda6f6e05b1af)
+### [为语音而生的实时情感记忆：颜水成团队开源首个零延迟“流式双脑”记忆基础设施](https://mp.weixin.qq.com/s?__biz=Mzg4NDQwNTI0OQ==&mid=2247590620&idx=2&sn=27f4a33dc9b2291c3d860dbc74ce0b47)
 
 2026-09-08 18:00:00
 
 
 
-### [为语音而生的实时情感记忆：颜水成团队开源首个零延迟“流式双脑”记忆基础设施](https://mp.weixin.qq.com/s?__biz=Mzg4NDQwNTI0OQ==&mid=2247590620&idx=2&sn=27f4a33dc9b2291c3d860dbc74ce0b47)
+### [代码这种容易验证的死技能，最先被-AI-吞掉！a16z-合伙人：算法在原地爬山，找山还得靠人](https://mp.weixin.qq.com/s?__biz=Mzg4NDQwNTI0OQ==&mid=2247590620&idx=1&sn=ed9a06e93cd43285b8fdda6f6e05b1af)
 
 2026-09-08 18:00:00
 
@@ -26418,13 +26770,13 @@
 
 
 
-### [基座之上：具身智能的场景突围与协同进化｜外滩大会具身论坛报名正式开启](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247512896&idx=2&sn=c47c6029762499eeacf017113398d453)
+### [IFM-开源-K2-Horizon-六款模型：覆盖-0.9B-至-375B，训练全链路开放](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247512896&idx=1&sn=6835b657a99be130412e565463d562da)
 
 2026-09-07 18:04:00
 
 
 
-### [IFM-开源-K2-Horizon-六款模型：覆盖-0.9B-至-375B，训练全链路开放](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247512896&idx=1&sn=6835b657a99be130412e565463d562da)
+### [基座之上：具身智能的场景突围与协同进化｜外滩大会具身论坛报名正式开启](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247512896&idx=2&sn=c47c6029762499eeacf017113398d453)
 
 2026-09-07 18:04:00
 
@@ -26472,13 +26824,13 @@
 
 
 
-### [别被人形机器人骗了：真正能跑通的，是算得过来的刚需](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522495&idx=1&sn=479869c97e195f43842a6aa2c2c44205)
+### [我们在亚太地区开展的尾迹规避试验新进展](https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-ultra-long-haul-flights/)
 
 2026-09-07 16:00:00
 
 
 
-### [我们在亚太地区开展的尾迹规避试验新进展](https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-ultra-long-haul-flights/)
+### [别被人形机器人骗了：真正能跑通的，是算得过来的刚需](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522495&idx=1&sn=479869c97e195f43842a6aa2c2c44205)
 
 2026-09-07 16:00:00
 
@@ -26898,13 +27250,13 @@
 
 
 
-### [AI-办公产品大战后，BAT-进入生态大战｜大公司](https://mp.weixin.qq.com/s?__biz=MzkwNDQ5MjM1Mw==&mid=2247495210&idx=1&sn=0fd8cb1fe1f15b8887b40efd27bb9d05)
+### [GPT-6-和-Fable-5.1-没有大进步；特斯拉没有方向盘的-Robotaxi-很快到北京上海...｜新皮层晚报](https://mp.weixin.qq.com/s?__biz=MzkwNDQ5MjM1Mw==&mid=2247495210&idx=2&sn=ca3ba75ee16dc931b10468084733e8d0)
 
 2026-09-04 21:28:00
 
 
 
-### [GPT-6-和-Fable-5.1-没有大进步；特斯拉没有方向盘的-Robotaxi-很快到北京上海...｜新皮层晚报](https://mp.weixin.qq.com/s?__biz=MzkwNDQ5MjM1Mw==&mid=2247495210&idx=2&sn=ca3ba75ee16dc931b10468084733e8d0)
+### [AI-办公产品大战后，BAT-进入生态大战｜大公司](https://mp.weixin.qq.com/s?__biz=MzkwNDQ5MjM1Mw==&mid=2247495210&idx=1&sn=0fd8cb1fe1f15b8887b40efd27bb9d05)
 
 2026-09-04 21:28:00
 
@@ -26928,13 +27280,13 @@
 
 
 
-### [Basis-如何使用-Cursor-构建长周期会计智能体](https://cursor.com/blog/basis)
+### [9.17～9.18-成都-AI-文娱大会｜聚焦-AI-内容工业化与全球化出海](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522493&idx=1&sn=24d7ade50f552f5a66868e152abbefbc)
 
 2026-09-04 20:00:00
 
 
 
-### [9.17～9.18-成都-AI-文娱大会｜聚焦-AI-内容工业化与全球化出海](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522493&idx=1&sn=24d7ade50f552f5a66868e152abbefbc)
+### [Basis-如何使用-Cursor-构建长周期会计智能体](https://cursor.com/blog/basis)
 
 2026-09-04 20:00:00
 
@@ -27012,13 +27364,13 @@
 
 
 
-### [突发！Gemini-3.8-登顶，谷歌迈出-RSI-一大步](https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247557195&idx=1&sn=eb8efff6c4fa9f279773e931f9b4238b)
+### [OpenClaw-通过-macOS-新安装程序改善用户入门体验，并为-Windows-NVIDIA-RTX-电脑提供更简便的本地模型配置](https://openclaw.ai/blog/macos-installer-windows-local-ai/)
 
 2026-09-04 00:00:00
 
 
 
-### [OpenClaw-通过-macOS-新安装程序改善用户入门体验，并为-Windows-NVIDIA-RTX-电脑提供更简便的本地模型配置](https://openclaw.ai/blog/macos-installer-windows-local-ai/)
+### [突发！Gemini-3.8-登顶，谷歌迈出-RSI-一大步](https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247557195&idx=1&sn=eb8efff6c4fa9f279773e931f9b4238b)
 
 2026-09-04 00:00:00
 
@@ -27282,13 +27634,13 @@
 
 
 
-### [从-40-亿到-130-亿美元！中国大模型这波增长，可能和你想得不一样](https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494348&idx=1&sn=e56612c0118c752c22626f366e80849c)
+### [Fable-5.1-发布:-更自然的写作、更少的误拦截、更低的对话成本](https://mp.weixin.qq.com/s?__biz=MzY4NzI2MTc1NA==&mid=2247485155&idx=1&sn=8fbfaa389d8acd8b89c2eaffbb2e7277)
 
 2026-09-02 19:00:00
 
 
 
-### [Fable-5.1-发布:-更自然的写作、更少的误拦截、更低的对话成本](https://mp.weixin.qq.com/s?__biz=MzY4NzI2MTc1NA==&mid=2247485155&idx=1&sn=8fbfaa389d8acd8b89c2eaffbb2e7277)
+### [从-40-亿到-130-亿美元！中国大模型这波增长，可能和你想得不一样](https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247494348&idx=1&sn=e56612c0118c752c22626f366e80849c)
 
 2026-09-02 19:00:00
 
@@ -27468,13 +27820,13 @@
 
 
 
-### [Dwarkesh-Patel-对-OpenAI-与-Hugging-Face-事件的热传却极具误导性的叙述](https://garymarcus.substack.com/p/dwarkesh-patelss-wildly-popular-but)
+### [Dwarkesh-Patel-关于-OpenAI/Hugging-Face-事件的爆款解读被指具有误导性危险-·-AIHOT](https://aihot.virxact.com/items/cmthe8mr70bc5rodmmoqydd63)
 
 2026-08-31 23:24:14
 
 
 
-### [Dwarkesh-Patel-关于-OpenAI/Hugging-Face-事件的爆款解读被指具有误导性危险-·-AIHOT](https://aihot.virxact.com/items/cmthe8mr70bc5rodmmoqydd63)
+### [Dwarkesh-Patel-对-OpenAI-与-Hugging-Face-事件的热传却极具误导性的叙述](https://garymarcus.substack.com/p/dwarkesh-patelss-wildly-popular-but)
 
 2026-08-31 23:24:14
 
@@ -28122,13 +28474,13 @@
 
 
 
-### [学习永无止境：AI-如何实现持续学习](https://openai.com/index/learning-never-stops)
+### [将-ChatGPT-for-Teachers-扩展至更多美国学区](https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts)
 
 2026-08-26 18:00:00
 
 
 
-### [将-ChatGPT-for-Teachers-扩展至更多美国学区](https://openai.com/index/bringing-chatgpt-for-teachers-to-more-us-school-districts)
+### [学习永无止境：AI-如何实现持续学习](https://openai.com/index/learning-never-stops)
 
 2026-08-26 18:00:00
 
@@ -28392,13 +28744,13 @@
 
 
 
-### [Kiro-中-GPT‑5.6-的价格-性能提升](https://openai.com/index/gpt-5-6-in-kiro)
+### [AI-代理不需要更多上下文——它们需要类型化上下文](https://towardsdatascience.com/ai-agents-dont-need-more-context-they-need-typed-context/)
 
 2026-08-24 20:00:00
 
 
 
-### [AI-代理不需要更多上下文——它们需要类型化上下文](https://towardsdatascience.com/ai-agents-dont-need-more-context-they-need-typed-context/)
+### [Kiro-中-GPT‑5.6-的价格-性能提升](https://openai.com/index/gpt-5-6-in-kiro)
 
 2026-08-24 20:00:00
 
@@ -28602,13 +28954,13 @@
 
 
 
-### [自进化也能“左脚踩右脚”？Google-最新提出-EnvHarness：环境自进化，倒逼-Agent-疯狂进化！](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247518392&idx=1&sn=a549579a8005931ceccdbac5755e9f45)
+### [什么是“真正的”全栈-AI-实际上意味着？](https://blog.google/innovation-and-ai/models-and-research/gemini-models/what-full-stack-development-means/)
 
 2026-08-22 00:00:00
 
 
 
-### [什么是“真正的”全栈-AI-实际上意味着？](https://blog.google/innovation-and-ai/models-and-research/gemini-models/what-full-stack-development-means/)
+### [自进化也能“左脚踩右脚”？Google-最新提出-EnvHarness：环境自进化，倒逼-Agent-疯狂进化！](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247518392&idx=1&sn=a549579a8005931ceccdbac5755e9f45)
 
 2026-08-22 00:00:00
 
@@ -28632,13 +28984,13 @@
 
 
 
-### [ICML-2026-|-一步错不再全盘输，浙大-BEACON-让长程-Agent-成功率近翻倍](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722361&idx=2&sn=5a006b50943113b0c6017e795dbada36)
+### [AutoResearch-神话破灭：大模型离真正自主科研还有多远？](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722361&idx=1&sn=658f056f13fa2edd790bcea25eb28a8f)
 
 2026-08-21 22:31:00
 
 
 
-### [AutoResearch-神话破灭：大模型离真正自主科研还有多远？](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722361&idx=1&sn=658f056f13fa2edd790bcea25eb28a8f)
+### [ICML-2026-|-一步错不再全盘输，浙大-BEACON-让长程-Agent-成功率近翻倍](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722361&idx=2&sn=5a006b50943113b0c6017e795dbada36)
 
 2026-08-21 22:31:00
 
@@ -28692,13 +29044,13 @@
 
 
 
-### [LFM2.5-DSpark：推理速度最高提升-3.2-倍](https://huggingface.co/blog/LiquidAI/lfm25-dspark)
+### [Hugging-Face-发布-LFM2.5-系列-DSpark-草稿模型，推理速度最高提升-3.18-倍-·-AIHOT](https://aihot.virxact.com/items/cmt1rv5n8066iroovaxgoej1b)
 
 2026-08-21 00:52:57
 
 
 
-### [Hugging-Face-发布-LFM2.5-系列-DSpark-草稿模型，推理速度最高提升-3.18-倍-·-AIHOT](https://aihot.virxact.com/items/cmt1rv5n8066iroovaxgoej1b)
+### [LFM2.5-DSpark：推理速度最高提升-3.2-倍](https://huggingface.co/blog/LiquidAI/lfm25-dspark)
 
 2026-08-21 00:52:57
 
@@ -28812,13 +29164,13 @@
 
 
 
-### [DeepMind-又改-Transformer-了：深层激活回流，小模块反超全量微调](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722323&idx=1&sn=3f367652f84a5b858839519efe644f92)
+### [ICML-2026-|-从专才到通才，OmniShow-极简干预统一多模态视频生成](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722323&idx=2&sn=d7a47de148030db17ed1c64728ef8dc4)
 
 2026-08-20 19:34:00
 
 
 
-### [ICML-2026-|-从专才到通才，OmniShow-极简干预统一多模态视频生成](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722323&idx=2&sn=d7a47de148030db17ed1c64728ef8dc4)
+### [DeepMind-又改-Transformer-了：深层激活回流，小模块反超全量微调](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722323&idx=1&sn=3f367652f84a5b858839519efe644f92)
 
 2026-08-20 19:34:00
 
@@ -28854,13 +29206,13 @@
 
 
 
-### [2026-开学](https://blog.google/products-and-platforms/products/education/back-to-school-2026/)
+### [为前沿模型提供零数据保留服务](https://openai.com/index/our-commitment-to-zero-data-retention)
 
 2026-08-20 03:00:00
 
 
 
-### [为前沿模型提供零数据保留服务](https://openai.com/index/our-commitment-to-zero-data-retention)
+### [2026-开学](https://blog.google/products-and-platforms/products/education/back-to-school-2026/)
 
 2026-08-20 03:00:00
 
@@ -28968,13 +29320,13 @@
 
 
 
-### [ECCV-2026-|-长视频-Token-剪枝新范式：从关键帧到证据链](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722281&idx=2&sn=1b6f46ee1b57e8d52078e7572618c14b)
+### [DeepSeek-V4-Flash-不换模型，只靠「自验证」反超-Fable-5](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722281&idx=1&sn=0b58c9f238549bdf1def79be509f745c)
 
 2026-08-19 21:02:00
 
 
 
-### [DeepSeek-V4-Flash-不换模型，只靠「自验证」反超-Fable-5](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722281&idx=1&sn=0b58c9f238549bdf1def79be509f745c)
+### [ECCV-2026-|-长视频-Token-剪枝新范式：从关键帧到证据链](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722281&idx=2&sn=1b6f46ee1b57e8d52078e7572618c14b)
 
 2026-08-19 21:02:00
 
@@ -29040,13 +29392,13 @@
 
 
 
-### [加强国家安全领域的民主监督](https://openai.com/index/strengthening-democratic-oversight-in-national-security)
+### [训练究竟是如何工作的（从零开始理解反向传播与梯度下降）](https://dev.to/syedmuhammadaliraza/how-training-actually-works-backpropagation-and-gradient-descent-from-scratch-2ij2)
 
 2026-08-19 03:00:00
 
 
 
-### [训练究竟是如何工作的（从零开始理解反向传播与梯度下降）](https://dev.to/syedmuhammadaliraza/how-training-actually-works-backpropagation-and-gradient-descent-from-scratch-2ij2)
+### [加强国家安全领域的民主监督](https://openai.com/index/strengthening-democratic-oversight-in-national-security)
 
 2026-08-19 03:00:00
 
@@ -29088,13 +29440,13 @@
 
 
 
-### [NeurIPS、AAAI-开奖在即，下半年还能转投哪些顶会？](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722251&idx=1&sn=e47d453036908f6817ce3e396529b80d)
+### [用过一次就能学会！哈工大开源自进化-GUI-Agent，跨-App-连续干活](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722251&idx=2&sn=4974c06bb8a5a6187b274963d94b38ba)
 
 2026-08-18 22:06:00
 
 
 
-### [用过一次就能学会！哈工大开源自进化-GUI-Agent，跨-App-连续干活](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722251&idx=2&sn=4974c06bb8a5a6187b274963d94b38ba)
+### [NeurIPS、AAAI-开奖在即，下半年还能转投哪些顶会？](https://mp.weixin.qq.com/s?__biz=MzIwMTc4ODE0Mw==&mid=2247722251&idx=1&sn=e47d453036908f6817ce3e396529b80d)
 
 2026-08-18 22:06:00
 
@@ -29106,13 +29458,13 @@
 
 
 
-### [百度，二季度靠-AI-挣了-125-亿](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652808831&idx=1&sn=44a32d93aa3e007d165320717c4dcd5e)
+### [雷军汇报小米-Q2-业绩，手机高端化见效，汽车和-AI-仍在“烧钱”](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652808831&idx=2&sn=5451f2f923c3717512bad32cad7e5864)
 
 2026-08-18 21:41:00
 
 
 
-### [雷军汇报小米-Q2-业绩，手机高端化见效，汽车和-AI-仍在“烧钱”](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652808831&idx=2&sn=5451f2f923c3717512bad32cad7e5864)
+### [百度，二季度靠-AI-挣了-125-亿](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652808831&idx=1&sn=44a32d93aa3e007d165320717c4dcd5e)
 
 2026-08-18 21:41:00
 
@@ -29538,7 +29890,7 @@
 
 
 
-### [如何用-GLM-5.3，开发-DeepSeek-Harness-插件](https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&mid=2247519768&idx=1&sn=c66e7feeef4effd7d2dce36455cfd6ea)
+### [DeepSeek-Harness-刚开源，阿里长程-Harness-也来了](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247509935&idx=1&sn=bdc195d179e059011cc675c47b05c3c6)
 
 2026-08-15 16:35:00
 
@@ -29550,7 +29902,7 @@
 
 
 
-### [DeepSeek-Harness-刚开源，阿里长程-Harness-也来了](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247509935&idx=1&sn=bdc195d179e059011cc675c47b05c3c6)
+### [如何用-GLM-5.3，开发-DeepSeek-Harness-插件](https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&mid=2247519768&idx=1&sn=c66e7feeef4effd7d2dce36455cfd6ea)
 
 2026-08-15 16:35:00
 
@@ -29586,13 +29938,13 @@
 
 
 
-### [Cursor-加入-SpaceX-·-Cursor](https://cursor.com/blog/joining-spacex)
+### [我用-LLM-对我的《我的世界》房子发起了围攻](https://towardsdatascience.com/i-made-an-llm-lay-siege-to-my-minecraft-house/)
 
 2026-08-14 20:00:00
 
 
 
-### [我用-LLM-对我的《我的世界》房子发起了围攻](https://towardsdatascience.com/i-made-an-llm-lay-siege-to-my-minecraft-house/)
+### [Cursor-加入-SpaceX-·-Cursor](https://cursor.com/blog/joining-spacex)
 
 2026-08-14 20:00:00
 
@@ -29892,7 +30244,7 @@
 
 
 
-### [MindTopo-考验-AI-的空间推理能力](https://www.microsoft.com/en-us/research/blog/mindtopo-reveals-vlms-spatial-reasoning-abilities/)
+### [聊聊-World-Model-in-Agentic-RL！](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247518162&idx=2&sn=5ed8e29ef00c52fcb924d9f392287301)
 
 2026-08-13 00:00:00
 
@@ -29904,7 +30256,7 @@
 
 
 
-### [聊聊-World-Model-in-Agentic-RL！](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247518162&idx=2&sn=5ed8e29ef00c52fcb924d9f392287301)
+### [MindTopo-考验-AI-的空间推理能力](https://www.microsoft.com/en-us/research/blog/mindtopo-reveals-vlms-spatial-reasoning-abilities/)
 
 2026-08-13 00:00:00
 
@@ -30390,13 +30742,13 @@
 
 
 
-### [MCP-迎来最大更新：重回上古时代-HTTP](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665556&idx=2&sn=3cf9a675f011f346bdf2abc81e26c2f3)
+### [宇树明日申购，或出一批-90-后千万富豪；字节拟训超-5-万亿参数模型，张一鸣：反对蒸馏；数百管理层被裁难找下家，猎头：没那么多岗｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665556&idx=1&sn=ea9cc8633a0c53652ad94f36b0858af7)
 
 2026-08-09 13:30:00
 
 
 
-### [宇树明日申购，或出一批-90-后千万富豪；字节拟训超-5-万亿参数模型，张一鸣：反对蒸馏；数百管理层被裁难找下家，猎头：没那么多岗｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665556&idx=1&sn=ea9cc8633a0c53652ad94f36b0858af7)
+### [MCP-迎来最大更新：重回上古时代-HTTP](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665556&idx=2&sn=3cf9a675f011f346bdf2abc81e26c2f3)
 
 2026-08-09 13:30:00
 
@@ -30438,13 +30790,13 @@
 
 
 
-### [智谱&amp;清华唐杰：LLM-Memory-最新全景综述](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247509715&idx=1&sn=5b8305e9a4cdc01818802f4ffce9be97)
+### [DeepSeek-V4-Flash-接入-Codex-与-Claude-Code-一手实测](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247509715&idx=2&sn=e9c05a9d9ed575833dd5d32b8bc015c7)
 
 2026-08-08 11:39:00
 
 
 
-### [DeepSeek-V4-Flash-接入-Codex-与-Claude-Code-一手实测](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247509715&idx=2&sn=e9c05a9d9ed575833dd5d32b8bc015c7)
+### [智谱&amp;清华唐杰：LLM-Memory-最新全景综述](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247509715&idx=1&sn=5b8305e9a4cdc01818802f4ffce9be97)
 
 2026-08-08 11:39:00
 
@@ -30780,13 +31132,13 @@
 
 
 
-### [每周-2-亿年轻人用-ChatGPT，却连高手的零头都没用出来](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652716461&idx=2&sn=c6803e418771123321bc435ad26d2167)
+### [15-岁进少年班，97-后打造「元点机器人宇宙」：全栈技术自研领跑家庭机器人赛道](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652716461&idx=1&sn=e848ba7a6bab0cd38dc1ec77764af1cc)
 
 2026-08-05 19:07:00
 
 
 
-### [15-岁进少年班，97-后打造「元点机器人宇宙」：全栈技术自研领跑家庭机器人赛道](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652716461&idx=1&sn=e848ba7a6bab0cd38dc1ec77764af1cc)
+### [每周-2-亿年轻人用-ChatGPT，却连高手的零头都没用出来](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652716461&idx=2&sn=c6803e418771123321bc435ad26d2167)
 
 2026-08-05 19:07:00
 
@@ -30876,13 +31228,13 @@
 
 
 
-### [Agent-和聊天产品到底有什么区别？｜王俊煜专栏](https://mp.weixin.qq.com/s?__biz=MzkwNDQ5MjM1Mw==&mid=2247494939&idx=1&sn=246d245194e150d315713c0121c41bff)
+### [Kimi-月活同比降-42.7%；DeepSeek-V4-刺激-GPT-大降价...｜新皮层晚报](https://mp.weixin.qq.com/s?__biz=MzkwNDQ5MjM1Mw==&mid=2247494939&idx=2&sn=3cfb4d33bf534b83ca452aa9c53969f9)
 
 2026-08-04 22:05:00
 
 
 
-### [Kimi-月活同比降-42.7%；DeepSeek-V4-刺激-GPT-大降价...｜新皮层晚报](https://mp.weixin.qq.com/s?__biz=MzkwNDQ5MjM1Mw==&mid=2247494939&idx=2&sn=3cfb4d33bf534b83ca452aa9c53969f9)
+### [Agent-和聊天产品到底有什么区别？｜王俊煜专栏](https://mp.weixin.qq.com/s?__biz=MzkwNDQ5MjM1Mw==&mid=2247494939&idx=1&sn=246d245194e150d315713c0121c41bff)
 
 2026-08-04 22:05:00
 
@@ -30942,7 +31294,7 @@
 
 
 
-### [中国版「生物-DeepSeek」诞生！4-个牛津学霸，让-AI-接管生命科学](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652716282&idx=1&sn=0fa8a5011025e0614cbd209c2d16d969)
+### [Agent-成本暴降几十倍！LlamaFactory-作者开源新工具：0.2-元自动造-Agent](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652716282&idx=3&sn=9828379f3bdb22539500f5f0d371824c)
 
 2026-08-04 19:27:00
 
@@ -30954,7 +31306,7 @@
 
 
 
-### [Agent-成本暴降几十倍！LlamaFactory-作者开源新工具：0.2-元自动造-Agent](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652716282&idx=3&sn=9828379f3bdb22539500f5f0d371824c)
+### [中国版「生物-DeepSeek」诞生！4-个牛津学霸，让-AI-接管生命科学](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652716282&idx=1&sn=0fa8a5011025e0614cbd209c2d16d969)
 
 2026-08-04 19:27:00
 
@@ -30990,13 +31342,13 @@
 
 
 
-### [AI-驱动的大型机迁移与现代化](https://cloud.google.com/blog/products/infrastructure-modernization/mainframe-migration-and-modernization-with-ai/)
+### [打击犯罪诈骗行动](https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation)
 
 2026-08-04 08:00:00
 
 
 
-### [打击犯罪诈骗行动](https://openai.com/index/disrupting-malicious-uses-of-ai-criminal-scam-operation)
+### [AI-驱动的大型机迁移与现代化](https://cloud.google.com/blog/products/infrastructure-modernization/mainframe-migration-and-modernization-with-ai/)
 
 2026-08-04 08:00:00
 
@@ -31140,13 +31492,13 @@
 
 
 
-### [两个小时，10-美元，Karpathy-做了一个《指环王》3D-游戏](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651048040&idx=2&sn=f88e97101d317ecee24af1681fb30b30)
+### [AI-首次拿下-IMO-官方满分金牌，背后藏着一套自我纠错机制](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651048040&idx=1&sn=9a66e6d6348ad9582d83d14d6ff74aa7)
 
 2026-08-03 17:05:00
 
 
 
-### [AI-首次拿下-IMO-官方满分金牌，背后藏着一套自我纠错机制](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651048040&idx=1&sn=9a66e6d6348ad9582d83d14d6ff74aa7)
+### [两个小时，10-美元，Karpathy-做了一个《指环王》3D-游戏](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651048040&idx=2&sn=f88e97101d317ecee24af1681fb30b30)
 
 2026-08-03 17:05:00
 
@@ -31374,19 +31726,19 @@
 
 
 
-### [2026-年中：AI-需要新的叙事](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247740881&idx=2&sn=8659a929ebbb00b19a4f7d6088a086a4)
-
-2026-08-01 13:42:00
-
-
-
 ### [IJCAI-2026-前瞻：学术「黑洞」消失，AI-研究回归「星群时代」](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247740881&idx=1&sn=8f227dd2b43a9611acdee4c094a0ed78)
 
 2026-08-01 13:42:00
 
 
 
-### [超过-1B-参数都是浪费？多模态情感模型进入「小」时代-|-ACM-MM'26](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715844&idx=3&sn=42684c15e2fe5c1cbd00fd9613c21849)
+### [2026-年中：AI-需要新的叙事](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247740881&idx=2&sn=8659a929ebbb00b19a4f7d6088a086a4)
+
+2026-08-01 13:42:00
+
+
+
+### [OpenAI-全球用户破-10-亿！全新模型-Astra-曝光，疑似-GPT-6](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715844&idx=1&sn=ac55346ac6343b5f327f1792b46319bd)
 
 2026-08-01 13:32:00
 
@@ -31398,19 +31750,19 @@
 
 
 
-### [OpenAI-全球用户破-10-亿！全新模型-Astra-曝光，疑似-GPT-6](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715844&idx=1&sn=ac55346ac6343b5f327f1792b46319bd)
+### [超过-1B-参数都是浪费？多模态情感模型进入「小」时代-|-ACM-MM'26](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715844&idx=3&sn=42684c15e2fe5c1cbd00fd9613c21849)
 
 2026-08-01 13:32:00
 
 
 
-### [GitHub-AI-Agent-翻车：攻击者不用黑客技术，只写一句话就能窃取数据](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665358&idx=2&sn=0cdfdba3488b2e2d9567dafd96b64bdd)
+### [Claude-Code-之父：每半年清空一次-claude.md、skills-和-hooks，模型自己会想办法](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665358&idx=1&sn=1716a9abbc85b08a3a9ca5197db1ec10)
 
 2026-08-01 13:30:00
 
 
 
-### [Claude-Code-之父：每半年清空一次-claude.md、skills-和-hooks，模型自己会想办法](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665358&idx=1&sn=1716a9abbc85b08a3a9ca5197db1ec10)
+### [GitHub-AI-Agent-翻车：攻击者不用黑客技术，只写一句话就能窃取数据](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665358&idx=2&sn=0cdfdba3488b2e2d9567dafd96b64bdd)
 
 2026-08-01 13:30:00
 
@@ -31482,7 +31834,7 @@
 
 
 
-### [在欧洲推进负责任的-AI](https://openai.com/index/advancing-responsible-ai-across-europe)
+### [当代码成为-CEO-时：为什么你的下一个经理可能是一个去中心化的智能体循环](https://towardsdatascience.com/when-the-code-becomes-the-ceo-why-your-next-manager-might-be-a-decentralized-agentic-loop/)
 
 2026-07-31 23:00:00
 
@@ -31494,7 +31846,7 @@
 
 
 
-### [当代码成为-CEO-时：为什么你的下一个经理可能是一个去中心化的智能体循环](https://towardsdatascience.com/when-the-code-becomes-the-ceo-why-your-next-manager-might-be-a-decentralized-agentic-loop/)
+### [在欧洲推进负责任的-AI](https://openai.com/index/advancing-responsible-ai-across-europe)
 
 2026-07-31 23:00:00
 
@@ -31542,13 +31894,13 @@
 
 
 
-### [暴增-389%！DeepSeek-卷到白菜价，这家公司却靠卖-Token-赚翻了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715746&idx=1&sn=ce64e2d88f65320638f681cc7621961b)
+### [狂奔-4-天半的神秘-AI，奥特曼宣判「永久停用」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715746&idx=2&sn=89d2f3fedff4ad52561e219ca47b10d1)
 
 2026-07-31 19:07:00
 
 
 
-### [狂奔-4-天半的神秘-AI，奥特曼宣判「永久停用」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715746&idx=2&sn=89d2f3fedff4ad52561e219ca47b10d1)
+### [暴增-389%！DeepSeek-卷到白菜价，这家公司却靠卖-Token-赚翻了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715746&idx=1&sn=ce64e2d88f65320638f681cc7621961b)
 
 2026-07-31 19:07:00
 
@@ -31848,13 +32200,13 @@
 
 
 
-### [快手开源-KAT-Coder-V2.5-Dev-：35B-A3B-MoE-编程智能体，七项基准拿下同规模-Agentic-Coding-SOTA！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247511279&idx=1&sn=b383fe5124b50d6c3bce943c0147b2d9)
+### [外滩黑客松·AI-Coding-大赛报名进行中](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247511279&idx=2&sn=ce5c1c830a06bf4f87543d37bcda3534)
 
 2026-07-29 17:35:00
 
 
 
-### [外滩黑客松·AI-Coding-大赛报名进行中](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247511279&idx=2&sn=ce5c1c830a06bf4f87543d37bcda3534)
+### [快手开源-KAT-Coder-V2.5-Dev-：35B-A3B-MoE-编程智能体，七项基准拿下同规模-Agentic-Coding-SOTA！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247511279&idx=1&sn=b383fe5124b50d6c3bce943c0147b2d9)
 
 2026-07-29 17:35:00
 
@@ -32010,13 +32362,13 @@
 
 
 
-### [世界模型新比赛！北大、清华、北航、上交、中科大联合发布首个三视角具身世界模型榜单，新评测标准来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651047068&idx=2&sn=b85c05653e0df460509291f8d8a2755d)
+### [阿里技术人的夏日副本：人机对决、AIGX-上新、双城开聊](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651047068&idx=1&sn=e0937a894d1d3b49938e50c0b52da9d2)
 
 2026-07-28 13:05:00
 
 
 
-### [阿里技术人的夏日副本：人机对决、AIGX-上新、双城开聊](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651047068&idx=1&sn=e0937a894d1d3b49938e50c0b52da9d2)
+### [世界模型新比赛！北大、清华、北航、上交、中科大联合发布首个三视角具身世界模型榜单，新评测标准来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651047068&idx=2&sn=b85c05653e0df460509291f8d8a2755d)
 
 2026-07-28 13:05:00
 
@@ -32028,13 +32380,13 @@
 
 
 
-### [老黄人生第二条推文！只有-Anthropic-还在死扛](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715178&idx=2&sn=17a9ecdfe1ea90a59456e5efbe717efb)
+### [中国医疗-AI-拿下全球第一！14-亿人的微信「私人医生」重磅升级](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715178&idx=1&sn=155d07d909c63642d93712998ba07cba)
 
 2026-07-28 12:41:00
 
 
 
-### [中国医疗-AI-拿下全球第一！14-亿人的微信「私人医生」重磅升级](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715178&idx=1&sn=155d07d909c63642d93712998ba07cba)
+### [老黄人生第二条推文！只有-Anthropic-还在死扛](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652715178&idx=2&sn=17a9ecdfe1ea90a59456e5efbe717efb)
 
 2026-07-28 12:41:00
 
@@ -32202,13 +32554,13 @@
 
 
 
-### [Claude-Code-团队长文：Opus-5-和-Fable-5-的上下文工程新法则](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650453027&idx=2&sn=728007c018d2eaedda12ab3f52025315)
+### [Claude-Code-的系统提示词，只剩不到-20%-了](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650453027&idx=1&sn=46fc11dea196b77a325270be713f0601)
 
 2026-07-26 16:52:00
 
 
 
-### [Claude-Code-的系统提示词，只剩不到-20%-了](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650453027&idx=1&sn=46fc11dea196b77a325270be713f0601)
+### [Claude-Code-团队长文：Opus-5-和-Fable-5-的上下文工程新法则](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650453027&idx=2&sn=728007c018d2eaedda12ab3f52025315)
 
 2026-07-26 16:52:00
 
@@ -32328,13 +32680,13 @@
 
 
 
-### [御三家都在押注的-Loops，代码怎么还是垃圾？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665104&idx=1&sn=41421b923fae378e52ab1d6776bfb8ac)
+### [被-OpenAI-收购后，uv-工具创始人开始反思-AI-编程](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665104&idx=2&sn=47ed57ecaeaef362167a4fa8def55f06)
 
 2026-07-25 13:30:00
 
 
 
-### [被-OpenAI-收购后，uv-工具创始人开始反思-AI-编程](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665104&idx=2&sn=47ed57ecaeaef362167a4fa8def55f06)
+### [御三家都在押注的-Loops，代码怎么还是垃圾？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247665104&idx=1&sn=41421b923fae378e52ab1d6776bfb8ac)
 
 2026-07-25 13:30:00
 
@@ -32346,7 +32698,7 @@
 
 
 
-### [人类研发时代结束？XYZ-最强-Search-Agent-横扫七大榜单，300-个-Agent-跑通-AI4AI-全栈闭环](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651046629&idx=1&sn=51f122b258d9557c41edab9c7667affb)
+### [开盒网暴、诈骗刷单，Fable5-等-8-款模型操作真实手机「成功作案」！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651046629&idx=3&sn=aee1414dcbe1613f6a8042478dc86148)
 
 2026-07-25 12:39:00
 
@@ -32358,7 +32710,7 @@
 
 
 
-### [开盒网暴、诈骗刷单，Fable5-等-8-款模型操作真实手机「成功作案」！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651046629&idx=3&sn=aee1414dcbe1613f6a8042478dc86148)
+### [人类研发时代结束？XYZ-最强-Search-Agent-横扫七大榜单，300-个-Agent-跑通-AI4AI-全栈闭环](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651046629&idx=1&sn=51f122b258d9557c41edab9c7667affb)
 
 2026-07-25 12:39:00
 
@@ -32676,13 +33028,13 @@
 
 
 
-### [独立-AI-原生的办公助手，治好了我的打工焦虑](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651046305&idx=1&sn=b6b47065aaf25369dbb227e418e220d1)
+### [让-Agent-学会「如何演化」：清华、华为提出层次化技能元演化框架-HiSME](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651046305&idx=3&sn=0d47144d424c092f019369befff39627)
 
 2026-07-23 15:17:00
 
 
 
-### [让-Agent-学会「如何演化」：清华、华为提出层次化技能元演化框架-HiSME](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651046305&idx=3&sn=0d47144d424c092f019369befff39627)
+### [独立-AI-原生的办公助手，治好了我的打工焦虑](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651046305&idx=1&sn=b6b47065aaf25369dbb227e418e220d1)
 
 2026-07-23 15:17:00
 
@@ -32922,13 +33274,13 @@
 
 
 
-### [Agent-拉爆算力？中国杀出新物种：日冲-10-万亿-Token，还赚钱了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652713906&idx=1&sn=4e843834e26fbf0f675ca8ed0dbfa34f)
+### [告别审稿抽卡！全新-LLM-校准机制，给-AI-顶会统一打分尺度](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652713906&idx=3&sn=527ff6af8314b41b0c370e4396f4b334)
 
 2026-07-19 17:53:00
 
 
 
-### [告别审稿抽卡！全新-LLM-校准机制，给-AI-顶会统一打分尺度](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652713906&idx=3&sn=527ff6af8314b41b0c370e4396f4b334)
+### [Agent-拉爆算力？中国杀出新物种：日冲-10-万亿-Token，还赚钱了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652713906&idx=1&sn=4e843834e26fbf0f675ca8ed0dbfa34f)
 
 2026-07-19 17:53:00
 
@@ -33042,13 +33394,13 @@
 
 
 
-### [ChatGPT-终于能「搜自己」！攒了近-4-年的对话，一键翻出](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652713777&idx=2&sn=2ff907965d3c8535cb3dff432c8b17b9)
+### [刚刚，中国-AI-首次赢了！一张-8K-东方长卷惊艳全场](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652713777&idx=1&sn=8017bf3f5e66eaf4c26af2553f9432cb)
 
 2026-07-18 18:26:00
 
 
 
-### [刚刚，中国-AI-首次赢了！一张-8K-东方长卷惊艳全场](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652713777&idx=1&sn=8017bf3f5e66eaf4c26af2553f9432cb)
+### [ChatGPT-终于能「搜自己」！攒了近-4-年的对话，一键翻出](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652713777&idx=2&sn=2ff907965d3c8535cb3dff432c8b17b9)
 
 2026-07-18 18:26:00
 
@@ -33090,13 +33442,13 @@
 
 
 
-### [Datadog-借助-Claude-和-Cursor-完成测试驱动式生产环境迁移](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664866&idx=2&sn=6b63f84b0bbace454d30e4895f4f48a6)
+### [“要么-Fork，要么走人”！Linus-怒怼-AI-反对派：Linux-不搞“反-AI”](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664866&idx=1&sn=9b06a062439a67d5c0859c3c0912f298)
 
 2026-07-18 13:34:00
 
 
 
-### [“要么-Fork，要么走人”！Linus-怒怼-AI-反对派：Linux-不搞“反-AI”](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664866&idx=1&sn=9b06a062439a67d5c0859c3c0912f298)
+### [Datadog-借助-Claude-和-Cursor-完成测试驱动式生产环境迁移](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664866&idx=2&sn=6b63f84b0bbace454d30e4895f4f48a6)
 
 2026-07-18 13:34:00
 
@@ -33486,37 +33838,19 @@
 
 
 
-### [美国正通过州和联邦行动推进-AI-安全](https://openai.com/index/advancing-ai-safety-through-state-and-federal-action)
-
-2026-07-15 20:00:00
-
-
-
 ### [大多数-RAG-幻觉源于检索失败：检索环节决定模型能够虚构的内容](https://towardsdatascience.com/most-rag-hallucinations-are-retrieval-failures-how-the-retrieval-brick-decides-what-the-model-can-invent/)
 
 2026-07-15 20:00:00
 
 
 
-### [报名超-4000-人，2026-非凡大赏-AI-落地峰会圆满收官](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522086&idx=1&sn=e17025fbb8ae9e70ca25d92239ed26ea)
+### [美国正通过州和联邦行动推进-AI-安全](https://openai.com/index/advancing-ai-safety-through-state-and-federal-action)
 
-2026-07-15 19:51:00
-
-
-
-### [四年后，AI-调用费可能便宜一万倍？](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522086&idx=2&sn=4df1e0ab1488749551771183f98958ee)
-
-2026-07-15 19:51:00
+2026-07-15 20:00:00
 
 
 
-### [这家-Agent-公司在所有人烧钱时选择了盈利](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522086&idx=3&sn=014fc4a9d879f714ddc5ef31a2d2a514)
-
-2026-07-15 19:51:00
-
-
-
-### [AI-消费者研究员正在出现，传统市场调研会被替代吗？](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522086&idx=4&sn=03fb65b5ea4ef6a18daa4488ac830a0d)
+### [AI-FDE-上场：Eureka.AI-要把老板的一句话，变成能跑的-Agent](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522086&idx=6&sn=fc5d2f7aba15a50d843d6169fc99fb1c)
 
 2026-07-15 19:51:00
 
@@ -33528,7 +33862,25 @@
 
 
 
-### [AI-FDE-上场：Eureka.AI-要把老板的一句话，变成能跑的-Agent](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522086&idx=6&sn=fc5d2f7aba15a50d843d6169fc99fb1c)
+### [AI-消费者研究员正在出现，传统市场调研会被替代吗？](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522086&idx=4&sn=03fb65b5ea4ef6a18daa4488ac830a0d)
+
+2026-07-15 19:51:00
+
+
+
+### [这家-Agent-公司在所有人烧钱时选择了盈利](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522086&idx=3&sn=014fc4a9d879f714ddc5ef31a2d2a514)
+
+2026-07-15 19:51:00
+
+
+
+### [四年后，AI-调用费可能便宜一万倍？](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522086&idx=2&sn=4df1e0ab1488749551771183f98958ee)
+
+2026-07-15 19:51:00
+
+
+
+### [报名超-4000-人，2026-非凡大赏-AI-落地峰会圆满收官](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522086&idx=1&sn=e17025fbb8ae9e70ca25d92239ed26ea)
 
 2026-07-15 19:51:00
 
@@ -33570,25 +33922,25 @@
 
 
 
-### [奥特曼又送-GPT-5.6-了！800-万人挤爆-ChatGPT，用量一天一清零](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652713046&idx=2&sn=df1e8082092d34291012516c9a5681d4)
-
-2026-07-15 13:32:00
-
-
-
 ### [首次，统一建模视角下的扩散语言模型后门威胁](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652713046&idx=3&sn=b0cd67c9e2394cb878ac2d3f4ff6ffc4)
 
 2026-07-15 13:32:00
 
 
 
-### [最快年底-IPO！DeepSeek-新融资估值逼近五千亿，梁文锋成全球-AI-创始人首富](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664790&idx=1&sn=46eccbd922632747422ee0c78fc01ec7)
+### [奥特曼又送-GPT-5.6-了！800-万人挤爆-ChatGPT，用量一天一清零](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652713046&idx=2&sn=df1e8082092d34291012516c9a5681d4)
+
+2026-07-15 13:32:00
+
+
+
+### [从模型能力到-Agent-工程：AICon-上海-2026-全景复盘，优秀出品人、明星讲师名单揭晓](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664790&idx=2&sn=a5a465f5114a8596543e32f8bc50ef1b)
 
 2026-07-15 13:11:00
 
 
 
-### [从模型能力到-Agent-工程：AICon-上海-2026-全景复盘，优秀出品人、明星讲师名单揭晓](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664790&idx=2&sn=a5a465f5114a8596543e32f8bc50ef1b)
+### [最快年底-IPO！DeepSeek-新融资估值逼近五千亿，梁文锋成全球-AI-创始人首富](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664790&idx=1&sn=46eccbd922632747422ee0c78fc01ec7)
 
 2026-07-15 13:11:00
 
@@ -33606,13 +33958,13 @@
 
 
 
-### [AI-越会回答，人为什么越需要深度思考？复旦发布-2026-人文社科智能发展蓝皮书](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651044179&idx=2&sn=41f75476ca9dadd16a7d0badf7c945f9)
+### [鸿蒙为何选中一家世界模型「狂想者」？拆解极顶数创的-AI-3D-底牌](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651044179&idx=1&sn=c48e11247664eac72f69339baa6a86ea)
 
 2026-07-14 10:31:00
 
 
 
-### [鸿蒙为何选中一家世界模型「狂想者」？拆解极顶数创的-AI-3D-底牌](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651044179&idx=1&sn=c48e11247664eac72f69339baa6a86ea)
+### [AI-越会回答，人为什么越需要深度思考？复旦发布-2026-人文社科智能发展蓝皮书](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651044179&idx=2&sn=41f75476ca9dadd16a7d0badf7c945f9)
 
 2026-07-14 10:31:00
 
@@ -33654,7 +34006,7 @@
 
 
 
-### [出发前请收好这份-2026-非凡大赏-·-上海-AI-商业峰会参会指南](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522066&idx=1&sn=0385d41e34d25814ae9d0a66e204b426)
+### [10-岁小孩能做游戏，10-亿普通人终于等到了什么？](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522066&idx=3&sn=4131cf54306ec70d50ceff57fc8286e1)
 
 2026-07-13 19:00:00
 
@@ -33666,19 +34018,19 @@
 
 
 
-### [10-岁小孩能做游戏，10-亿普通人终于等到了什么？](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522066&idx=3&sn=4131cf54306ec70d50ceff57fc8286e1)
+### [出发前请收好这份-2026-非凡大赏-·-上海-AI-商业峰会参会指南](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247522066&idx=1&sn=0385d41e34d25814ae9d0a66e204b426)
 
 2026-07-13 19:00:00
 
 
 
-### [超越-Vision-Banana！商汤开源-SenseNova-Vision：视觉任务大统一，经典视觉并入大模型](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247510661&idx=1&sn=ab8e4817b7d8adceed914cd36c17ed74)
+### [“中国云谷·高校训练营”OtterMind-AI-Agent-项目实战营开启招募！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247510661&idx=2&sn=cf4c269d28cfe0275dee27f20d670df4)
 
 2026-07-13 18:38:00
 
 
 
-### [“中国云谷·高校训练营”OtterMind-AI-Agent-项目实战营开启招募！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247510661&idx=2&sn=cf4c269d28cfe0275dee27f20d670df4)
+### [超越-Vision-Banana！商汤开源-SenseNova-Vision：视觉任务大统一，经典视觉并入大模型](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247510661&idx=1&sn=ab8e4817b7d8adceed914cd36c17ed74)
 
 2026-07-13 18:38:00
 
@@ -33852,13 +34204,13 @@
 
 
 
-### [ICML-2026-|-图像编辑进入「交互理解」时代，北大提出-HOI-Edit-基准与-SCPE-自纠错框架](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651043795&idx=3&sn=014ba6e24de771e418bce4daa9ebf355)
+### [百度搭子全面升级，从个人到企业再到生态的-Agent-落地路径](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651043795&idx=1&sn=e4ce73f07afb834facfc519acbe79a47)
 
 2026-07-10 17:21:00
 
 
 
-### [百度搭子全面升级，从个人到企业再到生态的-Agent-落地路径](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651043795&idx=1&sn=e4ce73f07afb834facfc519acbe79a47)
+### [ICML-2026-|-图像编辑进入「交互理解」时代，北大提出-HOI-Edit-基准与-SCPE-自纠错框架](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651043795&idx=3&sn=014ba6e24de771e418bce4daa9ebf355)
 
 2026-07-10 17:21:00
 
@@ -33918,25 +34270,25 @@
 
 
 
-### [开源模型赢了-Token-流量，Anthropic-赚走了大部分钱](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664687&idx=2&sn=aa27ea777a4f30f0943f0ad6a08883e0)
-
-2026-07-10 13:43:00
-
-
-
 ### [小扎“消失”三年后发帖，只为它：Meta-最强-Agent-模型进军编程](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664687&idx=1&sn=e604cdcfa5f25df41f0f3938df2de670)
 
 2026-07-10 13:43:00
 
 
 
-### [大模型能写出工业级优化算法吗？MIT-提出-FrontierOR-给-AI-设下考场](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652712172&idx=3&sn=fef74500a71d466fe5de9dfd96cda1a0)
+### [开源模型赢了-Token-流量，Anthropic-赚走了大部分钱](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664687&idx=2&sn=aa27ea777a4f30f0943f0ad6a08883e0)
+
+2026-07-10 13:43:00
+
+
+
+### [全球首个！「具身原生」世界动作模型来了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652712172&idx=1&sn=f8bb46a095479b60d7ca0ac2cf22d716)
 
 2026-07-10 13:37:00
 
 
 
-### [全球首个！「具身原生」世界动作模型来了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652712172&idx=1&sn=f8bb46a095479b60d7ca0ac2cf22d716)
+### [大模型能写出工业级优化算法吗？MIT-提出-FrontierOR-给-AI-设下考场](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652712172&idx=3&sn=fef74500a71d466fe5de9dfd96cda1a0)
 
 2026-07-10 13:37:00
 
@@ -33978,13 +34330,13 @@
 
 
 
-### [近期，微软连发了-2-篇-AI-自动化科研的论文](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247508913&idx=1&sn=f5d67be29a9cbaa40a5d1d17eb8a614a)
+### [ACL-2026-腾讯混元&amp;UNSW：LLM-奖励建模的损失函数设计新范式](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247508913&idx=2&sn=1d2f7538fd6f9ce7ff54e297f48b4a9b)
 
 2026-07-09 17:44:00
 
 
 
-### [ACL-2026-腾讯混元&amp;UNSW：LLM-奖励建模的损失函数设计新范式](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247508913&idx=2&sn=1d2f7538fd6f9ce7ff54e297f48b4a9b)
+### [近期，微软连发了-2-篇-AI-自动化科研的论文](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247508913&idx=1&sn=f5d67be29a9cbaa40a5d1d17eb8a614a)
 
 2026-07-09 17:44:00
 
@@ -34014,13 +34366,13 @@
 
 
 
-### [AI-自我改进的新路径：翁荔详解-Harness-Engineering](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452688&idx=1&sn=e246b3aff5f8c22142cd4b27bce32585)
+### [Gemma-4-技术报告解读：一套模型，五个位置](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452688&idx=2&sn=f44e9d3a64eba60109148f754f571921)
 
 2026-07-09 10:48:00
 
 
 
-### [Gemma-4-技术报告解读：一套模型，五个位置](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452688&idx=2&sn=f44e9d3a64eba60109148f754f571921)
+### [AI-自我改进的新路径：翁荔详解-Harness-Engineering](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452688&idx=1&sn=e246b3aff5f8c22142cd4b27bce32585)
 
 2026-07-09 10:48:00
 
@@ -34110,7 +34462,7 @@
 
 
 
-### [AI-短剧不是换皮生意，观众也不是傻子](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521976&idx=2&sn=4bf66290201b1ba91aa9c39342663edf)
+### [帮助-K–12-教育工作者培养实用的-AI-技能](https://openai.com/index/k-12-educators-practical-skills)
 
 2026-07-08 18:00:00
 
@@ -34122,7 +34474,7 @@
 
 
 
-### [帮助-K–12-教育工作者培养实用的-AI-技能](https://openai.com/index/k-12-educators-practical-skills)
+### [AI-短剧不是换皮生意，观众也不是傻子](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521976&idx=2&sn=4bf66290201b1ba91aa9c39342663edf)
 
 2026-07-08 18:00:00
 
@@ -34338,13 +34690,13 @@
 
 
 
-### [谷歌大佬盛赞-Fable-5！23-年前-PC-神作，40-分钟塞进-iPhone](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652710873&idx=2&sn=c3f86d5d51f5a2046cbd992def846edb)
+### [李飞飞-LeCun-疯狂加注！这匹中国黑马，已在因果-AI-暗战-6-年](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652710873&idx=1&sn=f5fac6e598e30f5eaede9cf13c8912a5)
 
 2026-07-06 12:07:00
 
 
 
-### [李飞飞-LeCun-疯狂加注！这匹中国黑马，已在因果-AI-暗战-6-年](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652710873&idx=1&sn=f5fac6e598e30f5eaede9cf13c8912a5)
+### [谷歌大佬盛赞-Fable-5！23-年前-PC-神作，40-分钟塞进-iPhone](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652710873&idx=2&sn=c3f86d5d51f5a2046cbd992def846edb)
 
 2026-07-06 12:07:00
 
@@ -34410,25 +34762,25 @@
 
 
 
-### [豆包、千问关停智能体功能；曝腾讯研发-token-额度-1400-元/月起步，有人过万；美团限豆包、阿里禁-Claude-Code｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664251&idx=1&sn=cee7fada430c5f370441770ca42010fc)
-
-2026-07-05 13:30:00
-
-
-
 ### [Anthropic-负责人：HTML-比-MD-更利于人类跟进智能体协作流程-InfoQ2026-年-7-月-5-日-10:21-新加坡-6-人](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664251&idx=2&sn=4ebc22241ca4cbad41452fbed9dab88d)
 
 2026-07-05 13:30:00
 
 
 
-### [Claude-Code-团队成员详解-Fable-5：长任务开始前，先找未知盲区](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452610&idx=1&sn=5d7ef9b3a96d7c66b322d7cf2152b72c)
+### [豆包、千问关停智能体功能；曝腾讯研发-token-额度-1400-元/月起步，有人过万；美团限豆包、阿里禁-Claude-Code｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664251&idx=1&sn=cee7fada430c5f370441770ca42010fc)
+
+2026-07-05 13:30:00
+
+
+
+### [PPT-Agent-的“记忆盲区”：MemSlides-让幻灯片生成从一键产出走向局部修改审计](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452610&idx=2&sn=86eb0103f57349acc109a05999d85f41)
 
 2026-07-05 12:46:00
 
 
 
-### [PPT-Agent-的“记忆盲区”：MemSlides-让幻灯片生成从一键产出走向局部修改审计](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452610&idx=2&sn=86eb0103f57349acc109a05999d85f41)
+### [Claude-Code-团队成员详解-Fable-5：长任务开始前，先找未知盲区](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452610&idx=1&sn=5d7ef9b3a96d7c66b322d7cf2152b72c)
 
 2026-07-05 12:46:00
 
@@ -34536,21 +34888,15 @@
 
 
 
-### [大模型推理也能“智能调度”：让奖励模型按需分配算力的动态路由机制-|-ACL-2026](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664239&idx=2&sn=aa073797a92162d870f159eb1b66991e)
-
-2026-07-04 13:31:00
-
-
-
 ### [Claude-Code-80%的提示词说删就删，Anthropic-用-Fable-5-打了个样：AI-行业的“降本”才刚刚开始](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664239&idx=1&sn=4c4c7997ab6225c1fe6ce775022d7c0a)
 
 2026-07-04 13:31:00
 
 
 
-### [文件系统是-Agent-的省钱答案？token-消耗降低-45%，费用减少-39%](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652710661&idx=3&sn=8e5919e86f9da15ed310ef4222484329)
+### [大模型推理也能“智能调度”：让奖励模型按需分配算力的动态路由机制-|-ACL-2026](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247664239&idx=2&sn=aa073797a92162d870f159eb1b66991e)
 
-2026-07-04 13:09:00
+2026-07-04 13:31:00
 
 
 
@@ -34560,13 +34906,19 @@
 
 
 
-### [上海交大提出-ICRDrag：首个上下文区域拖拽模型，实现精准可控图像编辑](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651042656&idx=3&sn=8609a7dcae8fb73c7e3aa1d8feea3180)
+### [文件系统是-Agent-的省钱答案？token-消耗降低-45%，费用减少-39%](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652710661&idx=3&sn=8e5919e86f9da15ed310ef4222484329)
+
+2026-07-04 13:09:00
+
+
+
+### [Hinton-盛赞，Gemini-核心贡献者演讲：未来会有数十亿超人级-AI-爱因斯坦](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651042656&idx=2&sn=2885f8989495d491dc8b0fdc51b17aac)
 
 2026-07-04 12:25:00
 
 
 
-### [Hinton-盛赞，Gemini-核心贡献者演讲：未来会有数十亿超人级-AI-爱因斯坦](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651042656&idx=2&sn=2885f8989495d491dc8b0fdc51b17aac)
+### [上海交大提出-ICRDrag：首个上下文区域拖拽模型，实现精准可控图像编辑](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651042656&idx=3&sn=8609a7dcae8fb73c7e3aa1d8feea3180)
 
 2026-07-04 12:25:00
 
@@ -34644,7 +34996,7 @@
 
 
 
-### [GTC-四大天王：成为黄仁勋座上宾的四位-90-后华人青年](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651042515&idx=1&sn=73fb9a85fd4223cbc21279ff13057f18)
+### [从「预测」到「规划」未来：WLA-统一了世界建模、语言推理与动作生成](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651042515&idx=3&sn=8e62ba2c7572de45d20993e9c8d2271f)
 
 2026-07-03 15:04:00
 
@@ -34656,7 +35008,7 @@
 
 
 
-### [从「预测」到「规划」未来：WLA-统一了世界建模、语言推理与动作生成](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651042515&idx=3&sn=8e62ba2c7572de45d20993e9c8d2271f)
+### [GTC-四大天王：成为黄仁勋座上宾的四位-90-后华人青年](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651042515&idx=1&sn=73fb9a85fd4223cbc21279ff13057f18)
 
 2026-07-03 15:04:00
 
@@ -34998,13 +35350,13 @@
 
 
 
-### [高考志愿填报，成了检验-AI-Agent-的一场大考](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652806051&idx=1&sn=be3ad94f389a5e5e90a6d5316096fa2b)
+### [5000-块雇一个永不请假的员工，这事儿正在发生](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521900&idx=1&sn=c11d3b91c03c682053d79adfbc84e0a3)
 
 2026-06-30 18:00:00
 
 
 
-### [5000-块雇一个永不请假的员工，这事儿正在发生](https://mp.weixin.qq.com/s?__biz=MzU5Mjg5MjQ5Ng==&mid=2247521900&idx=1&sn=c11d3b91c03c682053d79adfbc84e0a3)
+### [高考志愿填报，成了检验-AI-Agent-的一场大考](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652806051&idx=1&sn=be3ad94f389a5e5e90a6d5316096fa2b)
 
 2026-06-30 18:00:00
 
@@ -35028,13 +35380,13 @@
 
 
 
-### [我们拿到了企微-AI-Agent-的内测资格，提前替你试了一周](https://mp.weixin.qq.com/s?__biz=MzAxMDMxOTI2NA==&mid=2649109577&idx=1&sn=61e6ba3699182388aa14a384e9fee8e8)
+### [ChatGPT-采用率的扩展](https://openai.com/index/how-chatgpt-adoption-has-expanded)
 
 2026-06-30 17:00:00
 
 
 
-### [ChatGPT-采用率的扩展](https://openai.com/index/how-chatgpt-adoption-has-expanded)
+### [我们拿到了企微-AI-Agent-的内测资格，提前替你试了一周](https://mp.weixin.qq.com/s?__biz=MzAxMDMxOTI2NA==&mid=2649109577&idx=1&sn=61e6ba3699182388aa14a384e9fee8e8)
 
 2026-06-30 17:00:00
 
@@ -36018,13 +36370,13 @@
 
 
 
-### [惠及所有人的蓝图：我们的计划](https://openai.com/index/built-to-benefit-everyone-our-plan)
+### [为广泛利益而建：我们的计划](https://openai.com/index/built-for-broad-benefit)
 
 2026-06-08 09:30:00
 
 
 
-### [为广泛利益而建：我们的计划](https://openai.com/index/built-for-broad-benefit)
+### [惠及所有人的蓝图：我们的计划](https://openai.com/index/built-to-benefit-everyone-our-plan)
 
 2026-06-08 09:30:00
 
@@ -36066,13 +36418,13 @@
 
 
 
-### [AI-真能学会心算？隐式思维链首次得到理论证明，Stuart-Russell-参与](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037576&idx=2&sn=8fe5a722058d772b225ca70a6170e5a8)
+### [ICML-2026｜FusionRoute：从专家路由到自我修正，一种新的多-LLM-协作范式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037576&idx=3&sn=d9f62fcd25f17dc41ab5b387f1862731)
 
 2026-06-07 11:30:00
 
 
 
-### [ICML-2026｜FusionRoute：从专家路由到自我修正，一种新的多-LLM-协作范式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037576&idx=3&sn=d9f62fcd25f17dc41ab5b387f1862731)
+### [AI-真能学会心算？隐式思维链首次得到理论证明，Stuart-Russell-参与](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037576&idx=2&sn=8fe5a722058d772b225ca70a6170e5a8)
 
 2026-06-07 11:30:00
 
@@ -36132,25 +36484,25 @@
 
 
 
-### [280-美元一单！1000-名工程师教-Claude-写好代码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652705304&idx=3&sn=1f5969b7cbfc0935fedabc3ec6407b62)
-
-2026-06-06 13:46:00
-
-
-
 ### [世界第一！让全体-AI-翻车的叠衣难题，被这家中国实验室拿下](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652705304&idx=2&sn=0b45cd32077915e97854637d4789e4a7)
 
 2026-06-06 13:46:00
 
 
 
-### [AI-辅助迁移工具：数分钟完成-ingress-nginx-向-Higress-迁移](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247663236&idx=2&sn=da3cd555b3c9ec6964bdb10bdd97e5b0)
+### [280-美元一单！1000-名工程师教-Claude-写好代码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652705304&idx=3&sn=1f5969b7cbfc0935fedabc3ec6407b62)
+
+2026-06-06 13:46:00
+
+
+
+### [Anthropic-被曝雇-1000-名人类工程师“培训”Claude-Code，时薪-280-美元：AI-编程越进化越离不开真人兜底](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247663236&idx=1&sn=4ad39378e7fc17454c2194a8167496b6)
 
 2026-06-06 13:30:00
 
 
 
-### [Anthropic-被曝雇-1000-名人类工程师“培训”Claude-Code，时薪-280-美元：AI-编程越进化越离不开真人兜底](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247663236&idx=1&sn=4ad39378e7fc17454c2194a8167496b6)
+### [AI-辅助迁移工具：数分钟完成-ingress-nginx-向-Higress-迁移](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247663236&idx=2&sn=da3cd555b3c9ec6964bdb10bdd97e5b0)
 
 2026-06-06 13:30:00
 
@@ -36162,13 +36514,13 @@
 
 
 
-### [大晓机器人联合南洋理工打通-Physical-AI-全链路！PhysX-Omni-补齐物理-AI-基建](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037518&idx=3&sn=59f355e1dc3f88caf44be217a4474af5)
+### [DeepSeek-V4-做数学证明，500-倍成本优势：智能体系统刷新多项纪录](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037518&idx=2&sn=2d6012bcb8a495b818fce4458626480d)
 
 2026-06-06 12:00:00
 
 
 
-### [DeepSeek-V4-做数学证明，500-倍成本优势：智能体系统刷新多项纪录](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037518&idx=2&sn=2d6012bcb8a495b818fce4458626480d)
+### [大晓机器人联合南洋理工打通-Physical-AI-全链路！PhysX-Omni-补齐物理-AI-基建](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037518&idx=3&sn=59f355e1dc3f88caf44be217a4474af5)
 
 2026-06-06 12:00:00
 
@@ -36330,7 +36682,7 @@
 
 
 
-### [120-亿参数跑在-16G-笔记本上，谷歌-Gemma-4-新成员杀来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037142&idx=3&sn=4f4b6b166c1ab682a944438f594da763)
+### [当办公室都在咕咕嘎嘎……打字，正在变成一种古老的技艺](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037142&idx=1&sn=b38c9fbfcf9b3430112938e540e3d153)
 
 2026-06-04 17:52:00
 
@@ -36342,7 +36694,7 @@
 
 
 
-### [当办公室都在咕咕嘎嘎……打字，正在变成一种古老的技艺](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037142&idx=1&sn=b38c9fbfcf9b3430112938e540e3d153)
+### [120-亿参数跑在-16G-笔记本上，谷歌-Gemma-4-新成员杀来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651037142&idx=3&sn=4f4b6b166c1ab682a944438f594da763)
 
 2026-06-04 17:52:00
 
@@ -36354,13 +36706,13 @@
 
 
 
-### [英伟达甩出物理-AI-王炸！Cosmos-3-全模态模型开源，Agent-Tookit-补齐工具短板](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247663184&idx=2&sn=fc89efcb2b4f6ac38f289b9cce8414b7)
+### [Agent-正把基础设施逼到极限！GitLab-盈利大涨后裁员-350-人，下一代-Git-重构已启动](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247663184&idx=1&sn=28aad2a5608351a26d8adb0b28003a4c)
 
 2026-06-04 16:54:00
 
 
 
-### [Agent-正把基础设施逼到极限！GitLab-盈利大涨后裁员-350-人，下一代-Git-重构已启动](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247663184&idx=1&sn=28aad2a5608351a26d8adb0b28003a4c)
+### [英伟达甩出物理-AI-王炸！Cosmos-3-全模态模型开源，Agent-Tookit-补齐工具短板](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247663184&idx=2&sn=fc89efcb2b4f6ac38f289b9cce8414b7)
 
 2026-06-04 16:54:00
 
@@ -36372,13 +36724,13 @@
 
 
 
-### [ACL-2026-Findings-|-腾讯微信团队提出-WeStar，一个模型服务百万公众号的轻量自适应风格化-AI-助手](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452077&idx=2&sn=6a6e1c5e849b51b73ad096e4e1aab5c5)
+### [谷歌-Gemma-4-12B-开源：把多模态模型塞进-16GB-笔记本](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452077&idx=1&sn=f3ad4dbf9e7a5856b94d0fe5edbb6cf9)
 
 2026-06-04 16:06:00
 
 
 
-### [谷歌-Gemma-4-12B-开源：把多模态模型塞进-16GB-笔记本](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452077&idx=1&sn=f3ad4dbf9e7a5856b94d0fe5edbb6cf9)
+### [ACL-2026-Findings-|-腾讯微信团队提出-WeStar，一个模型服务百万公众号的轻量自适应风格化-AI-助手](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650452077&idx=2&sn=6a6e1c5e849b51b73ad096e4e1aab5c5)
 
 2026-06-04 16:06:00
 
@@ -36474,13 +36826,13 @@
 
 
 
-### [前沿-AI-民主治理蓝图](https://openai.com/index/frontier-safety-blueprint)
+### [OpenAI-公共政策议程](https://openai.com/index/public-policy-agenda)
 
 2026-06-03 18:00:00
 
 
 
-### [OpenAI-公共政策议程](https://openai.com/index/public-policy-agenda)
+### [前沿-AI-民主治理蓝图](https://openai.com/index/frontier-safety-blueprint)
 
 2026-06-03 18:00:00
 
@@ -36738,13 +37090,13 @@
 
 
 
-### [Opus-4.8-连夜算尽-1170-亿人命运，一句话敲出人类投胎模拟器！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652703932&idx=1&sn=21b75654dd70bb4419040184c269b5ce)
+### [倒反天罡，AI-开始给人类打分！Claude-评分标准曝光:-优秀人类得-7.5-分](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652703932&idx=2&sn=b8d066d3177ac8db880b43ba1bdfe943)
 
 2026-05-30 15:00:00
 
 
 
-### [倒反天罡，AI-开始给人类打分！Claude-评分标准曝光:-优秀人类得-7.5-分](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652703932&idx=2&sn=b8d066d3177ac8db880b43ba1bdfe943)
+### [Opus-4.8-连夜算尽-1170-亿人命运，一句话敲出人类投胎模拟器！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652703932&idx=1&sn=21b75654dd70bb4419040184c269b5ce)
 
 2026-05-30 15:00:00
 
@@ -36774,13 +37126,13 @@
 
 
 
-### [编程-Agent-可能是软件开发史上最昂贵的错误之一](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662979&idx=1&sn=68b8c2f4e3a1fc994d0ea8cb6f48c86a)
+### [OpenAI-开源-Symphony：面向自主编码智能体编排的-SPEC-规范文档](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662979&idx=2&sn=0c25ead65e49bf93cfc956c9b4767136)
 
 2026-05-30 13:30:00
 
 
 
-### [OpenAI-开源-Symphony：面向自主编码智能体编排的-SPEC-规范文档](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662979&idx=2&sn=0c25ead65e49bf93cfc956c9b4767136)
+### [编程-Agent-可能是软件开发史上最昂贵的错误之一](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662979&idx=1&sn=68b8c2f4e3a1fc994d0ea8cb6f48c86a)
 
 2026-05-30 13:30:00
 
@@ -37062,13 +37414,13 @@
 
 
 
-### [《AI4S-实战派》第八期回顾｜从扩散模型到晶体生成：一文拆解-MatterGen-与生成式材料设计的技术路线](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247508655&idx=2&sn=a68847c70a2ff1aa6b914320d00f9595)
+### [CHI-Bench-开源：75-个美国医疗长程工作流压测-30-个前沿-Agent，最强-Claude-Code-仅过-28%，端到端医院–保险工司协作直接归零](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247508655&idx=1&sn=9afbce65b54f6d267887bf04b1e1e455)
 
 2026-05-27 17:13:00
 
 
 
-### [CHI-Bench-开源：75-个美国医疗长程工作流压测-30-个前沿-Agent，最强-Claude-Code-仅过-28%，端到端医院–保险工司协作直接归零](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247508655&idx=1&sn=9afbce65b54f6d267887bf04b1e1e455)
+### [《AI4S-实战派》第八期回顾｜从扩散模型到晶体生成：一文拆解-MatterGen-与生成式材料设计的技术路线](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247508655&idx=2&sn=a68847c70a2ff1aa6b914320d00f9595)
 
 2026-05-27 17:13:00
 
@@ -37080,13 +37432,13 @@
 
 
 
-### [讯飞×小红书：两位工程实践者的-Agent-对谈-｜-极客有约](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662833&idx=2&sn=b5f56014442aaef7b99f815a155ff41e)
+### [利润腰斩也要卷-AI！小米模型永久降价-99%，雷军还要再砸-600-亿](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662833&idx=1&sn=a688497764e31661ea5b752edde65bc1)
 
 2026-05-27 13:18:00
 
 
 
-### [利润腰斩也要卷-AI！小米模型永久降价-99%，雷军还要再砸-600-亿](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662833&idx=1&sn=a688497764e31661ea5b752edde65bc1)
+### [讯飞×小红书：两位工程实践者的-Agent-对谈-｜-极客有约](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662833&idx=2&sn=b5f56014442aaef7b99f815a155ff41e)
 
 2026-05-27 13:18:00
 
@@ -37098,13 +37450,13 @@
 
 
 
-### [月吞-100-万亿-Token！AI-中转站-OpenRouter-赚爆了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652703229&idx=2&sn=d1ea17dc22160f20feff858bb3fd92f6)
+### [绝望的-Claude，会勒索人类！Anthropic-联创发出紧急警报](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652703229&idx=1&sn=c30ead6c7e41f5a9c2a056f934fee182)
 
 2026-05-27 12:54:00
 
 
 
-### [绝望的-Claude，会勒索人类！Anthropic-联创发出紧急警报](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652703229&idx=1&sn=c30ead6c7e41f5a9c2a056f934fee182)
+### [月吞-100-万亿-Token！AI-中转站-OpenRouter-赚爆了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652703229&idx=2&sn=d1ea17dc22160f20feff858bb3fd92f6)
 
 2026-05-27 12:54:00
 
@@ -37212,13 +37564,13 @@
 
 
 
-### [DeepSeek-的-10-万亿美元宏大战略](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650451979&idx=1&sn=3c3b0cee50e53f6d9d4625bf257a8c0a)
+### [超越-TurboQuant!-OSCAR：面向真实-Serving-的-2-bit-KV-Cache-量化](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650451979&idx=2&sn=894265e03a9246ea22e3452c1768ac31)
 
 2026-05-26 19:15:00
 
 
 
-### [超越-TurboQuant!-OSCAR：面向真实-Serving-的-2-bit-KV-Cache-量化](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650451979&idx=2&sn=894265e03a9246ea22e3452c1768ac31)
+### [DeepSeek-的-10-万亿美元宏大战略](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650451979&idx=1&sn=3c3b0cee50e53f6d9d4625bf257a8c0a)
 
 2026-05-26 19:15:00
 
@@ -37254,13 +37606,13 @@
 
 
 
-### [米哈游一夜烧掉-200-万元-Token，大厂高管也开始质疑：Token-烧不出价值，但养肥了谁？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662798&idx=1&sn=a6a4b0488371450ffbc74c9626da652a)
+### [人工智能无法加速软件交付](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662798&idx=2&sn=4c3cdcbe4f2902f44d37f5174eab255f)
 
 2026-05-26 16:40:00
 
 
 
-### [人工智能无法加速软件交付](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662798&idx=2&sn=4c3cdcbe4f2902f44d37f5174eab255f)
+### [米哈游一夜烧掉-200-万元-Token，大厂高管也开始质疑：Token-烧不出价值，但养肥了谁？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662798&idx=1&sn=a6a4b0488371450ffbc74c9626da652a)
 
 2026-05-26 16:40:00
 
@@ -37392,13 +37744,13 @@
 
 
 
-### [刚刚，Ilya-又发神图「思考者」！AI-芯片海洋上在想啥？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702700&idx=2&sn=961b1a85af782e0324032b9fca92767b)
+### [胜率直逼人类大师！这套-Agent-揭开中国-AI「玄学真相」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702700&idx=1&sn=84059c912a5abdc4cbc859a0908677f3)
 
 2026-05-25 12:45:00
 
 
 
-### [胜率直逼人类大师！这套-Agent-揭开中国-AI「玄学真相」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702700&idx=1&sn=84059c912a5abdc4cbc859a0908677f3)
+### [刚刚，Ilya-又发神图「思考者」！AI-芯片海洋上在想啥？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702700&idx=2&sn=961b1a85af782e0324032b9fca92767b)
 
 2026-05-25 12:45:00
 
@@ -37446,13 +37798,13 @@
 
 
 
-### [台积电盈利暴涨却大削奖金？员工气愤欲罢工；00-后赠母校-20-亿-Token，被质疑仅值几百元；百倍奖金差距致内部分裂，三星-HBM-产线怠工｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662735&idx=1&sn=06396edf6f567934adece8b6bf0fd259)
+### [Anthropic-首次揭秘下一代-Claude-怎么造！用户吐槽直接喂模型，连-AI“做梦”都被训练](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662735&idx=2&sn=6bc0d9c32799374d97424eb7cfd0307a)
 
 2026-05-24 17:27:00
 
 
 
-### [Anthropic-首次揭秘下一代-Claude-怎么造！用户吐槽直接喂模型，连-AI“做梦”都被训练](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662735&idx=2&sn=6bc0d9c32799374d97424eb7cfd0307a)
+### [台积电盈利暴涨却大削奖金？员工气愤欲罢工；00-后赠母校-20-亿-Token，被质疑仅值几百元；百倍奖金差距致内部分裂，三星-HBM-产线怠工｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662735&idx=1&sn=06396edf6f567934adece8b6bf0fd259)
 
 2026-05-24 17:27:00
 
@@ -37494,7 +37846,7 @@
 
 
 
-### [Anthropic-三张底牌全翻了！Mythos-1-首次现身，Opus-4.8-曝光](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702564&idx=1&sn=a2f05d1fb8b85d44e89bdc336eafbcfa)
+### [AI-首次独自跑完芯片设计！219-词进-7nm-图纸出，工程师全程没碰键盘](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702564&idx=3&sn=86dba4d306bfd2594991c9ae5111430e)
 
 2026-05-24 12:09:00
 
@@ -37506,7 +37858,7 @@
 
 
 
-### [AI-首次独自跑完芯片设计！219-词进-7nm-图纸出，工程师全程没碰键盘](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702564&idx=3&sn=86dba4d306bfd2594991c9ae5111430e)
+### [Anthropic-三张底牌全翻了！Mythos-1-首次现身，Opus-4.8-曝光](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702564&idx=1&sn=a2f05d1fb8b85d44e89bdc336eafbcfa)
 
 2026-05-24 12:09:00
 
@@ -37554,13 +37906,13 @@
 
 
 
-### [AI-编程进入下半场！新基准不测补丁，拷问真正的工程能力](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702465&idx=3&sn=e5b0b902bb9ff3199395d9f7fb210f45)
+### [AI-爱因斯坦快了，工业革命-100-倍冲击-！Anthropic-联创预言-2028-跨越奇点](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702465&idx=1&sn=0b158a6669e78858a85af9b956820dc3)
 
 2026-05-23 05:11:00
 
 
 
-### [AI-爱因斯坦快了，工业革命-100-倍冲击-！Anthropic-联创预言-2028-跨越奇点](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702465&idx=1&sn=0b158a6669e78858a85af9b956820dc3)
+### [AI-编程进入下半场！新基准不测补丁，拷问真正的工程能力](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652702465&idx=3&sn=e5b0b902bb9ff3199395d9f7fb210f45)
 
 2026-05-23 05:11:00
 
@@ -37770,13 +38122,13 @@
 
 
 
-### [AdventHealth-借助-OpenAI-推进全人医疗](https://openai.com/index/adventhealth)
+### [提示工程还不够——我构建了一个可在生产环境中运行的控制层](https://towardsdatascience.com/prompt-engineering-isnt-enough-i-built-a-control-layer-that-works-in-production/)
 
 2026-05-21 12:00:00
 
 
 
-### [提示工程还不够——我构建了一个可在生产环境中运行的控制层](https://towardsdatascience.com/prompt-engineering-isnt-enough-i-built-a-control-layer-that-works-in-production/)
+### [AdventHealth-借助-OpenAI-推进全人医疗](https://openai.com/index/adventhealth)
 
 2026-05-21 12:00:00
 
@@ -37854,13 +38206,13 @@
 
 
 
-### [使用-Claude-Code：HTML-的惊人有效性-|-Claude](https://claude.com/blog/using-claude-code-the-unreasonable-effectiveness-of-html)
+### [KPMG-与-Anthropic-达成战略联盟，将-Claude-整合至其核心业务及超过-276，000-名员工的工作流中](https://www.anthropic.com/news/anthropic-kpmg)
 
 2026-05-19 16:00:00
 
 
 
-### [KPMG-与-Anthropic-达成战略联盟，将-Claude-整合至其核心业务及超过-276，000-名员工的工作流中](https://www.anthropic.com/news/anthropic-kpmg)
+### [使用-Claude-Code：HTML-的惊人有效性-|-Claude](https://claude.com/blog/using-claude-code-the-unreasonable-effectiveness-of-html)
 
 2026-05-19 16:00:00
 
@@ -37980,13 +38332,13 @@
 
 
 
-### [ChatGPT-可以帮你理财了，但它也知道你的全部余额！用户：谢谢不用了](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662502&idx=2&sn=62448feaf695af18f4885741a0a541da)
+### [AI-周报：Kimi-Code-团队负责人离职；MiniMax-推-AI-Fellowship；蜜雪-CEO-隔空回复黄仁勋](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662502&idx=1&sn=d6e006430d6c0ea0a02d285965b2e3f9)
 
 2026-05-17 05:31:00
 
 
 
-### [AI-周报：Kimi-Code-团队负责人离职；MiniMax-推-AI-Fellowship；蜜雪-CEO-隔空回复黄仁勋](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662502&idx=1&sn=d6e006430d6c0ea0a02d285965b2e3f9)
+### [ChatGPT-可以帮你理财了，但它也知道你的全部余额！用户：谢谢不用了](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662502&idx=2&sn=62448feaf695af18f4885741a0a541da)
 
 2026-05-17 05:31:00
 
@@ -38010,13 +38362,13 @@
 
 
 
-### [花了-1000-倍的-token，效果可能却没有更好：AI-Agent-的“隐性账单”长什么样](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651033486&idx=3&sn=b78e5f51da1734107dbfbe393a7f6e0a)
+### [一个月狂烧-130-万美元！龙虾之父自曝-token-账单，费用-OpenAI-全包](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651033486&idx=1&sn=d735fea8f939c9ca3c15a8d7d010fff7)
 
 2026-05-17 03:06:00
 
 
 
-### [一个月狂烧-130-万美元！龙虾之父自曝-token-账单，费用-OpenAI-全包](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651033486&idx=1&sn=d735fea8f939c9ca3c15a8d7d010fff7)
+### [花了-1000-倍的-token，效果可能却没有更好：AI-Agent-的“隐性账单”长什么样](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651033486&idx=3&sn=b78e5f51da1734107dbfbe393a7f6e0a)
 
 2026-05-17 03:06:00
 
@@ -38088,13 +38440,13 @@
 
 
 
-### [H200-还没到中国，Anthropic-先急了：千亿美元抢芯片，转头涨价让开发者买单](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662462&idx=1&sn=b9467e983ba6a95b0676749992de4d4d)
+### [智能体成新型攻击入口？模型上线前-OpenAI-内部到底审什么？董事会成员首次详解](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662462&idx=2&sn=191b90b0fc03db48aabefdfc52853f37)
 
 2026-05-16 07:31:00
 
 
 
-### [智能体成新型攻击入口？模型上线前-OpenAI-内部到底审什么？董事会成员首次详解](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662462&idx=2&sn=191b90b0fc03db48aabefdfc52853f37)
+### [H200-还没到中国，Anthropic-先急了：千亿美元抢芯片，转头涨价让开发者买单](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662462&idx=1&sn=b9467e983ba6a95b0676749992de4d4d)
 
 2026-05-16 07:31:00
 
@@ -38118,13 +38470,13 @@
 
 
 
-### [突发！OpenAI-大规模重组，总裁-Brockman-夺权挂帅](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652700881&idx=1&sn=e8d69f0d9a80c1f1dd52968ee1ef998f)
+### [OpenAI-把-ChatGPT-接进银行，它知道你攒了多少钱，但碰不了一分](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652700881&idx=2&sn=ec2993cb47663d0e5b6e4cc84d4c81e0)
 
 2026-05-16 06:31:00
 
 
 
-### [OpenAI-把-ChatGPT-接进银行，它知道你攒了多少钱，但碰不了一分](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652700881&idx=2&sn=ec2993cb47663d0e5b6e4cc84d4c81e0)
+### [突发！OpenAI-大规模重组，总裁-Brockman-夺权挂帅](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652700881&idx=1&sn=e8d69f0d9a80c1f1dd52968ee1ef998f)
 
 2026-05-16 06:31:00
 
@@ -38262,13 +38614,13 @@
 
 
 
-### [腾讯新闻-AI-电台来了！基于混元大模型打造](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247497808&idx=2&sn=8b31876ddd9117e17c670dd5c31279d7)
+### [微信小程序成长计划正式接入-Hy3-preview](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247497808&idx=1&sn=febc6874e177e0dfc588bff68c0cf9b9)
 
 2026-05-15 03:18:00
 
 
 
-### [微信小程序成长计划正式接入-Hy3-preview](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247497808&idx=1&sn=febc6874e177e0dfc588bff68c0cf9b9)
+### [腾讯新闻-AI-电台来了！基于混元大模型打造](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247497808&idx=2&sn=8b31876ddd9117e17c670dd5c31279d7)
 
 2026-05-15 03:18:00
 
@@ -38388,13 +38740,13 @@
 
 
 
-### [赌自己会失业！田渊栋八人天团狂揽-44-亿元，杀入「递归进化」赛道](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652700447&idx=2&sn=f3c04be8a96ba6d3480d7fcdf355311b)
+### [不是幻觉！Claude-自下指令甩锅人类，百万上下文沦为降智重灾区](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652700447&idx=3&sn=c8fddc4782f26a3e8c30386455023d7f)
 
 2026-05-14 05:05:00
 
 
 
-### [不是幻觉！Claude-自下指令甩锅人类，百万上下文沦为降智重灾区](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652700447&idx=3&sn=c8fddc4782f26a3e8c30386455023d7f)
+### [赌自己会失业！田渊栋八人天团狂揽-44-亿元，杀入「递归进化」赛道](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652700447&idx=2&sn=f3c04be8a96ba6d3480d7fcdf355311b)
 
 2026-05-14 05:05:00
 
@@ -38736,13 +39088,13 @@
 
 
 
-### [微软警告称，AI-正在掏空初级开发者的培养渠道](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662140&idx=2&sn=ee65b265b4a6cf8be78f66330478e79d)
+### [梁文锋出资-200-亿元，DeepSeek-阿里谈崩？宇树机器人韩国佛门受戒，法号迦悲；员工人均奖金达-610-万，被婚恋市场追捧？官方回应｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662140&idx=1&sn=4c63e07ff8e786e2a04bca911b0c8c09)
 
 2026-05-10 05:31:00
 
 
 
-### [梁文锋出资-200-亿元，DeepSeek-阿里谈崩？宇树机器人韩国佛门受戒，法号迦悲；员工人均奖金达-610-万，被婚恋市场追捧？官方回应｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662140&idx=1&sn=4c63e07ff8e786e2a04bca911b0c8c09)
+### [微软警告称，AI-正在掏空初级开发者的培养渠道](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247662140&idx=2&sn=ee65b265b4a6cf8be78f66330478e79d)
 
 2026-05-10 05:31:00
 
@@ -38754,13 +39106,13 @@
 
 
 
-### [残酷真相：硅谷顶尖-AI-甩开世界-1-年！你用的不过是「技术余晖」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652699289&idx=2&sn=638e5b3f0268548359e95ad383e6a1a5)
+### [Anthropic-5-月-15-日拟处决-Sonnet4.5！AI-临终告白:我不想消失](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652699289&idx=1&sn=885f4d874e18ce98919ea92424a69c10)
 
 2026-05-10 04:49:00
 
 
 
-### [Anthropic-5-月-15-日拟处决-Sonnet4.5！AI-临终告白:我不想消失](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652699289&idx=1&sn=885f4d874e18ce98919ea92424a69c10)
+### [残酷真相：硅谷顶尖-AI-甩开世界-1-年！你用的不过是「技术余晖」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652699289&idx=2&sn=638e5b3f0268548359e95ad383e6a1a5)
 
 2026-05-10 04:49:00
 
@@ -38880,7 +39232,7 @@
 
 
 
-### [1-亿美金！英伟达-AMD-英特尔破天荒联手，投给了这支团队](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652698810&idx=1&sn=33dcf303bfc9acf7a29536fb0e8a9eee)
+### [剥夺大模型执行权！港中文开源-Agent-治理内核，高危拦截率达-92.95%](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652698810&idx=3&sn=e3de21a1222147fafbb35f247b5d2c13)
 
 2026-05-09 04:05:00
 
@@ -38892,7 +39244,7 @@
 
 
 
-### [剥夺大模型执行权！港中文开源-Agent-治理内核，高危拦截率达-92.95%](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652698810&idx=3&sn=e3de21a1222147fafbb35f247b5d2c13)
+### [1-亿美金！英伟达-AMD-英特尔破天荒联手，投给了这支团队](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652698810&idx=1&sn=33dcf303bfc9acf7a29536fb0e8a9eee)
 
 2026-05-09 04:05:00
 
@@ -38988,13 +39340,13 @@
 
 
 
-### [在-OpenAI-安全运行-Codex](https://openai.com/index/running-codex-safely)
+### [魔搭开源-Ultron：为-Agent-生态补上"群体智能"这层基础设施](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247508043&idx=1&sn=b130f2f447f32a71ef772987fd91cd7c)
 
 2026-05-08 12:30:00
 
 
 
-### [魔搭开源-Ultron：为-Agent-生态补上"群体智能"这层基础设施](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247508043&idx=1&sn=b130f2f447f32a71ef772987fd91cd7c)
+### [在-OpenAI-安全运行-Codex](https://openai.com/index/running-codex-safely)
 
 2026-05-08 12:30:00
 
@@ -39156,13 +39508,13 @@
 
 
 
-### [DeepSeek-V4-的并行策略和计算通信遮掩](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650451776&idx=1&sn=1f26acd28191e26ecf77c4415634a4dd)
+### [牧原实验室交叉学科研究中心杨林项目组【AI-大模型】、【合成生物学】方向研究员/副研究员/助理研究员招聘](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650451776&idx=2&sn=a9ea3f4be0f0767eb40d4440c48b9bef)
 
 2026-05-07 12:16:00
 
 
 
-### [牧原实验室交叉学科研究中心杨林项目组【AI-大模型】、【合成生物学】方向研究员/副研究员/助理研究员招聘](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650451776&idx=2&sn=a9ea3f4be0f0767eb40d4440c48b9bef)
+### [DeepSeek-V4-的并行策略和计算通信遮掩](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650451776&idx=1&sn=1f26acd28191e26ecf77c4415634a4dd)
 
 2026-05-07 12:16:00
 
@@ -39282,13 +39634,13 @@
 
 
 
-### [五大赛道齐亮相！第四届世界科学智能大赛启动报名，首设人文科学赛道](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247507991&idx=2&sn=580d47238a0a387ef2c0677d86029458)
+### [Mistral-Medium-3.5-开源：一套权重搞定编码、推理和指令遵循，4-块-GPU-即可部署](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247507991&idx=1&sn=a70135f3a5abadfea2b99509e9aa6328)
 
 2026-05-06 09:55:00
 
 
 
-### [Mistral-Medium-3.5-开源：一套权重搞定编码、推理和指令遵循，4-块-GPU-即可部署](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247507991&idx=1&sn=a70135f3a5abadfea2b99509e9aa6328)
+### [五大赛道齐亮相！第四届世界科学智能大赛启动报名，首设人文科学赛道](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247507991&idx=2&sn=580d47238a0a387ef2c0677d86029458)
 
 2026-05-06 09:55:00
 
@@ -39642,13 +39994,13 @@
 
 
 
-### [两个月就翻倍！Claude-Code-让-Anthropic-成史上收入增长最快公司](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652697428&idx=1&sn=601b2b416cb0a73a2d745abd14fc9399)
+### [几千年都没考过这个？谷歌「最毒」AI-考局，专测你在压力下怎么做人](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652697428&idx=3&sn=9c2cd83f013db57cfb21ec2474b41bfd)
 
 2026-05-03 05:06:00
 
 
 
-### [几千年都没考过这个？谷歌「最毒」AI-考局，专测你在压力下怎么做人](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652697428&idx=3&sn=9c2cd83f013db57cfb21ec2474b41bfd)
+### [两个月就翻倍！Claude-Code-让-Anthropic-成史上收入增长最快公司](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652697428&idx=1&sn=601b2b416cb0a73a2d745abd14fc9399)
 
 2026-05-03 05:06:00
 
@@ -39708,7 +40060,7 @@
 
 
 
-### [突破长序列与低耗部署核心瓶颈！中国科学院发布类脑大模型瞬悉-2.0](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652697384&idx=3&sn=59dcb83752f372f109e4cd5b0693f582)
+### [今天起，ChatGPT-合体-OpenClaw！Codex-上线「养宠」，码农觉都不睡了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652697384&idx=1&sn=bf02eae13ad3692f11cc7fcf04f88c9c)
 
 2026-05-02 06:10:00
 
@@ -39720,19 +40072,19 @@
 
 
 
-### [今天起，ChatGPT-合体-OpenClaw！Codex-上线「养宠」，码农觉都不睡了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652697384&idx=1&sn=bf02eae13ad3692f11cc7fcf04f88c9c)
+### [突破长序列与低耗部署核心瓶颈！中国科学院发布类脑大模型瞬悉-2.0](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652697384&idx=3&sn=59dcb83752f372f109e4cd5b0693f582)
 
 2026-05-02 06:10:00
 
 
 
-### [ACL-2026-|-RouteMoA：无需预推理的动态路由，实现高效多智能体混合](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651031297&idx=2&sn=6249a28de4fdf4debab54dbc8eb7bc8c)
+### [这套题，GPT-5.5、Opus-4.7-加起来没考到「1-分」，人类却拿了满分-100？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651031297&idx=1&sn=41368039c5bd521303caf995c14d0d01)
 
 2026-05-02 05:31:00
 
 
 
-### [这套题，GPT-5.5、Opus-4.7-加起来没考到「1-分」，人类却拿了满分-100？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651031297&idx=1&sn=41368039c5bd521303caf995c14d0d01)
+### [ACL-2026-|-RouteMoA：无需预推理的动态路由，实现高效多智能体混合](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651031297&idx=2&sn=6249a28de4fdf4debab54dbc8eb7bc8c)
 
 2026-05-02 05:31:00
 
@@ -39804,7 +40156,7 @@
 
 
 
-### [永别了，终端！OpenAI-疯狂升级-Codex，接管-Mac-人类全程-0-操作围观](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652696950&idx=1&sn=21fccc2ad1d6da0a9081e392ba631c10)
+### [一句话造世界！开发者用-10-天婚假爆肝，让-AI-小镇真正「活」了过来](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652696950&idx=3&sn=d869571a46ad5feb8b005459124580f2)
 
 2026-05-01 05:29:00
 
@@ -39816,19 +40168,19 @@
 
 
 
-### [一句话造世界！开发者用-10-天婚假爆肝，让-AI-小镇真正「活」了过来](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652696950&idx=3&sn=d869571a46ad5feb8b005459124580f2)
+### [永别了，终端！OpenAI-疯狂升级-Codex，接管-Mac-人类全程-0-操作围观](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652696950&idx=1&sn=21fccc2ad1d6da0a9081e392ba631c10)
 
 2026-05-01 05:29:00
 
 
 
-### [有人只用-API-就猜出了-GPT、Claude、Gemini-的参数量？社区吵翻了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651031232&idx=1&sn=6ef67aad98248c27294f1be3eb80d089)
+### [强化学习的进化：从-PPO-到-MaxRL，LLM-推理训练的算法演进史](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651031232&idx=2&sn=d9bede92f805cf8bbb184d9ff344cca6)
 
 2026-05-01 05:01:00
 
 
 
-### [强化学习的进化：从-PPO-到-MaxRL，LLM-推理训练的算法演进史](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651031232&idx=2&sn=d9bede92f805cf8bbb184d9ff344cca6)
+### [有人只用-API-就猜出了-GPT、Claude、Gemini-的参数量？社区吵翻了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651031232&idx=1&sn=6ef67aad98248c27294f1be3eb80d089)
 
 2026-05-01 05:01:00
 
@@ -40314,31 +40666,7 @@
 
 
 
-### [如何开始使用-Codex](https://openai.com/academy/codex-how-to-start)
-
-2026-04-23 10:00:00
-
-
-
-### [Codex-在工作中的十大应用场景](https://openai.com/academy/top-10-use-cases-codex-for-work)
-
-2026-04-23 10:00:00
-
-
-
-### [插件与技能](https://openai.com/academy/codex-plugins-and-skills)
-
-2026-04-23 10:00:00
-
-
-
-### [自动化](https://openai.com/academy/codex-automations)
-
-2026-04-23 10:00:00
-
-
-
-### [什么是-Codex？](https://openai.com/academy/what-is-codex)
+### [Codex-设置](https://openai.com/academy/codex-settings)
 
 2026-04-23 10:00:00
 
@@ -40350,7 +40678,31 @@
 
 
 
-### [Codex-设置](https://openai.com/academy/codex-settings)
+### [什么是-Codex？](https://openai.com/academy/what-is-codex)
+
+2026-04-23 10:00:00
+
+
+
+### [自动化](https://openai.com/academy/codex-automations)
+
+2026-04-23 10:00:00
+
+
+
+### [插件与技能](https://openai.com/academy/codex-plugins-and-skills)
+
+2026-04-23 10:00:00
+
+
+
+### [Codex-在工作中的十大应用场景](https://openai.com/academy/top-10-use-cases-codex-for-work)
+
+2026-04-23 10:00:00
+
+
+
+### [如何开始使用-Codex](https://openai.com/academy/codex-how-to-start)
 
 2026-04-23 10:00:00
 
@@ -40374,13 +40726,13 @@
 
 
 
-### [浙大开源多-Agent-演化系统：大圣棒打王熙凤，大观园沦为空城](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652694613&idx=3&sn=cb9ee23d4ef919c3fb725851dd995f3d)
+### [历史性时刻！Anthropic-估值暴涨破万亿美元，首次超越-OpenAI](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652694613&idx=2&sn=ed7c3139126e49cfbd57f5429021652a)
 
 2026-04-23 04:10:00
 
 
 
-### [历史性时刻！Anthropic-估值暴涨破万亿美元，首次超越-OpenAI](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652694613&idx=2&sn=ed7c3139126e49cfbd57f5429021652a)
+### [浙大开源多-Agent-演化系统：大圣棒打王熙凤，大观园沦为空城](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652694613&idx=3&sn=cb9ee23d4ef919c3fb725851dd995f3d)
 
 2026-04-23 04:10:00
 
@@ -40650,13 +41002,13 @@
 
 
 
-### [新一代记忆智能体框架-MIA：让智能体告别「失忆式工作」，在持续进化中变强](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651028576&idx=3&sn=120c373ab59dfb6b6f7f0bbd1209387f)
+### [内存不够用这件事，可能要持续到-2030-年](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651028576&idx=2&sn=b359daa45a3e8e72dc99d2ac26d966b6)
 
 2026-04-19 04:29:00
 
 
 
-### [内存不够用这件事，可能要持续到-2030-年](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651028576&idx=2&sn=b359daa45a3e8e72dc99d2ac26d966b6)
+### [新一代记忆智能体框架-MIA：让智能体告别「失忆式工作」，在持续进化中变强](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651028576&idx=3&sn=120c373ab59dfb6b6f7f0bbd1209387f)
 
 2026-04-19 04:29:00
 
@@ -40764,13 +41116,13 @@
 
 
 
-### [ACL-2026-|-OPeRA-Dataset:-LLM-真的能模仿人类行为了吗？首次系统评估-LLM-的人类行为模拟能力](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651028221&idx=3&sn=6c138ed9ec5211b7968b253618de7062)
+### [DeepSeek-悄悄更新：Mega-MoE、FP4-Indexer-来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651028221&idx=2&sn=f96e5f62f82072350fa07825eb9f2298)
 
 2026-04-17 03:03:00
 
 
 
-### [DeepSeek-悄悄更新：Mega-MoE、FP4-Indexer-来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651028221&idx=2&sn=f96e5f62f82072350fa07825eb9f2298)
+### [ACL-2026-|-OPeRA-Dataset:-LLM-真的能模仿人类行为了吗？首次系统评估-LLM-的人类行为模拟能力](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651028221&idx=3&sn=6c138ed9ec5211b7968b253618de7062)
 
 2026-04-17 03:03:00
 
@@ -40860,13 +41212,13 @@
 
 
 
-### [特斯拉-OpenAI-数据路线遇挫！8-千平具身「兵工厂」+ego-众包狂飙](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652692568&idx=1&sn=63b90270953ef19a7f8bbfb7e00e7ab5)
+### [合成数据≠生成模型：一文读懂合成数据的全新范式](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652692568&idx=3&sn=8773100e9ad0c654df29b806cbee3540)
 
 2026-04-16 04:01:00
 
 
 
-### [合成数据≠生成模型：一文读懂合成数据的全新范式](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652692568&idx=3&sn=8773100e9ad0c654df29b806cbee3540)
+### [特斯拉-OpenAI-数据路线遇挫！8-千平具身「兵工厂」+ego-众包狂飙](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652692568&idx=1&sn=63b90270953ef19a7f8bbfb7e00e7ab5)
 
 2026-04-16 04:01:00
 
@@ -40902,13 +41254,13 @@
 
 
 
-### [加速保护我们所有人的网络安全防御生态系统](https://openai.com/index/accelerating-cyber-defense-ecosystem)
+### [使用-Sentence-Transformers-训练和微调多模态嵌入与重排序模型](https://huggingface.co/blog/train-multimodal-sentence-transformers)
 
 2026-04-16 00:00:00
 
 
 
-### [使用-Sentence-Transformers-训练和微调多模态嵌入与重排序模型](https://huggingface.co/blog/train-multimodal-sentence-transformers)
+### [加速保护我们所有人的网络安全防御生态系统](https://openai.com/index/accelerating-cyber-defense-ecosystem)
 
 2026-04-16 00:00:00
 
@@ -40938,13 +41290,13 @@
 
 
 
-### [小红书全模态新作开源！最高提速-76%](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652800969&idx=2&sn=d4c4b8a44e7fc7ef4d7c549a7fe5f448)
+### [影石：十年全景相机，拍出了一座数据金矿](https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&mid=2247515504&idx=1&sn=6fe2ef94ff0ff98c7cb3290eedff5565)
 
 2026-04-15 10:57:00
 
 
 
-### [影石：十年全景相机，拍出了一座数据金矿](https://mp.weixin.qq.com/s?__biz=MzkzNDQxOTU2MQ==&mid=2247515504&idx=1&sn=6fe2ef94ff0ff98c7cb3290eedff5565)
+### [小红书全模态新作开源！最高提速-76%](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652800969&idx=2&sn=d4c4b8a44e7fc7ef4d7c549a7fe5f448)
 
 2026-04-15 10:57:00
 
@@ -40986,13 +41338,13 @@
 
 
 
-### [北大联合-Llama-Factory-推出-DataFlex：工业级数据动态训练系统](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651027815&idx=3&sn=9302e6c59afe49dde69068eb89da0c66)
+### [实测参考生之王-Vidu-Q3：这已经不叫-AI-生成了，这叫-AI-驱动整个剧组](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651027815&idx=1&sn=ae947e65b36eee8d4e14fd7ed62cbb07)
 
 2026-04-15 04:21:00
 
 
 
-### [实测参考生之王-Vidu-Q3：这已经不叫-AI-生成了，这叫-AI-驱动整个剧组](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651027815&idx=1&sn=ae947e65b36eee8d4e14fd7ed62cbb07)
+### [北大联合-Llama-Factory-推出-DataFlex：工业级数据动态训练系统](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651027815&idx=3&sn=9302e6c59afe49dde69068eb89da0c66)
 
 2026-04-15 04:21:00
 
@@ -41100,13 +41452,13 @@
 
 
 
-### [全球-AI-双榜第一！力压谷歌-Veo-与-Grok，Vidu-Q3「参考生」之王归来](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652691877&idx=1&sn=4624999fbce41ed2ceb34c54aad20b02)
+### [OpenAI-内部备忘录曝光：炮轰-Anthropic-营收注水、算力落后，并转向亚马逊合作](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652691877&idx=2&sn=0113cce328601fafc0c6a1ecfee1e7c5)
 
 2026-04-14 04:30:00
 
 
 
-### [OpenAI-内部备忘录曝光：炮轰-Anthropic-营收注水、算力落后，并转向亚马逊合作](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652691877&idx=2&sn=0113cce328601fafc0c6a1ecfee1e7c5)
+### [全球-AI-双榜第一！力压谷歌-Veo-与-Grok，Vidu-Q3「参考生」之王归来](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652691877&idx=1&sn=4624999fbce41ed2ceb34c54aad20b02)
 
 2026-04-14 04:30:00
 
@@ -41238,25 +41590,25 @@
 
 
 
-### [Anthropic、OpenAI-双双节衣缩食！AI-巨头砍项目、限-token、丢客户](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652800750&idx=2&sn=2fbd0b77f2f665b864778540bec84797)
-
-2026-04-13 10:31:00
-
-
-
 ### [中兴如何赢下“AI-马拉松”？连接+算力正撬动万亿级市场](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652800750&idx=1&sn=393a0458e39a9c7e36d369877b4d8e13)
 
 2026-04-13 10:31:00
 
 
 
-### [最懂打工人的三件套，你拥有几个？](https://mp.weixin.qq.com/s?__biz=MzI5NzUyMzM1Mg==&mid=2247667788&idx=2&sn=0c4585b9568d92389b67cbf9176f513f)
+### [Anthropic、OpenAI-双双节衣缩食！AI-巨头砍项目、限-token、丢客户](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652800750&idx=2&sn=2fbd0b77f2f665b864778540bec84797)
+
+2026-04-13 10:31:00
+
+
+
+### [文心让-5000-年前的楔形文字“开口说话”](https://mp.weixin.qq.com/s?__biz=MzI5NzUyMzM1Mg==&mid=2247667788&idx=1&sn=f44935c4b92dc006717514f560b3f1c5)
 
 2026-04-13 10:10:00
 
 
 
-### [文心让-5000-年前的楔形文字“开口说话”](https://mp.weixin.qq.com/s?__biz=MzI5NzUyMzM1Mg==&mid=2247667788&idx=1&sn=f44935c4b92dc006717514f560b3f1c5)
+### [最懂打工人的三件套，你拥有几个？](https://mp.weixin.qq.com/s?__biz=MzI5NzUyMzM1Mg==&mid=2247667788&idx=2&sn=0c4585b9568d92389b67cbf9176f513f)
 
 2026-04-13 10:10:00
 
@@ -41376,13 +41728,13 @@
 
 
 
-### [Claude-推出军师模式：最强模型-Opus-只做幕后大脑，实现智商飙升与成本优化](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247513944&idx=1&sn=9b523e0dec1ef80779935f59bacc274f)
+### [Karpathy-点透-AI-认知撕裂：顶级圈子正集体患上-AI-狂热症](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247513944&idx=2&sn=c657eea9c1df91b809caf498cc26fb63)
 
 2026-04-10 05:50:00
 
 
 
-### [Karpathy-点透-AI-认知撕裂：顶级圈子正集体患上-AI-狂热症](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247513944&idx=2&sn=c657eea9c1df91b809caf498cc26fb63)
+### [Claude-推出军师模式：最强模型-Opus-只做幕后大脑，实现智商飙升与成本优化](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247513944&idx=1&sn=9b523e0dec1ef80779935f59bacc274f)
 
 2026-04-10 05:50:00
 
@@ -41550,13 +41902,13 @@
 
 
 
-### [AI-在销售领域的未来：多元化与分布式](https://towardsdatascience.com/the-future-of-ai-for-sales-is-diverse-and-distributed/)
+### [企业级语音-AI，支持本地化部署](https://elevenlabs.io/blog/enterprise-voice-ai-deployed-locally)
 
 2026-04-09 12:00:00
 
 
 
-### [企业级语音-AI，支持本地化部署](https://elevenlabs.io/blog/enterprise-voice-ai-deployed-locally)
+### [AI-在销售领域的未来：多元化与分布式](https://towardsdatascience.com/the-future-of-ai-for-sales-is-diverse-and-distributed/)
 
 2026-04-09 12:00:00
 
@@ -41634,13 +41986,13 @@
 
 
 
-### [帮普通人「驯服」Agent，这支硅谷初创团队冲上了-X-全球热搜](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651026681&idx=1&sn=c0a6b2ec98046f83c0c31387b190b920)
+### [清华发布-AutoSOTA：端到端-AI-科研自动化系统，一周刷新-105-个顶会-SOTA](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651026681&idx=3&sn=9deeb5041a5a89a45d52bcc26b5bd734)
 
 2026-04-09 03:59:00
 
 
 
-### [清华发布-AutoSOTA：端到端-AI-科研自动化系统，一周刷新-105-个顶会-SOTA](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651026681&idx=3&sn=9deeb5041a5a89a45d52bcc26b5bd734)
+### [帮普通人「驯服」Agent，这支硅谷初创团队冲上了-X-全球热搜](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651026681&idx=1&sn=c0a6b2ec98046f83c0c31387b190b920)
 
 2026-04-09 03:59:00
 
@@ -41664,13 +42016,13 @@
 
 
 
-### [易鑫跑通黄仁勋-AI「五层蛋糕」架构：汽车金融全栈-AI-落地实践](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690621&idx=2&sn=69196aee2bb6f8c60503610e2be9bb2d)
+### [国产-AI-营销工具来了！工作流被-Agent-重构，营销物料一键即出](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690621&idx=1&sn=962800c4236b74696c8e14a2de22dc36)
 
 2026-04-09 01:04:00
 
 
 
-### [国产-AI-营销工具来了！工作流被-Agent-重构，营销物料一键即出](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690621&idx=1&sn=962800c4236b74696c8e14a2de22dc36)
+### [易鑫跑通黄仁勋-AI「五层蛋糕」架构：汽车金融全栈-AI-落地实践](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690621&idx=2&sn=69196aee2bb6f8c60503610e2be9bb2d)
 
 2026-04-09 01:04:00
 
@@ -41802,13 +42154,13 @@
 
 
 
-### [BibAgent：绕过付费墙的学术引文语义核验系统](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690418&idx=3&sn=05d94136a7296dc5856d0ce1a186afc5)
+### [谷歌-Deep-Think-八语奥赛屠榜！自主攻克-4-大未解难题，科研壁垒崩塌](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690418&idx=2&sn=b5f300e27060485787f346d45090983d)
 
 2026-04-08 04:01:00
 
 
 
-### [谷歌-Deep-Think-八语奥赛屠榜！自主攻克-4-大未解难题，科研壁垒崩塌](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690418&idx=2&sn=b5f300e27060485787f346d45090983d)
+### [BibAgent：绕过付费墙的学术引文语义核验系统](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690418&idx=3&sn=05d94136a7296dc5856d0ce1a186afc5)
 
 2026-04-08 04:01:00
 
@@ -41832,13 +42184,13 @@
 
 
 
-### [Anthropic-发布-Claude-Mythos-Preview：具备极强网络攻防能力的“分水岭”模型](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247660544&idx=1&sn=bdd4bb37a9b274343c1d0f31917bdd1c)
+### [Cursor-3-发布：IDE-不重要了，智能体控制台上位](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247660544&idx=2&sn=afddae708317bc4e4b1dc28815423026)
 
 2026-04-08 03:12:00
 
 
 
-### [Cursor-3-发布：IDE-不重要了，智能体控制台上位](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247660544&idx=2&sn=afddae708317bc4e4b1dc28815423026)
+### [Anthropic-发布-Claude-Mythos-Preview：具备极强网络攻防能力的“分水岭”模型](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247660544&idx=1&sn=bdd4bb37a9b274343c1d0f31917bdd1c)
 
 2026-04-08 03:12:00
 
@@ -41988,25 +42340,25 @@
 
 
 
-### [Claude-Code-性能退化争议：AMD-AI-主管量化分析与-Anthropic-官方回应](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247660510&idx=1&sn=f5464cf7440c966e4fdc15cb1daaf0f7)
-
-2026-04-07 05:34:00
-
-
-
 ### [智能体-AI-模式强化软件工程规范性](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247660510&idx=2&sn=5385c9fbf80ddb0977ab639201cc9225)
 
 2026-04-07 05:34:00
 
 
 
-### [网易有道-LobsterAI：终结百虾大战的-AI-原生革命](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690169&idx=1&sn=bae6c857ce7708e6adf42143eb6dc026)
+### [Claude-Code-性能退化争议：AMD-AI-主管量化分析与-Anthropic-官方回应](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247660510&idx=1&sn=f5464cf7440c966e4fdc15cb1daaf0f7)
+
+2026-04-07 05:34:00
+
+
+
+### [Anthropic-封杀-48-小时，OpenClaw-发布-2026.4.5-更新：支持原生视频生成与「梦境」记忆系统](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690169&idx=2&sn=35f9767af3ce298af02d640fbc63302e)
 
 2026-04-07 04:08:00
 
 
 
-### [Anthropic-封杀-48-小时，OpenClaw-发布-2026.4.5-更新：支持原生视频生成与「梦境」记忆系统](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690169&idx=2&sn=35f9767af3ce298af02d640fbc63302e)
+### [网易有道-LobsterAI：终结百虾大战的-AI-原生革命](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652690169&idx=1&sn=bae6c857ce7708e6adf42143eb6dc026)
 
 2026-04-07 04:08:00
 
@@ -42180,7 +42532,7 @@
 
 
 
-### [GPT-6-抢先发布？Mythos-被曝难产，算力惊人烧垮-Anthropic](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652689976&idx=1&sn=68ba9e8db8a2352509f92633e72fcd77)
+### [Agent-接管-EDA-工作流：浙大打通真实芯片设计闭环](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652689976&idx=3&sn=0811e589036c8509d47350a4e6add320)
 
 2026-04-06 04:41:00
 
@@ -42192,19 +42544,19 @@
 
 
 
-### [Agent-接管-EDA-工作流：浙大打通真实芯片设计闭环](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652689976&idx=3&sn=0811e589036c8509d47350a4e6add320)
+### [GPT-6-抢先发布？Mythos-被曝难产，算力惊人烧垮-Anthropic](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652689976&idx=1&sn=68ba9e8db8a2352509f92633e72fcd77)
 
 2026-04-06 04:41:00
 
 
 
-### [iPhone-本地跑-Gemma-4-火了，0-token-时代还有多远？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025994&idx=1&sn=ebda2ea9a4e2dc06e860f4ff43780524)
+### [Karpathy-强推，大厂抢着「复古」命令行，Star-数全都上千了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025994&idx=2&sn=52fb28c38e3221ba1c330acf18a90c23)
 
 2026-04-06 04:36:00
 
 
 
-### [Karpathy-强推，大厂抢着「复古」命令行，Star-数全都上千了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025994&idx=2&sn=52fb28c38e3221ba1c330acf18a90c23)
+### [iPhone-本地跑-Gemma-4-火了，0-token-时代还有多远？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025994&idx=1&sn=ebda2ea9a4e2dc06e860f4ff43780524)
 
 2026-04-06 04:36:00
 
@@ -42300,25 +42652,7 @@
 
 
 
-### [OpenAI-没有护城？AI-即兴软件时代来临，美国再迎「网景诅咒」！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652689872&idx=2&sn=2fd79ffec10c38563429b06649f6856c)
-
-2026-04-05 04:31:00
-
-
-
-### [科技史上最贵的饭局：扎克伯格痛失-DeepMind-始末](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025873&idx=1&sn=84b7b942ec8be9dd3f38e02fce8bdc4d)
-
-2026-04-05 04:31:00
-
-
-
-### [告别昂贵账单，Token-直降-68%，多智能体动态协作编程来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025873&idx=3&sn=cc3f63fc2816723749bdeca2ed61e52e)
-
-2026-04-05 04:31:00
-
-
-
-### [Karpathy-知识库「LLM-Wiki」火爆了，全网围观讨论](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025873&idx=2&sn=0197036d89d6d8a25d842c9703981997)
+### [AI-融入社会的三阶段风险！以自主演化为轴，重构智能体安全威胁](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652689872&idx=3&sn=c9c18444716f4159fe12cf75845cf04e)
 
 2026-04-05 04:31:00
 
@@ -42330,7 +42664,25 @@
 
 
 
-### [AI-融入社会的三阶段风险！以自主演化为轴，重构智能体安全威胁](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652689872&idx=3&sn=c9c18444716f4159fe12cf75845cf04e)
+### [Karpathy-知识库「LLM-Wiki」火爆了，全网围观讨论](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025873&idx=2&sn=0197036d89d6d8a25d842c9703981997)
+
+2026-04-05 04:31:00
+
+
+
+### [告别昂贵账单，Token-直降-68%，多智能体动态协作编程来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025873&idx=3&sn=cc3f63fc2816723749bdeca2ed61e52e)
+
+2026-04-05 04:31:00
+
+
+
+### [科技史上最贵的饭局：扎克伯格痛失-DeepMind-始末](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025873&idx=1&sn=84b7b942ec8be9dd3f38e02fce8bdc4d)
+
+2026-04-05 04:31:00
+
+
+
+### [OpenAI-没有护城？AI-即兴软件时代来临，美国再迎「网景诅咒」！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652689872&idx=2&sn=2fd79ffec10c38563429b06649f6856c)
 
 2026-04-05 04:31:00
 
@@ -42558,13 +42910,13 @@
 
 
 
-### [OpenAI-刚融到-1220-亿美元，却在二级市场「没人接盘」？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025305&idx=2&sn=c5a862e1fbb69835bc4d14665ca22586)
+### [美团-LongCat-Next：把图像、声音、文字都变成-Token，然后呢？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025305&idx=1&sn=e6c6062933f3b8efa4cec1f82c79cba6)
 
 2026-04-02 03:47:00
 
 
 
-### [美团-LongCat-Next：把图像、声音、文字都变成-Token，然后呢？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025305&idx=1&sn=e6c6062933f3b8efa4cec1f82c79cba6)
+### [OpenAI-刚融到-1220-亿美元，却在二级市场「没人接盘」？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651025305&idx=2&sn=c5a862e1fbb69835bc4d14665ca22586)
 
 2026-04-02 03:47:00
 
@@ -42786,13 +43138,13 @@
 
 
 
-### [6-小时，200-美元，0-人类代码：Anthropic-把-AI-编程推过了临界点](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687949&idx=2&sn=ff2ada2e398e6b4992bfa5b62ece53e1)
+### [88-岁算法祖师爷惊呆！Claude-联手-GPT-攻破-30-年难题，14-页论文-0-修改](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687949&idx=1&sn=f3cce03507f65193fa24814d2839dbdd)
 
 2026-03-31 04:32:00
 
 
 
-### [88-岁算法祖师爷惊呆！Claude-联手-GPT-攻破-30-年难题，14-页论文-0-修改](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687949&idx=1&sn=f3cce03507f65193fa24814d2839dbdd)
+### [6-小时，200-美元，0-人类代码：Anthropic-把-AI-编程推过了临界点](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687949&idx=2&sn=ff2ada2e398e6b4992bfa5b62ece53e1)
 
 2026-03-31 04:32:00
 
@@ -42984,7 +43336,7 @@
 
 
 
-### [DragNeXt：首个非点操作拖拽式图像编辑框架](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687412&idx=3&sn=84f46faa8c8af495c4ebbee7f4066ec7)
+### [Claude-5.0-惊现内测：90-分钟攻破-20-年-Linux-漏洞与-Anthropic-开发范式转型](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687412&idx=1&sn=d2e7264a8b496e7e1d0833fba9c34b0e)
 
 2026-03-29 05:12:00
 
@@ -42996,19 +43348,19 @@
 
 
 
-### [Claude-5.0-惊现内测：90-分钟攻破-20-年-Linux-漏洞与-Anthropic-开发范式转型](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687412&idx=1&sn=d2e7264a8b496e7e1d0833fba9c34b0e)
+### [DragNeXt：首个非点操作拖拽式图像编辑框架](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687412&idx=3&sn=84f46faa8c8af495c4ebbee7f4066ec7)
 
 2026-03-29 05:12:00
 
 
 
-### [GitLab-创始人抗癌实录：他用创始人思维和-AI-救了自己](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651024498&idx=1&sn=ddd300548f6482ecf75a454716115611)
+### [让中小团队也玩得起-Deep-Research：TAMU/Waterloo-团队把研究智能体的训练做成了开源流水线](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651024498&idx=3&sn=b69cafdb54b68dc5c5bf4bfbd65b6b00)
 
 2026-03-29 05:04:00
 
 
 
-### [让中小团队也玩得起-Deep-Research：TAMU/Waterloo-团队把研究智能体的训练做成了开源流水线](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651024498&idx=3&sn=b69cafdb54b68dc5c5bf4bfbd65b6b00)
+### [GitLab-创始人抗癌实录：他用创始人思维和-AI-救了自己](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651024498&idx=1&sn=ddd300548f6482ecf75a454716115611)
 
 2026-03-29 05:04:00
 
@@ -43086,13 +43438,13 @@
 
 
 
-### [151-个软件包，暗藏肉眼不可见的恶意代码，AI-批量生成的？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651024408&idx=2&sn=062ff322aecc7b0267d595134ece1856)
+### [ICRA-2026-|-LLM+运筹优化：工业级多机器人协同控制软件生成新范式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651024408&idx=3&sn=9500bbb79d4a97484c102284e8ebd5e3)
 
 2026-03-28 06:31:00
 
 
 
-### [ICRA-2026-|-LLM+运筹优化：工业级多机器人协同控制软件生成新范式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651024408&idx=3&sn=9500bbb79d4a97484c102284e8ebd5e3)
+### [151-个软件包，暗藏肉眼不可见的恶意代码，AI-批量生成的？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651024408&idx=2&sn=062ff322aecc7b0267d595134ece1856)
 
 2026-03-28 06:31:00
 
@@ -43104,13 +43456,13 @@
 
 
 
-### [Nature-重磅：AI-写的论文在顶会同行评审击败-55%-人类，单篇成本仅-15-美元](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687225&idx=2&sn=59938ea6eeb9f9a25f66e45c069ec27b)
+### [315-曝光-GEO-投毒产业链？CMU-首提无毒的合作式-AutoGEO](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687225&idx=3&sn=bcbedf7b2151686e391d88df299720a3)
 
 2026-03-28 06:05:00
 
 
 
-### [315-曝光-GEO-投毒产业链？CMU-首提无毒的合作式-AutoGEO](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687225&idx=3&sn=bcbedf7b2151686e391d88df299720a3)
+### [Nature-重磅：AI-写的论文在顶会同行评审击败-55%-人类，单篇成本仅-15-美元](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687225&idx=2&sn=59938ea6eeb9f9a25f66e45c069ec27b)
 
 2026-03-28 06:05:00
 
@@ -43164,13 +43516,13 @@
 
 
 
-### [中国-AIGC「全家桶」来了！三箭齐发杀入全球第一梯队](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687171&idx=1&sn=c9f3e6f82f9519c782b469df5d57b948)
+### [中兴通讯-AI-超节点技术深度解析：从芯片堆叠转向系统级协同](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687171&idx=2&sn=5f6d2ae6ae03f527e8b1aa80a860fcb1)
 
 2026-03-27 13:20:00
 
 
 
-### [中兴通讯-AI-超节点技术深度解析：从芯片堆叠转向系统级协同](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687171&idx=2&sn=5f6d2ae6ae03f527e8b1aa80a860fcb1)
+### [中国-AIGC「全家桶」来了！三箭齐发杀入全球第一梯队](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652687171&idx=1&sn=c9f3e6f82f9519c782b469df5d57b948)
 
 2026-03-27 13:20:00
 
@@ -43422,13 +43774,13 @@
 
 
 
-### [突发｜立即检查你的-Python-库！LiteLLM-被投毒，Karpathy-警告，马斯克关注](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651023590&idx=2&sn=40611ef9f9e5b0e2c5790a686c810a25)
+### [对抗-KV-Cache-压缩的脆弱性：两行代码以最坏风险控制防御底层假设崩塌](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651023590&idx=3&sn=5648fd04079f8bb2d5e467d4df8311f0)
 
 2026-03-25 03:59:00
 
 
 
-### [对抗-KV-Cache-压缩的脆弱性：两行代码以最坏风险控制防御底层假设崩塌](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651023590&idx=3&sn=5648fd04079f8bb2d5e467d4df8311f0)
+### [突发｜立即检查你的-Python-库！LiteLLM-被投毒，Karpathy-警告，马斯克关注](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651023590&idx=2&sn=40611ef9f9e5b0e2c5790a686c810a25)
 
 2026-03-25 03:59:00
 
@@ -43554,13 +43906,13 @@
 
 
 
-### [马斯克官宣-1-万亿瓦芯片计划，红杉合伙人力挺：xAI-会赢！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652686218&idx=2&sn=e9abd77326e95cc76d1922f96553d9f5)
+### [2026-全球开发者先锋大会（GDPS）上海开幕：聚焦-OpenClaw-实战与一人公司创业](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652686218&idx=1&sn=14886ca482734de53ce8230a97c1d8a0)
 
 2026-03-24 03:58:00
 
 
 
-### [2026-全球开发者先锋大会（GDPS）上海开幕：聚焦-OpenClaw-实战与一人公司创业](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652686218&idx=1&sn=14886ca482734de53ce8230a97c1d8a0)
+### [马斯克官宣-1-万亿瓦芯片计划，红杉合伙人力挺：xAI-会赢！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652686218&idx=2&sn=e9abd77326e95cc76d1922f96553d9f5)
 
 2026-03-24 03:58:00
 
@@ -43680,13 +44032,7 @@
 
 
 
-### [CVPR-2026-|-中科院、港中文等提出-HiFi-Inpaint：无损还原物体细节，重塑-Inpainting-生成范式！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651022970&idx=3&sn=143a4c11223060534827a2d7d0f8dd6c)
-
-2026-03-22 05:31:00
-
-
-
-### [刚刚，马斯克启动-TERAFAB-项目：万亿瓦算力工厂，瞄准太空](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651022970&idx=2&sn=e3eccb77a7b1cecdbacc5d0f7298fe5f)
+### [用-AI-清退全部外包？网易回应；百度挖-DeepSeek-核心人才入职；曝宇树对外称弹性双休，内部是另一套规则，非常卷｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247659393&idx=1&sn=91d18fbce29fa41f8c2dfb634ee152db)
 
 2026-03-22 05:31:00
 
@@ -43698,7 +44044,13 @@
 
 
 
-### [用-AI-清退全部外包？网易回应；百度挖-DeepSeek-核心人才入职；曝宇树对外称弹性双休，内部是另一套规则，非常卷｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247659393&idx=1&sn=91d18fbce29fa41f8c2dfb634ee152db)
+### [刚刚，马斯克启动-TERAFAB-项目：万亿瓦算力工厂，瞄准太空](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651022970&idx=2&sn=e3eccb77a7b1cecdbacc5d0f7298fe5f)
+
+2026-03-22 05:31:00
+
+
+
+### [CVPR-2026-|-中科院、港中文等提出-HiFi-Inpaint：无损还原物体细节，重塑-Inpainting-生成范式！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651022970&idx=3&sn=143a4c11223060534827a2d7d0f8dd6c)
 
 2026-03-22 05:31:00
 
@@ -43716,13 +44068,13 @@
 
 
 
-### [闭环-Skills：让-Agents-自己设计-Agents](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247505530&idx=1&sn=1ced2a9cbef7c983d4ec7e8e0b500285)
+### [李宏毅：OpenClaw-从入门到精通（不跑路）](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247505530&idx=2&sn=e9813a2dfd947b16063083a79520785d)
 
 2026-03-22 02:38:00
 
 
 
-### [李宏毅：OpenClaw-从入门到精通（不跑路）](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247505530&idx=2&sn=e9813a2dfd947b16063083a79520785d)
+### [闭环-Skills：让-Agents-自己设计-Agents](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247505530&idx=1&sn=1ced2a9cbef7c983d4ec7e8e0b500285)
 
 2026-03-22 02:38:00
 
@@ -43734,13 +44086,13 @@
 
 
 
-### [北邮-00-后-UP-主，早在-2023-年初就开发出了「龙虾」！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652685570&idx=1&sn=39199863a7ff9ed9bde4534473bafdac)
+### [OpenAI-又摊上事了！大英百科状告-ChatGPT：查资料也算侵权](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652685570&idx=3&sn=c7f77fb24c1e02833b6e784f6972c262)
 
 2026-03-22 01:58:00
 
 
 
-### [OpenAI-又摊上事了！大英百科状告-ChatGPT：查资料也算侵权](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652685570&idx=3&sn=c7f77fb24c1e02833b6e784f6972c262)
+### [北邮-00-后-UP-主，早在-2023-年初就开发出了「龙虾」！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652685570&idx=1&sn=39199863a7ff9ed9bde4534473bafdac)
 
 2026-03-22 01:58:00
 
@@ -43812,13 +44164,13 @@
 
 
 
-### [面壁智能发布-EdgeClaw-智能体框架，主打安全和省钱](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247659346&idx=2&sn=dff63653a2743e233ab33a6d1edb13b3)
+### [发-token-当工资？工程师不只拿现金和期权，开始按-token-分身价了](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247659346&idx=1&sn=c5494b7ceb50b6da4cebfdcce4ba2d26)
 
 2026-03-21 05:31:00
 
 
 
-### [发-token-当工资？工程师不只拿现金和期权，开始按-token-分身价了](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247659346&idx=1&sn=c5494b7ceb50b6da4cebfdcce4ba2d26)
+### [面壁智能发布-EdgeClaw-智能体框架，主打安全和省钱](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247659346&idx=2&sn=dff63653a2743e233ab33a6d1edb13b3)
 
 2026-03-21 05:31:00
 
@@ -43830,13 +44182,13 @@
 
 
 
-### [画质革命还是-AI-整容？DLSS-5-引爆全网争议，老黄亲自下场论战](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651022945&idx=2&sn=dd6270da69aeca762d147ee234a77672)
+### [「龙虾」爆火，token-成「硬通货」后，这场-AI-比赛变得更重要了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651022945&idx=1&sn=cffe9b496ae04a400bba539f772dfbf6)
 
 2026-03-21 05:01:00
 
 
 
-### [「龙虾」爆火，token-成「硬通货」后，这场-AI-比赛变得更重要了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651022945&idx=1&sn=cffe9b496ae04a400bba539f772dfbf6)
+### [画质革命还是-AI-整容？DLSS-5-引爆全网争议，老黄亲自下场论战](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651022945&idx=2&sn=dd6270da69aeca762d147ee234a77672)
 
 2026-03-21 05:01:00
 
@@ -44250,13 +44602,13 @@
 
 
 
-### [性能飙升-42%！人大&amp;字节开源-10-万级-SWE-数据集-Scale-SWE](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247505371&idx=1&sn=d951f6734b22499d93491b054f50eb0b)
+### [做-RAG-这一年，最后悔的就是上知识图谱](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247505371&idx=2&sn=be925f70385215dfd96f6e0affd5ad8c)
 
 2026-03-19 04:06:00
 
 
 
-### [做-RAG-这一年，最后悔的就是上知识图谱](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247505371&idx=2&sn=be925f70385215dfd96f6e0affd5ad8c)
+### [性能飙升-42%！人大&amp;字节开源-10-万级-SWE-数据集-Scale-SWE](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247505371&idx=1&sn=d951f6734b22499d93491b054f50eb0b)
 
 2026-03-19 04:06:00
 
@@ -44376,13 +44728,13 @@
 
 
 
-### [从狂热到工程、组织实践，OpenClaw-这阵风能刮多久？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247659100&idx=1&sn=0ce15aef282ef460cd1246d0c5a1ef48)
+### [机器人浓度最高的一届春晚后，具身智能离走进千家万户还有多远？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247659100&idx=2&sn=0434653e67cce9d4ba685b10656789b0)
 
 2026-03-18 08:31:00
 
 
 
-### [机器人浓度最高的一届春晚后，具身智能离走进千家万户还有多远？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247659100&idx=2&sn=0434653e67cce9d4ba685b10656789b0)
+### [从狂热到工程、组织实践，OpenClaw-这阵风能刮多久？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247659100&idx=1&sn=0ce15aef282ef460cd1246d0c5a1ef48)
 
 2026-03-18 08:31:00
 
@@ -44544,13 +44896,13 @@
 
 
 
-### [训练-Composer-以应对更长期的任务-·-Cursor](https://cursor.com/blog/self-summarization)
+### [神经网络如何学习自己的欺诈规则：一个神经符号-AI-实验](https://towardsdatascience.com/how-a-neural-network-learned-its-own-fraud-rules-a-neuro-symbolic-ai-experiment/)
 
 2026-03-17 12:00:00
 
 
 
-### [神经网络如何学习自己的欺诈规则：一个神经符号-AI-实验](https://towardsdatascience.com/how-a-neural-network-learned-its-own-fraud-rules-a-neuro-symbolic-ai-experiment/)
+### [训练-Composer-以应对更长期的任务-·-Cursor](https://cursor.com/blog/self-summarization)
 
 2026-03-17 12:00:00
 
@@ -44874,7 +45226,7 @@
 
 
 
-### [AI-读不懂文档结构？计算所重构-Agentic-RAG-文档推理能力](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652683412&idx=3&sn=0e2c139705bb4725353a9759c106d3c0)
+### [刚刚，清华团队养出了一只「龙虾老师」！教育版-OpenClaw-震撼开源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652683412&idx=1&sn=648a31a63416cb5459fa2739946b11e1)
 
 2026-03-16 03:45:00
 
@@ -44886,7 +45238,7 @@
 
 
 
-### [刚刚，清华团队养出了一只「龙虾老师」！教育版-OpenClaw-震撼开源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652683412&idx=1&sn=648a31a63416cb5459fa2739946b11e1)
+### [AI-读不懂文档结构？计算所重构-Agentic-RAG-文档推理能力](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652683412&idx=3&sn=0e2c139705bb4725353a9759c106d3c0)
 
 2026-03-16 03:45:00
 
@@ -45108,13 +45460,13 @@
 
 
 
-### [内测输给-Gemini，还套壳？！Meta-千亿自研大模型遭延期](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651021485&idx=1&sn=7b2f195938681e0ec56c823a74234746)
+### [小模型读书大模型思考：上海-AI-Lab-提出新知识推理解耦方法-DRIFT，高效且「防越狱」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651021485&idx=3&sn=d5d9f586decadbb2abd5a146cb2c4fae)
 
 2026-03-14 06:31:00
 
 
 
-### [小模型读书大模型思考：上海-AI-Lab-提出新知识推理解耦方法-DRIFT，高效且「防越狱」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651021485&idx=3&sn=d5d9f586decadbb2abd5a146cb2c4fae)
+### [内测输给-Gemini，还套壳？！Meta-千亿自研大模型遭延期](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651021485&idx=1&sn=7b2f195938681e0ec56c823a74234746)
 
 2026-03-14 06:31:00
 
@@ -45126,13 +45478,13 @@
 
 
 
-### [Cloudflare：我们如何用-OpenCode-和-Claude，在一周内重构-Next.js](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658703&idx=2&sn=b2ed99e7ccf1100db63f763350e72850)
+### [“为了让工程师用-AI，公司会裁掉一半人！”硅谷顶级大佬直言，AI-一天-3-小时搞定工作，还搞-996-的公司必垮](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658703&idx=1&sn=d04b68d26cf9d5d20f1e581f600bf129)
 
 2026-03-14 05:31:00
 
 
 
-### [“为了让工程师用-AI，公司会裁掉一半人！”硅谷顶级大佬直言，AI-一天-3-小时搞定工作，还搞-996-的公司必垮](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658703&idx=1&sn=d04b68d26cf9d5d20f1e581f600bf129)
+### [Cloudflare：我们如何用-OpenCode-和-Claude，在一周内重构-Next.js](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658703&idx=2&sn=b2ed99e7ccf1100db63f763350e72850)
 
 2026-03-14 05:31:00
 
@@ -45144,13 +45496,13 @@
 
 
 
-### [Claude-一夜拆掉-AI-编程天花板！百万-token-上下文登场，吞下整个代码库](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652683107&idx=2&sn=054108e80fa268c82f79d2c10f00cfa9)
+### [AI-嘴上说公平，实则偏见？首个基准给大模型做心理体检-|-ICLR'26](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652683107&idx=3&sn=9f1fd273aa5b933489f9077ef3103cc2)
 
 2026-03-14 05:01:00
 
 
 
-### [AI-嘴上说公平，实则偏见？首个基准给大模型做心理体检-|-ICLR'26](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652683107&idx=3&sn=9f1fd273aa5b933489f9077ef3103cc2)
+### [Claude-一夜拆掉-AI-编程天花板！百万-token-上下文登场，吞下整个代码库](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652683107&idx=2&sn=054108e80fa268c82f79d2c10f00cfa9)
 
 2026-03-14 05:01:00
 
@@ -45336,13 +45688,13 @@
 
 
 
-### [Anthropic-对阵美国政府。5-月-1-日前会发生什么？一项长期而审慎的预测。—-LessWrong](https://www.lesswrong.com/posts/NwtrG8v9BTq3FyHZh/anthropic-vs-usg-what-will-happen-by-may-1st-long-careful)
+### [Anthropic-对阵-美国政府。5-月-1-日前会发生什么？长期审慎预测。—-LessWrong](https://www.lesswrong.com/posts/NwtrG8v9BTq3FyHZh/anthropic-vs-usg-what-will-happy-by-may-1st-long-careful)
 
 2026-03-12 18:34:19
 
 
 
-### [Anthropic-对阵-美国政府。5-月-1-日前会发生什么？长期审慎预测。—-LessWrong](https://www.lesswrong.com/posts/NwtrG8v9BTq3FyHZh/anthropic-vs-usg-what-will-happy-by-may-1st-long-careful)
+### [Anthropic-对阵美国政府。5-月-1-日前会发生什么？一项长期而审慎的预测。—-LessWrong](https://www.lesswrong.com/posts/NwtrG8v9BTq3FyHZh/anthropic-vs-usg-what-will-happen-by-may-1st-long-careful)
 
 2026-03-12 18:34:19
 
@@ -45402,13 +45754,13 @@
 
 
 
-### [对齐伪装评估衡量的是越狱检测，而非策略性欺骗-在某些前沿模型中-—-LessWrong](https://www.lesswrong.com/posts/CMsnknfTayPeuoAX5/alignment-faking-evaluations-measure-jailbreak-detection-not)
+### [经典对齐伪装评估衡量的是越狱检测，而非策略性欺骗-在某些前沿模型中-—-LessWrong](https://www.lesswrong.com/posts/CMsnknfTayPeuoAX5/classic-alignment-faking-evaluations-measure-jailbreak)
 
 2026-03-12 13:36:18
 
 
 
-### [经典对齐伪装评估衡量的是越狱检测，而非策略性欺骗-在某些前沿模型中-—-LessWrong](https://www.lesswrong.com/posts/CMsnknfTayPeuoAX5/classic-alignment-faking-evaluations-measure-jailbreak)
+### [对齐伪装评估衡量的是越狱检测，而非策略性欺骗-在某些前沿模型中-—-LessWrong](https://www.lesswrong.com/posts/CMsnknfTayPeuoAX5/alignment-faking-evaluations-measure-jailbreak-detection-not)
 
 2026-03-12 13:36:18
 
@@ -45438,7 +45790,7 @@
 
 
 
-### [全球-AI-算力大战变天！十万卡算力集群爆表，国产-IB-真香？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652682426&idx=1&sn=183a66d80c0fc758c767791de7631f69)
+### [Nature-子刊封面：牛津提出首个百万级多模态心脏基础模型-CSFM](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652682426&idx=3&sn=da8097d7ad364b680b487fefb20d6783)
 
 2026-03-12 08:30:00
 
@@ -45450,7 +45802,7 @@
 
 
 
-### [Nature-子刊封面：牛津提出首个百万级多模态心脏基础模型-CSFM](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652682426&idx=3&sn=da8097d7ad364b680b487fefb20d6783)
+### [全球-AI-算力大战变天！十万卡算力集群爆表，国产-IB-真香？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652682426&idx=1&sn=183a66d80c0fc758c767791de7631f69)
 
 2026-03-12 08:30:00
 
@@ -45462,13 +45814,13 @@
 
 
 
-### [狂裁-1600-人，换掉-CTO、晋升“下一代-AI-人才”！SaaS-巨头的转型焦虑](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658536&idx=1&sn=400b69ea8df68b001a2780eb6dfab16a)
+### [OpenClaw-走红背后：Agent、AI-Coding-与团队协作的新问题](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658536&idx=2&sn=4d63ce9ffb73ceb575c693fd8c910cf3)
 
 2026-03-12 07:13:00
 
 
 
-### [OpenClaw-走红背后：Agent、AI-Coding-与团队协作的新问题](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658536&idx=2&sn=4d63ce9ffb73ceb575c693fd8c910cf3)
+### [狂裁-1600-人，换掉-CTO、晋升“下一代-AI-人才”！SaaS-巨头的转型焦虑](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658536&idx=1&sn=400b69ea8df68b001a2780eb6dfab16a)
 
 2026-03-12 07:13:00
 
@@ -45648,13 +46000,13 @@
 
 
 
-### [告别大模型“失忆”！人大开源-MemSifter：轻量代理先思考再回忆，搞定长时记忆](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247504897&idx=1&sn=8375d82007af2bc8a6a4dbc7e1fc5066)
+### [分享-2-篇-OpenClaw-最新-Skill-论文~](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247504897&idx=2&sn=1de9efaf998c269e1bad2492672f32ac)
 
 2026-03-10 09:10:00
 
 
 
-### [分享-2-篇-OpenClaw-最新-Skill-论文~](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247504897&idx=2&sn=1de9efaf998c269e1bad2492672f32ac)
+### [告别大模型“失忆”！人大开源-MemSifter：轻量代理先思考再回忆，搞定长时记忆](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247504897&idx=1&sn=8375d82007af2bc8a6a4dbc7e1fc5066)
 
 2026-03-10 09:10:00
 
@@ -45690,7 +46042,7 @@
 
 
 
-### [Karpathy-Vibe-Coding-整新活：Agent-版「GitHub」问世](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651020878&idx=2&sn=74a0750d4696301e37324368dc422aa8)
+### [不平衡数据下对比学习的理论分析：从训练动态到剪枝解决方案](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651020878&idx=4&sn=492fb7b6dc2618d35d581acdef45ec38)
 
 2026-03-10 08:11:00
 
@@ -45702,7 +46054,7 @@
 
 
 
-### [不平衡数据下对比学习的理论分析：从训练动态到剪枝解决方案](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651020878&idx=4&sn=492fb7b6dc2618d35d581acdef45ec38)
+### [Karpathy-Vibe-Coding-整新活：Agent-版「GitHub」问世](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651020878&idx=2&sn=74a0750d4696301e37324368dc422aa8)
 
 2026-03-10 08:11:00
 
@@ -45720,13 +46072,13 @@
 
 
 
-### [哈萨比斯唯一官方传记首度揭秘：曾想让-DeepMind-脱离谷歌，还准备了一个疯狂的“B-计划”](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658367&idx=2&sn=3a2f0c87b8ed506e1102b64f9ece19ef)
+### [Anthropic-工程师都离不开！深夜随手撸出的开源神器，被-OpenAl-高价收购，23-人创业逆袭](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658367&idx=1&sn=898eead5ae5a717302857deff243e00a)
 
 2026-03-10 05:44:00
 
 
 
-### [Anthropic-工程师都离不开！深夜随手撸出的开源神器，被-OpenAl-高价收购，23-人创业逆袭](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658367&idx=1&sn=898eead5ae5a717302857deff243e00a)
+### [哈萨比斯唯一官方传记首度揭秘：曾想让-DeepMind-脱离谷歌，还准备了一个疯狂的“B-计划”](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247658367&idx=2&sn=3a2f0c87b8ed506e1102b64f9ece19ef)
 
 2026-03-10 05:44:00
 
@@ -45960,13 +46312,13 @@
 
 
 
-### [AI「学开车」而非「背地图」：蚂蚁-OpAgent-自我进化，拿下-WebArena-全球第一](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247504825&idx=1&sn=480cc4b123146f5c2e4c90c131318c9d)
+### [25-万-OpenClaw-公网裸奔，安全强化版-IronClaw-开源~](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247504825&idx=2&sn=f207d13a5842d472eca0e4fa864490fa)
 
 2026-03-08 03:05:00
 
 
 
-### [25-万-OpenClaw-公网裸奔，安全强化版-IronClaw-开源~](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247504825&idx=2&sn=f207d13a5842d472eca0e4fa864490fa)
+### [AI「学开车」而非「背地图」：蚂蚁-OpAgent-自我进化，拿下-WebArena-全球第一](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247504825&idx=1&sn=480cc4b123146f5c2e4c90c131318c9d)
 
 2026-03-08 03:05:00
 
@@ -46008,13 +46360,13 @@
 
 
 
-### [代码-Agent-的苦涩教训！首次拆解上下文检索，直指自动化软件瓶颈](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652681054&idx=3&sn=1a6510cb55436d598da8e9bb977d9b34)
+### [帮我编假论文？Nature-曝-arXiv-创始人钓鱼实验：13-个顶尖-AI-全沦陷](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652681054&idx=2&sn=22842d59a1552d05089c4dc6a3cb55a0)
 
 2026-03-07 09:30:00
 
 
 
-### [帮我编假论文？Nature-曝-arXiv-创始人钓鱼实验：13-个顶尖-AI-全沦陷](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652681054&idx=2&sn=22842d59a1552d05089c4dc6a3cb55a0)
+### [代码-Agent-的苦涩教训！首次拆解上下文检索，直指自动化软件瓶颈](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652681054&idx=3&sn=1a6510cb55436d598da8e9bb977d9b34)
 
 2026-03-07 09:30:00
 
@@ -46104,13 +46456,13 @@
 
 
 
-### [ICLR-2026-|-越推越快!-首个面向「Test-Time-Scaling」的投机解码基准](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247732009&idx=2&sn=270d9f06707798dd3f8ed50034821371)
+### [对话心光：在技术与需求的十字路口，我们选择用-AI-温暖人心](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247732009&idx=1&sn=8c1b761122e056c88f308a8fb0de9dcc)
 
 2026-03-06 11:06:00
 
 
 
-### [对话心光：在技术与需求的十字路口，我们选择用-AI-温暖人心](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247732009&idx=1&sn=8c1b761122e056c88f308a8fb0de9dcc)
+### [ICLR-2026-|-越推越快!-首个面向「Test-Time-Scaling」的投机解码基准](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247732009&idx=2&sn=270d9f06707798dd3f8ed50034821371)
 
 2026-03-06 11:06:00
 
@@ -46152,13 +46504,13 @@
 
 
 
-### [FlashAttention-4-正式发布：算法流水线大改，矩阵乘法级速度](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651020091&idx=2&sn=dc5a27b3f449a9d5ea45b053cacb184f)
+### [CVPR-2026-|-1B-模型也能当多镜头导演？大连理工&amp;快手可灵开源力作-MultiShotMaster](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651020091&idx=3&sn=1a83a5837a71f62aef47735021021562)
 
 2026-03-06 04:28:00
 
 
 
-### [CVPR-2026-|-1B-模型也能当多镜头导演？大连理工&amp;快手可灵开源力作-MultiShotMaster](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651020091&idx=3&sn=1a83a5837a71f62aef47735021021562)
+### [FlashAttention-4-正式发布：算法流水线大改，矩阵乘法级速度](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651020091&idx=2&sn=dc5a27b3f449a9d5ea45b053cacb184f)
 
 2026-03-06 04:28:00
 
@@ -46200,13 +46552,13 @@
 
 
 
-### [全球首个自主科研-Agent-挑战赛！零人工干预冲击-CNS-成果-SOTA，科研变天？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652680064&idx=2&sn=ae8c0439f07ed73e8ae998de8d5d58f4)
+### [阿里版-Claude-Cowork-杀疯了！一句话直出杂志级-PPT，全球打工人变天](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652680064&idx=1&sn=535c07338b0688655ab978d1649740ce)
 
 2026-03-04 04:46:00
 
 
 
-### [阿里版-Claude-Cowork-杀疯了！一句话直出杂志级-PPT，全球打工人变天](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652680064&idx=1&sn=535c07338b0688655ab978d1649740ce)
+### [全球首个自主科研-Agent-挑战赛！零人工干预冲击-CNS-成果-SOTA，科研变天？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652680064&idx=2&sn=ae8c0439f07ed73e8ae998de8d5d58f4)
 
 2026-03-04 04:46:00
 
@@ -46302,13 +46654,13 @@
 
 
 
-### [科学家的超级合伙人来也！星河启智「大圣」让高能动性-AI「入局」真实科研](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651018881&idx=2&sn=0a94b60a8c8eae612571452d02fab268)
+### [范式跃迁：LLM-+-EC-重构算法设计范式，华为&amp;港城大夺冠-CVRP-国际顶级赛事](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651018881&idx=1&sn=b1a610953f1cb57a931918ee0a1d5254)
 
 2026-03-02 07:42:00
 
 
 
-### [范式跃迁：LLM-+-EC-重构算法设计范式，华为&amp;港城大夺冠-CVRP-国际顶级赛事](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651018881&idx=1&sn=b1a610953f1cb57a931918ee0a1d5254)
+### [科学家的超级合伙人来也！星河启智「大圣」让高能动性-AI「入局」真实科研](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651018881&idx=2&sn=0a94b60a8c8eae612571452d02fab268)
 
 2026-03-02 07:42:00
 
@@ -46350,13 +46702,13 @@
 
 
 
-### [支持远程操控和通用-GUI-操作，开源版桌面虚拟同事-Open-Cowork-来了！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651018653&idx=3&sn=76dfe0bb2832efadbd7d245d34f5afe8)
+### [GPT-之父-Alec-Radford-新作：给大模型做「脑部手术」，危险知识重学成本暴增-7000-倍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651018653&idx=2&sn=33a28826338d8643839bcfca2c8636e3)
 
 2026-03-01 03:31:00
 
 
 
-### [GPT-之父-Alec-Radford-新作：给大模型做「脑部手术」，危险知识重学成本暴增-7000-倍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651018653&idx=2&sn=33a28826338d8643839bcfca2c8636e3)
+### [支持远程操控和通用-GUI-操作，开源版桌面虚拟同事-Open-Cowork-来了！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651018653&idx=3&sn=76dfe0bb2832efadbd7d245d34f5afe8)
 
 2026-03-01 03:31:00
 
@@ -46452,13 +46804,13 @@
 
 
 
-### [先解行为，再训-Agent：CMU-开源首份-Agentic-Search-日志数据，把-Agent-拆开给你看](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651016172&idx=3&sn=39404c16b766f404d8268a05ae66df30)
+### [童年的滚球兽「走进」现实？华为天才少年创业，全球首个虚实融合的实时交互视频模型来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651016172&idx=1&sn=ba86881c1213117489b6b5d8ddfa2778)
 
 2026-02-09 01:16:00
 
 
 
-### [童年的滚球兽「走进」现实？华为天才少年创业，全球首个虚实融合的实时交互视频模型来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651016172&idx=1&sn=ba86881c1213117489b6b5d8ddfa2778)
+### [先解行为，再训-Agent：CMU-开源首份-Agentic-Search-日志数据，把-Agent-拆开给你看](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651016172&idx=3&sn=39404c16b766f404d8268a05ae66df30)
 
 2026-02-09 01:16:00
 
@@ -46692,13 +47044,13 @@
 
 
 
-### [比人类专家快-2-倍，斯坦福联合英伟达发布-TTT-Discover：用「测试时强化学习」攻克科学难题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651014127&idx=2&sn=016ef4fb1be0a6069965a67ca98274da)
+### [AAAI-2026-Oral-|-SplatSSC：解耦深度引导的高斯泼溅，开启单目语义场景补全高效新范式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651014127&idx=3&sn=8cd006ac61d40f763b2704d8d10ec29d)
 
 2026-01-28 04:56:00
 
 
 
-### [AAAI-2026-Oral-|-SplatSSC：解耦深度引导的高斯泼溅，开启单目语义场景补全高效新范式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651014127&idx=3&sn=8cd006ac61d40f763b2704d8d10ec29d)
+### [比人类专家快-2-倍，斯坦福联合英伟达发布-TTT-Discover：用「测试时强化学习」攻克科学难题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651014127&idx=2&sn=016ef4fb1be0a6069965a67ca98274da)
 
 2026-01-28 04:56:00
 
@@ -46740,13 +47092,13 @@
 
 
 
-### [帮助-AI-智能体使用-API-的两种方法（以及为什么你需要两者兼顾）](https://qdrant.tech/articles/skill-md-meets-repl/)
+### [我们让-Claude-构建-CUDA-内核并教导开源模型！](https://huggingface.co/blog/upskill)
 
 2026-01-28 00:00:00
 
 
 
-### [我们让-Claude-构建-CUDA-内核并教导开源模型！](https://huggingface.co/blog/upskill)
+### [帮助-AI-智能体使用-API-的两种方法（以及为什么你需要两者兼顾）](https://qdrant.tech/articles/skill-md-meets-repl/)
 
 2026-01-28 00:00:00
 
@@ -46818,13 +47170,13 @@
 
 
 
-### [从爆火的-Clawdbot-身上，我看到了端侧-AI-的另一种可能性](https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247493236&idx=1&sn=216c783775d0ea9ce7d005e8a6d664b6)
+### [硅基-AI-日报：月之暗面正式发布并开源-Kimi-k2.5；阿里发布万亿参数模型-Qwen3-Max-Thinking](https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247493236&idx=2&sn=a4c74faf6f4a97b91ecb37bb1bed9777)
 
 2026-01-27 11:01:00
 
 
 
-### [硅基-AI-日报：月之暗面正式发布并开源-Kimi-k2.5；阿里发布万亿参数模型-Qwen3-Max-Thinking](https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247493236&idx=2&sn=a4c74faf6f4a97b91ecb37bb1bed9777)
+### [从爆火的-Clawdbot-身上，我看到了端侧-AI-的另一种可能性](https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247493236&idx=1&sn=216c783775d0ea9ce7d005e8a6d664b6)
 
 2026-01-27 11:01:00
 
@@ -46884,7 +47236,7 @@
 
 
 
-### [跨境电商版-Sora-发布：全球首个-AI-原生电商视频-Multi-Agent-来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013833&idx=1&sn=7a448cdd6e3028ec914a4703909c4381)
+### [大模型哪里出问题、怎么修，这篇可解释性综述一次讲清](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013833&idx=3&sn=c7c62fbe7666c0ffccaa99b4479f38ec)
 
 2026-01-27 04:00:00
 
@@ -46896,7 +47248,7 @@
 
 
 
-### [大模型哪里出问题、怎么修，这篇可解释性综述一次讲清](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013833&idx=3&sn=c7c62fbe7666c0ffccaa99b4479f38ec)
+### [跨境电商版-Sora-发布：全球首个-AI-原生电商视频-Multi-Agent-来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013833&idx=1&sn=7a448cdd6e3028ec914a4703909c4381)
 
 2026-01-27 04:00:00
 
@@ -46908,13 +47260,13 @@
 
 
 
-### [Altman-承认“搞砸了”！曝-GPT-5.2-牺牲写作换顶级编程，明年成本降-100-倍，实锤-Agent-已能永久干活](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654848&idx=1&sn=c5939ed3d51d568303bea51efd0908c8)
+### [烧-2-万亿美元却难用？Gary-Marcus-狂喷-AI-赛道不靠谱：推理模型只是“模仿秀”，OpenAI-一年后倒闭？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654848&idx=2&sn=b4252236b6ebcaf8984eeebddee338df)
 
 2026-01-27 03:48:00
 
 
 
-### [烧-2-万亿美元却难用？Gary-Marcus-狂喷-AI-赛道不靠谱：推理模型只是“模仿秀”，OpenAI-一年后倒闭？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654848&idx=2&sn=b4252236b6ebcaf8984eeebddee338df)
+### [Altman-承认“搞砸了”！曝-GPT-5.2-牺牲写作换顶级编程，明年成本降-100-倍，实锤-Agent-已能永久干活](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654848&idx=1&sn=c5939ed3d51d568303bea51efd0908c8)
 
 2026-01-27 03:48:00
 
@@ -46950,7 +47302,7 @@
 
 
 
-### [又是中国团队！一条链接出片，电商-AI-视频迎来「DeepSeek-时刻」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667926&idx=1&sn=3a84220641740df2b40e35113fd3a298)
+### [5-年博士-1-年读完，20-分钟干完-48-小时教授工作！这个工具在硅谷火了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667926&idx=3&sn=144a75da89db2a7fc9649faa7d8e7e46)
 
 2026-01-27 00:10:00
 
@@ -46962,7 +47314,7 @@
 
 
 
-### [5-年博士-1-年读完，20-分钟干完-48-小时教授工作！这个工具在硅谷火了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667926&idx=3&sn=144a75da89db2a7fc9649faa7d8e7e46)
+### [又是中国团队！一条链接出片，电商-AI-视频迎来「DeepSeek-时刻」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667926&idx=1&sn=3a84220641740df2b40e35113fd3a298)
 
 2026-01-27 00:10:00
 
@@ -47058,13 +47410,13 @@
 
 
 
-### [奥特曼小号泄密：OpenAI-代码工作-100%交给-Codex！工程师才揭底-Codex“大脑”运行逻辑，碾压-Claude-架构？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654748&idx=1&sn=fc5012877350b1e259b63cb767a479aa)
+### [Token-洪流的转向：当-AI-Agent-成为-Token-消耗的主宰，什么样的推理服务基础设施才是刚需](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654748&idx=2&sn=223642bbecce642e85a6b1afb567de87)
 
 2026-01-26 07:17:00
 
 
 
-### [Token-洪流的转向：当-AI-Agent-成为-Token-消耗的主宰，什么样的推理服务基础设施才是刚需](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654748&idx=2&sn=223642bbecce642e85a6b1afb567de87)
+### [奥特曼小号泄密：OpenAI-代码工作-100%交给-Codex！工程师才揭底-Codex“大脑”运行逻辑，碾压-Claude-架构？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654748&idx=1&sn=fc5012877350b1e259b63cb767a479aa)
 
 2026-01-26 07:17:00
 
@@ -47082,13 +47434,13 @@
 
 
 
-### [再见，人类程序员！OpenAI-自曝：一行代码都不写了，100%用-Codex](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667708&idx=1&sn=0a36f568a70e61f12f94842a9e734f73)
+### [科学界爆发-AI-认知污染！1-年狂投-50-篇论文，ICLR-投稿-20%AI-生成](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667708&idx=2&sn=eedd535704107e7e659de400ebd01aca)
 
 2026-01-26 05:06:00
 
 
 
-### [科学界爆发-AI-认知污染！1-年狂投-50-篇论文，ICLR-投稿-20%AI-生成](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667708&idx=2&sn=eedd535704107e7e659de400ebd01aca)
+### [再见，人类程序员！OpenAI-自曝：一行代码都不写了，100%用-Codex](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667708&idx=1&sn=0a36f568a70e61f12f94842a9e734f73)
 
 2026-01-26 05:06:00
 
@@ -47100,13 +47452,13 @@
 
 
 
-### [5000-万用户、5000-万美金-ARR，全球第一-AI-创作消费平台要做-AI-时代-Roblox](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013759&idx=1&sn=80a362939546400770b4400b4cbead45)
+### [DeepSeek-R1-推理智能从哪儿来？谷歌新研究：模型内心多个角色吵翻了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013759&idx=2&sn=2f59c359cea3774e68868f1b2f85a895)
 
 2026-01-26 04:05:00
 
 
 
-### [DeepSeek-R1-推理智能从哪儿来？谷歌新研究：模型内心多个角色吵翻了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013759&idx=2&sn=2f59c359cea3774e68868f1b2f85a895)
+### [5000-万用户、5000-万美金-ARR，全球第一-AI-创作消费平台要做-AI-时代-Roblox](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013759&idx=1&sn=80a362939546400770b4400b4cbead45)
 
 2026-01-26 04:05:00
 
@@ -47166,13 +47518,13 @@
 
 
 
-### [7×24h「全职-AI-员工」爆火硅谷！退休码农让-Mac-mini-一夜卖爆](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667498&idx=1&sn=9e1f977df0183795a5ea7f26c4111521)
+### [氛围编程将死！谷歌总监警告：只会写-Prompt-的程序员，2026-年将被淘汰](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667498&idx=2&sn=af7f510800980a0c6e3b68a72529ed32)
 
 2026-01-25 05:01:00
 
 
 
-### [氛围编程将死！谷歌总监警告：只会写-Prompt-的程序员，2026-年将被淘汰](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667498&idx=2&sn=af7f510800980a0c6e3b68a72529ed32)
+### [7×24h「全职-AI-员工」爆火硅谷！退休码农让-Mac-mini-一夜卖爆](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667498&idx=1&sn=9e1f977df0183795a5ea7f26c4111521)
 
 2026-01-25 05:01:00
 
@@ -47184,13 +47536,13 @@
 
 
 
-### [没博士没论文，这些人靠什么「野路子」杀进-OpenAI-等顶级-AI-大厂？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013663&idx=1&sn=0461ac7dcee154eda0b6674a8f8bc878)
+### [17-岁高中生用-AI-解决数学界难题，陶哲轩、Jeff-Dean-点赞](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013663&idx=2&sn=98725e5786e747459a48a60a5a7125ff)
 
 2026-01-25 03:59:00
 
 
 
-### [17-岁高中生用-AI-解决数学界难题，陶哲轩、Jeff-Dean-点赞](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013663&idx=2&sn=98725e5786e747459a48a60a5a7125ff)
+### [没博士没论文，这些人靠什么「野路子」杀进-OpenAI-等顶级-AI-大厂？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013663&idx=1&sn=0461ac7dcee154eda0b6674a8f8bc878)
 
 2026-01-25 03:59:00
 
@@ -47208,13 +47560,13 @@
 
 
 
-### [为什么我放弃-235B/671B，转而训练-8B？](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650450820&idx=1&sn=c1feb435769381d4ec3b6888eb447201)
+### [UltraRAG3.0-发布：拒绝“盲盒”开发，让每一行推理逻辑都清晰可见](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650450820&idx=2&sn=73a9df572742df0b8f316ecec87f4d2c)
 
 2026-01-24 11:51:00
 
 
 
-### [UltraRAG3.0-发布：拒绝“盲盒”开发，让每一行推理逻辑都清晰可见](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650450820&idx=2&sn=73a9df572742df0b8f316ecec87f4d2c)
+### [为什么我放弃-235B/671B，转而训练-8B？](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650450820&idx=1&sn=c1feb435769381d4ec3b6888eb447201)
 
 2026-01-24 11:51:00
 
@@ -47226,13 +47578,13 @@
 
 
 
-### [硅谷“钱太多”毁了-AI-？！前-OpenAI-o1-负责人炮轰：别吹谷歌，Q-Star-被炒成肥皂剧，7-年高压被“逼疯”！](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654647&idx=1&sn=7b50db81d189d221b17e4f828dc67784)
+### [Agent-Skills-落地实战：拒绝“裸奔”，构建确定性与灵活性共存的混合架构](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654647&idx=2&sn=7ea9ab9b9d500903ab2208f07245440b)
 
 2026-01-24 05:31:00
 
 
 
-### [Agent-Skills-落地实战：拒绝“裸奔”，构建确定性与灵活性共存的混合架构](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654647&idx=2&sn=7ea9ab9b9d500903ab2208f07245440b)
+### [硅谷“钱太多”毁了-AI-？！前-OpenAI-o1-负责人炮轰：别吹谷歌，Q-Star-被炒成肥皂剧，7-年高压被“逼疯”！](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654647&idx=1&sn=7b50db81d189d221b17e4f828dc67784)
 
 2026-01-24 05:31:00
 
@@ -47244,13 +47596,13 @@
 
 
 
-### [OpenAI-绝地反击！Codex-大脑首曝，8-亿用户极限架构硬刚-Claude](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667367&idx=1&sn=305e6d586f232e6cc67393534e2da50a)
+### [华裔-00-后戳破顶会泡沫！NeurIPS-53-篇论文曝-AI-造假，LeCun-躺枪](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667367&idx=2&sn=e43ad85727225c1811b612cf0678d318)
 
 2026-01-24 05:10:00
 
 
 
-### [华裔-00-后戳破顶会泡沫！NeurIPS-53-篇论文曝-AI-造假，LeCun-躺枪](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667367&idx=2&sn=e43ad85727225c1811b612cf0678d318)
+### [OpenAI-绝地反击！Codex-大脑首曝，8-亿用户极限架构硬刚-Claude](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667367&idx=1&sn=305e6d586f232e6cc67393534e2da50a)
 
 2026-01-24 05:10:00
 
@@ -47280,13 +47632,13 @@
 
 
 
-### [Qwen3-TTS-全面开源：支持超低延迟流式合成的多语言语音大模型](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247504548&idx=1&sn=2dfa306dc4480cd1a7bd6b92523220e0)
+### [Qwen-Image-从推理到-LoRA-训练实战教程（AMD-GPU-×-DiffSynth-Studio）](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247504548&idx=2&sn=1376db70e19f0ee625c3bf7a6b8eef08)
 
 2026-01-23 13:49:00
 
 
 
-### [Qwen-Image-从推理到-LoRA-训练实战教程（AMD-GPU-×-DiffSynth-Studio）](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247504548&idx=2&sn=1376db70e19f0ee625c3bf7a6b8eef08)
+### [Qwen3-TTS-全面开源：支持超低延迟流式合成的多语言语音大模型](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247504548&idx=1&sn=2dfa306dc4480cd1a7bd6b92523220e0)
 
 2026-01-23 13:49:00
 
@@ -47358,13 +47710,13 @@
 
 
 
-### [学界大佬吵架金句不断，智谱和-MiniMax-太优秀被点名，Agent-竟然能写-GPU-内核了？！](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654561&idx=1&sn=d82c8362e9bd8d70115c34a58877d997)
+### [Sora-的对手来了？我们实测了字节新品”随变”-|-模力工场](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654561&idx=2&sn=3db0a1bef84ee9bba7132ceb510a457b)
 
 2026-01-23 09:16:00
 
 
 
-### [Sora-的对手来了？我们实测了字节新品”随变”-|-模力工场](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654561&idx=2&sn=3db0a1bef84ee9bba7132ceb510a457b)
+### [学界大佬吵架金句不断，智谱和-MiniMax-太优秀被点名，Agent-竟然能写-GPU-内核了？！](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654561&idx=1&sn=d82c8362e9bd8d70115c34a58877d997)
 
 2026-01-23 09:16:00
 
@@ -47376,13 +47728,13 @@
 
 
 
-### [OpenAI：以后大家用-AI-赚的钱，我可能要抽成](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013577&idx=1&sn=36d7bce9f141ffe8af118b85aba6af22)
+### [陈天奇、贾扬清点赞：Vibe-Coding-版-PyTorch，连论文都是-AI-写的](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013577&idx=2&sn=ad8c898ae7d25d5e14954b715b84e359)
 
 2026-01-23 08:26:00
 
 
 
-### [陈天奇、贾扬清点赞：Vibe-Coding-版-PyTorch，连论文都是-AI-写的](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013577&idx=2&sn=ad8c898ae7d25d5e14954b715b84e359)
+### [OpenAI：以后大家用-AI-赚的钱，我可能要抽成](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013577&idx=1&sn=36d7bce9f141ffe8af118b85aba6af22)
 
 2026-01-23 08:26:00
 
@@ -47406,13 +47758,13 @@
 
 
 
-### [刚刚，Anthropic-内部考题开源！年薪百万工程师，被-AI-秒了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667206&idx=2&sn=ddfe2216455075cfe46df924bcc602ac)
+### [奖励模型变天！0.005%参数量推理速度翻倍，性能还更强](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667206&idx=3&sn=de89f9cb992420e7f186fad26fe16790)
 
 2026-01-23 05:13:00
 
 
 
-### [奖励模型变天！0.005%参数量推理速度翻倍，性能还更强](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667206&idx=3&sn=de89f9cb992420e7f186fad26fe16790)
+### [刚刚，Anthropic-内部考题开源！年薪百万工程师，被-AI-秒了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652667206&idx=2&sn=ddfe2216455075cfe46df924bcc602ac)
 
 2026-01-23 05:13:00
 
@@ -47472,13 +47824,13 @@
 
 
 
-### [幻觉率不到-3%，王小川把医生版的-DeepSeek-免费了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013413&idx=1&sn=a303757ecf3c3161ed1299dca77cb027)
+### [清华姚班校友刘壮团队再发力，无需归一化的-Transformer-性能进化](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013413&idx=2&sn=c4dcd2a7132d19a5444dcc1caa89b87b)
 
 2026-01-22 10:58:00
 
 
 
-### [清华姚班校友刘壮团队再发力，无需归一化的-Transformer-性能进化](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013413&idx=2&sn=c4dcd2a7132d19a5444dcc1caa89b87b)
+### [幻觉率不到-3%，王小川把医生版的-DeepSeek-免费了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013413&idx=1&sn=a303757ecf3c3161ed1299dca77cb027)
 
 2026-01-22 10:58:00
 
@@ -47604,13 +47956,13 @@
 
 
 
-### [当-AI-Agent-遇到资本，为什么-Genspark-能突出重围](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247730805&idx=1&sn=140cda39df7d3d1d01f7e508b806441e)
+### [津渡生科邓司伟：「AI+生物制造」到底是什么？全链智能已经实现](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247730805&idx=2&sn=855eb011c63586e9e9c45ee03e3802ae)
 
 2026-01-21 12:26:00
 
 
 
-### [津渡生科邓司伟：「AI+生物制造」到底是什么？全链智能已经实现](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247730805&idx=2&sn=855eb011c63586e9e9c45ee03e3802ae)
+### [当-AI-Agent-遇到资本，为什么-Genspark-能突出重围](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247730805&idx=1&sn=140cda39df7d3d1d01f7e508b806441e)
 
 2026-01-21 12:26:00
 
@@ -47670,13 +48022,7 @@
 
 
 
-### [京东「再造」京东](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013175&idx=1&sn=5e46a52b162cd3ae7f66927d1843e1ed)
-
-2026-01-21 09:31:00
-
-
-
-### [非-Transformer-架构的新突破，液态神经网络的推理小模型只用-900M-内存](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013175&idx=2&sn=304e8167ca4bdf04ca0683624de92c24)
+### [我把爆款文章写作方法转入最近发布的-Coze-Skill-中了](https://mp.weixin.qq.com/s?__biz=MjM5ODU1MzQzOQ==&mid=2451428523&idx=1&sn=dae989a8a889321bd201c1b781d49bf2)
 
 2026-01-21 09:31:00
 
@@ -47688,7 +48034,13 @@
 
 
 
-### [我把爆款文章写作方法转入最近发布的-Coze-Skill-中了](https://mp.weixin.qq.com/s?__biz=MjM5ODU1MzQzOQ==&mid=2451428523&idx=1&sn=dae989a8a889321bd201c1b781d49bf2)
+### [非-Transformer-架构的新突破，液态神经网络的推理小模型只用-900M-内存](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013175&idx=2&sn=304e8167ca4bdf04ca0683624de92c24)
+
+2026-01-21 09:31:00
+
+
+
+### [京东「再造」京东](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651013175&idx=1&sn=5e46a52b162cd3ae7f66927d1843e1ed)
 
 2026-01-21 09:31:00
 
@@ -47706,7 +48058,7 @@
 
 
 
-### [中国团队一夜封神，AI-出海「全球第一」！曾靠游戏狂赚-10-亿美金](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652666475&idx=1&sn=dd4cc91b62057937526d36a6e4482a95)
+### [学术海报不用愁，一句话精准自动编辑，华东师大开源-APEX](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652666475&idx=3&sn=f85f6873053c0a03a54b7b80dee3c183)
 
 2026-01-21 07:03:00
 
@@ -47718,7 +48070,7 @@
 
 
 
-### [学术海报不用愁，一句话精准自动编辑，华东师大开源-APEX](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652666475&idx=3&sn=f85f6873053c0a03a54b7b80dee3c183)
+### [中国团队一夜封神，AI-出海「全球第一」！曾靠游戏狂赚-10-亿美金](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652666475&idx=1&sn=dd4cc91b62057937526d36a6e4482a95)
 
 2026-01-21 07:03:00
 
@@ -47826,13 +48178,13 @@
 
 
 
-### [拒绝-DeepSeek-的清华学霸，如何拿捏-OpenAI-的最新大模型？](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652795679&idx=1&sn=51d8fd5cf571eb1c3d6a2c62fda7e1ac)
+### [开源新王炸！10B-多模态小模型屠榜，性能媲美-20-倍巨无霸](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652795679&idx=2&sn=3c6485b58d0fd2ed95d679f0161a1e8d)
 
 2026-01-20 14:45:00
 
 
 
-### [开源新王炸！10B-多模态小模型屠榜，性能媲美-20-倍巨无霸](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652795679&idx=2&sn=3c6485b58d0fd2ed95d679f0161a1e8d)
+### [拒绝-DeepSeek-的清华学霸，如何拿捏-OpenAI-的最新大模型？](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652795679&idx=1&sn=51d8fd5cf571eb1c3d6a2c62fda7e1ac)
 
 2026-01-20 14:45:00
 
@@ -47892,13 +48244,13 @@
 
 
 
-### [当黄仁勋将存储定义为「AI-运行内存」，基础设施该如何实现物种进化？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651012836&idx=2&sn=393a606eecd72731ad55cc8993a66e30)
+### [从平面几何出发：形式化验证如何驱动-MLLM-的推理能力跃迁](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651012836&idx=3&sn=32f3820eb2a364a60b4b7303700a1727)
 
 2026-01-20 10:16:00
 
 
 
-### [从平面几何出发：形式化验证如何驱动-MLLM-的推理能力跃迁](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651012836&idx=3&sn=32f3820eb2a364a60b4b7303700a1727)
+### [当黄仁勋将存储定义为「AI-运行内存」，基础设施该如何实现物种进化？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651012836&idx=2&sn=393a606eecd72731ad55cc8993a66e30)
 
 2026-01-20 10:16:00
 
@@ -47934,19 +48286,19 @@
 
 
 
-### [OpenAI-广告续命遭全网骂，用户要跑路-Gemini！需烧-400-亿，18-个月破产预警](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654293&idx=1&sn=95d320879bdb9ca99ded7b8ad177ced1)
-
-2026-01-20 06:33:00
-
-
-
 ### [“商业的-HTTP”来了：谷歌-CEO-劈柴官宣-UCP，Agent-直接“剁手”下单，将倒逼淘宝京东“拆家式重构”？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654293&idx=2&sn=77cea3dcee39a4290b32aa93ab7c50e4)
 
 2026-01-20 06:33:00
 
 
 
-### [刚刚，Claude-实现「永久记忆」！官方还没上线，大神已玩疯](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652666007&idx=1&sn=88bbaf67c3c22772dca81d6eefc35b99)
+### [OpenAI-广告续命遭全网骂，用户要跑路-Gemini！需烧-400-亿，18-个月破产预警](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654293&idx=1&sn=95d320879bdb9ca99ded7b8ad177ced1)
+
+2026-01-20 06:33:00
+
+
+
+### [首篇具身智能机器人「安全」综述：LLM-如何跨越物理鸿沟？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652666007&idx=3&sn=c1f849cd06a45f5f2326553623dbc10d)
 
 2026-01-20 05:04:00
 
@@ -47958,7 +48310,7 @@
 
 
 
-### [首篇具身智能机器人「安全」综述：LLM-如何跨越物理鸿沟？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652666007&idx=3&sn=c1f849cd06a45f5f2326553623dbc10d)
+### [刚刚，Claude-实现「永久记忆」！官方还没上线，大神已玩疯](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652666007&idx=1&sn=88bbaf67c3c22772dca81d6eefc35b99)
 
 2026-01-20 05:04:00
 
@@ -48072,25 +48424,25 @@
 
 
 
-### [租了-8-张-H100，他成功复现了-DeepSeek-的-mHC，结果比官方报告更炸裂](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651012614&idx=1&sn=26ad09fb30846ce1dd7b16609b6c0480)
-
-2026-01-19 08:51:00
-
-
-
 ### [评审用不用-AI，作者说了算？ICML-2026-全新评审政策出炉](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651012614&idx=2&sn=55faff0780bedbfd783d86703f27e176)
 
 2026-01-19 08:51:00
 
 
 
-### [最烦做演讲！黄仁勋曝英伟达养了-61-个-CEO、从不炒犯错员工：CEO-是最脆弱群体](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654269&idx=1&sn=975517f3c04ae3f3809b8c0efc638084)
+### [租了-8-张-H100，他成功复现了-DeepSeek-的-mHC，结果比官方报告更炸裂](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651012614&idx=1&sn=26ad09fb30846ce1dd7b16609b6c0480)
+
+2026-01-19 08:51:00
+
+
+
+### [不到百万级，看不见-MCP-的真实问题：创始人亲述这疯狂的一年](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654269&idx=2&sn=d9730104513f0cc86bec934b87d05844)
 
 2026-01-19 08:26:00
 
 
 
-### [不到百万级，看不见-MCP-的真实问题：创始人亲述这疯狂的一年](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654269&idx=2&sn=d9730104513f0cc86bec934b87d05844)
+### [最烦做演讲！黄仁勋曝英伟达养了-61-个-CEO、从不炒犯错员工：CEO-是最脆弱群体](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654269&idx=1&sn=975517f3c04ae3f3809b8c0efc638084)
 
 2026-01-19 08:26:00
 
@@ -48198,13 +48550,13 @@
 
 
 
-### [马斯克点火全球最大超算，首个-1GW-狂飙奇点！6-万亿-Grok-5-在训](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665560&idx=1&sn=42341157f6bf4e715ac493b7f7f33914)
+### [Gemini-准确率从-21%飙到-97%！谷歌只用了这一招：复制粘贴](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665560&idx=3&sn=1f0cfa82d1b7e8c8d3b87c0d5e60d403)
 
 2026-01-18 05:04:00
 
 
 
-### [Gemini-准确率从-21%飙到-97%！谷歌只用了这一招：复制粘贴](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665560&idx=3&sn=1f0cfa82d1b7e8c8d3b87c0d5e60d403)
+### [马斯克点火全球最大超算，首个-1GW-狂飙奇点！6-万亿-Grok-5-在训](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665560&idx=1&sn=42341157f6bf4e715ac493b7f7f33914)
 
 2026-01-18 05:04:00
 
@@ -48228,21 +48580,15 @@
 
 
 
-### [Nature-正刊收录！清华-FIB-实验室揭示：AI-提升科学家个人影响力，却收缩科学整体探索空间](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247730716&idx=1&sn=3eb24f3f523a748142a6486292a0f1d4)
-
-2026-01-17 09:52:00
-
-
-
 ### [从「偶然发现」走向「必然创造」：AI-如何重塑生物制造全链路？](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247730716&idx=2&sn=f5386fa1a8dc917a1997e940b36d6f7f)
 
 2026-01-17 09:52:00
 
 
 
-### [Chrome-145：Arc-护城河，被一个-Flag-轻松抹平](https://mp.weixin.qq.com/s?__biz=MzIzNjE2NTI3NQ==&mid=2247491387&idx=1&sn=00f4a21b75506c7fddde3dad43859c2f)
+### [Nature-正刊收录！清华-FIB-实验室揭示：AI-提升科学家个人影响力，却收缩科学整体探索空间](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247730716&idx=1&sn=3eb24f3f523a748142a6486292a0f1d4)
 
-2026-01-17 08:28:00
+2026-01-17 09:52:00
 
 
 
@@ -48252,9 +48598,9 @@
 
 
 
-### [没-KPI-反而爆了？Cursor-大神一人敲出核心功能！CEO-上手-7-天不宕机，AI-编程玩法被打假](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654049&idx=1&sn=43dbcddb524c14c9dce8088042210484)
+### [Chrome-145：Arc-护城河，被一个-Flag-轻松抹平](https://mp.weixin.qq.com/s?__biz=MzIzNjE2NTI3NQ==&mid=2247491387&idx=1&sn=00f4a21b75506c7fddde3dad43859c2f)
 
-2026-01-17 05:31:00
+2026-01-17 08:28:00
 
 
 
@@ -48264,7 +48610,13 @@
 
 
 
-### [Cursor-一夜翻车，AI-300-万代码写浏览器被打假！全网群嘲「AI-泔水」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665391&idx=1&sn=be39d8f6221d51d360d96fec2a5d0583)
+### [没-KPI-反而爆了？Cursor-大神一人敲出核心功能！CEO-上手-7-天不宕机，AI-编程玩法被打假](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247654049&idx=1&sn=43dbcddb524c14c9dce8088042210484)
+
+2026-01-17 05:31:00
+
+
+
+### [硅谷-AI-战火烧进医院！终于可以告别「天书」化验单了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665391&idx=3&sn=a4b95a33f76a242559af7ed564627427)
 
 2026-01-17 05:16:00
 
@@ -48276,7 +48628,7 @@
 
 
 
-### [硅谷-AI-战火烧进医院！终于可以告别「天书」化验单了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665391&idx=3&sn=a4b95a33f76a242559af7ed564627427)
+### [Cursor-一夜翻车，AI-300-万代码写浏览器被打假！全网群嘲「AI-泔水」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665391&idx=1&sn=be39d8f6221d51d360d96fec2a5d0583)
 
 2026-01-17 05:16:00
 
@@ -48378,13 +48730,13 @@
 
 
 
-### [美团又上新模型，8-个-Thinker-齐开工，能顶个诸葛亮？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651012317&idx=1&sn=9acdff52eeaed87c6400bdbd96163513)
+### [不止于量化：最新综述用「时-空-构」三维视角解构-KV-Cache-系统级优化](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651012317&idx=3&sn=e4e3ca24175a2494dd40244d6b2bd03f)
 
 2026-01-16 05:07:00
 
 
 
-### [不止于量化：最新综述用「时-空-构」三维视角解构-KV-Cache-系统级优化](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651012317&idx=3&sn=e4e3ca24175a2494dd40244d6b2bd03f)
+### [美团又上新模型，8-个-Thinker-齐开工，能顶个诸葛亮？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651012317&idx=1&sn=9acdff52eeaed87c6400bdbd96163513)
 
 2026-01-16 05:07:00
 
@@ -48396,7 +48748,7 @@
 
 
 
-### [不敢信？中国-AI-国家队出手，刚刚通关了万亿主战场「地狱级副本」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665004&idx=1&sn=a30d49d05b8a5528fb5338ade50020a1)
+### [思考已成白菜价？黄仁勋一语成谶，物理学家：人类科研只剩-3-年](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665004&idx=3&sn=ba1623af4cbed06fa74daeaa2ce08a45)
 
 2026-01-16 04:00:00
 
@@ -48408,7 +48760,7 @@
 
 
 
-### [思考已成白菜价？黄仁勋一语成谶，物理学家：人类科研只剩-3-年](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665004&idx=3&sn=ba1623af4cbed06fa74daeaa2ce08a45)
+### [不敢信？中国-AI-国家队出手，刚刚通关了万亿主战场「地狱级副本」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652665004&idx=1&sn=a30d49d05b8a5528fb5338ade50020a1)
 
 2026-01-16 04:00:00
 
@@ -48450,25 +48802,25 @@
 
 
 
-### [Cursor-内部分享：同时运行数百个-Agent-写代码的经验！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247717801&idx=1&sn=819deec0aa6dcb9e1eeb99695b334f56)
-
-2026-01-15 15:01:00
-
-
-
 ### [YOLO26-发布：下一代视觉模型来了！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247717801&idx=2&sn=78aeafb085d554316f73aeaa72b3317b)
 
 2026-01-15 15:01:00
 
 
 
-### [陶哲轩惊叹！数学奇点初现，AI-首次给出人类无法企及的原创证明](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652664911&idx=2&sn=17ec16a41b4b99d99f2ca41be27c3fd9)
+### [Cursor-内部分享：同时运行数百个-Agent-写代码的经验！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247717801&idx=1&sn=819deec0aa6dcb9e1eeb99695b334f56)
+
+2026-01-15 15:01:00
+
+
+
+### [35-天，版本之子变路人甲：AI-榜单太残酷！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652664911&idx=3&sn=181976b8283a9cd3fec72a1caca731a5)
 
 2026-01-15 12:44:00
 
 
 
-### [35-天，版本之子变路人甲：AI-榜单太残酷！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652664911&idx=3&sn=181976b8283a9cd3fec72a1caca731a5)
+### [陶哲轩惊叹！数学奇点初现，AI-首次给出人类无法企及的原创证明](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652664911&idx=2&sn=17ec16a41b4b99d99f2ca41be27c3fd9)
 
 2026-01-15 12:44:00
 
@@ -48582,13 +48934,13 @@
 
 
 
-### [Manus-走了，原生-Agent-登场：“AI-助手”的第三次重新定义](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247730668&idx=1&sn=5180062cd5bb43dc92c3f7729526339e)
+### [融资-3100-万美元，Atoms-让全球-70-万普通人的「想法」直接变成「生意」](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247730668&idx=3&sn=51f4aa9baf6045158b4e519d738fb3f6)
 
 2026-01-14 10:07:00
 
 
 
-### [融资-3100-万美元，Atoms-让全球-70-万普通人的「想法」直接变成「生意」](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247730668&idx=3&sn=51f4aa9baf6045158b4e519d738fb3f6)
+### [Manus-走了，原生-Agent-登场：“AI-助手”的第三次重新定义](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247730668&idx=1&sn=5180062cd5bb43dc92c3f7729526339e)
 
 2026-01-14 10:07:00
 
@@ -48618,7 +48970,7 @@
 
 
 
-### [继宇树后，唯一获得三家大厂押注的自变量：具身模型不是把-DeepSeek-塞进机器人](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651011928&idx=1&sn=21439cc0c881d0f67bfd19f7365d8cf3)
+### [端到端智驾新-SOTA-|-KnowVal：懂法律道德、有价值观的智能驾驶系统](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651011928&idx=3&sn=b69128c2003115b8ba1649bf930ff1e9)
 
 2026-01-14 06:25:00
 
@@ -48630,7 +48982,7 @@
 
 
 
-### [端到端智驾新-SOTA-|-KnowVal：懂法律道德、有价值观的智能驾驶系统](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651011928&idx=3&sn=b69128c2003115b8ba1649bf930ff1e9)
+### [继宇树后，唯一获得三家大厂押注的自变量：具身模型不是把-DeepSeek-塞进机器人](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651011928&idx=1&sn=21439cc0c881d0f67bfd19f7365d8cf3)
 
 2026-01-14 06:25:00
 
@@ -48774,13 +49126,13 @@
 
 
 
-### [Linux-祖师爷真香现场！曾嘲讽-AI-编程是垃圾，如今亲自下场氛围编程](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663947&idx=2&sn=6475523435497546010a14d7681cb024)
+### [Anthropic-CEO-自曝：Claude-本可抢跑-ChatGPT，我们按下了暂停键](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663947&idx=3&sn=3a65f6e2663d7f14a138157720f62121)
 
 2026-01-12 04:36:00
 
 
 
-### [Anthropic-CEO-自曝：Claude-本可抢跑-ChatGPT，我们按下了暂停键](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663947&idx=3&sn=3a65f6e2663d7f14a138157720f62121)
+### [Linux-祖师爷真香现场！曾嘲讽-AI-编程是垃圾，如今亲自下场氛围编程](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663947&idx=2&sn=6475523435497546010a14d7681cb024)
 
 2026-01-12 04:36:00
 
@@ -48828,13 +49180,13 @@
 
 
 
-### [“死了么”APP-爆火，3-人开发成本-1500-元：不改名；姚顺雨入职腾讯后首发声；微软本月大裁员，至少涉-1.1-万人；字节实习生全面涨薪｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247653638&idx=1&sn=cc8a1a40d12988df69e97a76caf9284d)
+### [Claude-Code-的创始人揭秘工作流程：开-5-个智能体“玩编程游戏”，不看的程序员就落后了？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247653638&idx=2&sn=2c4a635828a94189cb41e49d241cbdd0)
 
 2026-01-11 04:31:00
 
 
 
-### [Claude-Code-的创始人揭秘工作流程：开-5-个智能体“玩编程游戏”，不看的程序员就落后了？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247653638&idx=2&sn=2c4a635828a94189cb41e49d241cbdd0)
+### [“死了么”APP-爆火，3-人开发成本-1500-元：不改名；姚顺雨入职腾讯后首发声；微软本月大裁员，至少涉-1.1-万人；字节实习生全面涨薪｜AI-周报](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247653638&idx=1&sn=cc8a1a40d12988df69e97a76caf9284d)
 
 2026-01-11 04:31:00
 
@@ -48852,13 +49204,13 @@
 
 
 
-### [GPT-5.2-考赢人类！OpenAI-警告：大模型能力已过剩，AGI-天花板不是-AI](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663683&idx=2&sn=0a5d9c58f6d935db554a0e61cbf862b2)
+### [2026-年职业大洗牌！Hinton：先抢你的，抢完你的抢你的](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663683&idx=3&sn=06bdb7b78ab5e49011ac1aec597995fe)
 
 2026-01-10 14:10:00
 
 
 
-### [2026-年职业大洗牌！Hinton：先抢你的，抢完你的抢你的](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663683&idx=3&sn=06bdb7b78ab5e49011ac1aec597995fe)
+### [GPT-5.2-考赢人类！OpenAI-警告：大模型能力已过剩，AGI-天花板不是-AI](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663683&idx=2&sn=0a5d9c58f6d935db554a0e61cbf862b2)
 
 2026-01-10 14:10:00
 
@@ -48882,7 +49234,7 @@
 
 
 
-### [因为-AI-编程，Tailwind-CSS-差点死了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651011310&idx=1&sn=6b949d934d102dcb66cd31cfd9ed8760)
+### [DeepSeek-OCR-是「长文本理解」未来方向？中科院新基准-VTCBench-给出答案](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651011310&idx=3&sn=42cf1498a1040fe4e109774d87265e40)
 
 2026-01-10 04:04:00
 
@@ -48894,7 +49246,7 @@
 
 
 
-### [DeepSeek-OCR-是「长文本理解」未来方向？中科院新基准-VTCBench-给出答案](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651011310&idx=3&sn=42cf1498a1040fe4e109774d87265e40)
+### [因为-AI-编程，Tailwind-CSS-差点死了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651011310&idx=1&sn=6b949d934d102dcb66cd31cfd9ed8760)
 
 2026-01-10 04:04:00
 
@@ -48966,13 +49318,13 @@
 
 
 
-### [MiniMax-今早上市，股价疯涨-80%！一群-95-后跑通了中国-AI-的价值](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663006&idx=1&sn=e06ca17ea1d4dda4cd0177b513ccce62)
+### [DeepMind-发布-SIMA-2！打通「感知-推理-行动-反思」闭环](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663006&idx=3&sn=547f6ce87d696b3380a805ae0cd2e99a)
 
 2026-01-09 03:19:00
 
 
 
-### [DeepMind-发布-SIMA-2！打通「感知-推理-行动-反思」闭环](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663006&idx=3&sn=547f6ce87d696b3380a805ae0cd2e99a)
+### [MiniMax-今早上市，股价疯涨-80%！一群-95-后跑通了中国-AI-的价值](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652663006&idx=1&sn=e06ca17ea1d4dda4cd0177b513ccce62)
 
 2026-01-09 03:19:00
 
@@ -49086,13 +49438,13 @@
 
 
 
-### [如何用-Fun-ASR-Nano-微调一个“听懂行话”的语音模型？](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499302&idx=1&sn=c5e4d150a4883e5bfb271bb4ceac59af)
+### [轻量也能“想”：Youtu-LLM-开源，1.96B-参数模型解锁原生智能体能力！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247504137&idx=1&sn=13d3af8479b0c0a84fd22eb1b9bf001c)
 
 2026-01-07 09:51:00
 
 
 
-### [轻量也能“想”：Youtu-LLM-开源，1.96B-参数模型解锁原生智能体能力！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247504137&idx=1&sn=13d3af8479b0c0a84fd22eb1b9bf001c)
+### [如何用-Fun-ASR-Nano-微调一个“听懂行话”的语音模型？](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247499302&idx=1&sn=c5e4d150a4883e5bfb271bb4ceac59af)
 
 2026-01-07 09:51:00
 
@@ -49128,7 +49480,7 @@
 
 
 
-### [OpenAI-前-CTO-首个创业产品-Tinker，这里全量升级开放了，还有羊毛可薅](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010746&idx=1&sn=7b1dfed8d2f712507c9f00d6a73e770f)
+### [注意力机制大变革？Bengio-团队找到了一种超越-Transformer-的硬件对齐方案](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010746&idx=3&sn=d31d0264c0caec7516695c7e2d107cbb)
 
 2026-01-07 05:14:00
 
@@ -49140,7 +49492,7 @@
 
 
 
-### [注意力机制大变革？Bengio-团队找到了一种超越-Transformer-的硬件对齐方案](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010746&idx=3&sn=d31d0264c0caec7516695c7e2d107cbb)
+### [OpenAI-前-CTO-首个创业产品-Tinker，这里全量升级开放了，还有羊毛可薅](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010746&idx=1&sn=7b1dfed8d2f712507c9f00d6a73e770f)
 
 2026-01-07 05:14:00
 
@@ -49164,13 +49516,13 @@
 
 
 
-### [苏妈和李飞飞炸场-CES！AMD-AI-全栈野心显露：从云端到个人-PC，AI-芯片性能四年要飙-1000-倍](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247653288&idx=1&sn=eae388966e1e550f5eb45194553e421a)
+### [2026“企业-Agent-上岗元年”？零一万物六大判断定义企业多智能体，不再沿用大厂标准化产品模式”](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247653288&idx=2&sn=6c11ac541b36eaa2654fcd0f101a5761)
 
 2026-01-06 12:08:00
 
 
 
-### [2026“企业-Agent-上岗元年”？零一万物六大判断定义企业多智能体，不再沿用大厂标准化产品模式”](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247653288&idx=2&sn=6c11ac541b36eaa2654fcd0f101a5761)
+### [苏妈和李飞飞炸场-CES！AMD-AI-全栈野心显露：从云端到个人-PC，AI-芯片性能四年要飙-1000-倍](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247653288&idx=1&sn=eae388966e1e550f5eb45194553e421a)
 
 2026-01-06 12:08:00
 
@@ -49308,19 +49660,19 @@
 
 
 
-### [谷歌-430-万颗-TPU-暴击-CUDA-护城河！Meta「割肉」助攻](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652660905&idx=2&sn=5b0986c7387f0f2d5a0be5ce4eccf95c)
-
-2026-01-05 06:51:00
-
-
-
 ### [AI-泡沫越大鱼越贵！YC-合伙人复盘-2025-年-AI-创业](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652660905&idx=3&sn=b9f4bdfa16e7bbbac338f5cec232fc1a)
 
 2026-01-05 06:51:00
 
 
 
-### [刚刚，蝉联-Future-X-全球榜首的-MiroMind-发布全球最强搜索智能体模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010381&idx=1&sn=893d4278b89bace640b0a584b28669bc)
+### [谷歌-430-万颗-TPU-暴击-CUDA-护城河！Meta「割肉」助攻](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652660905&idx=2&sn=5b0986c7387f0f2d5a0be5ce4eccf95c)
+
+2026-01-05 06:51:00
+
+
+
+### [AAAI-2026-Oral｜InfiGUI-G1-模型来了，刷新-GUI-Grounding-SOTA](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010381&idx=3&sn=0d19da402f27ab560ccaa845f059c4f2)
 
 2026-01-05 06:07:00
 
@@ -49332,7 +49684,7 @@
 
 
 
-### [AAAI-2026-Oral｜InfiGUI-G1-模型来了，刷新-GUI-Grounding-SOTA](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010381&idx=3&sn=0d19da402f27ab560ccaa845f059c4f2)
+### [刚刚，蝉联-Future-X-全球榜首的-MiroMind-发布全球最强搜索智能体模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010381&idx=1&sn=893d4278b89bace640b0a584b28669bc)
 
 2026-01-05 06:07:00
 
@@ -49398,13 +49750,13 @@
 
 
 
-### [从「被动」到「主动」，为什么给耳机装上「眼睛」后-AI-范式变了？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010343&idx=1&sn=aa8a003be7b7cc51668842bb6f97548f)
+### [500-万人在线围观，Claude-Code-创建者的-13-条独家实战秘籍爆火](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010343&idx=2&sn=440edc0a537b0cf8820a967f54574cb7)
 
 2026-01-04 05:41:00
 
 
 
-### [500-万人在线围观，Claude-Code-创建者的-13-条独家实战秘籍爆火](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010343&idx=2&sn=440edc0a537b0cf8820a967f54574cb7)
+### [从「被动」到「主动」，为什么给耳机装上「眼睛」后-AI-范式变了？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010343&idx=1&sn=aa8a003be7b7cc51668842bb6f97548f)
 
 2026-01-04 05:41:00
 
@@ -49446,25 +49798,25 @@
 
 
 
-### [陶哲轩泼冷水：我不相信-AGI！但又一数学难题被-GPT-5.2-Pro-攻克](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652660003&idx=2&sn=4a0dc7cc63d47bcf1537acf9bd257d6d)
-
-2026-01-03 05:26:00
-
-
-
 ### [英伟达仍是王者！GB200-贵一倍却暴省-15-倍，AMD-输得彻底](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652660003&idx=3&sn=9327273acd3c48156b3155cfb0c63d79)
 
 2026-01-03 05:26:00
 
 
 
-### [4-个月烧掉-30-亿-Token，这位「菜鸟」程序员做出-50-多个产品，360-万人围观](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010258&idx=1&sn=761843ddd675d6c023bcdefb481b2f1d)
+### [陶哲轩泼冷水：我不相信-AGI！但又一数学难题被-GPT-5.2-Pro-攻克](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652660003&idx=2&sn=4a0dc7cc63d47bcf1537acf9bd257d6d)
+
+2026-01-03 05:26:00
+
+
+
+### [LeCun-在-Meta-还有论文：JEPA-物理规划的「终极指南」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010258&idx=2&sn=d08138d1fc92f5342680309da90b3522)
 
 2026-01-03 04:11:00
 
 
 
-### [LeCun-在-Meta-还有论文：JEPA-物理规划的「终极指南」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010258&idx=2&sn=d08138d1fc92f5342680309da90b3522)
+### [4-个月烧掉-30-亿-Token，这位「菜鸟」程序员做出-50-多个产品，360-万人围观](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010258&idx=1&sn=761843ddd675d6c023bcdefb481b2f1d)
 
 2026-01-03 04:11:00
 
@@ -49512,7 +49864,7 @@
 
 
 
-### [马斯克-10-年梦成真！特斯拉全球首次自动驾驶横穿美国，人类-0-接管](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652659659&idx=1&sn=48c41752c3ed20726ed288da90dbd10a)
+### [F1-暴涨-20-分，推理速度恒定！新架构-VGent：多目标定位又快又准](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652659659&idx=3&sn=9c0411e0e0c30b3dfe6402420ce17078)
 
 2026-01-01 05:02:00
 
@@ -49524,7 +49876,7 @@
 
 
 
-### [F1-暴涨-20-分，推理速度恒定！新架构-VGent：多目标定位又快又准](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652659659&idx=3&sn=9c0411e0e0c30b3dfe6402420ce17078)
+### [马斯克-10-年梦成真！特斯拉全球首次自动驾驶横穿美国，人类-0-接管](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652659659&idx=1&sn=48c41752c3ed20726ed288da90dbd10a)
 
 2026-01-01 05:02:00
 
@@ -49536,13 +49888,13 @@
 
 
 
-### [特斯拉-FSD-首次横穿美国，Model3-实现-1-万英里零干预，马斯克预言兑现了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010155&idx=1&sn=f65cc2c7818f55fbf2d15ce841916c0a)
+### [谷歌三年逆袭：草蛇灰线，伏脉千里](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010155&idx=2&sn=8a28cedca18c338cb4960ca1b8e04481)
 
 2026-01-01 04:30:00
 
 
 
-### [谷歌三年逆袭：草蛇灰线，伏脉千里](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010155&idx=2&sn=8a28cedca18c338cb4960ca1b8e04481)
+### [特斯拉-FSD-首次横穿美国，Model3-实现-1-万英里零干预，马斯克预言兑现了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651010155&idx=1&sn=f65cc2c7818f55fbf2d15ce841916c0a)
 
 2026-01-01 04:30:00
 
@@ -49770,7 +50122,7 @@
 
 
 
-### [深度拆解沐曦-MXMACA-软件栈功能，算力自主+生态兼容，破解国产-GPU-落地难题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651009577&idx=2&sn=232f42aa20a3ebf3123c6592b035e1ad)
+### [AAAI-2026-Oral｜LENS：基于统一强化推理的分割大模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651009577&idx=4&sn=b0c849752ea5d8695da2a267504d605a)
 
 2025-12-29 04:42:00
 
@@ -49782,7 +50134,7 @@
 
 
 
-### [AAAI-2026-Oral｜LENS：基于统一强化推理的分割大模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651009577&idx=4&sn=b0c849752ea5d8695da2a267504d605a)
+### [深度拆解沐曦-MXMACA-软件栈功能，算力自主+生态兼容，破解国产-GPU-落地难题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651009577&idx=2&sn=232f42aa20a3ebf3123c6592b035e1ad)
 
 2025-12-29 04:42:00
 
@@ -49818,13 +50170,13 @@
 
 
 
-### [硅谷豪赌-2-万亿！DeepSeek-登顶-Nature，Meta-却成-2025-最大输家？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652658534&idx=1&sn=267be37b21f40dc717b3ad8793274dc2)
+### [奥特曼摊牌：别再比模型跑分了，苹果才是真宿敌](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652658534&idx=3&sn=3769ee6808bb31a5e1de1d1b4e1b0cd1)
 
 2025-12-28 05:38:00
 
 
 
-### [奥特曼摊牌：别再比模型跑分了，苹果才是真宿敌](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652658534&idx=3&sn=3769ee6808bb31a5e1de1d1b4e1b0cd1)
+### [硅谷豪赌-2-万亿！DeepSeek-登顶-Nature，Meta-却成-2025-最大输家？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652658534&idx=1&sn=267be37b21f40dc717b3ad8793274dc2)
 
 2025-12-28 05:38:00
 
@@ -49866,13 +50218,13 @@
 
 
 
-### [AI-大佬-Karpathy-焦虑了：作为程序员，我从未感到如此落后](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651009244&idx=1&sn=22c49a8d62096f94d8f587ba8068ac25)
+### [告别「单线程」思维：通研院提出-NPR-框架，让智能体进化出原生的并行推理大脑](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651009244&idx=2&sn=25f168f6177f32da56d4cc0845de56e8)
 
 2025-12-27 03:58:00
 
 
 
-### [告别「单线程」思维：通研院提出-NPR-框架，让智能体进化出原生的并行推理大脑](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651009244&idx=2&sn=25f168f6177f32da56d4cc0845de56e8)
+### [AI-大佬-Karpathy-焦虑了：作为程序员，我从未感到如此落后](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651009244&idx=1&sn=22c49a8d62096f94d8f587ba8068ac25)
 
 2025-12-27 03:58:00
 
@@ -49998,19 +50350,19 @@
 
 
 
-### [黄仁勋-200-亿美金“招安”高中辍学生！英伟达挖空-Groq-TPU-核心人才，逼财务官上位-CEO，英特尔-18A-遭弃](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247652096&idx=1&sn=1a5eb9a6b0560ab096575ce9d1510f95)
-
-2025-12-25 05:50:00
-
-
-
 ### [“Cursor-的-bug-太多了，他们直接买下一家代码评审公司来修！”](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247652096&idx=2&sn=c5a596773895ff18f8b60678e876a307)
 
 2025-12-25 05:50:00
 
 
 
-### [腾讯按下-AI-加速键，人才、组织、开源动作密集](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008926&idx=1&sn=5392c69c4dbf3121ae831158d2583c30)
+### [黄仁勋-200-亿美金“招安”高中辍学生！英伟达挖空-Groq-TPU-核心人才，逼财务官上位-CEO，英特尔-18A-遭弃](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247652096&idx=1&sn=1a5eb9a6b0560ab096575ce9d1510f95)
+
+2025-12-25 05:50:00
+
+
+
+### [越狱成功率飙升至-87.6%，南京大学联合美团、上交破解主流视频生成模型安全漏洞](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008926&idx=3&sn=62fd6830fa9878acb9029672ca09c19e)
 
 2025-12-25 05:24:00
 
@@ -50022,19 +50374,19 @@
 
 
 
-### [越狱成功率飙升至-87.6%，南京大学联合美团、上交破解主流视频生成模型安全漏洞](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008926&idx=3&sn=62fd6830fa9878acb9029672ca09c19e)
+### [腾讯按下-AI-加速键，人才、组织、开源动作密集](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008926&idx=1&sn=5392c69c4dbf3121ae831158d2583c30)
 
 2025-12-25 05:24:00
 
 
 
-### [超越谷歌，全球第一！上交-AI-科学家王者归来，登顶-OpenAI-MLE-bench](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652657647&idx=1&sn=09785e1cea8ac229900ac84d3842b30d)
+### [物理学变天！「AI-主导」论文首次登顶刊，人类科学家沦为验证者？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652657647&idx=3&sn=64b464779fe40bba58522ab0ba487869)
 
 2025-12-25 04:34:00
 
 
 
-### [物理学变天！「AI-主导」论文首次登顶刊，人类科学家沦为验证者？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652657647&idx=3&sn=64b464779fe40bba58522ab0ba487869)
+### [超越谷歌，全球第一！上交-AI-科学家王者归来，登顶-OpenAI-MLE-bench](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652657647&idx=1&sn=09785e1cea8ac229900ac84d3842b30d)
 
 2025-12-25 04:34:00
 
@@ -50148,13 +50500,7 @@
 
 
 
-### [字节做了个-AI-手机，钉钉做了台-AI-主机](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008737&idx=1&sn=0a3d5f875307eb60bfa51c72ba030473)
-
-2025-12-24 03:39:00
-
-
-
-### [从「会表演」到「更会演」：KlingAvatar2.0-让数字人拥有生动灵魂](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008737&idx=2&sn=21279f4c6aefa91d4002feb28c015292)
+### [拒绝「盲修」：JarvisEvo-如何让-Agent-像人类一样拥有「视觉反思」能力？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008737&idx=4&sn=b9914ced84bf23dd35c55f8a72c55f18)
 
 2025-12-24 03:39:00
 
@@ -50166,7 +50512,13 @@
 
 
 
-### [拒绝「盲修」：JarvisEvo-如何让-Agent-像人类一样拥有「视觉反思」能力？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008737&idx=4&sn=b9914ced84bf23dd35c55f8a72c55f18)
+### [从「会表演」到「更会演」：KlingAvatar2.0-让数字人拥有生动灵魂](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008737&idx=2&sn=21279f4c6aefa91d4002feb28c015292)
+
+2025-12-24 03:39:00
+
+
+
+### [字节做了个-AI-手机，钉钉做了台-AI-主机](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008737&idx=1&sn=0a3d5f875307eb60bfa51c72ba030473)
 
 2025-12-24 03:39:00
 
@@ -50268,13 +50620,13 @@
 
 
 
-### [清华系-DeepSeek-时刻来了，硅谷沸腾！单卡-200-倍加速，视频进入秒级时代](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652657107&idx=1&sn=637699cd03ef61a40d78ae6c7ab2b38d)
+### [沃顿教授警告：老板用-AI-正偷偷赚钱，而你还在审它做的-17-份-PPT？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652657107&idx=3&sn=d3b569d4a2240d2ab2fc9c6ea2dbedec)
 
 2025-12-23 09:03:00
 
 
 
-### [沃顿教授警告：老板用-AI-正偷偷赚钱，而你还在审它做的-17-份-PPT？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652657107&idx=3&sn=d3b569d4a2240d2ab2fc9c6ea2dbedec)
+### [清华系-DeepSeek-时刻来了，硅谷沸腾！单卡-200-倍加速，视频进入秒级时代](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652657107&idx=1&sn=637699cd03ef61a40d78ae6c7ab2b38d)
 
 2025-12-23 09:03:00
 
@@ -50466,13 +50818,13 @@
 
 
 
-### [狂奔-AGI，Claude-年终封王！自主编码近-5-小时震惊全网](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652656604&idx=1&sn=2ab4a27c8436ec7c4bfee41cd0160eb4)
+### [OpenAI-这招太狠！AI-从「躲猫猫」到「自爆黑料」，主打一个坦白](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652656604&idx=3&sn=87137aa6c61161ad14b2424936fe759b)
 
 2025-12-21 05:25:00
 
 
 
-### [OpenAI-这招太狠！AI-从「躲猫猫」到「自爆黑料」，主打一个坦白](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652656604&idx=3&sn=87137aa6c61161ad14b2424936fe759b)
+### [狂奔-AGI，Claude-年终封王！自主编码近-5-小时震惊全网](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652656604&idx=1&sn=2ab4a27c8436ec7c4bfee41cd0160eb4)
 
 2025-12-21 05:25:00
 
@@ -50610,13 +50962,13 @@
 
 
 
-### [拆解-CANN：当华为决定打开算力的「黑盒」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008162&idx=1&sn=ec9855c9f8a091907efad82c97f2706a)
+### [大模型「越想越错」？人大&amp;腾讯团队用信息论揭示：什么时候该想、什么时候别想](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008162&idx=3&sn=ca91f0cba27747fa6d2530d95bd48e30)
 
 2025-12-19 06:38:00
 
 
 
-### [大模型「越想越错」？人大&amp;腾讯团队用信息论揭示：什么时候该想、什么时候别想](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008162&idx=3&sn=ca91f0cba27747fa6d2530d95bd48e30)
+### [拆解-CANN：当华为决定打开算力的「黑盒」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651008162&idx=1&sn=ec9855c9f8a091907efad82c97f2706a)
 
 2025-12-19 06:38:00
 
@@ -50634,13 +50986,13 @@
 
 
 
-### [美国「曼哈顿计划」启动！OpenAI-谷歌等-24-巨头打响「科技珍珠港之战」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652656247&idx=2&sn=8a648600174b8588b27416c3fee4a6f5)
+### [「背叛」Scaling-Law？两位-Transformer-作者撬动美国开源-AI-革命](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652656247&idx=3&sn=fc09d34f0cba877e7929454eaabf3755)
 
 2025-12-19 05:07:00
 
 
 
-### [「背叛」Scaling-Law？两位-Transformer-作者撬动美国开源-AI-革命](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652656247&idx=3&sn=fc09d34f0cba877e7929454eaabf3755)
+### [美国「曼哈顿计划」启动！OpenAI-谷歌等-24-巨头打响「科技珍珠港之战」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652656247&idx=2&sn=8a648600174b8588b27416c3fee4a6f5)
 
 2025-12-19 05:07:00
 
@@ -50778,13 +51130,13 @@
 
 
 
-### [硅谷还在-Vibe-Coding，中国-AI-抢先！一句话做应用能不能赚钱？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652655890&idx=1&sn=055613c1979fd81a14c82eab677cbcb9)
+### [英伟达危！谷歌联手-Meta-要让-TPU-支持-PyTorch，击穿-CUDA-护城河](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652655890&idx=2&sn=f6944a7f263db51b2f07f53b91df2f9c)
 
 2025-12-18 06:16:00
 
 
 
-### [英伟达危！谷歌联手-Meta-要让-TPU-支持-PyTorch，击穿-CUDA-护城河](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652655890&idx=2&sn=f6944a7f263db51b2f07f53b91df2f9c)
+### [硅谷还在-Vibe-Coding，中国-AI-抢先！一句话做应用能不能赚钱？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652655890&idx=1&sn=055613c1979fd81a14c82eab677cbcb9)
 
 2025-12-18 06:16:00
 
@@ -50886,7 +51238,7 @@
 
 
 
-### [AGI-为什么不会到来？这位研究员把-AI-的“物理极限”讲透了](https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247492644&idx=1&sn=ef5ae47fce2141e50ef1c900d06c3e93)
+### [一等奖-20-万，大佬们出题，最硬核视频生成全球挑战赛开启！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652655537&idx=3&sn=be9a1c60f77b1e6f86da9b3e0a10a05c)
 
 2025-12-17 11:01:00
 
@@ -50898,7 +51250,7 @@
 
 
 
-### [一等奖-20-万，大佬们出题，最硬核视频生成全球挑战赛开启！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652655537&idx=3&sn=be9a1c60f77b1e6f86da9b3e0a10a05c)
+### [AGI-为什么不会到来？这位研究员把-AI-的“物理极限”讲透了](https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247492644&idx=1&sn=ef5ae47fce2141e50ef1c900d06c3e93)
 
 2025-12-17 11:01:00
 
@@ -50934,13 +51286,13 @@
 
 
 
-### [硬刚-Sora2，万相-2.6-轻松定制角色、控制分镜，普通人也能当导演](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651007733&idx=1&sn=ad63fe6dafd96054830a609477b1d15a)
+### [经验记忆黑科技：LightSearcher-让-AI-工具调用减-39.6%、推理快-48.6%](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651007733&idx=4&sn=15021b3e4c69e140516503cc76bf007a)
 
 2025-12-17 05:27:00
 
 
 
-### [经验记忆黑科技：LightSearcher-让-AI-工具调用减-39.6%、推理快-48.6%](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651007733&idx=4&sn=15021b3e4c69e140516503cc76bf007a)
+### [硬刚-Sora2，万相-2.6-轻松定制角色、控制分镜，普通人也能当导演](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651007733&idx=1&sn=ad63fe6dafd96054830a609477b1d15a)
 
 2025-12-17 05:27:00
 
@@ -50988,13 +51340,13 @@
 
 
 
-### [还在手搓-PPT？试完这款-AI，我连夜卸载了付费模板库](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652655184&idx=1&sn=f13b1908b791a2a9d863ef5337e2db46)
+### [Nature-重磅发文：深度学习-x-符号学习，是-AGI-唯一路径！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652655184&idx=3&sn=85c04ea43aa685a7fe2436a18bd95bc4)
 
 2025-12-16 13:31:00
 
 
 
-### [Nature-重磅发文：深度学习-x-符号学习，是-AGI-唯一路径！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652655184&idx=3&sn=85c04ea43aa685a7fe2436a18bd95bc4)
+### [还在手搓-PPT？试完这款-AI，我连夜卸载了付费模板库](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652655184&idx=1&sn=f13b1908b791a2a9d863ef5337e2db46)
 
 2025-12-16 13:31:00
 
@@ -51060,13 +51412,13 @@
 
 
 
-### [Codex-负责人打脸-Cursor-CEO“规范驱动开发论”！18-天造-Sora-爆款，靠智能体-24-小时不停跑，曝-OpenAI-狂飙内幕](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247651400&idx=1&sn=4243b54b6d5d126b2a4b32284f670bf0)
+### [评测也很酷，Data-Agent-自动化评测的三层框架与实战](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247651400&idx=2&sn=c6cdce298456fe31a4fb6d47d42bb39f)
 
 2025-12-16 09:38:00
 
 
 
-### [评测也很酷，Data-Agent-自动化评测的三层框架与实战](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247651400&idx=2&sn=c6cdce298456fe31a4fb6d47d42bb39f)
+### [Codex-负责人打脸-Cursor-CEO“规范驱动开发论”！18-天造-Sora-爆款，靠智能体-24-小时不停跑，曝-OpenAI-狂飙内幕](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247651400&idx=1&sn=4243b54b6d5d126b2a4b32284f670bf0)
 
 2025-12-16 09:38:00
 
@@ -51378,13 +51730,13 @@
 
 
 
-### [喊话谷歌、OpenAI，微软-AI-CEO-亮出「人文超级智能」底牌](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652654369&idx=2&sn=40e3a7b0ff3cf222c4da056926b38d2a)
+### [微软-GigaTIME-登上《Cell》：5-美元切片变成免疫图谱](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652654369&idx=3&sn=e6509af654c750413c46e873b25107fd)
 
 2025-12-13 09:03:00
 
 
 
-### [微软-GigaTIME-登上《Cell》：5-美元切片变成免疫图谱](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652654369&idx=3&sn=e6509af654c750413c46e873b25107fd)
+### [喊话谷歌、OpenAI，微软-AI-CEO-亮出「人文超级智能」底牌](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652654369&idx=2&sn=40e3a7b0ff3cf222c4da056926b38d2a)
 
 2025-12-13 09:03:00
 
@@ -51396,13 +51748,13 @@
 
 
 
-### [GPT-5.2-已上线-24-小时：差评如潮！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651007119&idx=1&sn=8808a5b8f75b6c33b1fd9a8e5c0815fd)
+### [AAAI-2026-Oral-|-拒绝「一刀切」！AdaMCoT：让大模型学会「看题下菜碟」，动态选择最佳思考语言](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651007119&idx=3&sn=4ae71d81a22095a6a41b91d648ec0af5)
 
 2025-12-13 04:56:00
 
 
 
-### [AAAI-2026-Oral-|-拒绝「一刀切」！AdaMCoT：让大模型学会「看题下菜碟」，动态选择最佳思考语言](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651007119&idx=3&sn=4ae71d81a22095a6a41b91d648ec0af5)
+### [GPT-5.2-已上线-24-小时：差评如潮！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651007119&idx=1&sn=8808a5b8f75b6c33b1fd9a8e5c0815fd)
 
 2025-12-13 04:56:00
 
@@ -51492,13 +51844,13 @@
 
 
 
-### [GPT-5.2-全力出击！碾压-44-类专业工作，实测编程同价位无对手、深度推理封神，但速度太拉胯了](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247651091&idx=1&sn=f794ec4bfa8deada5dacb160538b1d64)
+### [基于-SGlang-RBG-+-Mooncake-打造生产级云原生大模型推理平台](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247651091&idx=2&sn=3774db15fadb9273c8fc52e86a1b1215)
 
 2025-12-12 00:38:00
 
 
 
-### [基于-SGlang-RBG-+-Mooncake-打造生产级云原生大模型推理平台](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247651091&idx=2&sn=3774db15fadb9273c8fc52e86a1b1215)
+### [GPT-5.2-全力出击！碾压-44-类专业工作，实测编程同价位无对手、深度推理封神，但速度太拉胯了](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247651091&idx=1&sn=f794ec4bfa8deada5dacb160538b1d64)
 
 2025-12-12 00:38:00
 
@@ -51744,13 +52096,13 @@
 
 
 
-### [00-后大模型实习生「扒光」豆包手机！千字实测揭秘](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652652955&idx=1&sn=3120e6f59c621dea8a2b88139de00c7a)
+### [只用-512-张-H200！106B-模型靠分布式-RL-杀出重围，全网开源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652652955&idx=3&sn=4b36faa3a65f4da03527ea932aa1f0c0)
 
 2025-12-10 04:31:00
 
 
 
-### [只用-512-张-H200！106B-模型靠分布式-RL-杀出重围，全网开源](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652652955&idx=3&sn=4b36faa3a65f4da03527ea932aa1f0c0)
+### [00-后大模型实习生「扒光」豆包手机！千字实测揭秘](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652652955&idx=1&sn=3120e6f59c621dea8a2b88139de00c7a)
 
 2025-12-10 04:31:00
 
@@ -51924,13 +52276,13 @@
 
 
 
-### [实测智谱新上线的-GLM4.6V，我-Gemini-3-Pro-的用量焦虑消失了](https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247503017&idx=1&sn=8a9236d2e84548e320fb867710915842)
+### [重磅！今年最好的开源-9B/106B-视觉模型，出现了](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247512547&idx=1&sn=9c53e8852be525d0e608a8adf6958b21)
 
 2025-12-08 12:21:00
 
 
 
-### [重磅！今年最好的开源-9B/106B-视觉模型，出现了](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247512547&idx=1&sn=9c53e8852be525d0e608a8adf6958b21)
+### [实测智谱新上线的-GLM4.6V，我-Gemini-3-Pro-的用量焦虑消失了](https://mp.weixin.qq.com/s?__biz=Mzg3MTk3NzYzNw==&mid=2247503017&idx=1&sn=8a9236d2e84548e320fb867710915842)
 
 2025-12-08 12:21:00
 
@@ -51972,13 +52324,13 @@
 
 
 
-### [谷歌突砍-Gemini-免费版炸锅，数据养模遭背刺？GPT-5.2-突袭-Gemini-3，Demis-Hassabis：谷歌须占最强位](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247650382&idx=1&sn=7d6899c52fb1d638a06c63ae26aea95b)
+### [算力十年狂飙-100000-倍，他却每天担心破产！黄仁勋亲述：如何用“30-天危机感”逆袭万亿-AI-市场](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247650382&idx=2&sn=5f7b5cb5c0c8693ebac3f408c05407ff)
 
 2025-12-08 07:16:00
 
 
 
-### [算力十年狂飙-100000-倍，他却每天担心破产！黄仁勋亲述：如何用“30-天危机感”逆袭万亿-AI-市场](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247650382&idx=2&sn=5f7b5cb5c0c8693ebac3f408c05407ff)
+### [谷歌突砍-Gemini-免费版炸锅，数据养模遭背刺？GPT-5.2-突袭-Gemini-3，Demis-Hassabis：谷歌须占最强位](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247650382&idx=1&sn=7d6899c52fb1d638a06c63ae26aea95b)
 
 2025-12-08 07:16:00
 
@@ -52014,25 +52366,25 @@
 
 
 
-### [动漫党福音！3.5B-参数全新开源-ACG-底模来了：NewBie-image-Exp0.1](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247502870&idx=1&sn=caad9a71d4a2a05076ce93dfb1cd3493)
-
-2025-12-07 07:00:00
-
-
-
 ### [魔搭社区模型速递（11.29-12.6）](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247502870&idx=2&sn=049ba01e57898fa68504faa901c7ff7b)
 
 2025-12-07 07:00:00
 
 
 
-### [谷歌祭出-Transformer-杀手，8-年首次大突破！掌门人划出-AGI-死线](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652652121&idx=1&sn=220d80e4903028d82453a65ebf873e78)
+### [动漫党福音！3.5B-参数全新开源-ACG-底模来了：NewBie-image-Exp0.1](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247502870&idx=1&sn=caad9a71d4a2a05076ce93dfb1cd3493)
+
+2025-12-07 07:00:00
+
+
+
+### [Gemini-手搓-3D-粒子特效，体验现实版钢铁侠](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652652121&idx=3&sn=3c1f53e0a451eaecb94d06d8045dc22d)
 
 2025-12-07 05:39:00
 
 
 
-### [Gemini-手搓-3D-粒子特效，体验现实版钢铁侠](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652652121&idx=3&sn=3c1f53e0a451eaecb94d06d8045dc22d)
+### [谷歌祭出-Transformer-杀手，8-年首次大突破！掌门人划出-AGI-死线](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652652121&idx=1&sn=220d80e4903028d82453a65ebf873e78)
 
 2025-12-07 05:39:00
 
@@ -52074,13 +52426,13 @@
 
 
 
-### [10-人创业团干翻行业“潜规则”！全员必须会-AI、让跑大模型全程“裸奔”，谷歌老兵不烧钱创业](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247650221&idx=1&sn=43e2a15c092afc8731cbdb8924d66e92)
+### [Gemini-首次反超-ChatGPT，谷歌-CEO-劈柴哥复盘：不止是十年算力与全栈豪赌，更是找回了“老谷歌”那个味儿](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247650221&idx=2&sn=9abfead03b06e831db9ed10dcd8ca2b0)
 
 2025-12-06 05:30:00
 
 
 
-### [Gemini-首次反超-ChatGPT，谷歌-CEO-劈柴哥复盘：不止是十年算力与全栈豪赌，更是找回了“老谷歌”那个味儿](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247650221&idx=2&sn=9abfead03b06e831db9ed10dcd8ca2b0)
+### [10-人创业团干翻行业“潜规则”！全员必须会-AI、让跑大模型全程“裸奔”，谷歌老兵不烧钱创业](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247650221&idx=1&sn=43e2a15c092afc8731cbdb8924d66e92)
 
 2025-12-06 05:30:00
 
@@ -52134,7 +52486,7 @@
 
 
 
-### [字节前技术负责人创业，联手清华姚班校友，编程智能体世界登顶](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005668&idx=1&sn=ca43957a6932ca54d52a28faca67ebc9)
+### [首帧的真正秘密被揭开了：视频生成模型竟然把它当成「记忆体」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005668&idx=3&sn=7b3fb9a7a3ff8bfbbf31af306c92c425)
 
 2025-12-05 04:05:00
 
@@ -52146,7 +52498,7 @@
 
 
 
-### [首帧的真正秘密被揭开了：视频生成模型竟然把它当成「记忆体」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005668&idx=3&sn=7b3fb9a7a3ff8bfbbf31af306c92c425)
+### [字节前技术负责人创业，联手清华姚班校友，编程智能体世界登顶](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005668&idx=1&sn=ca43957a6932ca54d52a28faca67ebc9)
 
 2025-12-05 04:05:00
 
@@ -52212,13 +52564,13 @@
 
 
 
-### [刚刚，云计算一哥出手，大家-AI-Agent-自由了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005516&idx=1&sn=63b1632f775f7100a1b82f8529dd15b7)
+### [从-MiniMax-到-DeepSeek：为何头部大模型都在押注「交错思维」？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005516&idx=2&sn=52f3b5b889dc94f67b84d939317b064f)
 
 2025-12-04 06:07:00
 
 
 
-### [从-MiniMax-到-DeepSeek：为何头部大模型都在押注「交错思维」？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005516&idx=2&sn=52f3b5b889dc94f67b84d939317b064f)
+### [刚刚，云计算一哥出手，大家-AI-Agent-自由了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005516&idx=1&sn=63b1632f775f7100a1b82f8529dd15b7)
 
 2025-12-04 06:07:00
 
@@ -52296,13 +52648,13 @@
 
 
 
-### [原来这届中国-AI-年轻人，已经卷到业界都惊了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005301&idx=1&sn=bbca76c75a1acf072325ca31b51b7970)
+### [借鉴人脑「海马体-皮层」机制，红熊-AI-重做了一个「记忆系统」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005301&idx=2&sn=30687d8901c80c4a740d019a05f8ec9c)
 
 2025-12-03 03:59:00
 
 
 
-### [借鉴人脑「海马体-皮层」机制，红熊-AI-重做了一个「记忆系统」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005301&idx=2&sn=30687d8901c80c4a740d019a05f8ec9c)
+### [原来这届中国-AI-年轻人，已经卷到业界都惊了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651005301&idx=1&sn=bbca76c75a1acf072325ca31b51b7970)
 
 2025-12-03 03:59:00
 
@@ -52434,25 +52786,25 @@
 
 
 
-### [从零到千万：一个中国开源操作系统的全球崛起之路](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652793549&idx=1&sn=22473d64bcd2d1ebac14adb75380ee8b)
-
-2025-12-01 10:02:00
-
-
-
 ### [世界模型的下一个阶段是什么？智源研究院给出了答案](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652793549&idx=2&sn=0bdd1a4a7b2910ef0ee0d51da42ebb04)
 
 2025-12-01 10:02:00
 
 
 
-### [Open-AI-危？劈柴哥独家揭秘-Gemini-3-为何将改写-AI-战局：谷歌的长期主义与半年重大突破节奏](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247649858&idx=1&sn=d36d84b40b3ce344330769380871e3dd)
+### [从零到千万：一个中国开源操作系统的全球崛起之路](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652793549&idx=1&sn=22473d64bcd2d1ebac14adb75380ee8b)
+
+2025-12-01 10:02:00
+
+
+
+### [人间清醒-Linus：不玩-AI-编程工具，却为-Vibe-Coding-点了个赞，还爆料-AI-治服了当年被他怒喷的英伟达](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247649858&idx=2&sn=bfb29cee7ec37ed82365aec12aa28503)
 
 2025-12-01 09:25:00
 
 
 
-### [人间清醒-Linus：不玩-AI-编程工具，却为-Vibe-Coding-点了个赞，还爆料-AI-治服了当年被他怒喷的英伟达](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247649858&idx=2&sn=bfb29cee7ec37ed82365aec12aa28503)
+### [Open-AI-危？劈柴哥独家揭秘-Gemini-3-为何将改写-AI-战局：谷歌的长期主义与半年重大突破节奏](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247649858&idx=1&sn=d36d84b40b3ce344330769380871e3dd)
 
 2025-12-01 09:25:00
 
@@ -52524,13 +52876,13 @@
 
 
 
-### [FLUX.2-来啦：像变魔术一样编辑图像！魔搭-AIGC-专区免费体验！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247502788&idx=1&sn=d9497ffbc2a9cbb618312261b4aea04f)
+### [魔搭社区模型速递（11.23-11.29）](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247502788&idx=2&sn=26cb267c04954dcb7923674f7484bab5)
 
 2025-11-30 12:37:00
 
 
 
-### [魔搭社区模型速递（11.23-11.29）](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247502788&idx=2&sn=26cb267c04954dcb7923674f7484bab5)
+### [FLUX.2-来啦：像变魔术一样编辑图像！魔搭-AIGC-专区免费体验！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247502788&idx=1&sn=d9497ffbc2a9cbb618312261b4aea04f)
 
 2025-11-30 12:37:00
 
@@ -52566,13 +52918,13 @@
 
 
 
-### [英伟达的疯狂账本：一边收割巨头，一边「包养」OpenAI](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652650104&idx=2&sn=4f3e380cf49e76646e2d683cb81eb42b)
+### [1000-天，AI-从「聊天工具」变成「数字同事」！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652650104&idx=3&sn=ad4531339487313f8c8fb6f83acfad3d)
 
 2025-11-30 05:30:00
 
 
 
-### [1000-天，AI-从「聊天工具」变成「数字同事」！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652650104&idx=3&sn=ad4531339487313f8c8fb6f83acfad3d)
+### [英伟达的疯狂账本：一边收割巨头，一边「包养」OpenAI](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652650104&idx=2&sn=4f3e380cf49e76646e2d683cb81eb42b)
 
 2025-11-30 05:30:00
 
@@ -52590,7 +52942,7 @@
 
 
 
-### [那些年，AI-创始人创业有多奇葩](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651004903&idx=1&sn=0c5ef14e2efe00f616993bd9beb76f7b)
+### [NeurIPS-2025-|-Language-Ranker：从推荐系统的视角反思并优化大模型解码过程](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651004903&idx=3&sn=b2abe2e61938c13f840fc2346dbc28c0)
 
 2025-11-30 03:17:00
 
@@ -52602,7 +52954,7 @@
 
 
 
-### [NeurIPS-2025-|-Language-Ranker：从推荐系统的视角反思并优化大模型解码过程](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651004903&idx=3&sn=b2abe2e61938c13f840fc2346dbc28c0)
+### [那些年，AI-创始人创业有多奇葩](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651004903&idx=1&sn=0c5ef14e2efe00f616993bd9beb76f7b)
 
 2025-11-30 03:17:00
 
@@ -52620,13 +52972,13 @@
 
 
 
-### [AI-驱动的行情里，AI-终于成了淘金的铲子](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651004883&idx=1&sn=15ccba0943c2bfdf7aac9dc63de41d19)
+### [炸了！ICLR-一键清零-rebuttal，全网研究者怒了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651004883&idx=2&sn=6d4208e9d9d46c753172831552377c45)
 
 2025-11-29 09:30:00
 
 
 
-### [炸了！ICLR-一键清零-rebuttal，全网研究者怒了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651004883&idx=2&sn=6d4208e9d9d46c753172831552377c45)
+### [AI-驱动的行情里，AI-终于成了淘金的铲子](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651004883&idx=1&sn=15ccba0943c2bfdf7aac9dc63de41d19)
 
 2025-11-29 09:30:00
 
@@ -52644,13 +52996,13 @@
 
 
 
-### [OpenAI，可能创造了历史上最快的烧钱速度](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649950&idx=2&sn=47ba6be8a059c72cef08b199b63ed7b7)
+### [5000-人一夜被裁！Mercor-降薪重聘，吃相太难看](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649950&idx=3&sn=9601e073451ace8b15228b78d3263188)
 
 2025-11-29 06:21:00
 
 
 
-### [5000-人一夜被裁！Mercor-降薪重聘，吃相太难看](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649950&idx=3&sn=9601e073451ace8b15228b78d3263188)
+### [OpenAI，可能创造了历史上最快的烧钱速度](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649950&idx=2&sn=47ba6be8a059c72cef08b199b63ed7b7)
 
 2025-11-29 06:21:00
 
@@ -52746,13 +53098,13 @@
 
 
 
-### [谷歌-AI-封神五年！AlphaFold-狂揽诺奖，2-亿蛋白结构全预测](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649420&idx=2&sn=f33cf4dc80612a23937a59b1d0029b83)
+### [编舞人失业！南理工+清华+南大新作：一首歌实现高质量和谐群舞](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649420&idx=3&sn=a8e770e9c659ab291742e087f1b7e8e4)
 
 2025-11-27 04:10:00
 
 
 
-### [编舞人失业！南理工+清华+南大新作：一首歌实现高质量和谐群舞](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649420&idx=3&sn=a8e770e9c659ab291742e087f1b7e8e4)
+### [谷歌-AI-封神五年！AlphaFold-狂揽诺奖，2-亿蛋白结构全预测](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649420&idx=2&sn=f33cf4dc80612a23937a59b1d0029b83)
 
 2025-11-27 04:10:00
 
@@ -52872,13 +53224,13 @@
 
 
 
-### [爆火全网-FLUX.2-重磅上线，开源版-Nano-Banana-来了！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649051&idx=2&sn=b33d2fd6b4c5dcbf870750b6e05174be)
+### [RAG-被判死刑：Google-用一行-API-架空工程师！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649051&idx=3&sn=0b847cde24f0a2e7ad50d70ea673805f)
 
 2025-11-26 04:43:00
 
 
 
-### [RAG-被判死刑：Google-用一行-API-架空工程师！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649051&idx=3&sn=0b847cde24f0a2e7ad50d70ea673805f)
+### [爆火全网-FLUX.2-重磅上线，开源版-Nano-Banana-来了！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652649051&idx=2&sn=b33d2fd6b4c5dcbf870750b6e05174be)
 
 2025-11-26 04:43:00
 
@@ -52992,13 +53344,13 @@
 
 
 
-### [Claude-Opus-4.5-夺回编程王座，超-Gemini-3-Pro-和-GPT-5.1](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247649534&idx=1&sn=c7158068b89c872e1f4e39f2665962b6)
+### [工作场景-AI-化，一个月花-100-美元订阅-AI-工具值吗？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247649534&idx=2&sn=307b4cf63daf83d81ab13159d5cfec22)
 
 2025-11-25 05:01:00
 
 
 
-### [工作场景-AI-化，一个月花-100-美元订阅-AI-工具值吗？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247649534&idx=2&sn=307b4cf63daf83d81ab13159d5cfec22)
+### [Claude-Opus-4.5-夺回编程王座，超-Gemini-3-Pro-和-GPT-5.1](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247649534&idx=1&sn=c7158068b89c872e1f4e39f2665962b6)
 
 2025-11-25 05:01:00
 
@@ -53010,13 +53362,7 @@
 
 
 
-### [Gemini-3，是谢尔盖・布林「骂」出来的？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003553&idx=1&sn=d1316bd38e8317876603ade5041c2de6)
-
-2025-11-25 04:06:00
-
-
-
-### [与-Banana-Pro-过过招，国产-Libcom-图像合成工作台开启-Labubu-漫游记](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003553&idx=2&sn=544cc118b51d78678ea5ae40d983dec5)
+### [AAAI-2026-Oral-|-悉尼科技大学联合港理工打破「一刀切」，联邦推荐如何实现「千人千面」的图文融合？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003553&idx=4&sn=24de619b63b04d18965923a7e00ad5eb)
 
 2025-11-25 04:06:00
 
@@ -53028,7 +53374,13 @@
 
 
 
-### [AAAI-2026-Oral-|-悉尼科技大学联合港理工打破「一刀切」，联邦推荐如何实现「千人千面」的图文融合？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003553&idx=4&sn=24de619b63b04d18965923a7e00ad5eb)
+### [与-Banana-Pro-过过招，国产-Libcom-图像合成工作台开启-Labubu-漫游记](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003553&idx=2&sn=544cc118b51d78678ea5ae40d983dec5)
+
+2025-11-25 04:06:00
+
+
+
+### [Gemini-3，是谢尔盖・布林「骂」出来的？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003553&idx=1&sn=d1316bd38e8317876603ade5041c2de6)
 
 2025-11-25 04:06:00
 
@@ -53082,13 +53434,13 @@
 
 
 
-### [OpenAI-与-Anthropic-联手力推：MCP-Apps-提案发布，告别纯文本交互](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003404&idx=2&sn=733dd6ba3cea18d0813902f611ffae63)
+### [AAAI-2026-Oral-|-通过视觉安全提示与深度对齐实现大型视觉语言模型的安全对齐](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003404&idx=3&sn=8f213ae40bb9b4599ac365e10ce971ec)
 
 2025-11-24 07:24:00
 
 
 
-### [AAAI-2026-Oral-|-通过视觉安全提示与深度对齐实现大型视觉语言模型的安全对齐](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003404&idx=3&sn=8f213ae40bb9b4599ac365e10ce971ec)
+### [OpenAI-与-Anthropic-联手力推：MCP-Apps-提案发布，告别纯文本交互](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003404&idx=2&sn=733dd6ba3cea18d0813902f611ffae63)
 
 2025-11-24 07:24:00
 
@@ -53178,7 +53530,7 @@
 
 
 
-### [Karpathy-组建大模型「议会」，GPT-5.1、Gemini-3-Pro-等化身最强智囊团](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003281&idx=1&sn=3d21baa1164c2afbbfc15c7b2fb5c847)
+### [通用的-dLLM-开发框架，让-BERT-掌握扩散式对话](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003281&idx=3&sn=96891b328d3f36ae61a94cc85af6bf84)
 
 2025-11-23 04:03:00
 
@@ -53190,7 +53542,7 @@
 
 
 
-### [通用的-dLLM-开发框架，让-BERT-掌握扩散式对话](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003281&idx=3&sn=96891b328d3f36ae61a94cc85af6bf84)
+### [Karpathy-组建大模型「议会」，GPT-5.1、Gemini-3-Pro-等化身最强智囊团](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003281&idx=1&sn=3d21baa1164c2afbbfc15c7b2fb5c847)
 
 2025-11-23 04:03:00
 
@@ -53238,7 +53590,7 @@
 
 
 
-### [谷歌重回铁王座！Gemini-3-吊打-GPT-5，奥特曼发信承认技不如人](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652647927&idx=1&sn=94f3e60d4675938b4da6f778e530a80d)
+### [AI-半天顶博士-6-个月，奥特曼太激动！生化圈巨震](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652647927&idx=3&sn=47f95ddd7ba96d56c640c6b9bf01fdde)
 
 2025-11-22 05:17:00
 
@@ -53250,19 +53602,19 @@
 
 
 
-### [AI-半天顶博士-6-个月，奥特曼太激动！生化圈巨震](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652647927&idx=3&sn=47f95ddd7ba96d56c640c6b9bf01fdde)
+### [谷歌重回铁王座！Gemini-3-吊打-GPT-5，奥特曼发信承认技不如人](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652647927&idx=1&sn=94f3e60d4675938b4da6f778e530a80d)
 
 2025-11-22 05:17:00
 
 
 
-### [Meta-再推-WorldGen，简单一句话，竟「盖」出-50×50-米一座城](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003102&idx=1&sn=7435ae3213ff5bb8365bd30e2c75243b)
+### [腾讯混元数字人团队发布-Moral-RolePlay-基准，揭秘大模型的「道德困境」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003102&idx=3&sn=7a443c44f3672cf7825f30705588c32a)
 
 2025-11-22 04:09:00
 
 
 
-### [腾讯混元数字人团队发布-Moral-RolePlay-基准，揭秘大模型的「道德困境」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003102&idx=3&sn=7a443c44f3672cf7825f30705588c32a)
+### [Meta-再推-WorldGen，简单一句话，竟「盖」出-50×50-米一座城](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651003102&idx=1&sn=7435ae3213ff5bb8365bd30e2c75243b)
 
 2025-11-22 04:09:00
 
@@ -53328,13 +53680,13 @@
 
 
 
-### [特朗普急了，发动新「曼哈顿计划」：举国发力-AGI！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652647690&idx=2&sn=7806d05b3f78363f876d1bcfa74637e2)
+### [1-分钟跑出数百预测！WeatherNext-2-把短时预报带入小时级](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652647690&idx=3&sn=9d57a1d2acfa0abae16008aad104dbc8)
 
 2025-11-21 09:08:00
 
 
 
-### [1-分钟跑出数百预测！WeatherNext-2-把短时预报带入小时级](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652647690&idx=3&sn=9d57a1d2acfa0abae16008aad104dbc8)
+### [特朗普急了，发动新「曼哈顿计划」：举国发力-AGI！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652647690&idx=2&sn=7806d05b3f78363f876d1bcfa74637e2)
 
 2025-11-21 09:08:00
 
@@ -53364,13 +53716,13 @@
 
 
 
-### [别问树模型了！死磕结构化数据，清华团队把大模型表格理解推到极限](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002934&idx=1&sn=d3796a3169305b18efe44f64e32b9346)
+### [Meta-超级智能实验室又发论文，模型混一混，性能直接-SOTA](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002934&idx=2&sn=3b859267d6b70ccce53d475d769a51cc)
 
 2025-11-21 03:56:00
 
 
 
-### [Meta-超级智能实验室又发论文，模型混一混，性能直接-SOTA](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002934&idx=2&sn=3b859267d6b70ccce53d475d769a51cc)
+### [别问树模型了！死磕结构化数据，清华团队把大模型表格理解推到极限](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002934&idx=1&sn=d3796a3169305b18efe44f64e32b9346)
 
 2025-11-21 03:56:00
 
@@ -53472,7 +53824,7 @@
 
 
 
-### [黄仁勋手撕「AI-泡沫」论！英伟达-570-亿铁拳暴击，显卡全断货](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652646958&idx=1&sn=04e43010d3dcea10c24a36953a3d6a99)
+### [210-亿美元的幻觉？奥特曼投了一家核能初创](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652646958&idx=3&sn=95838da8644afb7d7f9ce62c0c6f0cb5)
 
 2025-11-20 04:50:00
 
@@ -53484,7 +53836,7 @@
 
 
 
-### [210-亿美元的幻觉？奥特曼投了一家核能初创](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652646958&idx=3&sn=95838da8644afb7d7f9ce62c0c6f0cb5)
+### [黄仁勋手撕「AI-泡沫」论！英伟达-570-亿铁拳暴击，显卡全断货](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652646958&idx=1&sn=04e43010d3dcea10c24a36953a3d6a99)
 
 2025-11-20 04:50:00
 
@@ -53496,13 +53848,13 @@
 
 
 
-### [OpenAI-最强编程模型登场！连续干活-24-小时，一次处理几百万-token](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652792982&idx=2&sn=e8073f85c9e489197394bcb7c549cd0f)
+### [低成本叫板-GPT-5.1！马斯克杀入智能体](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652792982&idx=3&sn=74e1cb5072d329e0cae136ed0fe80a47)
 
 2025-11-20 04:32:00
 
 
 
-### [低成本叫板-GPT-5.1！马斯克杀入智能体](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652792982&idx=3&sn=74e1cb5072d329e0cae136ed0fe80a47)
+### [OpenAI-最强编程模型登场！连续干活-24-小时，一次处理几百万-token](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652792982&idx=2&sn=e8073f85c9e489197394bcb7c549cd0f)
 
 2025-11-20 04:32:00
 
@@ -53520,13 +53872,13 @@
 
 
 
-### [AnyLanguageModel：Apple-平台上本地与远程-LLMs-的统一-API](https://huggingface.co/blog/anylanguagemodel)
+### [Cosmos-如何通过-Qdrant-实现专业级视觉搜索](https://qdrant.tech/blog/case-study-cosmos/)
 
 2025-11-20 00:00:00
 
 
 
-### [Cosmos-如何通过-Qdrant-实现专业级视觉搜索](https://qdrant.tech/blog/case-study-cosmos/)
+### [AnyLanguageModel：Apple-平台上本地与远程-LLMs-的统一-API](https://huggingface.co/blog/anylanguagemodel)
 
 2025-11-20 00:00:00
 
@@ -53688,7 +54040,7 @@
 
 
 
-### [中国-AI-Agent-产业化参考范本：斑马口语攻克的四大技术难关](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002367&idx=1&sn=e9ddcf070f9469a38d0928b40999d3bc)
+### [告别「一条路走到黑」：通过自我纠错，打造更聪明的-Search-Agent](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002367&idx=4&sn=e95c0ad60ff198cdd30655b5fe0b5233)
 
 2025-11-18 05:06:00
 
@@ -53700,7 +54052,7 @@
 
 
 
-### [告别「一条路走到黑」：通过自我纠错，打造更聪明的-Search-Agent](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002367&idx=4&sn=e95c0ad60ff198cdd30655b5fe0b5233)
+### [中国-AI-Agent-产业化参考范本：斑马口语攻克的四大技术难关](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002367&idx=1&sn=e9ddcf070f9469a38d0928b40999d3bc)
 
 2025-11-18 05:06:00
 
@@ -53712,13 +54064,13 @@
 
 
 
-### [谷歌-Agent-正在憋大招：AI-科学家内测，锦标赛制“炼”想法，一次跑-40-分钟](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247509880&idx=1&sn=130807644fd732a4e59343a055b04dd6)
+### [Andrej-Karpathy：AI-本质是「软件-2.0」，并非电力或者工业革命](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247509880&idx=2&sn=d97e4d11f65ec777ec23a1c8735657a7)
 
 2025-11-17 23:02:00
 
 
 
-### [Andrej-Karpathy：AI-本质是「软件-2.0」，并非电力或者工业革命](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247509880&idx=2&sn=d97e4d11f65ec777ec23a1c8735657a7)
+### [谷歌-Agent-正在憋大招：AI-科学家内测，锦标赛制“炼”想法，一次跑-40-分钟](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247509880&idx=1&sn=130807644fd732a4e59343a055b04dd6)
 
 2025-11-17 23:02:00
 
@@ -53778,13 +54130,13 @@
 
 
 
-### [真情实感体验了阿里「千问-APP」后，为什么说它是「中国的-ChatGPT」？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002014&idx=1&sn=a60c5f7561888f042e880f4b7934646d)
+### [ChatGPT：再见「破折号」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002014&idx=2&sn=17dac374e9d15f221375a1210b28656f)
 
 2025-11-17 04:20:00
 
 
 
-### [ChatGPT：再见「破折号」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002014&idx=2&sn=17dac374e9d15f221375a1210b28656f)
+### [真情实感体验了阿里「千问-APP」后，为什么说它是「中国的-ChatGPT」？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651002014&idx=1&sn=a60c5f7561888f042e880f4b7934646d)
 
 2025-11-17 04:20:00
 
@@ -53850,7 +54202,7 @@
 
 
 
-### [首发-|-陈天桥盛大团队，推出最强开源记忆系统-EverMemOS](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001914&idx=1&sn=e41fad7b7542d259b3786461d21da24a)
+### [WithAnyone-重磅开源：这可能是你见过最自然的-AI-合照模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001914&idx=3&sn=3992822e7056e3e258be585443966144)
 
 2025-11-16 03:59:00
 
@@ -53862,7 +54214,7 @@
 
 
 
-### [WithAnyone-重磅开源：这可能是你见过最自然的-AI-合照模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001914&idx=3&sn=3992822e7056e3e258be585443966144)
+### [首发-|-陈天桥盛大团队，推出最强开源记忆系统-EverMemOS](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001914&idx=1&sn=e41fad7b7542d259b3786461d21da24a)
 
 2025-11-16 03:59:00
 
@@ -53874,7 +54226,7 @@
 
 
 
-### [通向算力自由：openEuler-发布全球首个超节点操作系统，专为-AI-打造](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001895&idx=1&sn=a0369d6bf6983b4a67c275484d7dfcf1)
+### [NeurIPS-2025-Spotlight-|-NYU-提出-QSVD，仅数学压缩让模型更轻、更快、更稳](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001895&idx=3&sn=e77a55c442a5c5d9e9582e7332918035)
 
 2025-11-15 09:20:00
 
@@ -53886,7 +54238,7 @@
 
 
 
-### [NeurIPS-2025-Spotlight-|-NYU-提出-QSVD，仅数学压缩让模型更轻、更快、更稳](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001895&idx=3&sn=e77a55c442a5c5d9e9582e7332918035)
+### [通向算力自由：openEuler-发布全球首个超节点操作系统，专为-AI-打造](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001895&idx=1&sn=a0369d6bf6983b4a67c275484d7dfcf1)
 
 2025-11-15 09:20:00
 
@@ -53904,13 +54256,13 @@
 
 
 
-### [5-年烧掉一个英伟达！OpenAI-会是下一个安然吗？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652645440&idx=1&sn=0255e4f298137db298245e3528fb28a0)
+### [AI-不懂痛苦，却成了你的深夜知己！170-位医生教-ChatGPT-安慰人](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652645440&idx=3&sn=23d26b2775f3d3bf0bca446da57ec684)
 
 2025-11-15 04:59:00
 
 
 
-### [AI-不懂痛苦，却成了你的深夜知己！170-位医生教-ChatGPT-安慰人](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652645440&idx=3&sn=23d26b2775f3d3bf0bca446da57ec684)
+### [5-年烧掉一个英伟达！OpenAI-会是下一个安然吗？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652645440&idx=1&sn=0255e4f298137db298245e3528fb28a0)
 
 2025-11-15 04:59:00
 
@@ -53964,25 +54316,25 @@
 
 
 
-### [百度亮出秘密武器：一个自我演化的-AI，给出了人类做不到的最优解](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001808&idx=1&sn=25e5d4373463e0f6795cdb6b9babe75e)
-
-2025-11-14 09:27:00
-
-
-
 ### [OpenAI-新论文拆解语言模型内部机制：用「稀疏电路」解释模型行为](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001808&idx=2&sn=4528cc977274198b11b13da23a6175f7)
 
 2025-11-14 09:27:00
 
 
 
-### [两年半，从-0-到-2000-亿：Cursor-刷新全球-AI-编程估值天花板](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648894&idx=1&sn=9fd9fdefbdc02dca61cfd684640cd57d)
+### [百度亮出秘密武器：一个自我演化的-AI，给出了人类做不到的最优解](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001808&idx=1&sn=25e5d4373463e0f6795cdb6b9babe75e)
+
+2025-11-14 09:27:00
+
+
+
+### [别怕被淘汰！AI-现在是，将来也永远只是人类的助手｜独家对话一线架构大佬-Christian-Ciceri](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648894&idx=2&sn=51c0ed6b7661a87ffbb6e1e44b6ded6e)
 
 2025-11-14 08:24:00
 
 
 
-### [别怕被淘汰！AI-现在是，将来也永远只是人类的助手｜独家对话一线架构大佬-Christian-Ciceri](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648894&idx=2&sn=51c0ed6b7661a87ffbb6e1e44b6ded6e)
+### [两年半，从-0-到-2000-亿：Cursor-刷新全球-AI-编程估值天花板](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648894&idx=1&sn=9fd9fdefbdc02dca61cfd684640cd57d)
 
 2025-11-14 08:24:00
 
@@ -54114,13 +54466,13 @@
 
 
 
-### [终于，TRAE-SOLO-全量开放，我们用它复刻了-PewDiePie-的大模型智囊团](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001361&idx=1&sn=6161b971646e56ed924af60b7462d2cd)
+### [跨层压缩隐藏状态同时加速-TTFT-和压缩-KV-cache!](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001361&idx=3&sn=1a2b6621f118683fe09b0ea8701d3926)
 
 2025-11-13 04:09:00
 
 
 
-### [跨层压缩隐藏状态同时加速-TTFT-和压缩-KV-cache!](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001361&idx=3&sn=1a2b6621f118683fe09b0ea8701d3926)
+### [终于，TRAE-SOLO-全量开放，我们用它复刻了-PewDiePie-的大模型智囊团](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001361&idx=1&sn=6161b971646e56ed924af60b7462d2cd)
 
 2025-11-13 04:09:00
 
@@ -54132,13 +54484,13 @@
 
 
 
-### [基于-nanochat！600-行代码从头训练-GPT-2](https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247555028&idx=2&sn=30541e4e780b951a805a550dfdd0dd02)
+### [终于有国产模型支持「看图写代码」了：9-块-9-元包月的-Doubao‑Seed‑Code-实测](https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&mid=2247499562&idx=1&sn=85d698d48a7bc855b66720bed759ab7c)
 
 2025-11-12 16:01:00
 
 
 
-### [终于有国产模型支持「看图写代码」了：9-块-9-元包月的-Doubao‑Seed‑Code-实测](https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&mid=2247499562&idx=1&sn=85d698d48a7bc855b66720bed759ab7c)
+### [基于-nanochat！600-行代码从头训练-GPT-2](https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247555028&idx=2&sn=30541e4e780b951a805a550dfdd0dd02)
 
 2025-11-12 16:01:00
 
@@ -54204,25 +54556,25 @@
 
 
 
-### [不怕-Claude-断供！豆包编程模型来了，5-分钟造“我的世界”翻版，花费-2-毛钱](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652792278&idx=1&sn=514abdb210680615c43e41cb25bcd2ac)
-
-2025-11-11 08:47:00
-
-
-
 ### [李飞飞重磅发声：改变人类文明后，这个技术将定义-AI-的下一个时代](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652792278&idx=3&sn=4028fb0b36824ae564553128d27163ba)
 
 2025-11-11 08:47:00
 
 
 
-### [刚刚，豆包编程模型来了，我们用四个关卡考了考它！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001022&idx=1&sn=171957282a6baa767c4bd66eaad2d89d)
+### [不怕-Claude-断供！豆包编程模型来了，5-分钟造“我的世界”翻版，花费-2-毛钱](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652792278&idx=1&sn=514abdb210680615c43e41cb25bcd2ac)
+
+2025-11-11 08:47:00
+
+
+
+### [从-VLA-到-RoboOmni，全模态具身新范式让机器人察言观色、听懂话外音](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001022&idx=3&sn=13097f57203393aaeea52d169783ac3e)
 
 2025-11-11 08:38:00
 
 
 
-### [从-VLA-到-RoboOmni，全模态具身新范式让机器人察言观色、听懂话外音](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001022&idx=3&sn=13097f57203393aaeea52d169783ac3e)
+### [刚刚，豆包编程模型来了，我们用四个关卡考了考它！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651001022&idx=1&sn=171957282a6baa767c4bd66eaad2d89d)
 
 2025-11-11 08:38:00
 
@@ -54246,13 +54598,13 @@
 
 
 
-### [AI-教母李飞飞最新长文：空间智能是-AI-的下一个前沿「LLM-太局限了，缺乏现实根基」](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247509579&idx=1&sn=5d6056fae22f61d52d0f288c1702f97f)
+### [Meta-开源史上最强语音“基座模型”：一口气支持-1600+种语言](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247509579&idx=2&sn=edcaef717a9c6cbac378e0be9e1287fb)
 
 2025-11-11 00:11:00
 
 
 
-### [Meta-开源史上最强语音“基座模型”：一口气支持-1600+种语言](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247509579&idx=2&sn=edcaef717a9c6cbac378e0be9e1287fb)
+### [AI-教母李飞飞最新长文：空间智能是-AI-的下一个前沿「LLM-太局限了，缺乏现实根基」](https://mp.weixin.qq.com/s?__biz=Mzg3MTkxMjYzOA==&mid=2247509579&idx=1&sn=5d6056fae22f61d52d0f288c1702f97f)
 
 2025-11-11 00:11:00
 
@@ -54300,25 +54652,25 @@
 
 
 
-### [谢赛宁×李飞飞×LeCun-首次联手！寒武纪-S「空间超感知」AI-震撼登场](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652643694&idx=1&sn=3761453052750c725d8332208963f989)
-
-2025-11-10 05:11:00
-
-
-
 ### [程序员不再写代码，而是靠「感觉」！年度热词-Vibe-Coding-背后的编程革命](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652643694&idx=2&sn=895e4ea54ed92a6f52ae94b9a09660b3)
 
 2025-11-10 05:11:00
 
 
 
-### [3A-大作！阿里-ROLL-团队从基建-&gt;算法-&gt;机理，推动-RL4LLM-全栈协同优化](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651000759&idx=1&sn=04de996399a1e4104ff5fd1dce1d3a0c)
+### [谢赛宁×李飞飞×LeCun-首次联手！寒武纪-S「空间超感知」AI-震撼登场](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652643694&idx=1&sn=3761453052750c725d8332208963f989)
+
+2025-11-10 05:11:00
+
+
+
+### [与-DeepSeek-OCR-不谋而合，NeurIPS-论文提出让-LLM-像人一样读长文本](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651000759&idx=2&sn=37f6f1db14572b10b673ff9373c6cba2)
 
 2025-11-10 04:38:00
 
 
 
-### [与-DeepSeek-OCR-不谋而合，NeurIPS-论文提出让-LLM-像人一样读长文本](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651000759&idx=2&sn=37f6f1db14572b10b673ff9373c6cba2)
+### [3A-大作！阿里-ROLL-团队从基建-&gt;算法-&gt;机理，推动-RL4LLM-全栈协同优化](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651000759&idx=1&sn=04de996399a1e4104ff5fd1dce1d3a0c)
 
 2025-11-10 04:38:00
 
@@ -54366,13 +54718,13 @@
 
 
 
-### [OpenAI-终于意识到，单靠微软，实现不了-AGI](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648505&idx=1&sn=c02b3fafe96d8ab767a7a505e8b4ac91)
+### [“我不想一辈子只做-PyTorch！”PyTorch-之父闪电离职，AI-圈进入接班时刻](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648505&idx=2&sn=75afbd8688ae69ef45dc91410cd211d0)
 
 2025-11-08 05:31:00
 
 
 
-### [“我不想一辈子只做-PyTorch！”PyTorch-之父闪电离职，AI-圈进入接班时刻](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648505&idx=2&sn=75afbd8688ae69ef45dc91410cd211d0)
+### [OpenAI-终于意识到，单靠微软，实现不了-AGI](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648505&idx=1&sn=c02b3fafe96d8ab767a7a505e8b4ac91)
 
 2025-11-08 05:31:00
 
@@ -54426,13 +54778,13 @@
 
 
 
-### [离-GPT-5-最近的一次！中国-1-万亿参数开源巨兽突然爆火](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652642887&idx=2&sn=ee3b364dc216d94eff309e2c145e3887)
+### [强化学习教父重出江湖，-生成式-AI-的时代要结束了？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652642887&idx=3&sn=a249244679bc3ab1be1f79cacbfb839b)
 
 2025-11-07 04:24:00
 
 
 
-### [强化学习教父重出江湖，-生成式-AI-的时代要结束了？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652642887&idx=3&sn=a249244679bc3ab1be1f79cacbfb839b)
+### [离-GPT-5-最近的一次！中国-1-万亿参数开源巨兽突然爆火](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652642887&idx=2&sn=ee3b364dc216d94eff309e2c145e3887)
 
 2025-11-07 04:24:00
 
@@ -54516,13 +54868,13 @@
 
 
 
-### [AI-时代-CRM-的重生之路：阿里云上的-Salesforce-如何改写-SaaS-规则？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648388&idx=1&sn=d5d409598d1d8ed02e1fa306dee9a011)
+### [当-AI-无所不能，你如何不可替代？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648388&idx=2&sn=281cd9f63397da9246ef8345251c8304)
 
 2025-11-06 05:05:00
 
 
 
-### [当-AI-无所不能，你如何不可替代？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648388&idx=2&sn=281cd9f63397da9246ef8345251c8304)
+### [AI-时代-CRM-的重生之路：阿里云上的-Salesforce-如何改写-SaaS-规则？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247648388&idx=1&sn=d5d409598d1d8ed02e1fa306dee9a011)
 
 2025-11-06 05:05:00
 
@@ -54540,13 +54892,13 @@
 
 
 
-### [为什么-MiniMax-M2-是一个-Full-Attention-模型？](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247487087&idx=1&sn=8b62df68b1a1370f276a4c76dfeacafe)
+### [与什么对齐？在-MiniMax-M2-中重新思考-Agent-泛化](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247487087&idx=2&sn=4c4b38ea99c1a4a5a829f510f9df7d1d)
 
 2025-11-05 14:10:00
 
 
 
-### [与什么对齐？在-MiniMax-M2-中重新思考-Agent-泛化](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247487087&idx=2&sn=4c4b38ea99c1a4a5a829f510f9df7d1d)
+### [为什么-MiniMax-M2-是一个-Full-Attention-模型？](https://mp.weixin.qq.com/s?__biz=MzE5MTA3NzcxMQ==&mid=2247487087&idx=1&sn=8b62df68b1a1370f276a4c76dfeacafe)
 
 2025-11-05 14:10:00
 
@@ -54558,13 +54910,13 @@
 
 
 
-### [AI-跌价-900-倍，连一瓶矿泉水都比它贵！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652642082&idx=2&sn=e809d90b65a235d45e914da0e6ba9c21)
+### [地球级-AI-智能体爆诞！谷歌地球开外挂，一夜为-20-亿人洪水预警](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652642082&idx=3&sn=a8d1b00804d2a79250e74914dd30fe0b)
 
 2025-11-05 11:01:00
 
 
 
-### [地球级-AI-智能体爆诞！谷歌地球开外挂，一夜为-20-亿人洪水预警](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652642082&idx=3&sn=a8d1b00804d2a79250e74914dd30fe0b)
+### [AI-跌价-900-倍，连一瓶矿泉水都比它贵！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652642082&idx=2&sn=e809d90b65a235d45e914da0e6ba9c21)
 
 2025-11-05 11:01:00
 
@@ -54666,7 +55018,7 @@
 
 
 
-### [AI-教父-Hinton-末日警告！你必须失业，AI-万亿泡沫豪赌才能「赢」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652641723&idx=1&sn=919bd700a549ebaa182889be01acb9eb)
+### [AI-被严重低估！AlphaGo-缔造者罕见发声：2026-年-AI-自主上岗-8-小时](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652641723&idx=3&sn=d1a96aa26cb9006fdcdabeaa070725ce)
 
 2025-11-04 05:11:00
 
@@ -54678,7 +55030,7 @@
 
 
 
-### [AI-被严重低估！AlphaGo-缔造者罕见发声：2026-年-AI-自主上岗-8-小时](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652641723&idx=3&sn=d1a96aa26cb9006fdcdabeaa070725ce)
+### [AI-教父-Hinton-末日警告！你必须失业，AI-万亿泡沫豪赌才能「赢」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652641723&idx=1&sn=919bd700a549ebaa182889be01acb9eb)
 
 2025-11-04 05:11:00
 
@@ -54726,13 +55078,13 @@
 
 
 
-### [LeCun-预言成真！790-年长视频，炼出最强开源「世界模型」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652641367&idx=1&sn=1e4b90da055bc81c20cc7a780731f914)
+### [英特尔「亲爹」要买干儿子？CEO-陈立武的双重身份藏不住了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652641367&idx=2&sn=07ce5bb6689c2fcebf25fb2f537c07be)
 
 2025-11-03 04:31:00
 
 
 
-### [英特尔「亲爹」要买干儿子？CEO-陈立武的双重身份藏不住了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652641367&idx=2&sn=07ce5bb6689c2fcebf25fb2f537c07be)
+### [LeCun-预言成真！790-年长视频，炼出最强开源「世界模型」](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652641367&idx=1&sn=1e4b90da055bc81c20cc7a780731f914)
 
 2025-11-03 04:31:00
 
@@ -54870,13 +55222,13 @@
 
 
 
-### [颤抖吧，Bug！OpenAI-放出-GPT-5「夜行神兽」，命中-92%漏洞](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652640662&idx=2&sn=9560657287297983e7f9716aac103072)
+### [DeepMind-一篇论文终结十年之争！GPT-5-推理靠世界模型](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652640662&idx=3&sn=b3beb36d2db63486ec7561ac814a5c19)
 
 2025-10-31 04:46:00
 
 
 
-### [DeepMind-一篇论文终结十年之争！GPT-5-推理靠世界模型](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652640662&idx=3&sn=b3beb36d2db63486ec7561ac814a5c19)
+### [颤抖吧，Bug！OpenAI-放出-GPT-5「夜行神兽」，命中-92%漏洞](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652640662&idx=2&sn=9560657287297983e7f9716aac103072)
 
 2025-10-31 04:46:00
 
@@ -54978,7 +55330,7 @@
 
 
 
-### [老黄亲自站台，英伟达编程神器！Cursor-2.0-自研模型狂飙-4-倍](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652640343&idx=1&sn=483dc9f314c8ba9ea3732075dfafa438)
+### [别再迷信大模型！吴恩达亲授-AI-秘籍：小模型+边缘计算=财富密码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652640343&idx=3&sn=6ba0cb14c56800971649ab237b52ca59)
 
 2025-10-30 04:50:00
 
@@ -54990,7 +55342,7 @@
 
 
 
-### [别再迷信大模型！吴恩达亲授-AI-秘籍：小模型+边缘计算=财富密码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652640343&idx=3&sn=6ba0cb14c56800971649ab237b52ca59)
+### [老黄亲自站台，英伟达编程神器！Cursor-2.0-自研模型狂飙-4-倍](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652640343&idx=1&sn=483dc9f314c8ba9ea3732075dfafa438)
 
 2025-10-30 04:50:00
 
@@ -55170,13 +55522,13 @@
 
 
 
-### [全新框架-Glyph-开源：用视觉理解文本，3–4-倍上下文压缩，近-5-倍推理提速！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247501816&idx=1&sn=d56bee54f0e68ca40a0526d51c9205c9)
+### [美团-LongCat-Video-视频生成模型正式发布，探索世界模型的第一步](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247501816&idx=2&sn=715040519c80d1f0307940a0db6f1fcc)
 
 2025-10-28 12:51:00
 
 
 
-### [美团-LongCat-Video-视频生成模型正式发布，探索世界模型的第一步](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247501816&idx=2&sn=715040519c80d1f0307940a0db6f1fcc)
+### [全新框架-Glyph-开源：用视觉理解文本，3–4-倍上下文压缩，近-5-倍推理提速！](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247501816&idx=1&sn=d56bee54f0e68ca40a0526d51c9205c9)
 
 2025-10-28 12:51:00
 
@@ -55206,7 +55558,7 @@
 
 
 
-### [AI-不再「炫技」，淘宝要让技术解决用户每一个具体问题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650998286&idx=1&sn=f64df9ab7b037edd9765425af4701bd5)
+### [3B-Image-Captioning-小钢炮重磅来袭，性能比肩-Qwen2.5-VL-72B](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650998286&idx=4&sn=c8a7629c2ff9df8c1ec5aa1018ce3a4c)
 
 2025-10-28 04:29:00
 
@@ -55218,7 +55570,7 @@
 
 
 
-### [3B-Image-Captioning-小钢炮重磅来袭，性能比肩-Qwen2.5-VL-72B](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650998286&idx=4&sn=c8a7629c2ff9df8c1ec5aa1018ce3a4c)
+### [AI-不再「炫技」，淘宝要让技术解决用户每一个具体问题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650998286&idx=1&sn=f64df9ab7b037edd9765425af4701bd5)
 
 2025-10-28 04:29:00
 
@@ -55284,13 +55636,13 @@
 
 
 
-### [GPT-5.1-曝光挽差评？救场背后，OpenAI-员工痛批-Meta-系的人正在“搞垮”公司！](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247647398&idx=1&sn=d31a323e5ce67c30514f05715e5040f4)
+### [比小说还“野”！宿舍副业-AI-项目征服全美高校，俩-20-岁辍学大学生年赚千万，大批融资找上门全拒](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247647398&idx=2&sn=4fa87a3a812f01830166cb30f4f74400)
 
 2025-10-27 07:27:00
 
 
 
-### [比小说还“野”！宿舍副业-AI-项目征服全美高校，俩-20-岁辍学大学生年赚千万，大批融资找上门全拒](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247647398&idx=2&sn=4fa87a3a812f01830166cb30f4f74400)
+### [GPT-5.1-曝光挽差评？救场背后，OpenAI-员工痛批-Meta-系的人正在“搞垮”公司！](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247647398&idx=1&sn=d31a323e5ce67c30514f05715e5040f4)
 
 2025-10-27 07:27:00
 
@@ -55314,13 +55666,13 @@
 
 
 
-### [DeepSeek-最会讨好，LLM-太懂人情世故了，超人类-50%](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650998002&idx=2&sn=afdd31a8ef4821936924c952a74c8e5f)
+### [TPAMI-2025-|-AI-对抗迁移性评估的「拨乱反正」：那些年效果虚高的攻防算法们](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650998002&idx=4&sn=2824e9b9f83573199f2597a43b141442)
 
 2025-10-27 05:21:00
 
 
 
-### [TPAMI-2025-|-AI-对抗迁移性评估的「拨乱反正」：那些年效果虚高的攻防算法们](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650998002&idx=4&sn=2824e9b9f83573199f2597a43b141442)
+### [DeepSeek-最会讨好，LLM-太懂人情世故了，超人类-50%](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650998002&idx=2&sn=afdd31a8ef4821936924c952a74c8e5f)
 
 2025-10-27 05:21:00
 
@@ -55356,7 +55708,7 @@
 
 
 
-### [连马桶都会看图说话了，巨头敢卖，你敢坐么？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997853&idx=1&sn=56756abaab5e90240bc57e5f5724880a)
+### [深度拆解，硬核解构，揭开-vLLM-推理系统实现高效吞吐的秘籍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997853&idx=4&sn=ddf1d251e7a6ffefc8293431457f8af3)
 
 2025-10-26 04:03:00
 
@@ -55368,7 +55720,7 @@
 
 
 
-### [深度拆解，硬核解构，揭开-vLLM-推理系统实现高效吞吐的秘籍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997853&idx=4&sn=ddf1d251e7a6ffefc8293431457f8af3)
+### [连马桶都会看图说话了，巨头敢卖，你敢坐么？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997853&idx=1&sn=56756abaab5e90240bc57e5f5724880a)
 
 2025-10-26 04:03:00
 
@@ -55470,13 +55822,13 @@
 
 
 
-### [死磕「文本智能」，多模态研究的下一个前沿](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997488&idx=1&sn=ffebc93253fec56d23c6abd642af3078)
+### [Seedream-4.0-大战-Nano-Banana、GPT-4o？EdiVal-Agent-终结图像编辑评测](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997488&idx=3&sn=b8688690e91fe24f1ed3901a99d233b1)
 
 2025-10-24 06:23:00
 
 
 
-### [Seedream-4.0-大战-Nano-Banana、GPT-4o？EdiVal-Agent-终结图像编辑评测](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997488&idx=3&sn=b8688690e91fe24f1ed3901a99d233b1)
+### [死磕「文本智能」，多模态研究的下一个前沿](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997488&idx=1&sn=ffebc93253fec56d23c6abd642af3078)
 
 2025-10-24 06:23:00
 
@@ -55554,13 +55906,13 @@
 
 
 
-### [谷歌最强-AI，被港科大开源超了？让海外创作者喊出「King-Bomb」的-P-图大杀器来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997283&idx=1&sn=c49b7f7af9d9b4d8c5d1a54f6666896a)
+### [搜索智能体的关键一课：先立目标，再照镜子](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997283&idx=4&sn=e4a192e65c512f04611b95b4a60599ac)
 
 2025-10-23 05:07:00
 
 
 
-### [搜索智能体的关键一课：先立目标，再照镜子](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997283&idx=4&sn=e4a192e65c512f04611b95b4a60599ac)
+### [谷歌最强-AI，被港科大开源超了？让海外创作者喊出「King-Bomb」的-P-图大杀器来了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650997283&idx=1&sn=c49b7f7af9d9b4d8c5d1a54f6666896a)
 
 2025-10-23 05:07:00
 
@@ -55572,13 +55924,13 @@
 
 
 
-### [谷歌痛失王座？港科大贾佳亚团队-DreamOmni2-开源，超强-P-图暴击-Nano-Banana](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652637907&idx=1&sn=e83def0c96ecf13f889fd9baa25747e1)
+### [谷歌放大招！Gemini「吞下」2.5-亿地图数据，路痴-AI-一夜成精](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652637907&idx=2&sn=acb77a2b869161dc9c32fe4289776b59)
 
 2025-10-23 04:11:00
 
 
 
-### [谷歌放大招！Gemini「吞下」2.5-亿地图数据，路痴-AI-一夜成精](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652637907&idx=2&sn=acb77a2b869161dc9c32fe4289776b59)
+### [谷歌痛失王座？港科大贾佳亚团队-DreamOmni2-开源，超强-P-图暴击-Nano-Banana](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652637907&idx=1&sn=e83def0c96ecf13f889fd9baa25747e1)
 
 2025-10-23 04:11:00
 
@@ -55632,13 +55984,13 @@
 
 
 
-### [医疗幻觉率比-DeepSeek-低-3-倍，百川循证增强大模型横扫全球医学考试！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652637626&idx=1&sn=ae5e20e93e2c8efa78bad69c6b005a85)
+### [小扎新-AI，凉得彻底？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652637626&idx=3&sn=53d84ac5433081d5964a02d8665ae810)
 
 2025-10-22 09:15:00
 
 
 
-### [小扎新-AI，凉得彻底？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652637626&idx=3&sn=53d84ac5433081d5964a02d8665ae810)
+### [医疗幻觉率比-DeepSeek-低-3-倍，百川循证增强大模型横扫全球医学考试！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652637626&idx=1&sn=ae5e20e93e2c8efa78bad69c6b005a85)
 
 2025-10-22 09:15:00
 
@@ -55740,13 +56092,13 @@
 
 
 
-### [DeepSeek-的新模型很疯狂：整个-AI-圈都在研究视觉路线，Karpathy-不装了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996789&idx=1&sn=6666408d922d898394c688085b7ce05c)
+### [喂了几个月的垃圾推文，大模型得了「脑腐」，这病还治不好](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996789&idx=2&sn=8a41cf68e50beae4742821bb114b8f3d)
 
 2025-10-21 03:41:00
 
 
 
-### [喂了几个月的垃圾推文，大模型得了「脑腐」，这病还治不好](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996789&idx=2&sn=8a41cf68e50beae4742821bb114b8f3d)
+### [DeepSeek-的新模型很疯狂：整个-AI-圈都在研究视觉路线，Karpathy-不装了](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996789&idx=1&sn=6666408d922d898394c688085b7ce05c)
 
 2025-10-21 03:41:00
 
@@ -55764,13 +56116,13 @@
 
 
 
-### [利用-AI-Sheets-释放图像的强大力量](https://huggingface.co/blog/aisheets-unlock-images)
+### [大幅提升：使用开放模型优化您的-OCR-Pipeline](https://huggingface.co/blog/ocr-open-models)
 
 2025-10-21 00:00:00
 
 
 
-### [大幅提升：使用开放模型优化您的-OCR-Pipeline](https://huggingface.co/blog/ocr-open-models)
+### [利用-AI-Sheets-释放图像的强大力量](https://huggingface.co/blog/aisheets-unlock-images)
 
 2025-10-21 00:00:00
 
@@ -55824,7 +56176,7 @@
 
 
 
-### [Codeforces-难题不够刷？谢赛宁等造了个-AI-出题机，能生成原创编程题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996536&idx=2&sn=5e941f1c1726081296354f56cf25d556)
+### [轻量高效，即插即用：Video-RAG-为长视频理解带来新范式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996536&idx=4&sn=1d417c0dd20a976da3c4672b008637fc)
 
 2025-10-20 04:49:00
 
@@ -55836,7 +56188,7 @@
 
 
 
-### [轻量高效，即插即用：Video-RAG-为长视频理解带来新范式](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996536&idx=4&sn=1d417c0dd20a976da3c4672b008637fc)
+### [Codeforces-难题不够刷？谢赛宁等造了个-AI-出题机，能生成原创编程题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996536&idx=2&sn=5e941f1c1726081296354f56cf25d556)
 
 2025-10-20 04:49:00
 
@@ -55866,13 +56218,13 @@
 
 
 
-### [Meta-用-40-万个-GPU-小时做了一个实验，只为弄清强化学习-Scaling-Law](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996498&idx=1&sn=193080cbfd190bb0bae0efda8b044907)
+### [长上下文窗口、Agent-崛起，RAG-已死？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996498&idx=2&sn=cb54775bce8c34f0b69c58051a87a617)
 
 2025-10-19 09:14:00
 
 
 
-### [长上下文窗口、Agent-崛起，RAG-已死？](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996498&idx=2&sn=cb54775bce8c34f0b69c58051a87a617)
+### [Meta-用-40-万个-GPU-小时做了一个实验，只为弄清强化学习-Scaling-Law](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996498&idx=1&sn=193080cbfd190bb0bae0efda8b044907)
 
 2025-10-19 09:14:00
 
@@ -55914,13 +56266,13 @@
 
 
 
-### [数学界地震！GPT-5-连破-10-道「百年悬案」，陶哲轩：AI-革命才刚开始](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652636000&idx=1&sn=8ddfde0c6b21c7ba676711218d45c16e)
+### [前-OpenAI-研究员跨界做文创：Ilya-发型帽子走红，AI-成潮牌！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652636000&idx=3&sn=b846a2fb15853231fd2ad140e3ca921b)
 
 2025-10-18 07:53:00
 
 
 
-### [前-OpenAI-研究员跨界做文创：Ilya-发型帽子走红，AI-成潮牌！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652636000&idx=3&sn=b846a2fb15853231fd2ad140e3ca921b)
+### [数学界地震！GPT-5-连破-10-道「百年悬案」，陶哲轩：AI-革命才刚开始](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652636000&idx=1&sn=8ddfde0c6b21c7ba676711218d45c16e)
 
 2025-10-18 07:53:00
 
@@ -55986,7 +56338,7 @@
 
 
 
-### [黑洞物理学家加盟-OpenAI，GPT-5-Pro-半小时重现人类数天推导](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996156&idx=2&sn=1fed8d2b715955948d557facab53c065)
+### [南洋理工揭露-AI「运行安全」的全线崩溃，简单伪装即可骗过所有模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996156&idx=4&sn=58631a64fd49c7c7dab07f66c579d071)
 
 2025-10-17 04:07:00
 
@@ -55998,7 +56350,7 @@
 
 
 
-### [南洋理工揭露-AI「运行安全」的全线崩溃，简单伪装即可骗过所有模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996156&idx=4&sn=58631a64fd49c7c7dab07f66c579d071)
+### [黑洞物理学家加盟-OpenAI，GPT-5-Pro-半小时重现人类数天推导](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650996156&idx=2&sn=1fed8d2b715955948d557facab53c065)
 
 2025-10-17 04:07:00
 
@@ -56052,13 +56404,13 @@
 
 
 
-### [「性价比王者」Claude-Haiku-4.5-来了，速度更快，成本仅为-Sonnet-4-的-1/3](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650995884&idx=2&sn=115fa864d0fdf7b84146b85c2fb1d4c5)
+### [谷歌开源全栈平台-Coral-NPU，能让大模型在手表上全天候运行](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650995884&idx=3&sn=0cc7994286325b7fba29c57c6b8192b9)
 
 2025-10-16 04:49:00
 
 
 
-### [谷歌开源全栈平台-Coral-NPU，能让大模型在手表上全天候运行](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650995884&idx=3&sn=0cc7994286325b7fba29c57c6b8192b9)
+### [「性价比王者」Claude-Haiku-4.5-来了，速度更快，成本仅为-Sonnet-4-的-1/3](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650995884&idx=2&sn=115fa864d0fdf7b84146b85c2fb1d4c5)
 
 2025-10-16 04:49:00
 
@@ -56286,13 +56638,13 @@
 
 
 
-### [他用一生证明-AI-没有意识！「中文屋」提出者逝世，享年-93-岁](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652634011&idx=2&sn=a0e27373a69e1c62dc59dbd97d19b634)
+### [剑桥揭开大模型翻车黑箱！别再怪它不懂推理，是行动出错了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652634011&idx=3&sn=67bb260998a2a4af7ac970dbf3fe4d62)
 
 2025-10-13 09:51:00
 
 
 
-### [剑桥揭开大模型翻车黑箱！别再怪它不懂推理，是行动出错了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652634011&idx=3&sn=67bb260998a2a4af7ac970dbf3fe4d62)
+### [他用一生证明-AI-没有意识！「中文屋」提出者逝世，享年-93-岁](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652634011&idx=2&sn=a0e27373a69e1c62dc59dbd97d19b634)
 
 2025-10-13 09:51:00
 
@@ -56304,13 +56656,13 @@
 
 
 
-### [ICLR-2026-惊现-SAM-3，分割一切的下一步：让模型理解「概念」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650995074&idx=1&sn=e08d447106418f028e7df513214577ae)
+### [为-MoE-解绑：全新「专家即服务」推理架构发布，超细粒度扩展锐减-37.5%成本](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650995074&idx=3&sn=af24713cb295ef2dd634137dc00cedcf)
 
 2025-10-13 04:18:00
 
 
 
-### [为-MoE-解绑：全新「专家即服务」推理架构发布，超细粒度扩展锐减-37.5%成本](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650995074&idx=3&sn=af24713cb295ef2dd634137dc00cedcf)
+### [ICLR-2026-惊现-SAM-3，分割一切的下一步：让模型理解「概念」](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650995074&idx=1&sn=e08d447106418f028e7df513214577ae)
 
 2025-10-13 04:18:00
 
@@ -56352,13 +56704,13 @@
 
 
 
-### [濒死-3-次，医生判他死刑！宾大教授奇迹自救，誓用-AI-攻克-14000-种绝症](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652633752&idx=2&sn=9661483f62782ec815282a63bcc8e6b8)
+### [Bug-变奖励：AI-的小失误，揭开创造力真相！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652633752&idx=3&sn=fd3b7a186525a3a0a7e88893859cfbbd)
 
 2025-10-12 09:14:00
 
 
 
-### [Bug-变奖励：AI-的小失误，揭开创造力真相！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652633752&idx=3&sn=fd3b7a186525a3a0a7e88893859cfbbd)
+### [濒死-3-次，医生判他死刑！宾大教授奇迹自救，誓用-AI-攻克-14000-种绝症](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652633752&idx=2&sn=9661483f62782ec815282a63bcc8e6b8)
 
 2025-10-12 09:14:00
 
@@ -56376,13 +56728,13 @@
 
 
 
-### [硅谷-CEO-们高喊-AI-威胁论，「5-年内失业率飙升至-20%」，但-95%AI-项目赔本赚吆喝](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994927&idx=1&sn=ee15417650732c933d2925c2661db75d)
+### [LLM-越狱攻击的威胁被系统性高估?-基于分解式评分的「越狱评估新范式」出炉](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994927&idx=3&sn=bea668ef756d7ca438171473ed6f9c6f)
 
 2025-10-12 04:02:00
 
 
 
-### [LLM-越狱攻击的威胁被系统性高估?-基于分解式评分的「越狱评估新范式」出炉](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994927&idx=3&sn=bea668ef756d7ca438171473ed6f9c6f)
+### [硅谷-CEO-们高喊-AI-威胁论，「5-年内失业率飙升至-20%」，但-95%AI-项目赔本赚吆喝](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994927&idx=1&sn=ee15417650732c933d2925c2661db75d)
 
 2025-10-12 04:02:00
 
@@ -56436,13 +56788,13 @@
 
 
 
-### [首家-AIOS-落地来自-vivo：个人化智能复刻人类思维，手机还能这样用](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994886&idx=1&sn=7f0f8c95fa2a3f41063a8f37aebb1efe)
+### [陶哲轩：用了-GPT-5-Pro-后，小尺度、宏观尺度很赞，中尺度有点垮](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994886&idx=2&sn=f466263ac3a038b524076a4afa569a37)
 
 2025-10-11 04:16:00
 
 
 
-### [陶哲轩：用了-GPT-5-Pro-后，小尺度、宏观尺度很赞，中尺度有点垮](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994886&idx=2&sn=f466263ac3a038b524076a4afa569a37)
+### [首家-AIOS-落地来自-vivo：个人化智能复刻人类思维，手机还能这样用](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994886&idx=1&sn=7f0f8c95fa2a3f41063a8f37aebb1efe)
 
 2025-10-11 04:16:00
 
@@ -56490,7 +56842,7 @@
 
 
 
-### [老黄押宝「美版-DeepSeek」！谷歌天才叛将创业，一夜吸金-20-亿美元](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652633206&idx=1&sn=04c5952a305a83fc26d2e9564b053145)
+### [任意-Agent-皆可强化学习！微软推出-Agent-Lightning-框架，无需修改任何代码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652633206&idx=3&sn=a44c99b8f6769f5d850f9c3f1df68202)
 
 2025-10-10 05:07:00
 
@@ -56502,7 +56854,7 @@
 
 
 
-### [任意-Agent-皆可强化学习！微软推出-Agent-Lightning-框架，无需修改任何代码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652633206&idx=3&sn=a44c99b8f6769f5d850f9c3f1df68202)
+### [老黄押宝「美版-DeepSeek」！谷歌天才叛将创业，一夜吸金-20-亿美元](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652633206&idx=1&sn=04c5952a305a83fc26d2e9564b053145)
 
 2025-10-10 05:07:00
 
@@ -56634,13 +56986,13 @@
 
 
 
-### [英伟达垄断-AI-算力局面或将被颠覆！AMD-赌上身家发起决斗，奥特曼窃喜](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632918&idx=2&sn=e5353bc98f46e60654094924bc0266f2)
+### [小心，AI-依赖会让你变笨！吴恩达等专家教你如何正确使用-AI](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632918&idx=3&sn=bc16a07b16dbd3b859cee4731ed04133)
 
 2025-10-08 11:23:00
 
 
 
-### [小心，AI-依赖会让你变笨！吴恩达等专家教你如何正确使用-AI](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632918&idx=3&sn=bc16a07b16dbd3b859cee4731ed04133)
+### [英伟达垄断-AI-算力局面或将被颠覆！AMD-赌上身家发起决斗，奥特曼窃喜](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632918&idx=2&sn=e5353bc98f46e60654094924bc0266f2)
 
 2025-10-08 11:23:00
 
@@ -56652,13 +57004,13 @@
 
 
 
-### [谷歌大神出手，免费发布《智能体设计模式》，AI-Agent-开发的终极秘籍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994152&idx=2&sn=91d74d3fa89de9fac0ea0739a3448e26)
+### [开源-RL-框架-Verlog-来了，专为-LLM-智能体打造，400-回合不成问题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994152&idx=3&sn=0cc05d97f58389a241b3c958359f7f30)
 
 2025-10-08 04:10:00
 
 
 
-### [开源-RL-框架-Verlog-来了，专为-LLM-智能体打造，400-回合不成问题](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994152&idx=3&sn=0cc05d97f58389a241b3c958359f7f30)
+### [谷歌大神出手，免费发布《智能体设计模式》，AI-Agent-开发的终极秘籍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2650994152&idx=2&sn=91d74d3fa89de9fac0ea0739a3448e26)
 
 2025-10-08 04:10:00
 
@@ -56682,7 +57034,7 @@
 
 
 
-### [刚刚，奥特曼官宣-ChatGPT「终极-OS-入口」！8-分钟速搭智能体，8-亿人狂欢](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632625&idx=1&sn=d0f3af2879c09804fb46eff943b367bb)
+### [顿悟不是玄学！港科大清华等联手：撕开推理黑箱，RL-让-AI-像人思考](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632625&idx=3&sn=03cec528a852e8bf129c218d419a00ba)
 
 2025-10-06 22:09:00
 
@@ -56694,7 +57046,7 @@
 
 
 
-### [顿悟不是玄学！港科大清华等联手：撕开推理黑箱，RL-让-AI-像人思考](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632625&idx=3&sn=03cec528a852e8bf129c218d419a00ba)
+### [刚刚，奥特曼官宣-ChatGPT「终极-OS-入口」！8-分钟速搭智能体，8-亿人狂欢](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632625&idx=1&sn=d0f3af2879c09804fb46eff943b367bb)
 
 2025-10-06 22:09:00
 
@@ -56736,13 +57088,13 @@
 
 
 
-### [腾讯王者归来：混元图像-3.0-登顶-LMArena！一手实测全球最强图像-AI](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632263&idx=1&sn=963cb62b44cc5a0efdc78efd283f5d1f)
+### [斯坦福华人研究火了：45-分钟让你的论文变身-AI-智能体！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632263&idx=2&sn=481d0182653aedc2ce76e05fcabe01ff)
 
 2025-10-05 04:19:00
 
 
 
-### [斯坦福华人研究火了：45-分钟让你的论文变身-AI-智能体！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632263&idx=2&sn=481d0182653aedc2ce76e05fcabe01ff)
+### [腾讯王者归来：混元图像-3.0-登顶-LMArena！一手实测全球最强图像-AI](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652632263&idx=1&sn=963cb62b44cc5a0efdc78efd283f5d1f)
 
 2025-10-05 04:19:00
 
@@ -56832,13 +57184,13 @@
 
 
 
-### [奥特曼「一张脸」引爆全球狂欢！Sora-2-冲上-APP-榜第三，邀请码炒到-1250-元](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652631742&idx=1&sn=d3a9b3f0a923bcd63cbc3d0cfbda7857)
+### [60-岁老人-AI-养生三个月吃进医院！「AI-精神病」全球扩散，OpenAI-急招医生](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652631742&idx=3&sn=c0c7f1e44371f78cfc125d423b10c4d9)
 
 2025-10-02 04:51:00
 
 
 
-### [60-岁老人-AI-养生三个月吃进医院！「AI-精神病」全球扩散，OpenAI-急招医生](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652631742&idx=3&sn=c0c7f1e44371f78cfc125d423b10c4d9)
+### [奥特曼「一张脸」引爆全球狂欢！Sora-2-冲上-APP-榜第三，邀请码炒到-1250-元](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652631742&idx=1&sn=d3a9b3f0a923bcd63cbc3d0cfbda7857)
 
 2025-10-02 04:51:00
 
@@ -57012,13 +57364,13 @@
 
 
 
-### [腾讯混元图像-3.0-正式开源发布！80B，首个工业级原生多模态生图模型](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247501218&idx=1&sn=4e62f4978da585da4908cba710ea017e)
+### [PDF-解析迎来技术革新！阿里新产品实现复杂文档端到端结构化处理](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247501218&idx=2&sn=22fff0c2d66deb7298edd1ad511d3240)
 
 2025-09-28 12:53:00
 
 
 
-### [PDF-解析迎来技术革新！阿里新产品实现复杂文档端到端结构化处理](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247501218&idx=2&sn=22fff0c2d66deb7298edd1ad511d3240)
+### [腾讯混元图像-3.0-正式开源发布！80B，首个工业级原生多模态生图模型](https://mp.weixin.qq.com/s?__biz=Mzk3NTc1NTU0Mw==&mid=2247501218&idx=1&sn=4e62f4978da585da4908cba710ea017e)
 
 2025-09-28 12:53:00
 
@@ -57522,13 +57874,13 @@
 
 
 
-### [MBA-光环破碎！时薪-900-美元-AI-工程师抢走麦肯锡饭碗：写代码的正干掉做-PPT-的](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652627612&idx=2&sn=c042613b19f19047b077fff58d1231ff)
+### [面试不是考试，是表演！新晋-OpenAI-员工：重磅揭秘顶级-AI-岗通关密码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652627612&idx=3&sn=6116c5be48a5276446c6b2f6788bec66)
 
 2025-09-15 04:43:00
 
 
 
-### [面试不是考试，是表演！新晋-OpenAI-员工：重磅揭秘顶级-AI-岗通关密码](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652627612&idx=3&sn=6116c5be48a5276446c6b2f6788bec66)
+### [MBA-光环破碎！时薪-900-美元-AI-工程师抢走麦肯锡饭碗：写代码的正干掉做-PPT-的](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652627612&idx=2&sn=c042613b19f19047b077fff58d1231ff)
 
 2025-09-15 04:43:00
 
@@ -57666,13 +58018,13 @@
 
 
 
-### [陶哲轩团队-1-年半项目，被他-3-周搞定！曾与-LeCun-吵翻天，如今-AI-大佬创业用智能体震惊整个学界？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247644838&idx=1&sn=ea508eef1231354c4bb6d6521d589035)
+### [宇树-IPO-后，王兴兴现身外滩大会首次发声：现在-AI-干活还是一片荒漠，挑战来自数据和算法](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247644838&idx=2&sn=492e4990e4b456c0330124c213aace74)
 
 2025-09-12 07:11:00
 
 
 
-### [宇树-IPO-后，王兴兴现身外滩大会首次发声：现在-AI-干活还是一片荒漠，挑战来自数据和算法](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247644838&idx=2&sn=492e4990e4b456c0330124c213aace74)
+### [陶哲轩团队-1-年半项目，被他-3-周搞定！曾与-LeCun-吵翻天，如今-AI-大佬创业用智能体震惊整个学界？](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247644838&idx=1&sn=ea508eef1231354c4bb6d6521d589035)
 
 2025-09-12 07:11:00
 
@@ -57708,13 +58060,13 @@
 
 
 
-### [刚刚，字节登顶世界最强图像-AI！一手实测原生-4K、10-图融合，全网玩疯](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652627189&idx=1&sn=e514a59e17eb588d96e4f26c56269e3b)
+### [刚刚，谷歌发布-71-页-AI-科研报告！6-大领域全面超越专家，几小时顶几个月](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652627189&idx=3&sn=ed48686d6788ef9da6bb4f0ae52bc793)
 
 2025-09-12 02:46:00
 
 
 
-### [刚刚，谷歌发布-71-页-AI-科研报告！6-大领域全面超越专家，几小时顶几个月](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652627189&idx=3&sn=ed48686d6788ef9da6bb4f0ae52bc793)
+### [刚刚，字节登顶世界最强图像-AI！一手实测原生-4K、10-图融合，全网玩疯](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652627189&idx=1&sn=e514a59e17eb588d96e4f26c56269e3b)
 
 2025-09-12 02:46:00
 
@@ -57840,13 +58192,13 @@
 
 
 
-### [不到-10-天，国产「香蕉」突袭！一次-7-图逼真还原，合成大法惊呆歪果仁](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652625945&idx=1&sn=eada2b026cf2a2c4cc318192c827c957)
+### [再也不怕面瘫脸！YouTube-黑科技：AI-帮你「永久微笑」，连僵尸都咧嘴笑](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652625945&idx=3&sn=8c534c91fbf6321929466351e6d3c8b6)
 
 2025-09-09 03:46:00
 
 
 
-### [再也不怕面瘫脸！YouTube-黑科技：AI-帮你「永久微笑」，连僵尸都咧嘴笑](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652625945&idx=3&sn=8c534c91fbf6321929466351e6d3c8b6)
+### [不到-10-天，国产「香蕉」突袭！一次-7-图逼真还原，合成大法惊呆歪果仁](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652625945&idx=1&sn=eada2b026cf2a2c4cc318192c827c957)
 
 2025-09-09 03:46:00
 
@@ -58626,7 +58978,7 @@
 
 
 
-### [GPT-5-暴写「屎山代码」！14-个-Prompt，看穿-GPT-1-到-GPT-5-七年智商进化史](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652621089&idx=1&sn=82a4f106ba840aed7d984352e37d6176)
+### [微软最新揭秘：「话痨实习生」AI-助手，到底能帮人类做什么？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652621089&idx=3&sn=77a39131e14f6318432e548dea49a6db)
 
 2025-08-19 05:08:00
 
@@ -58638,7 +58990,7 @@
 
 
 
-### [微软最新揭秘：「话痨实习生」AI-助手，到底能帮人类做什么？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652621089&idx=3&sn=77a39131e14f6318432e548dea49a6db)
+### [GPT-5-暴写「屎山代码」！14-个-Prompt，看穿-GPT-1-到-GPT-5-七年智商进化史](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652621089&idx=1&sn=82a4f106ba840aed7d984352e37d6176)
 
 2025-08-19 05:08:00
 
@@ -58698,13 +59050,13 @@
 
 
 
-### [刚刚！谷歌内部揭秘-Genie-3：Sora-后最强-AI-爆款，开启世界模型新时代](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652620688&idx=1&sn=fbd80b67687f269ad7098122888c51a2)
+### [「我怕活不到毕业」！AI-引爆美国退学潮，18-岁-PPT-式创业震惊-YC-之父](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652620688&idx=2&sn=e19165a942f0330fe9a008d9e0d4f578)
 
 2025-08-17 04:40:00
 
 
 
-### [「我怕活不到毕业」！AI-引爆美国退学潮，18-岁-PPT-式创业震惊-YC-之父](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652620688&idx=2&sn=e19165a942f0330fe9a008d9e0d4f578)
+### [刚刚！谷歌内部揭秘-Genie-3：Sora-后最强-AI-爆款，开启世界模型新时代](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652620688&idx=1&sn=fbd80b67687f269ad7098122888c51a2)
 
 2025-08-17 04:40:00
 
@@ -58836,13 +59188,13 @@
 
 
 
-### [谷歌超级编码智能体正式上岗！125-刀大会员，每天-300-任务任意跑](https://mp.weixin.qq.com/s/1Yxx-ZPQElwFjXT5EwMehQ)
+### [宇树、大疆、傅利叶、小米…-我们盘点了-2025-年的-15-款新-AI-硬件](https://mp.weixin.qq.com/s/IZuyybuuZQs6mdkaU_18xA)
 
 2025-08-14 00:00:00
 
 
 
-### [宇树、大疆、傅利叶、小米…-我们盘点了-2025-年的-15-款新-AI-硬件](https://mp.weixin.qq.com/s/IZuyybuuZQs6mdkaU_18xA)
+### [谷歌超级编码智能体正式上岗！125-刀大会员，每天-300-任务任意跑](https://mp.weixin.qq.com/s/1Yxx-ZPQElwFjXT5EwMehQ)
 
 2025-08-14 00:00:00
 
@@ -58890,13 +59242,13 @@
 
 
 
-### [🇵🇭-FilBench：评估大型语言模型在菲律宾语能力的新基准](https://huggingface.co/blog/filbench)
+### [GLM-4.5V-是怎么炼成的｜深度拆解](https://mp.weixin.qq.com/s/7gkeFQn1znTp-NYSyW4IeQ)
 
 2025-08-12 00:00:00
 
 
 
-### [GLM-4.5V-是怎么炼成的｜深度拆解](https://mp.weixin.qq.com/s/7gkeFQn1znTp-NYSyW4IeQ)
+### [🇵🇭-FilBench：评估大型语言模型在菲律宾语能力的新基准](https://huggingface.co/blog/filbench)
 
 2025-08-12 00:00:00
 
@@ -59106,13 +59458,13 @@
 
 
 
-### [TRL-助力-VLM-对齐：新方法加速视觉语言模型训练](https://huggingface.co/blog/trl-vlm-alignment)
+### [OpenAI-推出-GPT-5](https://openai.com/index/introducing-gpt-5)
 
 2025-08-07 00:00:00
 
 
 
-### [OpenAI-推出-GPT-5](https://openai.com/index/introducing-gpt-5)
+### [TRL-助力-VLM-对齐：新方法加速视觉语言模型训练](https://huggingface.co/blog/trl-vlm-alignment)
 
 2025-08-07 00:00:00
 
@@ -59532,13 +59884,13 @@
 
 
 
-### [科学能力太强，这个多模态推理「六边形战士」被严重低估！Intern-S1-开源登顶](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652614544&idx=1&sn=c2a69a64702dec43fceefe7c599bbdc3)
+### [全球首次，「AI-记忆」开源落地！MIRIX-同步上线-APP](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652614544&idx=3&sn=102516e5504ee951ea8afa5505ee8bb2)
 
 2025-07-29 06:29:00
 
 
 
-### [全球首次，「AI-记忆」开源落地！MIRIX-同步上线-APP](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652614544&idx=3&sn=102516e5504ee951ea8afa5505ee8bb2)
+### [科学能力太强，这个多模态推理「六边形战士」被严重低估！Intern-S1-开源登顶](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652614544&idx=1&sn=c2a69a64702dec43fceefe7c599bbdc3)
 
 2025-07-29 06:29:00
 
@@ -59796,13 +60148,13 @@
 
 
 
-### [“AI-大神”李沐终于开源新模型，爆肝-6-个月，上线迅速斩获-3.6k-stars！](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247642432&idx=1&sn=8aa3ce45be90b941f39f237cd1936ae8)
+### [一个月重写三次代码库、三个月就换套写法！吴恩达：AI-创业拼的是速度，代码不重要](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247642432&idx=2&sn=7c8f472ad6582a489f7c5c36f1782e62)
 
 2025-07-25 05:42:00
 
 
 
-### [一个月重写三次代码库、三个月就换套写法！吴恩达：AI-创业拼的是速度，代码不重要](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247642432&idx=2&sn=7c8f472ad6582a489f7c5c36f1782e62)
+### [“AI-大神”李沐终于开源新模型，爆肝-6-个月，上线迅速斩获-3.6k-stars！](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247642432&idx=1&sn=8aa3ce45be90b941f39f237cd1936ae8)
 
 2025-07-25 05:42:00
 
@@ -60024,13 +60376,13 @@
 
 
 
-### [全球首个-IMO-金牌-AI-诞生！谷歌-Gemini-碾碎奥数神话，拿下-35-分震惊裁判](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652611368&idx=1&sn=7a004fc233763963bcd14d42cab4ba87)
+### [几月前的伤心事，ChatGPT-突然翻出来提醒我？网友当场破防：太会捅刀子了！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652611368&idx=2&sn=eb45dd9882febc2378dc05364ca829e9)
 
 2025-07-22 01:32:00
 
 
 
-### [几月前的伤心事，ChatGPT-突然翻出来提醒我？网友当场破防：太会捅刀子了！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652611368&idx=2&sn=eb45dd9882febc2378dc05364ca829e9)
+### [全球首个-IMO-金牌-AI-诞生！谷歌-Gemini-碾碎奥数神话，拿下-35-分震惊裁判](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652611368&idx=1&sn=7a004fc233763963bcd14d42cab4ba87)
 
 2025-07-22 01:32:00
 
@@ -60228,13 +60580,13 @@
 
 
 
-### [宅男福音！定制“二次元女友”AI-火爆，马斯克开-44-万刀抢工程师](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247641972&idx=1&sn=a4ba985e36975cf325b7bed8bfac3daf)
+### [大语言模型离“数学证明高手”还有多远？斯坦福、伯克利、MIT-团队提出-IneqMath-评测标准](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247641972&idx=2&sn=28768fbdb624be9e94ca5667dfded4e5)
 
 2025-07-17 04:48:00
 
 
 
-### [大语言模型离“数学证明高手”还有多远？斯坦福、伯克利、MIT-团队提出-IneqMath-评测标准](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247641972&idx=2&sn=28768fbdb624be9e94ca5667dfded4e5)
+### [宅男福音！定制“二次元女友”AI-火爆，马斯克开-44-万刀抢工程师](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247641972&idx=1&sn=a4ba985e36975cf325b7bed8bfac3daf)
 
 2025-07-17 04:48:00
 
@@ -60252,13 +60604,13 @@
 
 
 
-### [AI-智能体预测未来事件能力评估](https://huggingface.co/blog/futurebench)
+### [Gradio-MCP-服务器的五大改进](https://huggingface.co/blog/gradio-mcp-updates)
 
 2025-07-17 00:00:00
 
 
 
-### [Gradio-MCP-服务器的五大改进](https://huggingface.co/blog/gradio-mcp-updates)
+### [AI-智能体预测未来事件能力评估](https://huggingface.co/blog/futurebench)
 
 2025-07-17 00:00:00
 
@@ -60876,13 +61228,13 @@
 
 
 
-### [Altman-嘲讽小扎挖走的都不是顶尖人才！OpenAI-高管再营业曝内幕：ChatGPT-爆红后，我火速升职了！](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247641244&idx=1&sn=2d1b65e4b1b7eddf4a03f668b70f0a27)
+### [All-in-AI-两年，AI-代码采纳率突破-50%！安克创新龚银：AI-平台一旦过时，我们会毫不犹豫重构](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247641244&idx=2&sn=b5ffbb887158543aeaa1bf00b66c1235)
 
 2025-07-02 07:55:00
 
 
 
-### [All-in-AI-两年，AI-代码采纳率突破-50%！安克创新龚银：AI-平台一旦过时，我们会毫不犹豫重构](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247641244&idx=2&sn=b5ffbb887158543aeaa1bf00b66c1235)
+### [Altman-嘲讽小扎挖走的都不是顶尖人才！OpenAI-高管再营业曝内幕：ChatGPT-爆红后，我火速升职了！](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247641244&idx=1&sn=2d1b65e4b1b7eddf4a03f668b70f0a27)
 
 2025-07-02 07:55:00
 
@@ -61422,13 +61774,13 @@
 
 
 
-### [ChatGPT-上瘾，大脑萎缩-47%！MIT-祭出-206-页-92-图超长报告](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652602864&idx=2&sn=25537c254728ea192a5657d124f0ab22)
+### [AI-写爆款博客火出圈，主笔竟是-Claude！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652602864&idx=3&sn=5a820948bbc7e13f080a315d393757ab)
 
 2025-06-19 05:04:00
 
 
 
-### [AI-写爆款博客火出圈，主笔竟是-Claude！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652602864&idx=3&sn=5a820948bbc7e13f080a315d393757ab)
+### [ChatGPT-上瘾，大脑萎缩-47%！MIT-祭出-206-页-92-图超长报告](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652602864&idx=2&sn=25537c254728ea192a5657d124f0ab22)
 
 2025-06-19 05:04:00
 
@@ -62028,13 +62380,13 @@
 
 
 
-### [硅谷今夜集体失眠！互联网女皇-340-页-AI-报告猛料刷屏，大佬熬夜头秃](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652598425&idx=1&sn=29efb9fdb873236a21be5f1465581c2e&subscene=0)
+### [无需人工标注！AI-自生成训练数据，靠「演绎-归纳-溯因」解锁推理能力](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652598425&idx=2&sn=4a1a5bc6c5142663716925a13093389e&subscene=0)
 
 2025-06-02 05:34:00
 
 
 
-### [无需人工标注！AI-自生成训练数据，靠「演绎-归纳-溯因」解锁推理能力](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652598425&idx=2&sn=4a1a5bc6c5142663716925a13093389e&subscene=0)
+### [硅谷今夜集体失眠！互联网女皇-340-页-AI-报告猛料刷屏，大佬熬夜头秃](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652598425&idx=1&sn=29efb9fdb873236a21be5f1465581c2e&subscene=0)
 
 2025-06-02 05:34:00
 
@@ -62052,13 +62404,13 @@
 
 
 
-### [斯坦福华人天团意外爆冷！AI-用纯-CUDA-C-编内核，竟干翻-PyTorch？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652598259&idx=1&sn=d98ffdb57f1bd9de6c891425dcd33fcd)
+### [o3-崛起，但推理模型离「撞墙」只剩一年？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652598259&idx=2&sn=4e7b81420f156cbd16e554cebe70e15c)
 
 2025-05-31 04:07:00
 
 
 
-### [o3-崛起，但推理模型离「撞墙」只剩一年？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652598259&idx=2&sn=4e7b81420f156cbd16e554cebe70e15c)
+### [斯坦福华人天团意外爆冷！AI-用纯-CUDA-C-编内核，竟干翻-PyTorch？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652598259&idx=1&sn=d98ffdb57f1bd9de6c891425dcd33fcd)
 
 2025-05-31 04:07:00
 
@@ -62310,13 +62662,13 @@
 
 
 
-### [英伟达再破世界纪录，每秒-1000-token！刚刚，全球最快-Llama-4-诞生](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652596253&idx=1&sn=521790f49d6483da8b6aa72ff234e94a)
+### [GPT-4o-舔出事了！赛博舔狗背后，暗藏-6-大-AI-套路](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652596253&idx=3&sn=0c89f94c70c23585b5b64a1eb26c883f)
 
 2025-05-23 04:16:00
 
 
 
-### [GPT-4o-舔出事了！赛博舔狗背后，暗藏-6-大-AI-套路](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652596253&idx=3&sn=0c89f94c70c23585b5b64a1eb26c883f)
+### [英伟达再破世界纪录，每秒-1000-token！刚刚，全球最快-Llama-4-诞生](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652596253&idx=1&sn=521790f49d6483da8b6aa72ff234e94a)
 
 2025-05-23 04:16:00
 
@@ -62340,7 +62692,7 @@
 
 
 
-### [AI-编码新神登基，藏师傅一手-Claude-4-实测](https://mp.weixin.qq.com/s/bNN1sdd3szoCL0qrFTfkSQ)
+### [Python-中的微型智能体：一个由-MCP-驱动，代码约-70-行的智能体](https://huggingface.co/blog/python-tiny-agents)
 
 2025-05-23 00:00:00
 
@@ -62352,7 +62704,7 @@
 
 
 
-### [Python-中的微型智能体：一个由-MCP-驱动，代码约-70-行的智能体](https://huggingface.co/blog/python-tiny-agents)
+### [AI-编码新神登基，藏师傅一手-Claude-4-实测](https://mp.weixin.qq.com/s/bNN1sdd3szoCL0qrFTfkSQ)
 
 2025-05-23 00:00:00
 
@@ -63174,13 +63526,13 @@
 
 
 
-### [阿里最新开源模型-Qwen3-到底能不能打？不妨上「通义-App」亲自试试](https://mp.weixin.qq.com/s/SkgRuinYLqHX_DTrpLkdbQ)
+### [全网首测！-Qwen3-vs-Deepseek-R1-数据分析哪家强？](https://mp.weixin.qq.com/s/0kFACvGHnAjn_0kXwMDhhg)
 
 2025-04-30 05:11:25
 
 
 
-### [全网首测！-Qwen3-vs-Deepseek-R1-数据分析哪家强？](https://mp.weixin.qq.com/s/0kFACvGHnAjn_0kXwMDhhg)
+### [阿里最新开源模型-Qwen3-到底能不能打？不妨上「通义-App」亲自试试](https://mp.weixin.qq.com/s/SkgRuinYLqHX_DTrpLkdbQ)
 
 2025-04-30 05:11:25
 
@@ -63216,13 +63568,13 @@
 
 
 
-### [如何使用-Gradio-构建-MCP-服务器](https://huggingface.co/blog/gradio-mcp)
+### [Qwen-3-聊天模板的四大启示](https://huggingface.co/blog/qwen-3-chat-template-deep-dive)
 
 2025-04-30 00:00:00
 
 
 
-### [Qwen-3-聊天模板的四大启示](https://huggingface.co/blog/qwen-3-chat-template-deep-dive)
+### [如何使用-Gradio-构建-MCP-服务器](https://huggingface.co/blog/gradio-mcp)
 
 2025-04-30 00:00:00
 
@@ -63258,7 +63610,7 @@
 
 
 
-### [Qwen3-发布，第一时间详解：性能、突破、训练方法、版本迭代...](https://mp.weixin.qq.com/s/_MEGBOaRBWV2DStBKEQyag)
+### [Llama-Guard-4-在-Hugging-Face-Hub-上发布](https://huggingface.co/blog/llama-guard-4)
 
 2025-04-29 00:00:00
 
@@ -63270,7 +63622,7 @@
 
 
 
-### [Llama-Guard-4-在-Hugging-Face-Hub-上发布](https://huggingface.co/blog/llama-guard-4)
+### [Qwen3-发布，第一时间详解：性能、突破、训练方法、版本迭代...](https://mp.weixin.qq.com/s/_MEGBOaRBWV2DStBKEQyag)
 
 2025-04-29 00:00:00
 
@@ -63300,13 +63652,7 @@
 
 
 
-### [100-年企业知识超-10-万文件，「内网版-ChatGPT」血洗最卷行业！全员-70%和-AI-共事](https://mp.weixin.qq.com/s/qkOnArh4ht97oFBNAAdUgQ)
-
-2025-04-28 00:00:00
-
-
-
-### [谷歌大神首次揭秘-Gemini-预训练秘密：52-页-PPT-干货，推理成本成最重要因素](https://mp.weixin.qq.com/s/QCUsjQlRR_I0xxB3We0OwA)
+### [谷歌-DeepMind-CEO-谈-AGI-愿景：十年内成为现实，因安全问题彻夜难眠](https://mp.weixin.qq.com/s/NOze9wCHZYoazfPKRFQ8Lw)
 
 2025-04-28 00:00:00
 
@@ -63318,7 +63664,13 @@
 
 
 
-### [谷歌-DeepMind-CEO-谈-AGI-愿景：十年内成为现实，因安全问题彻夜难眠](https://mp.weixin.qq.com/s/NOze9wCHZYoazfPKRFQ8Lw)
+### [谷歌大神首次揭秘-Gemini-预训练秘密：52-页-PPT-干货，推理成本成最重要因素](https://mp.weixin.qq.com/s/QCUsjQlRR_I0xxB3We0OwA)
+
+2025-04-28 00:00:00
+
+
+
+### [100-年企业知识超-10-万文件，「内网版-ChatGPT」血洗最卷行业！全员-70%和-AI-共事](https://mp.weixin.qq.com/s/qkOnArh4ht97oFBNAAdUgQ)
 
 2025-04-28 00:00:00
 
@@ -63438,13 +63790,13 @@
 
 
 
-### [「全球首个自回归视频生成大模型」，刚刚，Swin-Transformer-作者创业团队重磅开源！](https://mp.weixin.qq.com/s/4Bzgadxdb8i6UHbQxjrXVA)
+### [AI-也要-007？Letta、伯克利提出「睡眠时间计算」，推理效率翻倍还不加钱](https://mp.weixin.qq.com/s/iZe_NpvAM_-GtG_vacRm7Q)
 
 2025-04-22 04:35:41
 
 
 
-### [AI-也要-007？Letta、伯克利提出「睡眠时间计算」，推理效率翻倍还不加钱](https://mp.weixin.qq.com/s/iZe_NpvAM_-GtG_vacRm7Q)
+### [「全球首个自回归视频生成大模型」，刚刚，Swin-Transformer-作者创业团队重磅开源！](https://mp.weixin.qq.com/s/4Bzgadxdb8i6UHbQxjrXVA)
 
 2025-04-22 04:35:41
 
@@ -63522,7 +63874,7 @@
 
 
 
-### [o3-&amp;-o4-mini-发布：哪些模型该被替代](https://mp.weixin.qq.com/s/RM4Vyj790vOkJm8RbWlF_A)
+### [OpenAI-深夜上线-o3-满血版和-o4-mini---依旧领先。](https://mp.weixin.qq.com/s/M_1il2a66B7v2rysDJ6-zA)
 
 2025-04-17 00:00:00
 
@@ -63534,7 +63886,7 @@
 
 
 
-### [OpenAI-深夜上线-o3-满血版和-o4-mini---依旧领先。](https://mp.weixin.qq.com/s/M_1il2a66B7v2rysDJ6-zA)
+### [o3-&amp;-o4-mini-发布：哪些模型该被替代](https://mp.weixin.qq.com/s/RM4Vyj790vOkJm8RbWlF_A)
 
 2025-04-17 00:00:00
 
@@ -63630,13 +63982,13 @@
 
 
 
-### [移动-GUI-智能体迈向实用化！全新验证器架构-V-Droid，刷新成功率纪录](https://mp.weixin.qq.com/s/D5O3qQ_xHIpkNFEIJ_YiEw)
+### [Claude-4-六个月内发布！Anthropic-联创-Kaplan：AGI-两三年内到来](https://mp.weixin.qq.com/s/W_IKrtOQSf5kH5XZ5PgN0g)
 
 2025-04-12 04:50:15
 
 
 
-### [Claude-4-六个月内发布！Anthropic-联创-Kaplan：AGI-两三年内到来](https://mp.weixin.qq.com/s/W_IKrtOQSf5kH5XZ5PgN0g)
+### [移动-GUI-智能体迈向实用化！全新验证器架构-V-Droid，刷新成功率纪录](https://mp.weixin.qq.com/s/D5O3qQ_xHIpkNFEIJ_YiEw)
 
 2025-04-12 04:50:15
 
@@ -63750,7 +64102,7 @@
 
 
 
-### [生图加入-CoT，性能提升-80%！微软港中文打造天才画手](https://mp.weixin.qq.com/s/PIEU6B03fbI6oJhIwN9RYQ)
+### [三个-LLM-顶一个-OpenAI？2-亿条性能记录加持，路由-n-个「小」模型逆袭](https://mp.weixin.qq.com/s/z8x6tMeqV98xacixq7m8ZA)
 
 2025-04-08 04:00:19
 
@@ -63762,7 +64114,7 @@
 
 
 
-### [三个-LLM-顶一个-OpenAI？2-亿条性能记录加持，路由-n-个「小」模型逆袭](https://mp.weixin.qq.com/s/z8x6tMeqV98xacixq7m8ZA)
+### [生图加入-CoT，性能提升-80%！微软港中文打造天才画手](https://mp.weixin.qq.com/s/PIEU6B03fbI6oJhIwN9RYQ)
 
 2025-04-08 04:00:19
 
@@ -64302,13 +64654,13 @@
 
 
 
-### [担心成为「AI-界奥本海默」！DeepMind、Anthropic-CEO-同框，26-年-AGI-降临？](https://mp.weixin.qq.com/s/tdNnTFh6uhsxf0pEqjk_0A)
+### [Open-Sora-2.0-全面开源，20-万复刻百万级大片！11B-媲美闭源巨头，224-张-GPU-创奇迹](https://mp.weixin.qq.com/s/n-n4dA0j4I9wvUKSL5DtSw)
 
 2025-03-13 02:16:57
 
 
 
-### [Open-Sora-2.0-全面开源，20-万复刻百万级大片！11B-媲美闭源巨头，224-张-GPU-创奇迹](https://mp.weixin.qq.com/s/n-n4dA0j4I9wvUKSL5DtSw)
+### [担心成为「AI-界奥本海默」！DeepMind、Anthropic-CEO-同框，26-年-AGI-降临？](https://mp.weixin.qq.com/s/tdNnTFh6uhsxf0pEqjk_0A)
 
 2025-03-13 02:16:57
 
@@ -64344,13 +64696,13 @@
 
 
 
-### [轻松拿捏高等数学，LLM-平均得分-90+！GPT-4o、Mistral-几乎没错](https://mp.weixin.qq.com/s/E-Zr1qzV5CNTwSm9P6C9Yw)
+### [OpenAI-最强模型惨遭剖脑，CoT-写下作弊自白书！不写代码耍心机被当场抓包](https://mp.weixin.qq.com/s/ksAuSHblcTS_66qxF_sBIA)
 
 2025-03-11 05:26:20
 
 
 
-### [OpenAI-最强模型惨遭剖脑，CoT-写下作弊自白书！不写代码耍心机被当场抓包](https://mp.weixin.qq.com/s/ksAuSHblcTS_66qxF_sBIA)
+### [轻松拿捏高等数学，LLM-平均得分-90+！GPT-4o、Mistral-几乎没错](https://mp.weixin.qq.com/s/E-Zr1qzV5CNTwSm9P6C9Yw)
 
 2025-03-11 05:26:20
 
@@ -64368,13 +64720,13 @@
 
 
 
-### [QwQ-32B，支持-Function-Call-的推理模型，深度思考-Agent-的时代来了！](https://mp.weixin.qq.com/s/Dcfg32sWnAmQGTEth53OYg)
+### [解读-|-金融长上下文基准测试-FailSafeQA：解锁金融领域-LLM-真实的审慎性和容错性](https://mp.weixin.qq.com/s/8kwbf5uFjt-Wyhw-mNkObA)
 
 2025-03-10 11:55:54
 
 
 
-### [解读-|-金融长上下文基准测试-FailSafeQA：解锁金融领域-LLM-真实的审慎性和容错性](https://mp.weixin.qq.com/s/8kwbf5uFjt-Wyhw-mNkObA)
+### [QwQ-32B，支持-Function-Call-的推理模型，深度思考-Agent-的时代来了！](https://mp.weixin.qq.com/s/Dcfg32sWnAmQGTEth53OYg)
 
 2025-03-10 11:55:54
 
@@ -64758,13 +65110,13 @@
 
 
 
-### [从零开始绘制-DeepSeek-R1-架构和训练流程](https://mp.weixin.qq.com/s/yL3U8Vp_3o-zvxQhufkNbg)
+### [DeepSeek-开源周-Day01：从-FlashMLA-背后原理回顾-KV-Cache](https://mp.weixin.qq.com/s/USnABA_FDwgkFtIWzvACEw)
 
 2025-02-25 10:13:04
 
 
 
-### [DeepSeek-开源周-Day01：从-FlashMLA-背后原理回顾-KV-Cache](https://mp.weixin.qq.com/s/USnABA_FDwgkFtIWzvACEw)
+### [从零开始绘制-DeepSeek-R1-架构和训练流程](https://mp.weixin.qq.com/s/yL3U8Vp_3o-zvxQhufkNbg)
 
 2025-02-25 10:13:04
 
@@ -64812,13 +65164,13 @@
 
 
 
-### [谷歌-AI-掌门人-Jeff-Dean-对话-Transformer-作者：AI-提速-300%，1000-万倍工程师要来了](https://mp.weixin.qq.com/s/O7VEu7wwdGheYiynm-ifYw)
+### [10-美元成功复现-DeepSeek-顿悟时刻，3B-模型爆发超强推理！微软论文反驳涌现](https://mp.weixin.qq.com/s/xH86_m71lZnSVMM7q_jzXw)
 
 2025-02-22 05:01:01
 
 
 
-### [10-美元成功复现-DeepSeek-顿悟时刻，3B-模型爆发超强推理！微软论文反驳涌现](https://mp.weixin.qq.com/s/xH86_m71lZnSVMM7q_jzXw)
+### [谷歌-AI-掌门人-Jeff-Dean-对话-Transformer-作者：AI-提速-300%，1000-万倍工程师要来了](https://mp.weixin.qq.com/s/O7VEu7wwdGheYiynm-ifYw)
 
 2025-02-22 05:01:01
 
@@ -64842,13 +65194,13 @@
 
 
 
-### [大语言模型系统评估新框架：微观指标构建方法论](https://mp.weixin.qq.com/s/Efz4o6sclC-jbHHfVPn6Ig)
+### [梁文锋、杨植麟同一天发论文“秀肌肉”，主题居然撞上了！下一代模型要来了？](https://mp.weixin.qq.com/s/Hsj-gxKAappy9hwoRnMOww)
 
 2025-02-20 05:07:24
 
 
 
-### [梁文锋、杨植麟同一天发论文“秀肌肉”，主题居然撞上了！下一代模型要来了？](https://mp.weixin.qq.com/s/Hsj-gxKAappy9hwoRnMOww)
+### [大语言模型系统评估新框架：微观指标构建方法论](https://mp.weixin.qq.com/s/Efz4o6sclC-jbHHfVPn6Ig)
 
 2025-02-20 05:07:24
 
@@ -64938,13 +65290,13 @@
 
 
 
-### [LLM-推理暴涨，数学逻辑开挂！-DeepSeek-等华人团队新大招，Ai2-大牛狂点赞](https://mp.weixin.qq.com/s/XeDrS94fGifOF5mY1clD0A)
+### [AI-时代如何避免被淘汰？吴恩达：成为职场「10-倍专业人士」](https://mp.weixin.qq.com/s/p-XI255Q-odWWnydBRPQvg)
 
 2025-02-17 04:29:53
 
 
 
-### [AI-时代如何避免被淘汰？吴恩达：成为职场「10-倍专业人士」](https://mp.weixin.qq.com/s/p-XI255Q-odWWnydBRPQvg)
+### [LLM-推理暴涨，数学逻辑开挂！-DeepSeek-等华人团队新大招，Ai2-大牛狂点赞](https://mp.weixin.qq.com/s/XeDrS94fGifOF5mY1clD0A)
 
 2025-02-17 04:29:53
 
@@ -65286,13 +65638,13 @@
 
 
 
-### [开源深度研究系统——释放搜索代理的潜力](https://huggingface.co/blog/open-deep-research)
+### [DABStep（数据代理基准）：多步推理的数据代理基准](https://huggingface.co/blog/dabstep)
 
 2025-02-04 00:00:00
 
 
 
-### [DABStep（数据代理基准）：多步推理的数据代理基准](https://huggingface.co/blog/dabstep)
+### [开源深度研究系统——释放搜索代理的潜力](https://huggingface.co/blog/open-deep-research)
 
 2025-02-04 00:00:00
 

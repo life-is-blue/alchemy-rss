@@ -1,0 +1,62 @@
+{
+  "id": "RAW_cf1e451d84",
+  "title": "对话 Manus 肖弘：Manus 和 Monica 诞生背后，创始人的完整思考 - 智源社区",
+  "url": "https://hub.baai.ac.cn/view/44148",
+  "date": "2026-12-21 02:45:03",
+  "author": "hub.baai.ac.cn",
+  "siteName": "hub.baai.ac.cn",
+  "content": null,
+  "aiSummary": "Manus AI 创始人肖弘在访谈中阐述了 AI 应用公司的战略思考，包括模型能力外溢、窗口期把握、Agent 产品设计及创业心态等核心观点。",
+  "oneSentenceSummary": "Manus AI 创始人肖弘在访谈中阐述了 AI 应用公司的战略思考，包括模型能力外溢、窗口期把握、Agent 产品设计及创业心态等核心观点。",
+  "summary": "本文为 Manus AI 创始人肖弘的深度访谈，聚焦 AI 应用创业的战略思考。肖弘从模型能力外溤、窗口期把握、Agent 产品设计、DeepSeek 思考展示等角度展开论述。他指出 AI 应用公司可以「吃掉」模型能力提升，强调要预判下一个能力先行应用；讨论了垂直领域、脏活累活及窗口期业务的选择策略；通过 DeepSeek 的思考过程展示体验创新，指出 OpenAI 在用户体验上的差距；提出 Agent 产品应异步化，模拟人类多轮交互模式；最后分享了创业中的激进心态、乐观态度及对技术红利的把握。",
+  "mainPoints": [
+    {
+      "point": "模型能力正在外溢，AI 应用公司可以「吃掉」它",
+      "explanation": "肖弘提出「新时代的安迪比尔定律」，指出 LLM 能力持续进化，应用公司通过产品形态将模型价值落地，类似 PC 时代软件吃掉硬件能力提升。"
+    },
+    {
+      "point": "开源创业 idea：预判下一个能力先行应用",
+      "explanation": "建议创业公司提前预测模型能力升级方向，提前构建应用，等模型能力成熟时即可迎来爆发式增长，避免错过窗口期。"
+    },
+    {
+      "point": "DeepSeek 思考过程展示是体验创新",
+      "explanation": "指出 DeepSeek 首次将 LLM 思考过程可视化展示，创造用户体验革命，OpenAI o1 因收费且未完整展示思考过程，错失了同样的体验创新机会。"
+    },
+    {
+      "point": "Agent 产品应异步化，模拟人类交互模式",
+      "explanation": "批判当前同步 Chatbot 模式，提出 Agent 应告知任务步骤、异步执行、实时反馈进度，最终产出，更符合人类沟通和任务处理方式。"
+    },
+    {
+      "point": "创业应激进、按节奏「Be Yourself」",
+      "explanation": "强调技术进展是最大红利，创业者应保持乐观，找到自己的热爱与节奏，必要时超级激进，避免因应激而错失机遇。"
+    }
+  ],
+  "keyQuotes": [
+    "模型能力正在外溢，AI 应用公司可以吃掉它",
+    "新时代的安迪比尔定律：模型能力越来越强，应用公司把它的价值吃掉",
+    "DeepSeek 把怎么想这个问题的过程展示出来了，这是体验创新",
+    "Chatbot 应该在云上有个电脑，把它写的代码，把它要通过浏览器查的东西都在那台电脑上执行",
+    "应该用最疯狂的幻想去理解，最好不用做空它"
+  ],
+  "tags": [
+    "商业与创业",
+    "AI Agent",
+    "AI 产品与应用",
+    "大语言模型 (LLM)",
+    "科技行业分析"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 85,
+  "score": 90,
+  "wordCount": 21046,
+  "domain": "hub.baai.ac.cn",
+  "category": "Business_Tech",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_3d1ffb821c",
+  "sourceName": "hub.baai.ac.cn",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1797792303662,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-21 02:45:03"
+}

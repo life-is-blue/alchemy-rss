@@ -1,0 +1,56 @@
+{
+  "id": "RAW_c6b41f57d5",
+  "title": "AWS MLA-C02 将于 2027 年 1 月 14 日正式发布：为何旧版 MLA-C01 学习指南遗漏了新版 Bedrock 与智能体蓝图的一半",
+  "url": "https://dev.to/jieying_dev/aws-mla-c02-hits-ga-january-14-2027-why-older-mla-c01-study-guides-miss-half-the-new-bedrock--4i3o",
+  "date": "2026-12-21 00:48:40",
+  "author": "Jie Ying",
+  "siteName": "DEV Community: machinelearning",
+  "content": null,
+  "aiSummary": "本文介绍 AWS MLA-C01 与 MLA-C02 认证的主要区别，重点说明新增的 Bedrock、RAG 和智能体工作流概念如何贯穿全部四个考试领域。",
+  "oneSentenceSummary": "本文介绍 AWS MLA-C01 与 MLA-C02 认证的主要区别，重点说明新增的 Bedrock、RAG 和智能体工作流概念如何贯穿全部四个考试领域。",
+  "summary": "本文详细介绍 AWS Certified Machine Learning Engineer -- Associate（MLA-C01）向 MLA-C02 的转变；MLA-C02 于 2027 年 1 月 14 日正式发布。文章指出，Bedrock、RAG、基础模型定制、智能体工作流和 LLMOps 护栏现已融入全部四个领域，而不再是彼此孤立的内容。文章逐领域比较了各项内容的变化，说明每个领域都扩展纳入了生成式 AI 工程，并概述了考生必须掌握的五种关键架构模式：非结构化数据的 RAG 准备、AWS 基础模型适配阶梯、SageMaker 推理组件与多模型端点的比较、Bedrock 护栏及调用日志安全，以及服务选择速查表。文章还介绍了用于备考的免费开源工具。",
+  "mainPoints": [
+    {
+      "point": "与 MLA-C01 将这些内容孤立处理不同，MLA-C02 将 Bedrock、RAG、基础模型定制、智能体工作流和 LLMOps 护栏融入全部四个领域。",
+      "explanation": "这种跨领域整合意味着，考生必须理解这些生成式 AI 概念如何应用于数据准备、模型开发、部署和安全，而不能将它们视为独立主题。"
+    },
+    {
+      "point": "AWS 基础模型适配阶梯（提示词 → RAG → 微调/LoRA → 蒸馏）为选择合适的适配层级提供了兼顾成本效益的决策框架。",
+      "explanation": "考生应选择能够满足业务约束且复杂度最低的方案：动态私有事实适合使用 RAG，而蒸馏可用于优化延迟和成本。"
+    },
+    {
+      "point": "SageMaker 推理组件支持将异构容器和具有不同 GPU/CPU 资源需求的多个 LLM 部署到共享实例上。",
+      "explanation": "如果需要让不同模型独立扩缩容，这比多模型端点更合适；而 Bedrock 跨区域推理配置文件可用于处理跨区域的流量突增。"
+    },
+    {
+      "point": "Bedrock 护栏通过上下文依据检查，评估回答是否得到检索段落的支持，从而防止 RAG 幻觉。",
+      "explanation": "结合 KMS 客户主密钥（CMK）、PrivateLink 和提示词缓存来使用护栏至关重要，有助于避免调用日志暴露 PII，并控制令牌成本。"
+    }
+  ],
+  "keyQuotes": [
+    "在 MLA-C02 中，Amazon Bedrock、RAG、基础模型（FM）定制、智能体工作流和 LLMOps 护栏并非局限于某一个领域，而是贯穿全部四个领域。",
+    "动态知识 ≠ 微调：如果零售团队需要针对每天变化的库存或更新后的 HR 政策给出准确回答，对基础模型进行微调很快就会过时，而且仍可能产生幻觉。应选择 RAG（Bedrock Knowledge Bases）。",
+    "GPU 装箱陷阱（MME 与推理组件）：多模型端点（MME）适用于数百个共用同一容器框架的同类模型。如果需要将异构容器或具有不同 GPU/CPU 资源需求的多个 LLM 部署到共享实例上，并让它们独立扩缩容，正确选择是 SageMaker 推理组件。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 工程",
+    "机器学习",
+    "AI 产品与应用",
+    "模型训练与推理"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 6,
+  "score": 85,
+  "wordCount": 1253,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797785320000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-21 00:48:40"
+}
