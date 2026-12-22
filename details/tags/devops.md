@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-22 04:35:17 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-22 10:59:28 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## DevOps
 
@@ -318,13 +318,13 @@
 
 
 
-### [R2-数据目录：托管-Iceberg-表，零出口费用](https://blog.cloudflare.com/r2-data-catalog-public-beta/)
+### [突破地域限制的顺序一致性：D1-如何实现全局读取复制](https://blog.cloudflare.com/d1-read-replication-beta/)
 
 2025-04-10 14:00:00
 
 
 
-### [突破地域限制的顺序一致性：D1-如何实现全局读取复制](https://blog.cloudflare.com/d1-read-replication-beta/)
+### [R2-数据目录：托管-Iceberg-表，零出口费用](https://blog.cloudflare.com/r2-data-catalog-public-beta/)
 
 2025-04-10 14:00:00
 
@@ -720,6 +720,70 @@
 
 
 
+### [groundcover-推出面向值班工程师和-AI-智能体的-Investigations](https://www.infoq.com/news/2026/12/groundcover-investigations/)
+
+2026-12-22 06:12:00 | 标签: 编程与工程, 开发者工具, 云原生 / DevOps, 系统设计, 可观测性
+
+> groundcover 宣布推出 Investigations，这是一个供值班工程师和 AI 智能体协作响应生产事故的共享工作区。该系统配备调查智能体，可将初始问题转化为假设树，并查询日志、指标、追踪数据和 Kubernetes 数据，同时记录证据。审核 LLM 会审查拟议的评估，确保相关主张有调查结果作为依据后，才关闭假设。工程师可以实时查看进展、调整调查方向并补充调查发现。Claude Code 和 Codex 等外部智能体可通过模型上下文协议（MCP）参与。该平台会在 Slack 讨论串中发布更新，并保留完整的审计记录。Investigations 在客户控制的云环境（BYOC）中运行，...
+
+
+
+### [Pinterest-重建-Guardian-滥用检测平台，将索引数据规模从-20K-列缩减至-1K-列](https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/)
+
+2026-12-21 22:36:00 | 标签: 编程与工程, 系统设计, 云原生 / DevOps, 分布式系统, 安全
+
+> Pinterest 重建了实时滥用检测平台 Guardian，以分析、持续事件处理和历史回放各自独立的执行路径取代单体架构。新设计使用 StarRocks 进行交互式分析，使用 FlinkSQL 进行持续处理，并使用 Apache Iceberg 进行历史回放，将索引列规模从 20K 缩减至 1K，并使特征发现查询实现亚秒级延迟。基于 Java 和 ANTLR4 构建的翻译服务可将 GSQL 查询转换为特定后端的 SQL，并将分析任务路由至 StarRocks、将持续处理任务路由至 FlinkSQL。通过拆分和剪枝数据流，平台降低了数据稀疏性；同时借助 GSQL V2 保持从查询到执行操作的统...
+
+
+
+### [推出全局速率限制](https://blog.cloudflare.com/global-rate-limiting/)
+
+2026-12-21 22:00:00 | 标签: 编程与工程, 安全, 科技新闻, Cloudflare, DDoS
+
+> Cloudflare 宣布推出全局速率限制这项全新安全功能，将速率限制能力扩展至整个网络基础设施。传统速率限制仅在单个数据中心运行，而全局速率限制会汇总 Cloudflare 所有数据中心的流量模式，从而更有效地防御分布式攻击。客户可以根据 IP 地址、地理区域和 ASN 等多种标识设置速率限制，并配置阈值以及阻止、质询或记录请求等操作。这项增强功能通过更全面的流量管理和滥用防范方式，进一步强化了 Cloudflare 的 DDoS 防护与安全服务。
+
+
+
+### [AWS-借助托管式-S3-Tables-功能简化从-Hive-到-Iceberg-的迁移](https://www.infoq.com/news/2026/12/aws-hive-iceberg-s3/)
+
+2026-12-21 20:00:00 | 标签: 编程与工程, 云原生 / DevOps, 数据工程, 系统设计, 开发者工具
+
+> Amazon Web Services 推出了通过 Amazon S3 Tables 将 Apache Hive 表迁移至 Apache Iceberg 的托管功能。该功能于 2026 年 11 月 4 日公布，可自动执行兼容性检查、数据验证、类型转换、文件重新压缩和压实，同时允许源工作负载在迁移期间继续运行。组织可在切换前进行增量同步，最终切换时只需短暂中断。该服务可与 AWS Glue Data Catalog 集成，支持基于 Parquet 的 Hive 表；还可通过 Agent Toolkit 提供 AI 辅助迁移，分析 IAM 策略并验证迁移计划。费用根据复制的数据量计算，而非转换操...
+
+
+
+### [Kiro-Crew-每周处理-1，000-个-PR，软件工厂依然稳定运行](https://www.infoq.com/news/2026/12/kiro-crew-software-factory/)
+
+2026-12-21 17:00:00 | 标签: 编程与工程, 开发者工具, 系统设计, 测试与质量, 云原生 / DevOps
+
+> 本文详细介绍了 Amazon 的 Kiro Crew 团队如何维持一座每周处理超过 1，000 个拉取请求的软件工厂稳定运行。文章梳理了五个逐步演进的质量控制阶段：使用严格评论解决机制的自动化审查机器人、按严重程度分级的 AI 审查员、结合多模型扫描的基于角色的人类审查（设计、第一性原理、UX）、配备统一 PR 就绪检查的智能体测试循环，以及合并后的发布门禁，包括每小时合规检查、每日安全扫描和持续重构。团队将 20% 的时间投入自动化基础设施，并将测试覆盖率维持在 90% 以上。针对迭代修复导致范围不断扩大、以及安全补丁限制过严等失效模式，团队制定了具体的应对措施。文章还指出，行业正在形成类似...
+
+
+
+### [2026-年-RASP（运行时应用自我保护）工具](https://www.bestdevops.com/rasp-runtime-application-self-protection-tools-in-2025/)
+
+2026-12-21 15:31:35 | 标签: 编程与工程, 安全, 云原生 / DevOps, 可观测性, DevSecOps
+
+> 本文介绍了 RASP（运行时应用自我保护）这一应用内安全技术。它能结合代码级上下文，实时检测并阻止攻击。文章评述了几个有代表性的 RASP 工具和方案：Contrast Security（商业级、企业级）、Imperva RASP（商业级、提供零日攻击防护）、Aikido Security Zen（基于开源 SDK）、Signal Sciences/Fastly（商业级混合 RASP + WAF）以及 JVM 环境的开源替代方案。文中另将 OWASP AppSensor 作为学习资源举例。文章通过对比表评估了各工具的类型、支持的语言、优势和理想适用场景，并将 RASP 与 WAF、EDR/XD...
+
+
+
+### [Cloudflare-引入-ML-DSA-44-后量子认证；Go-语言推进后量子签名与-TLS-升级｜全球-PKI-一周热点追踪](https://mp.weixin.qq.com/s?__biz=Mzk0MTY1MzA0NQ==&mid=2247492161&idx=1&sn=7ad55d22e4e275449bca5a531e7dee7d)
+
+2026-12-21 14:21:00 | 标签: 编程与工程, 密码学, 安全, 云原生 / DevOps, 开源项目
+
+> 本文是「全球 PKI 雷达·一周速递」第 09 期，系统梳理了 2026 年 12 月 14 日至 12 月 20 日期间全球 PKI、数字证书与密码技术领域的关键进展。焦点事件包括：全球主要 CA 加速将 P-256 签发体系向更高强度的 P-384 密钥体系迁移（涉及 Google、AWS、Sectigo 等）；Cloudflare Tunnel 开放基于 ML-DSA-44 的后量子证书认证 Beta 测试；Geomys 筹建欧洲免费后量子 CA Magnolia 并支持 MTC 证书；Let's Encrypt 开放 MTC 早期测试。此外，速递还汇总了英国 NCSC、澳大利亚、香港等...
+
+
+
+### [「档案回顾」AI-时代之后的数据工程](https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering)
+
+2026-12-21 11:11:15 | 标签: 编程与工程, 数据工程, 系统设计, 云原生 / DevOps, 测试与质量
+
+> 本文认为，数据工程的核心工作是保留含义，而非搬运数据，并批评了过时的 ETL 范式。文章提出 ECL（提取、语境化、关联）这一新框架：提取仍负责数据搬运；语境化通过 AI 智能体与人工判断赋予数据语义；关联则管理不同系统间的实体关系。文章详述了两种互补技术：前置绑定在数据生产环节使用可执行的数据契约，将人的意图形式化；后置绑定则通过智能体流水线，持续分析数据特征、推断并验证语义语境，以处理不受控的数据源。文章以 git 为例，说明语境如何通过元数据和数据血缘伴随数据流水线传递，并指出，成功的数据环境应根据责任边界选择合适的技术，而不是一概而论地处理所有数据。
+
+
+
 ### [Cloudflare-为-Workers-和-Durable-Objects-推出支出限额](https://www.infoq.com/news/2026/12/cloudflare-spending-limits/)
 
 2026-12-19 18:29:00
@@ -936,13 +1000,13 @@
 
 
 
-### [从第一条命令到生产环境](https://www.bestdevops.com/rpm-tutorial/)
+### [命令、配置与最佳实践](https://www.bestdevops.com/zypper-tutorial/)
 
 2026-12-09 01:11:12
 
 
 
-### [命令、配置与最佳实践](https://www.bestdevops.com/zypper-tutorial/)
+### [从第一条命令到生产环境](https://www.bestdevops.com/rpm-tutorial/)
 
 2026-12-09 01:11:12
 
@@ -1140,13 +1204,13 @@
 
 
 
-### [VMware-vCenter-曝出-9.8-分严重漏洞，网络攻击者可绕过认证](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351377&idx=3&sn=fc0f79cc0d8a6e29925a55dbd7a35ec0)
+### [微软官方-Python-Agent-框架遭供应链投毒，恶意包窃取云与-CI/CD-凭证](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351377&idx=2&sn=9ad6873c79faad64d01cd952f9cecae7)
 
 2026-11-20 19:39:00
 
 
 
-### [微软官方-Python-Agent-框架遭供应链投毒，恶意包窃取云与-CI/CD-凭证](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351377&idx=2&sn=9ad6873c79faad64d01cd952f9cecae7)
+### [VMware-vCenter-曝出-9.8-分严重漏洞，网络攻击者可绕过认证](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351377&idx=3&sn=fc0f79cc0d8a6e29925a55dbd7a35ec0)
 
 2026-11-20 19:39:00
 
@@ -1212,13 +1276,13 @@
 
 
 
-### [满足-CRA-合规要求能强化代码，并让公司更接近数字主权](https://www.infoq.com/podcasts/company-closer-digital-sovereignty/)
+### [关键任务型公用事业的受治理自主智能](https://www.infoq.com/articles/utility-governed-autonomous-intelligence-ai/)
 
 2026-11-16 19:00:00
 
 
 
-### [关键任务型公用事业的受治理自主智能](https://www.infoq.com/articles/utility-governed-autonomous-intelligence-ai/)
+### [满足-CRA-合规要求能强化代码，并让公司更接近数字主权](https://www.infoq.com/podcasts/company-closer-digital-sovereignty/)
 
 2026-11-16 19:00:00
 
@@ -1476,19 +1540,7 @@
 
 
 
-### [2026-周庆周：网络性能更新](https://blog.cloudflare.com/network-performance-birthday-week-2026/)
-
-2026-10-02 21:00:24
-
-
-
-### [受保护快速隧道：为您的下一个开发项目提供简单的无账户身份验证](https://blog.cloudflare.com/protected-quick-tunnels/)
-
-2026-10-02 21:00:24
-
-
-
-### [发布-Cloudflare-OHTTP-Gateway：扩展对-Cloudflare-隐私保护基础设施的访问](https://blog.cloudflare.com/announcing-cloudflare-ohttp-gateway/)
+### [推出-Cloudflare-Traces：贯穿整个平台追踪请求](https://blog.cloudflare.com/cloudflare-tracing/)
 
 2026-10-02 21:00:24
 
@@ -1500,7 +1552,19 @@
 
 
 
-### [推出-Cloudflare-Traces：贯穿整个平台追踪请求](https://blog.cloudflare.com/cloudflare-tracing/)
+### [发布-Cloudflare-OHTTP-Gateway：扩展对-Cloudflare-隐私保护基础设施的访问](https://blog.cloudflare.com/announcing-cloudflare-ohttp-gateway/)
+
+2026-10-02 21:00:24
+
+
+
+### [受保护快速隧道：为您的下一个开发项目提供简单的无账户身份验证](https://blog.cloudflare.com/protected-quick-tunnels/)
+
+2026-10-02 21:00:24
+
+
+
+### [2026-周庆周：网络性能更新](https://blog.cloudflare.com/network-performance-birthday-week-2026/)
 
 2026-10-02 21:00:24
 
@@ -1530,13 +1594,13 @@
 
 
 
-### [Workers-对现代加密算法的支持](https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support/)
+### [我们希望你在-Cloudflare-上构建下一代-Git-平台](https://blog.cloudflare.com/next-git-platform-on-cloudflare/)
 
 2026-10-01 21:01:30
 
 
 
-### [我们希望你在-Cloudflare-上构建下一代-Git-平台](https://blog.cloudflare.com/next-git-platform-on-cloudflare/)
+### [Workers-对现代加密算法的支持](https://blog.cloudflare.com/workers-ml-kem-ml-dsa-support/)
 
 2026-10-01 21:01:30
 
@@ -1578,13 +1642,7 @@
 
 
 
-### [为整个互联网构建证书颁发机构](https://blog.cloudflare.com/cloudflare-certificate-authority/)
-
-2026-09-29 21:00:44
-
-
-
-### [使用-Merkle-Tree-Certificates-构建后量子证书颁发机构](https://blog.cloudflare.com/pq-ca-with-mtcs/)
+### [通过-Cloudflare-Application-Profiles-实施正向安全](https://blog.cloudflare.com/application-profiles/)
 
 2026-09-29 21:00:44
 
@@ -1596,7 +1654,13 @@
 
 
 
-### [通过-Cloudflare-Application-Profiles-实施正向安全](https://blog.cloudflare.com/application-profiles/)
+### [使用-Merkle-Tree-Certificates-构建后量子证书颁发机构](https://blog.cloudflare.com/pq-ca-with-mtcs/)
+
+2026-09-29 21:00:44
+
+
+
+### [为整个互联网构建证书颁发机构](https://blog.cloudflare.com/cloudflare-certificate-authority/)
 
 2026-09-29 21:00:44
 
@@ -3012,13 +3076,13 @@
 
 
 
-### [在任意构建环境中注册域名：Cloudflare-Registrar-API-现已进入测试阶段](https://blog.cloudflare.com/registrar-api-beta/)
+### [为智能体时代重构-Workflows-控制平面](https://blog.cloudflare.com/workflows-v2/)
 
 2026-04-15 14:00:01
 
 
 
-### [为智能体时代重构-Workflows-控制平面](https://blog.cloudflare.com/workflows-v2/)
+### [在任意构建环境中注册域名：Cloudflare-Registrar-API-现已进入测试阶段](https://blog.cloudflare.com/registrar-api-beta/)
 
 2026-04-15 14:00:01
 
@@ -3300,13 +3364,13 @@
 
 
 
-### [深入了解-Gen-13：我们如何打造迄今为止最强大的服务器](https://blog.cloudflare.com/gen13-config/)
+### [发布-Cloudflare-第-13-代服务器：以缓存换核心，实现-2-倍边缘计算性能](https://blog.cloudflare.com/gen13-launch/)
 
 2026-03-23 13:00:00
 
 
 
-### [发布-Cloudflare-第-13-代服务器：以缓存换核心，实现-2-倍边缘计算性能](https://blog.cloudflare.com/gen13-launch/)
+### [深入了解-Gen-13：我们如何打造迄今为止最强大的服务器](https://blog.cloudflare.com/gen13-config/)
 
 2026-03-23 13:00:00
 
@@ -3450,7 +3514,7 @@
 
 
 
-### [Chat-SDK-现已推出适配器目录---Vercel](https://vercel.com/changelog/chat-sdk-adapter-directory)
+### [构建可提供行动见解的安全概览仪表板](https://blog.cloudflare.com/security-overview-dashboard/)
 
 2026-03-10 13:00:00
 
@@ -3462,7 +3526,7 @@
 
 
 
-### [构建可提供行动见解的安全概览仪表板](https://blog.cloudflare.com/security-overview-dashboard/)
+### [Chat-SDK-现已推出适配器目录---Vercel](https://vercel.com/changelog/chat-sdk-adapter-directory)
 
 2026-03-10 13:00:00
 
@@ -3486,7 +3550,7 @@
 
 
 
-### [组织高效的平台团队---Stack-Overflow](https://stackoverflow.blog/2026/03/09/organizing-productive-platform-teams/)
+### [主动防御：推出面向-API-的有状态漏洞扫描器](https://blog.cloudflare.com/vulnerability-scanner/)
 
 2026-03-09 14:00:00
 
@@ -3498,7 +3562,7 @@
 
 
 
-### [主动防御：推出面向-API-的有状态漏洞扫描器](https://blog.cloudflare.com/vulnerability-scanner/)
+### [组织高效的平台团队---Stack-Overflow](https://stackoverflow.blog/2026/03/09/organizing-productive-platform-teams/)
 
 2026-03-09 14:00:00
 
@@ -4020,13 +4084,13 @@
 
 
 
-### [vivo-Celeborn-PB-级-Shuffle-优化处理实践](https://mp.weixin.qq.com/s?__biz=MzI4NjY4MTU5Nw==&mid=2247505811&idx=1&sn=c3d890c51f032c02dd16b6d98c09faa3)
+### [Google-Cloud-展示-130，000-节点-GKE-集群：-Kubernetes-迈向超大规模](https://www.infoq.com/news/2025/12/gke-130000-node-cluster/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-12-10 12:00:00
 
 
 
-### [Google-Cloud-展示-130，000-节点-GKE-集群：-Kubernetes-迈向超大规模](https://www.infoq.com/news/2025/12/gke-130000-node-cluster/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [vivo-Celeborn-PB-级-Shuffle-优化处理实践](https://mp.weixin.qq.com/s?__biz=MzI4NjY4MTU5Nw==&mid=2247505811&idx=1&sn=c3d890c51f032c02dd16b6d98c09faa3)
 
 2025-12-10 12:00:00
 
@@ -4446,13 +4510,13 @@
 
 
 
-### [突破-Linux-网络协议栈的限制：Cloudflare-的软单播-IP-转发实践](https://blog.cloudflare.com/so-long-and-thanks-for-all-the-fish-how-to-escape-the-linux-networking-stack/)
+### [如何构建你自己的-VPN，或者---WARP-的历史](https://blog.cloudflare.com/how-to-build-your-own-vpn-or-the-history-of-warp/)
 
 2025-10-29 13:00:00
 
 
 
-### [如何构建你自己的-VPN，或者---WARP-的历史](https://blog.cloudflare.com/how-to-build-your-own-vpn-or-the-history-of-warp/)
+### [突破-Linux-网络协议栈的限制：Cloudflare-的软单播-IP-转发实践](https://blog.cloudflare.com/so-long-and-thanks-for-all-the-fish-how-to-escape-the-linux-networking-stack/)
 
 2025-10-29 13:00:00
 
@@ -4488,13 +4552,13 @@
 
 
 
-### [Cloudflare-速度测试的原理是什么？](https://blog.cloudflare.com/how-does-cloudflares-speed-test-really-work/)
+### [Cloudflare-大规模数据测量：来自实习生的洞察](https://blog.cloudflare.com/experience-of-data-at-scale/)
 
 2025-10-27 13:00:01
 
 
 
-### [Cloudflare-大规模数据测量：来自实习生的洞察](https://blog.cloudflare.com/experience-of-data-at-scale/)
+### [Cloudflare-速度测试的原理是什么？](https://blog.cloudflare.com/how-does-cloudflares-speed-test-really-work/)
 
 2025-10-27 13:00:01
 
@@ -4530,13 +4594,13 @@
 
 
 
-### [InfoQ-云和-DevOps-趋势报告-2025](https://www.infoq.com/podcasts/cloud-devops-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [InfoQ-云和-DevOps-趋势报告---2025](https://www.infoq.com/articles/cloud-devops-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-10-22 11:00:00
 
 
 
-### [InfoQ-云和-DevOps-趋势报告---2025](https://www.infoq.com/articles/cloud-devops-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [InfoQ-云和-DevOps-趋势报告-2025](https://www.infoq.com/podcasts/cloud-devops-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-10-22 11:00:00
 
@@ -4692,13 +4756,13 @@
 
 
 
-### [消除冷启动-2：分片与征服](https://blog.cloudflare.com/eliminating-cold-starts-2-shard-and-conquer/)
+### [Cloudflare-雷达推出新的区域互联网流量和证书透明度分析功能](https://blog.cloudflare.com/new-regional-internet-traffic-and-certificate-transparency-insights-on-radar/)
 
 2025-09-26 14:00:01
 
 
 
-### [Cloudflare-雷达推出新的区域互联网流量和证书透明度分析功能](https://blog.cloudflare.com/new-regional-internet-traffic-and-certificate-transparency-insights-on-radar/)
+### [消除冷启动-2：分片与征服](https://blog.cloudflare.com/eliminating-cold-starts-2-shard-and-conquer/)
 
 2025-09-26 14:00:01
 
@@ -4710,13 +4774,13 @@
 
 
 
-### [Cloudflare-邮件服务私测版发布](https://blog.cloudflare.com/email-service/)
+### [Cloudflare-开发者平台全面升级：更快、更强、更易用！](https://blog.cloudflare.com/cloudflare-developer-platform-keeps-getting-better-faster-and-more-powerful/)
 
 2025-09-25 14:00:00
 
 
 
-### [Cloudflare-开发者平台全面升级：更快、更强、更易用！](https://blog.cloudflare.com/cloudflare-developer-platform-keeps-getting-better-faster-and-more-powerful/)
+### [Cloudflare-邮件服务私测版发布](https://blog.cloudflare.com/email-service/)
 
 2025-09-25 14:00:00
 
@@ -4824,13 +4888,13 @@
 
 
 
-### [容器优化计算助力-Autopilot-实现自动伸缩](https://cloud.google.com/blog/products/containers-kubernetes/container-optimized-compute-delivers-autoscaling-for-autopilot/)
+### [Storage-Insights-数据集优化存储占用](https://cloud.google.com/blog/products/storage-data-transfer/storage-insights-datasets-optimizes-storage-footprint/)
 
 2025-08-28 00:00:00
 
 
 
-### [Storage-Insights-数据集优化存储占用](https://cloud.google.com/blog/products/storage-data-transfer/storage-insights-datasets-optimizes-storage-footprint/)
+### [容器优化计算助力-Autopilot-实现自动伸缩](https://cloud.google.com/blog/products/containers-kubernetes/container-optimized-compute-delivers-autoscaling-for-autopilot/)
 
 2025-08-28 00:00:00
 
@@ -4878,25 +4942,25 @@
 
 
 
-### [平台工程指南](https://cloud.google.com/blog/products/application-modernization/a-guide-to-platform-engineering/)
-
-2025-08-13 00:00:00
-
-
-
 ### [理解-Yahoo-Mail-的多租户-GKE-平台设计](https://cloud.google.com/blog/products/containers-kubernetes/understanding-yahoo-mails-multi-tenant-gke-platform-design/)
 
 2025-08-13 00:00:00
 
 
 
-### [持续部署和结对编程助力精益软件交付，无需-Jira](https://www.infoq.com/podcasts/lean-software-delivery-without-jira/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [平台工程指南](https://cloud.google.com/blog/products/application-modernization/a-guide-to-platform-engineering/)
+
+2025-08-13 00:00:00
+
+
+
+### [沙箱即服务：构建自动化-AWS-沙箱平台](https://www.infoq.com/articles/aws-sandbox-as-a-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-08-11 11:00:00
 
 
 
-### [沙箱即服务：构建自动化-AWS-沙箱平台](https://www.infoq.com/articles/aws-sandbox-as-a-service/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [持续部署和结对编程助力精益软件交付，无需-Jira](https://www.infoq.com/podcasts/lean-software-delivery-without-jira/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-08-11 11:00:00
 
@@ -5148,13 +5212,13 @@
 
 
 
-### [Spanner-荣获-2025-年-ACM-SIGMOD-系统奖](https://cloud.google.com/blog/products/databases/spanner-wins-the-2025-acm-sigmod-systems-award/)
+### [优化资源分配的-GKE-功能](https://cloud.google.com/blog/products/containers-kubernetes/gke-features-to-optimize-resource-allocation/)
 
 2025-06-17 00:00:00
 
 
 
-### [优化资源分配的-GKE-功能](https://cloud.google.com/blog/products/containers-kubernetes/gke-features-to-optimize-resource-allocation/)
+### [Spanner-荣获-2025-年-ACM-SIGMOD-系统奖](https://cloud.google.com/blog/products/databases/spanner-wins-the-2025-acm-sigmod-systems-award/)
 
 2025-06-17 00:00:00
 
@@ -5226,13 +5290,13 @@
 
 
 
-### [AWS-Lambda-推出-CloudWatch-Logs-分级定价，扩展日志目标选项](https://www.infoq.com/news/2025/05/lambda-cloudwatch-logs-tiered/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [亚马逊将开始对-AWS-Lambda-初始化阶段收费](https://www.infoq.com/news/2025/05/aws-lambda-init-phase/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-05-17 00:00:00
 
 
 
-### [亚马逊将开始对-AWS-Lambda-初始化阶段收费](https://www.infoq.com/news/2025/05/aws-lambda-init-phase/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [AWS-Lambda-推出-CloudWatch-Logs-分级定价，扩展日志目标选项](https://www.infoq.com/news/2025/05/lambda-cloudwatch-logs-tiered/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-05-17 00:00:00
 
@@ -5280,13 +5344,13 @@
 
 
 
-### [Cloud-WAN：高级层级与验证对等互联提供商](https://cloud.google.com/blog/products/networking/premium-tier-and-verified-peering-providers-enable-cloud-wan/)
+### [Kubernetes-1.33-“Octarine”-发布：原生边车（Sidecar）和原地-Pod-资源调整](https://www.infoq.com/news/2025/04/kubernetes-octarine-release/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-04-30 00:00:00
 
 
 
-### [Kubernetes-1.33-“Octarine”-发布：原生边车（Sidecar）和原地-Pod-资源调整](https://www.infoq.com/news/2025/04/kubernetes-octarine-release/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Cloud-WAN：高级层级与验证对等互联提供商](https://cloud.google.com/blog/products/networking/premium-tier-and-verified-peering-providers-enable-cloud-wan/)
 
 2025-04-30 00:00:00
 
@@ -5298,13 +5362,13 @@
 
 
 
-### [工程生产力的拐点：以提升生产力和实现卓越运营为目标](https://www.infoq.com/news/2025/04/improve-productivity-excellence/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Capital-One-无服务器优先实践之路：经验教训与最佳实践](https://www.infoq.com/presentations/serverless-best-practices/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-04-24 00:00:00
 
 
 
-### [Capital-One-无服务器优先实践之路：经验教训与最佳实践](https://www.infoq.com/presentations/serverless-best-practices/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [工程生产力的拐点：以提升生产力和实现卓越运营为目标](https://www.infoq.com/news/2025/04/improve-productivity-excellence/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-04-24 00:00:00
 
@@ -5412,13 +5476,13 @@
 
 
 
-### [利用人工智能迷宫对抗恶意爬虫](https://blog.cloudflare.com/ai-labyrinth/)
+### [高精度启发式规则提升机器人管理能力](https://blog.cloudflare.com/bots-heuristics/)
 
 2025-03-19 13:00:00
 
 
 
-### [高精度启发式规则提升机器人管理能力](https://blog.cloudflare.com/bots-heuristics/)
+### [利用人工智能迷宫对抗恶意爬虫](https://blog.cloudflare.com/ai-labyrinth/)
 
 2025-03-19 13:00:00
 
@@ -5478,13 +5542,13 @@
 
 
 
-### [Flux-v2.5-发布：通过-CEL-集成和-GitHub-应用认证扩展-GitOps-功能](https://www.infoq.com/news/2025/03/flux-gitops-release/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [AWS-推出-CDK-资源回收功能](https://www.infoq.com/news/2025/03/aws-cdk-garbage-collection/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-03 00:00:00
 
 
 
-### [AWS-推出-CDK-资源回收功能](https://www.infoq.com/news/2025/03/aws-cdk-garbage-collection/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Flux-v2.5-发布：通过-CEL-集成和-GitHub-应用认证扩展-GitOps-功能](https://www.infoq.com/news/2025/03/flux-gitops-release/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-03 00:00:00
 

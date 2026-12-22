@@ -1,0 +1,62 @@
+{
+  "id": "RAW_29fe524ea8",
+  "title": "个人智能体真能管事了：用了三天灵光 2.0，我把盯新闻、盯货、翻账单都交给了它",
+  "url": "https://developer.aliyun.com/article/1775504",
+  "date": "2026-12-22 02:12:14",
+  "author": "阿里云开发者社区",
+  "siteName": "阿里云开发者社区",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"readability-page-1\">\n   <p><b>简介：</b> <span>作者分享使用蚂蚁灵光2.0个人智能体三天的体验：通过“帮我管”功能创建长期任务，让智能体自动盯AI新闻并整理选题写入飞书、监控iPhone Duo库存并在到货时推送、以及翻查账单。文章重点描述了资讯值守任务如何帮助作者第一时间捕捉Kimi K3.1 Pro发布消息，体现了个人智能体从聊天工具向主动事务管理工具的转变。</span></p>\n   <div>\n    <div>\n     <p>做自媒体这几年，我每天花在“盯新闻”上的时间不少。</p>\n     <p>10 月 27 日，蚂蚁发布了灵光 2.0。官方的说法是，灵光从“能聊会做”升级到“记得住、盯得住、办得了”，它就是现在流行的那种个人智能体。</p>\n     <p>我提前用了三天，交给它三件事，最直观的感受是：它真能替你管事了。</p>\n     <p>比如盯新闻这件事。交给灵光以后，它真把抓新闻的流程跑通了，有重要消息就推给我，晚上还把一天的选题整理好，写进我的飞书文档。</p>\n     <p>以前没人帮我盯的时候，我要花大量时间在各种官方公众号、科技媒体，还有社交媒体上收集这些信息。</p>\n     <p>说实话，就是花的时间特别多，而且肯定是会漏掉很多的，非常不及时。现在是它及时推给我。我从一个要主动去找信息的人，变成了信息来找我的人，这个转变是非常大的。</p>\n     <h2 id=\"anchor1\">每件事，都有一个自己的页面</h2>\n     <p>灵光 2.0 底部多了一个“帮我管”。在对话里交代一件需要长期跟进的事，它确认完规则，就会把这件事建成一个任务，放到这里。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_473dbb686f5f4da298ba3af252802a6e.png?x-oss-process=image/resize,w_1400/format,webp\" alt=\"01-N-02-帮我管-三个任务.png\" fetchpriority=\"high\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_473dbb686f5f4da298ba3af252802a6e.png\"></p>\n     <p>▲ 图：帮我管里的三个任务</p>\n     <p>你退出对话，任务照样在跑。到了该推的时候，它把消息推到手机上。</p>\n     <p>我用过其他几个知名的类似产品，它们也能完成任务，但基本都是在聊天框里把内容吐给我。像这样有个专门的输出页面，而且做得比较美观的，灵光还是第一个。</p>\n     <p>页面最上面是它刚发现的最新动向，往下是它在盯什么、怎么盯、什么时候推，再往下是这几天的每一次记录。我点开看一眼，就知道这件事到哪一步了。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_838cebfd1a19410aba4615672ab14ddd.gif\" alt=\"02-H2-资讯值守-任务页.gif\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_838cebfd1a19410aba4615672ab14ddd.gif\"></p>\n     <p>▲ 图：资讯值守的任务页</p>\n     <h2 id=\"anchor2\">第一件事：替我盯 AI 新闻</h2>\n     <p>我给了它 10 个常看的科技媒体信息源，再加上微博热搜，让它每天早、中、晚各推一份简报。大公司发新模型、AI 话题冲上热搜，要立即推。每条写清来源和原文时间，再给一句选题判断。每天晚上，把当天的选题写进我飞书里的选题库。</p>\n     <p>发出去以后，它自己排好了巡检时间，把信息源挨个读了一遍，几分钟后就给了我第一份简报。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_4edd14d89bff4ab78f62a5eb897d4fbd.gif\" alt=\"03-G1-资讯值守-建任务.gif\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_4edd14d89bff4ab78f62a5eb897d4fbd.gif\"></p>\n     <p>▲ 图：建一个资讯值守任务</p>\n     <p>接下来这几天，它基本没让我操心。早中晚三份简报按时到，热搜上冒出新的 AI 话题，它也会单独推给我。</p>\n     <p>印象最深的是这两天 Kimi K3.1 发布那条。</p>\n     <p>那天网上消息很多，都说 K3.1 Pro 当天可能会发。我等了很久，一直等到很晚还没发，也就不想等了，去睡觉了。</p>\n     <p>23 号晚上的简报里，灵光其实已经抓到一条“Kimi K3.1 疑似泄露”，标的是“暂不写，等官方口径”。24 号凌晨月之暗面正式发布了 K3.1 Pro，两点左右它就推给了我。</p>\n     <p>那个时段本来是静音的，我当初定规则时留了个例外，官方发新模型照推。那天关于 K3.1 Pro 的公众号文章，全网除了官方，我发得可能是最早的。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_021f6994eecd456e9ba59b479c3af431.png?x-oss-process=image/resize,w_1400/format,webp\" alt=\"04-N-05-资讯值守-凌晨Kimi推送详情.png\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_021f6994eecd456e9ba59b479c3af431.png\"></p>\n     <p>▲ 图：凌晨推来的 Kimi 消息</p>\n     <p>推送里有发生了什么、为什么重要、来源和原文时间，最后还有一句选题判断，跟我要的格式一样。</p>\n     <p>每天晚上，它会把当天的选题追加进飞书里的《AI 选题库》。三天下来，表里已经攒了三十多条。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_436130c5286d45ab9fe63562ecd271cc.png?x-oss-process=image/resize,w_1400/format,webp\" alt=\"05-N-41-飞书选题库-31行.png\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_436130c5286d45ab9fe63562ecd271cc.png\"></p>\n     <p>▲ 图：飞书里的《AI 选题库》</p>\n     <p>这个值守任务我会一直用下去。它很实时，而且会先帮我做一遍筛选。</p>\n     <h2 id=\"anchor3\">第二件事：盯一台 iPhone Duo</h2>\n     <p>iPhone Duo 是现在最火的手机，10 月 23 日正式开售，到处缺货。我倒是真的想试试，想买，而且我确实也有换手机的想法。</p>\n     <p>所以我让灵光帮我盯星光白 1TB。苹果官网和京东自营一有货，或者交付时间提前了，就马上推给我，附上购买链接，下单我自己来。每天中午再给我一份汇总。它只管盯和提醒，不登录我的账号，也不替我下单。</p>\n     <p>它现在每小时去看一次。任务页最上面就两个数，一个是苹果官网的预计发货日，一个是京东现在能不能买。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_b6709f821a4047eab90ad9c024e66f21.png?x-oss-process=image/resize,w_1400/format,webp\" alt=\"06-N-10-iPhoneDuo-任务页首屏.png\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_b6709f821a4047eab90ad9c024e66f21.png\"></p>\n     <p>▲ 图：iPhone Duo 任务页</p>\n     <p>让我觉得它不只是在机械刷新的，是 24 号下午那次。</p>\n     <p>京东页面上的库存状态悄悄从“无货”变成了“有货”，购买按钮却还是灰的。灵光注意到了这个变化，判断是 30 号开抢前在备货。然后它主动来问我，要不要从 29 号晚上 11 点开始，改成每 15 分钟查一次，把开抢前后盯住。</p>\n     <p>我点了确认，它当场就把开抢前后的安排排好了。它还发现原来的每小时任务 30 号下午就到期，又补了一段，一直盯到 31 号早上，中间不留空档。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_f8e3dfe0997a406e91e6b886ad21a7d6.gif\" alt=\"07-H3-iPhoneDuo-确认加密盯货.gif\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_f8e3dfe0997a406e91e6b886ad21a7d6.gif\"></p>\n     <p>▲ 图：确认加密盯货</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_23799a5f7a5e46c18e95465f16d09159.png?x-oss-process=image/resize,w_1400/format,webp\" alt=\"08-N-20-iPhoneDuo-加密已建好.png\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_23799a5f7a5e46c18e95465f16d09159.png\"></p>\n     <p>▲ 图：加密盯货已建好</p>\n     <p>这件事我就更加震惊了。感觉真的就像请了一个助理，或者是有一个商家一直在帮我看着，有货的话随时告诉我。就好像回到现实里，你跟店家说，有货了及时告诉我。</p>\n     <p>我觉得这个感觉就特别好。我们平时很少有这种主动式的服务，一下子让人觉得又到了一个新的时代。</p>\n     <h2 id=\"anchor4\">第三件事：翻翻支付宝账单</h2>\n     <p>这次灵光 2.0 在侧边栏加了一个“我的服务”，支付宝、邮箱、日历这些都在里面，点一下就能关联。我关联了支付宝。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_a5807dfccc944860906c4f1304420666.png?x-oss-process=image/resize,w_1400/format,webp\" alt=\"09-N-50-我的服务-支付宝已关联.png\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_a5807dfccc944860906c4f1304420666.png\"></p>\n     <p>▲ 图：关联支付宝</p>\n     <p>然后我让它把所有自动续费的会员和订阅都列出来，看看哪些可以停，给个建议。以后每次扣费前三天提醒我，每周日晚上再给我一份消费小结。</p>\n     <p>它把 7 月以来的自动扣款翻了一遍，整理出 3 项订阅，每月一共 146 元。电费燃气代缴、ETC 这类按次扣的，它没算进订阅，也没给我设提醒。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_638d380f3b8549189cdc466b0f29b49e.png?x-oss-process=image/resize,w_1400/format,webp\" alt=\"10-N-70-支付宝-任务页首屏.png\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_638d380f3b8549189cdc466b0f29b49e.png\"></p>\n     <p>▲ 图：支付宝订阅任务页</p>\n     <p>其中有一笔 59 元的 App Store 订阅，它提醒我去查一下是什么。这笔我是真不知道是什么，只好去手机上查。一查是剪映，10 月 14 号我就已经停了。</p>\n     <p>我回了它一句“59 元那笔是剪映，已经停了”。它撤掉了这笔的扣费提醒，又给自己记了一笔，11 月 16 日再看一眼账单，确认确实没再扣。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_69c0f2b557be4d44a274fee5f8fb6801.gif\" alt=\"11-H4-支付宝-剪映已停.gif\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_69c0f2b557be4d44a274fee5f8fb6801.gif\"></p>\n     <p>▲ 图：告诉它剪映已停</p>\n     <p>任务页也跟着变了，剩 2 项订阅，每月 87 元。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_9ac1efb6791f40febcc07aade7092e0e.png?x-oss-process=image/resize,w_1400/format,webp\" alt=\"12-N-73-支付宝-任务页更新后.png\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_9ac1efb6791f40febcc07aade7092e0e.png\"></p>\n     <p>▲ 图：更新后的任务页</p>\n     <p>支付宝这件事就更有趣了。说实话，我经常会遇到莫名其妙被扣一笔费，搞得自己也很懵，甚至挺郁闷的。</p>\n     <p>特别是那些按年自动续费的，我碰上过不止一次，真的很恼火。我明明不想续了，结果一大笔钱就这么自动扣走了。</p>\n     <p>那么有了它之后呢，这样的事情应该再也不会再发生了～</p>\n     <h2 id=\"anchor5\">授权交出去，主动权还在自己手里</h2>\n     <p>让 AI 一直替你办事，就要把不少授权交给它。账单、日程、各种账号，交出去之前，谁都会犹豫。</p>\n     <p>灵光 2.0 接入了蚂蚁的 APASS。这是一套给智能体用的统一账号和安全管理基础设施，覆盖跨智能体、跨设备、跨应用的场景。它把授权密钥和智能体分开保管，智能体不直接接触密钥也能办事。授权给了哪些服务，你随时可以查看、调整或撤销。</p>\n     <p>“我的服务”页面里也写了这几条：账密凭证安全隔离，智能体无法接触；执行范围由你定，敏感操作本人确认；授权随时调整或撤销；跨服务执行可追溯。</p>\n     <p><img src=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_b79acb91980047aeaaee8ea4827748eb.png?x-oss-process=image/resize,w_1400/format,webp\" alt=\"13-N-51-APASS安全连接.png\" loading=\"lazy\" data-url=\"https://ucc.alicdn.com/pic/developer-ecology/4jd443hlotcao_b79acb91980047aeaaee8ea4827748eb.png\"></p>\n     <p>▲ 图：APASS 安全连接</p>\n     <h2 id=\"anchor6\">它还能管什么</h2>\n     <p>我交出去的三件事，只是一部分。</p>\n     <p>“帮我管”页面底下，灵光自己也给了不少灵感，比如想看的演唱会有消息就提醒，旅行从准备一直管到回家，车该保养了到点叫你。官方还提到，机票订完之后它可以继续盯价格；家长顾不上看的钉钉班级群，它也能帮忙整理老师的通知和待办。</p>\n     <p>这些事单次都不难，难的是一直记着、持续跟进。</p>\n     <h2 id=\"anchor7\">个人智能体，大家都在做</h2>\n     <p>个人智能体这个东西，其实大家已经知道了，最近这样的产品很多，国内也推出了不少类似产品。</p>\n     <p>9 月，Meta 在美国推出了个人智能体 Muse，关掉 App 它还会继续干活。同月，OpenAI 发布了常驻后台的智能体 Dots。硅谷创业公司 Instinct 刚完成 10 亿美元融资，估值 100 亿美元。</p>\n     <p>灵光 2.0 是国内大厂在这个方向上率先落地的产品。它的优势在生态：背后有支付宝的消费和生活服务，又接上了钉钉、飞书、米家这些国内用户天天在用的工具。</p>\n     <p>我玩过很多的这种个人智能体，坦率说如果没有跟一个很好的既有生态打通，很快会让人不知道它能干啥。所以，像灵光这样拥有蚂蚁和支付宝非常全面的生态的产品，我觉得想象空间非常的大。</p>\n     <h2 id=\"anchor8\">写在最后</h2>\n     <p>用了三天，我的直观感受是：灵光 2.0 真的能管事了。</p>\n     <p>AI 回答问题的能力，大家已经比得差不多了。接下来拼的，是它能不能记住你要什么，在你不看着的时候把事情接着办下去，到了该你拍板的时候再来找你。</p>\n     <p>我把盯新闻、盯货、翻账单都交了出去，接下来还打算再交几件。</p>\n     <p>你最想交给 AI 一直盯着的，是哪件事？</p>\n    </div>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "作者分享使用蚂蚁灵光 2.0 个人智能体三天的体验，验证了其在盯 AI 新闻、监控 iPhone 库存、翻查账单等长期任务上的主动事务管理能力，体现了个人智能体从聊天工具向主动管事工具的转变。",
+  "oneSentenceSummary": "作者分享使用蚂蚁灵光 2.0 个人智能体三天的体验，验证了其在盯 AI 新闻、监控 iPhone 库存、翻查账单等长期任务上的主动事务管理能力，体现了个人智能体从聊天工具向主动管事工具的转变。",
+  "summary": "本文作者在蚂蚁灵光 2.0 发布后三天内，尝试将三件日常事务交由 AI 个人智能体处理：盯 AI 新闻并整理选题写入飞书、监控 iPhone Duo 库存并在到货时推送、翻查支付宝账单并管理订阅。文章详细描述了资讯值守任务如何帮助作者第一时间捕捉 Kimi K3.1 Pro 发布消息，展示了个人智能体的实时推送、筛选与整理能力。iPhone Duo 盯货任务中，灵光主动发现库存变化并优化查询频率；账单翻查任务中，AI 成功识别并提醒停用不再使用的订阅。作者还探讨了灵光 2.0 的安全授权机制（APASS）以及其生态优势，指出个人智能体从「能聊会做」升级为「记得住、盯得住、办得了」的重要意义。",
+  "mainPoints": [
+    {
+      "point": "灵光 2.0 通过'帮我管'功能实现长期任务的持续跟进，支持信息值守、盯货、账单等场景",
+      "explanation": "作者将三件事交给 AI 后，任务页面自动运行，及时推送新闻、库存变化和账单异常，形成从被动获取到主动推送的体验转变。"
+    },
+    {
+      "point": "资讯值守任务成功捕捉 Kimi K3.1 Pro 的早期发布消息，提升信息获取的时效性",
+      "explanation": "灵光在官方发布前已抓到泄露消息，并在发布后及时推送，作者获得了最早的消息，证明了 AI 在信息筛选和时效捕捉方面的能力。"
+    },
+    {
+      "point": "盯货任务中，AI 主动发现库存变化并优化查询频率，展现出自主决策能力",
+      "explanation": "当京东库存从'无货'变为'有货'时，灵光判断为抢购前的备货，并主动建议调整查询频率，最终成功提前捕捉到库存到货。"
+    },
+    {
+      "point": "账单翻查任务帮助作者识别并停用不再使用的订阅，实现消费成本优化",
+      "explanation": "AI 翻阅 7 月至今的账单，识别出 3 项月费订阅 146 元，发现其中 59 元的 App Store 订阅（剪映）已停，及时撤销提醒，避免不必要的扣费。"
+    },
+    {
+      "point": "灵光 2.0 采用 APASS 统一账号安全管理，实现授权安全隔离与可控执行范围",
+      "explanation": "通过蚂蚁的 APASS 体系，授权密钥与智能体分离，用户可随时查看、调整或撤销授权，确保敏感操作需本人确认，提升了 AI 交互的安全可靠性。"
+    }
+  ],
+  "keyQuotes": [
+    "灵光从'能聊会做'升级到'记得住、盯得住、办得了'",
+    "它真把抓新闻的流程跑通了，有重要消息就推给我",
+    "Kimi K3.1 Pro 的公众号文章，全网除了官方，我发得可能是最早的",
+    "京东页面上的库存状态悄悄从'无货'变成了'有货'",
+    "它把 7 月以来的自动扣款翻了一遍，整理出 3 项订阅，每月一共 146 元"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI Agent",
+    "AI产品动态",
+    "开发者工具",
+    "科技新闻"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 13,
+  "score": 85,
+  "wordCount": 3168,
+  "domain": "developer.aliyun.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_e7646970cc",
+  "sourceName": "阿里云开发者社区",
+  "resourceType": "ARTICLE",
+  "language": "zh_CN",
+  "publishTimeStamp": 1797876734714,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-22 02:12:14"
+}

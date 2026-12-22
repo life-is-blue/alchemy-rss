@@ -1,0 +1,52 @@
+{
+  "id": "RAW_283a78c8d3",
+  "title": "Storybook 发布 11 版：推出智能体技能、CSF 4 工厂 API 和无头 CLI",
+  "url": "https://www.infoq.com/news/2026/12/storybook-11-agent-skills/",
+  "date": "2026-12-21 23:39:00",
+  "author": "Daniel Curtis",
+  "siteName": "InfoQ",
+  "content": "<html>\n <head></head>\n <body>\n  <div>\n   <p>Chromatic, the maintainers of the open-source UI component workshop <a href=\"https://storybook.js.org\">Storybook</a>, have released <a href=\"https://storybook.js.org/blog/storybook-11/\">Storybook 11</a>, positioning the release as \"the shared UI workshop for humans and agents\" and shifting the project's focus toward supporting AI coding agents as first-class users of the tool.</p>\n   <p>Storybook 11 introduces four official workflow skills for coding agents (<code>component-docs</code>, <code>write-stories</code>, <code>test-stories</code> and <code>ui-review</code>), a new headless CLI exposed through the <code>storybook tools</code> command, type-safe stories via a stable CSF 4 factories API, and agent-ready docgen across React, Vue, Angular, Web Components and Svelte. Official plugins ship for Claude Code and Codex, with the skills also installable from <a href=\"https://skills.sh\">skills.sh</a>.</p>\n   <p>Developers do not need to start Storybook in advance to use the skills, which the team says suits parallel git-worktree workflows where several agents operate at once. Some operations still need a server, <a href=\"https://storybook.js.org/docs/11/ai/skills/ui-review\">UI review</a> requires a running Storybook dev server, which the agent can start. Story testing requires the Vitest addon and Vite, while accessibility checks also require the accessibility addon.</p>\n   <p>The MCP server introduced in Storybook 10 remains supported, though <a href=\"https://storybook.js.org/blog/storybook-11/\">the release post</a> recommends skills for most local setups. In a vendor benchmark cited in the announcement, 650 runs using Opus 5 against an application with a design system reported up to 41% faster task completion, up to 31% fewer tokens, and up to 16% leaner code when agents used the skills, as well as roughly half as many mistakes reusing existing components. These are the team's own benchmark results and may not generalise to other projects.</p>\n   <p>Writing on <a href=\"https://ai-dailynews.com/ai-tools/storybook-11-beta\">AI Daily News</a>, one analysis cautioned that \"better context doesn't magically make generated UI correct. Requirements can be ambiguous.\"</p>\n   <p>Elsewhere on <a href=\"https://alternativeto.net/news/2026/12/storybook-11-puts-ai-coding-agents-front-and-center-with-its-new-agent-experience-/\">AlternativeTo</a>, Paul noted that the release's \"headline bet is clear: the popular open-source tool for building and testing UI components is now built for AI coding agents as much as for humans.\"</p>\n   <p>CSF 4, promoted from Preview to stable, replaces the type assertions of CSF 3 with a factory API that addons can extend with typed parameters such as accessibility rules.</p>\n   <p>React's docgen moves from <code>react-docgen</code> to <code>react-component-meta</code>, Vue adopts <code>vue-component-meta</code>, and Angular gains a new <code>@storybook/angular-vite</code> package built with the Analog.js maintainers and the Angular Core team. Svelte is promoted to a core framework with Svelte 5 and SvelteKit 3 support, and Astro gains community support through <a href=\"https://storybook.js.org/blog/storybook-11/\">Storybook Astro</a>.</p>\n   <p>Projects on Storybook 10 can upgrade with <code>npx storybook@latest upgrade</code>, which runs automigrations and flags manual changes, followed by <code>npx storybook automigrate csf-factories</code> to adopt the new API incrementally. The <a href=\"https://storybook.js.org/docs/11/releases/migration-guide\">official migration guide</a> notes that <code>@storybook/test-runner</code> is incompatible with Storybook 11, and projects must move to <code>@storybook/addon-vitest</code> using the <a href=\"https://storybook.js.org/docs/writing-tests/integrations/vitest-addon/migration-guide\">dedicated migration guide</a>.</p>\n   <p>The legacy <code>argTypeTargetsV7</code> and <code>disallowImplicitActionsInRenderV8</code> flags have been removed from the main configuration, and a <a href=\"https://www.pkgpulse.com/guides/storybook-10-to-11-migration\">pkgpulse migration write-up</a> notes some addon parameters have shifted, with <code>parameters.componentSubtitle</code> moving to <code>parameters.docs.subtitle</code>.</p>\n   <p>Storybook is an open-source UI component workshop maintained by Chromatic and its community. It helps developers build, document and test components in isolation across frameworks including React, Vue, Angular, Svelte and Web Components, with an ecosystem of addons and integrations for tasks such as accessibility and visual testing.</p>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Storybook 11 推出 AI 编程智能体技能、CSF 4 工厂 API 和无头 CLI，支持智能体并行工作流，同时保持与现有框架的兼容性。",
+  "oneSentenceSummary": "Storybook 11 推出 AI 编程智能体技能、CSF 4 工厂 API 和无头 CLI，支持智能体并行工作流，同时保持与现有框架的兼容性。",
+  "summary": "Chromatic 发布的 Storybook 11 将自身定位为供人类和 AI 编程智能体共用的 UI 工作坊。该版本为编程智能体推出 4 项官方工作流技能：component-docs、write-stories、test-stories 和 ui-review。新的无头 CLI 可通过 storybook tools 命令使用，让智能体无需启动服务器即可执行任务。稳定的 CSF 4 工厂 API 支持类型安全的 stories；面向智能体的 docgen 则覆盖 React、Vue、Angular、Web Components 和 Svelte。该版本还为 Claude Code 和 Codex 提供官方插件，技能可从 skills.sh 安装。它支持多个智能体同时运行的并行 git worktree 工作流。部分操作仍需要服务器，例如 UI review，以及需要 Vitest addon 和 Vite 的 story 测试。Storybook 10 的 MCP 服务器仍受支持。基准测试结果显示，智能体使用这些技能时，任务完成速度最高可提升 41%，代码精简度最高可提升 16%。CSF 4 以工厂 API 取代类型断言，并允许 addons 扩展该 API。React 的 docgen 改用 react-component-meta，Vue 采用 vue-component-meta，Angular 新增了一个 package，Svelte 则升级为核心框架支持，Astro 获得社区支持。项目可使用 npx storybook@latest upgrade 和 npx storybook automigrate csf-factories 自动迁移升级。旧版 argTypeTargetsV7 和 disallowImplicitActionsInRenderV8 标志已移除，部分 addon 参数也有所调整。",
+  "mainPoints": [
+    {
+      "point": "Storybook 11 为 AI 编程智能体工作流推出 4 项官方技能（component-docs、write-stories、test-stories 和 ui-review），并提供无头 CLI",
+      "explanation": "这些技能支持多个智能体同时运行的并行 git worktree 工作流，无需启动 Storybook 实例；不过，UI review 等部分操作仍需要服务器。"
+    },
+    {
+      "point": "CSF 4 工厂 API 支持类型安全的 stories，并为 addons 提供稳定的扩展机制",
+      "explanation": "该 API 取代了 CSF 3 中的类型断言，并允许 addons 扩展带类型的参数，例如无障碍规则；同时，它还支持多个框架使用面向智能体的 docgen。"
+    },
+    {
+      "point": "该版本为 Claude Code 和 Codex 提供官方插件，相关技能可从 skills.sh 获取",
+      "explanation": "这项集成为主流 AI 编程智能体提供了一流支持。基准测试结果显示，智能体使用这些技能时，任务完成速度最高可提升 41%，token 数最高可减少 31%。"
+    }
+  ],
+  "keyQuotes": [
+    "Storybook 11 将这一版本定位为「供人类和智能体共用的 UI 工作坊」",
+    "开发者无需提前启动 Storybook 即可使用这些技能；团队表示，这种方式适合并行 git worktree 工作流，让多个智能体能够同时运行",
+    "公告引用的一项供应商基准测试中，使用 Opus 5 对搭载设计系统的应用进行 650 次运行；结果显示，智能体使用这些技能时，任务完成速度最高提升 41%，token 数最高减少 31%，代码精简度最高提升 16%"
+  ],
+  "tags": [
+    "编程与工程",
+    "开发者工具",
+    "编程语言",
+    "系统设计",
+    "测试与质量"
+  ],
+  "topicTag": "other",
+  "readTime": 3,
+  "score": 86,
+  "wordCount": 513,
+  "domain": "infoq.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_f152e8",
+  "sourceName": "InfoQ",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797867540000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-21 23:39:00"
+}

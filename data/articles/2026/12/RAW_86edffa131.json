@@ -1,0 +1,58 @@
+{
+  "id": "RAW_86edffa131",
+  "title": "DCEVM：更改类，保持进程运行 - JetBrains 博客",
+  "url": "https://blog.jetbrains.com/idea/2026/12/dcevm-change-the-class-keep-the-process/",
+  "date": "2026-12-21 23:29:30",
+  "author": "Igor Kulakov",
+  "siteName": "The IntelliJ IDEA Blog",
+  "content": "<html>\n <head></head>\n <body>\n  <div>\n   <p>In a previous article about <a href=\"https://blog.jetbrains.com/idea/2026/12/your-agent-s-agent/\">IntelliJ IDEA’s debug agent</a>, we looked at how it bakes the logpoints into the executable code to make them fast and spare you and your agent long compilations and deployments.</p>\n   <p>However, this leaves a broader question: How much of the code can change while the application keeps running? Those of you who have used HotSwap know that this is possible, and what its limitations are. In this article, we’ll quickly recap the basics and look at the Dynamic Code Evolution Virtual Machine (DCEVM), the technology behind extended HotSwap in <a href=\"https://blog.jetbrains.com/idea/2024/05/java-runtimes-insights-from-the-spring-boot-point-of-view/\">JetBrains Runtime (JBR)</a>.</p>\n   <h2><strong>From an edit to a running JVM</strong></h2>\n   <p>When people mention HotSwap, they usually refer to the ideal scenario. You fix a method and reload the class in the debugger. The next request runs the new code without another application startup. Under the hood, it works like this:</p>\n   <p>First, source code becomes bytecode. IntelliJ IDEA or the build tool compiles the changed source into .class files. Next, the debugger finds the corresponding classes already loaded in the target process and sends their new class bytes to its <a href=\"https://blog.jetbrains.com/idea/2026/12/your-agent-s-agent/\">JDWP agent</a>. The agent calls the JVM’s class redefinition machinery through JVMTI. HotSpot validates the replacement definitions and coordinates the change with running threads.</p>\n   <h2><strong>HotSwap limitations</strong></h2>\n   <p>There are other types of edits, though. You add a field or change a method signature, and the reload fails.</p>\n   <p>Suppose a server has thousands of live Session objects, and you add a long lastAccessTime field. Each Session object has been allocated with the old layout. There might or might not be enough room to add the <a href=\"https://blog.jetbrains.com/idea/2026/11/where-did-the-saved-bytes-go-compact-object-headers-in-intellij-idea/\">required bytes</a> in place. The VM also has to account for field offsets, compiled code, garbage collector metadata, and so on. And if you’re changing a superclass or interface, things get more complicated, because this affects method dispatch and type checks.</p>\n   <p>DCEVM makes many of those edits possible.</p>\n   <h2><strong>Meet DCEVM</strong></h2>\n   <p>DCEVM is built on top of HotSpot’s standard class redefinition machinery. It allows structural changes, including adding and removing fields and methods, and in certain builds, changes to interfaces or the class hierarchy.</p>\n   <p>It uses the same route as the regular HotSwap. The difference is what the target VM is prepared to accept. So, instead of inventing a new protocol, DCEVM extends the VM side of that interaction.</p>\n   <p>JBR, JetBrains’ fork of OpenJDK, incorporates and maintains DCEVM patches in its HotSpot build. JetBrains IDE plugins run on JBR, so this support is already useful during plugin development. When your own application runs on JBR, the debugger’s reload request reaches a VM that can accept the same structural changes. <a href=\"https://blog.jetbrains.com/kotlin/2026/01/the-journey-to-compose-hot-reload-1-0-0/\">Compose Hot Reload</a> is another use of the same machinery: it runs the app on JBR, reloads changed classes through a Java agent, and refreshes the UI.</p>\n   <h2><strong>How it works</strong></h2>\n   <p>To continue the layout example, consider a small class before a reload:</p>\n   <pre data-enlighter-language=\"java\" data-enlighter-theme=\"\" data-enlighter-highlight=\"\" data-enlighter-linenumbers=\"\" data-enlighter-lineoffset=\"\" data-enlighter-title=\"\" data-enlighter-group=\"\">class Counter {\n    int count = 10;\n\n    String render() {\n        return \"count=\" + count;\n    }\n}\n</pre>\n   <p>\n    <br>\n    Now add a field and method while an instance already exists:\n   </p>\n   <pre data-enlighter-language=\"java\" data-enlighter-theme=\"\" data-enlighter-highlight=\"\" data-enlighter-linenumbers=\"\" data-enlighter-lineoffset=\"\" data-enlighter-title=\"\" data-enlighter-group=\"\">class Counter {\n    int count = 10;\n    int added = 99;\n\n    String render() {\n        return \"count=\" + count + \", added=\" + added;\n    }\n\n    int total() {\n        return count + added;\n    }\n}\n</pre>\n   <p>After redefinition, the existing <kbd>Counter</kbd> is still the same object. Its count remains <kbd>10</kbd>, and it can call <kbd>total()</kbd>. But its new added field is <kbd>0</kbd>, so <kbd>total()</kbd> returns <kbd>10</kbd>. A <kbd>Counter</kbd> constructed after the reload has <kbd>added == 99</kbd> and returns <kbd>109</kbd>. An active method frame can still complete using the old method body.</p>\n   <p>The standard JDK rejects this schema change, whereas DCEVM supports it.</p>\n   <p>The <kbd>Counter</kbd> example covers one case: An existing object gains a field and a method. Changes to method signatures, interfaces, or a class hierarchy can also affect method dispatch and type checks. DCEVM updates those relationships and invalidates affected compiled code so later calls use the new definitions.</p>\n   <h2><strong>Why isn’t every JVM using it?</strong></h2>\n   <p>Enhanced redefinition requires a runtime built with the necessary HotSpot changes, and those changes need maintenance as OpenJDK evolves. More kinds of edits mean more VM work and sometimes a noticeable pause. Support can also vary by garbage collector and JDK version. For example, <a href=\"https://youtrack.jetbrains.com/issue/JBR-10831\" target=\"_blank\" rel=\"noopener\">JBR’s ZGC support work</a> describes why changing instance layout is difficult without a compacting full collection.</p>\n   <h2><strong>A practical development loop</strong></h2>\n   <p>If you’ve written plugins for JetBrains IDEs, you’ve already had extended HotSwap at your disposal. You can use it in your own Java project, too.</p>\n   <p>In <em>Project Settings</em>, download or select a JBR build with DCEVM support as your project JDK, and make sure your <a href=\"https://www.jetbrains.com/help/idea/run-debug-configuration.html\" target=\"_blank\" rel=\"noopener\"><em>Run/Debug</em> configuration</a> uses it:</p>\n   <figure>\n    <img fetchpriority=\"high\" decoding=\"async\" src=\"https://blog.jetbrains.com/wp-content/uploads/2026/12/image-64.png\" alt=\"\">\n   </figure>\n   <p>Add <kbd>-XX:+AllowEnhancedClassRedefinition</kbd> to that configuration’s VM options, then start the app in <em>Debug</em> mode. After an edit, right-click in the editor and choose <a href=\"https://www.jetbrains.com/help/idea/altering-the-program-s-execution-flow.html#reload_classes\" target=\"_blank\" rel=\"noopener\"><em>Compile and Reload Modified Files</em></a>. The debugger sends the new class to JBR, which can accept supported structural changes without restarting the process.</p>\n   <p>AI agents launched from JetBrains Air or the IDE’s terminal can use the same JBR setup when they run your project. With agents, the feature gets another chance to shine: Plenty of developers knew DCEVM existed but assumed there was a learning curve (there isn’t). Agents don’t mind a learning curve anyway, so once configured, DCEVM/JBR becomes a free speedup for your development process.</p>\n   <p>Outside the development stage, run your tests and build the project with your usual JDK, and use the time you saved waiting for feedback to do something better.</p>\n  </div>\n  <a href=\"#\"></a>\n  <div>\n   <div></div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "DCEVM 扩展了 HotSwap，支持在运行时对类进行结构性修改，让开发者无需重启 JVM 即可添加字段或方法。",
+  "oneSentenceSummary": "DCEVM 扩展了 HotSwap，支持在运行时对类进行结构性修改，让开发者无需重启 JVM 即可添加字段或方法。",
+  "summary": "文章介绍了 DCEVM：它是 JetBrains Runtime 对 HotSpot 的扩展，允许在 JVM 进程持续运行时修改类的结构，例如添加字段或方法，甚至更改类层次结构。文章解释了 DCEVM 如何基于标准的类重定义机制，让开发者应用原版 JDK 会拒绝的修改；并介绍了一套实用流程：配置启用了 -XX:+AllowEnhancedClassRedefinition 标志的 JBR JDK，然后使用 IDE 的「编译并重新加载已修改的文件」功能，在不重启的情况下应用更改。文章还概述了相关限制，包括对修改超类的约束，以及可能影响垃圾收集器元数据的对象布局变更，并强调了 DCEVM 对提升开发速度的帮助，以及 AI 智能体无需中断即可利用热重载的优势。",
+  "mainPoints": [
+    {
+      "point": "DCEVM 支持在进程持续运行时对类进行结构性重定义。",
+      "explanation": "它扩展了 HotSpot 的类重定义能力，允许添加或删除字段和方法，甚至更改类层次结构，而标准 HotSwap 无法处理这些操作。"
+    },
+    {
+      "point": "标准 JDK 会拒绝影响对象布局的类结构变更，而 DCEVM 支持此类修改。",
+      "explanation": "DCEVM 构建于增强版 JVM 之上，能够接受结构性编辑；标准 JDK 则只允许替换方法体。"
+    },
+    {
+      "point": "开发者可以通过 IDE 的「编译并重新加载已修改的文件」操作，在运行中的 JVM 里重新加载已修改的类。",
+      "explanation": "配置好启用了 -XX:+AllowEnhancedClassRedefinition 标志的 JBR JDK 后，调试器会将新的类字节码发送给虚拟机，由虚拟机应用更改，而无需重启进程。"
+    },
+    {
+      "point": "DCEVM 对某些修改有所限制，例如更改超类，或进行影响 GC 元数据的布局修改。",
+      "explanation": "这些限制源于维护对象偏移量、GC 元数据和类分派一致性的需要，因此必须谨慎处理。"
+    }
+  ],
+  "keyQuotes": [
+    "DCEVM 让其中许多修改成为可能。",
+    "标准 JDK 会拒绝这种类结构变更，而 DCEVM 支持它。",
+    "如果你曾为 JetBrains IDE 编写插件，就已经可以使用扩展版 HotSwap 了。",
+    "从 JetBrains Air 或 IDE 终端启动的 AI 智能体，在运行你的项目时也可以使用相同的 JBR 配置。",
+    "很多开发者知道 DCEVM 的存在，却以为它有学习门槛（其实没有）。"
+  ],
+  "tags": [
+    "编程与工程",
+    "后端开发",
+    "编程语言",
+    "Java",
+    "JetBrains"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 4,
+  "score": 90,
+  "wordCount": 907,
+  "domain": "blog.jetbrains.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_d317ac",
+  "sourceName": "The IntelliJ IDEA Blog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797866970000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-21 23:29:30"
+}

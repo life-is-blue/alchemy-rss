@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-22 04:35:17 | [返回首页](/README.md)
+**更新时间**: 2026-12-22 10:59:28 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18690)
+- [AI & 大模型](#ai-llm) (18739)
 - [软件架构](#architecture) (27)
 - [前端与全栈](#frontend-fullstack) (1064)
-- [DevOps](#devops) (942)
+- [DevOps](#devops) (950)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7477)
+- [其他](#other) (7482)
 
 
 ---
@@ -22,6 +22,12 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [为-AI-自我改进试行速度限制](https://www.anthropic.com/news/piloting-a-speed-limit) - AI 精选
+- [Y-Combinator-如何为-AI-时代重塑自我｜Jared-Friedman，Y-Combinator-—-Latent-Space](https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/) - AI 精选
+- [Modal-Bench：衡量编码智能体在生产环境云工作负载上的表现](https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads) - AI 精选
+- [借助-DFlash2-草稿模型，让笔记本电脑和手机上的-LFM3-最快提速-4.5-倍](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) - AI 精选
+- [更新-Claude-的宪章](https://www.anthropic.com/news/updating-claudes-constitution) - AI 精选
+- [OpenAI-Voyager-项目正式发布](https://openai.com/index/voyager) - AI 精选
 - [react-native-learnkit-v1-今日发布：在-React-Native-中运行-scikit-learn-模型，输出与-Python-一致](https://dev.to/benjamin_rose/react-native-learnkit-v1-dropped-today-scikit-learn-models-in-react-native-with-the-same-outputs-293g) - AI 精选
 - [2026-年-AI-使用状况](https://dev.to/smakosh/the-state-of-ai-usage-in-2026-2mh6) - AI 精选
 - [我们审计了-3-个公开的智能体模板。以下是全部结论。](https://prune-agents.vercel.app/case-studies) - AI 精选
@@ -36,14 +42,8 @@
 - [在-Google-Cloud-TPU-上共同设计下一代-Olmo-模型](https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/) - AI 精选
 - [GitHub---moutasemalakkad/context-lift：为-SQL-智能体读取的上下文构建-CI：检查规则、dbt、语义层，在封存的留出集上验证-SQL-提升，并通过-MCP-提供认证上下文。](https://github.com/moutasemalakkad/context-lift) - AI 精选
 - [PyTorch-和-vLLM-携手-Hugging-Face-推出经-Xet-优化的容器镜像](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/) - AI 精选
-- [当智能体调用工具时切换-LLM-模型：从-Claude-Sonnet-4.5-到-5.5，以及-Haiku-5.5](https://live-comet-marketing-site.pantheonsite.io/blog/switch-llm-models-tool-calling/) - AI 精选
-- [GitHub---shenli/mini-infer：从第一性原理出发，构建现代-LLM-推理引擎，深入理解调度、内存管理、缓存复用与执行效率。](https://github.com/shenli/mini-infer) - AI 精选
-- [FlashProve-进展：新增功能与效率提升](https://www.anthropic.com/research/progress-on-flashprove) - AI 精选
-- [Memnos-如何在-LoCoMo-上达到-92.2%，且查询时无需调用-LLM](https://memnos.net/blog-v0211-benchmarks.html) - AI 精选
-- [你的-AI-智能体为执行你的指令，究竟做到了什么地步？](https://www.unite.ai/what-lengths-did-your-ai-agent-go-to-in-doing-your-bidding/) - AI 精选
-- [保持在环：衡量智能体介导的-AI-研究中的人类监督](https://openai.com/index/human-oversight-of-ai-research) - AI 精选
 
-- [查看全部 18690 篇...](/details/tags/ai-llm.md)
+- [查看全部 18739 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -130,7 +130,7 @@
 - [动态-Workers-中的持久对象：为每个-AI-生成的应用提供专属数据库](https://blog.cloudflare.com/durable-object-facets-dynamic-workers/) - 编程 精选
 - [动态、身份感知且安全的沙盒认证](https://blog.cloudflare.com/sandbox-auth/) - 编程 精选
 
-- [查看全部 942 篇...](/details/tags/devops.md)
+- [查看全部 950 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [唐杰、杨植麟、姚顺雨、林俊旸罕见同台分享，这-3-个小时的信息密度实在太高了。](https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647678570&idx=1&sn=f68b4a141b817b8d65d8e3b4f4954be8) - AI 精选
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 
-- [查看全部 7477 篇...](/details/tags/other.md)
+- [查看全部 7482 篇...](/details/tags/other.md)
 
 

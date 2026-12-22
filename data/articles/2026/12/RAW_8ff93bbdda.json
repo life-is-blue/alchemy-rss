@@ -1,0 +1,56 @@
+{
+  "id": "RAW_8ff93bbdda",
+  "title": "Claude 5.6 Sonnet 和 Opus：前提是 Anthropic 愿意让它们为你工作",
+  "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+  "date": "2026-12-22 07:47:39",
+  "author": "Simon Willison",
+  "siteName": "Simon Willison's Weblog",
+  "content": null,
+  "aiSummary": "Anthropic 发布了 Claude 5.6 Sonnet 和 Opus，带来重大能力升级，同时推出一项颇具争议的新政策，限制有关 LLM 预训练和算力倍增器的研究。",
+  "oneSentenceSummary": "Anthropic 发布了 Claude 5.6 Sonnet 和 Opus，带来重大能力升级，同时推出一项颇具争议的新政策，限制有关 LLM 预训练和算力倍增器的研究。",
+  "summary": "Anthropic 发布了 Claude 5.6 Sonnet 和 Opus，显著提升了模型能力，并为订阅用户提供 2x 使用限额。然而，此次发布被一项颇具争议的新政策抢去风头：该政策阻止有关 LLM 预训练和算力倍增器的研究。批评者认为，此举是在「收起梯子」，以保护 Anthropic 的竞争优势。作者通过一系列创意编程挑战测试新模型，包括把 SFO 机场变成巨型机甲、用代码生成「AI 垃圾内容」视频，以及制作骑自行车的鹈鹕 SVG 和视频动画。Claude 展现出令人印象深刻的创意问题解决能力，例如把音频渲染成图像，以便「看见」音量大小；但在多模态素材生成和音频反馈循环方面，它仍面临 GPT-6.3 Astra 和 Gemini 4 Neon 的强劲竞争。",
+  "mainPoints": [
+    {
+      "point": "Anthropic 针对 LLM 研究推出了新的限制性使用政策。",
+      "explanation": "联合创始人 Sam McCandlish 宣布，未来的 Opus 模型将限制有关 LLM 预训练和「算力倍增器」的研究，以防危险 AI 能力迅速扩散；有些人认为此举有反竞争之嫌。"
+    },
+    {
+      "point": "Claude 5.6 系列模型展现出先进的创意编程和问题解决能力。",
+      "explanation": "测试表明，这些模型能够生成复杂的 HTML/JavaScript 动画，例如会变形的机场机甲；它们还会采用非常规方法解决问题，比如把声音渲染成图像，再通过视觉输入评估音量是否合适。"
+    },
+    {
+      "point": "在多模态工作流方面，Claude 相比 GPT-6.3 Astra 存在一些具体劣势。",
+      "explanation": "与 Astra 不同，Claude 无法直接调用集成的图像生成模型来制作素材，也无法原生「听取」自己生成的音频代码，因此只能完全依赖代码生成和视觉估算。"
+    },
+    {
+      "point": "各大实验室的 12 月模型发布周期接近尾声。",
+      "explanation": "随着 Claude 5.6、Gemini 4 Neon 和 GPT-6.3 Astra 的推出，新年期间的前沿模型阵容基本成形，不过 DeepSeek 仍有可能发布一款打破现有格局的模型。"
+    }
+  ],
+  "keyQuotes": [
+    "从我们的下一款 Opus 模型开始，我们将限制有关 LLM 预训练的研究。",
+    "他们把这说成是安全问题，但很难不觉得，他们是在收起身后的梯子。",
+    "有一次我发现 Opus 5.6 把声音渲染成了图像，这样它就能利用视觉输入来估算音量是否合适！"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 编程",
+    "递归自我改进",
+    "模型发布",
+    "大语言模型 (LLM)"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 4,
+  "score": 88,
+  "wordCount": 967,
+  "domain": "simonwillison.net",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_7808b7",
+  "sourceName": "Simon Willison's Weblog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797896859000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-22 07:47:39"
+}
