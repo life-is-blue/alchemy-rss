@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-23 08:04:36 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-23 16:01:56 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## AI & 大模型
 
@@ -8,49 +8,37 @@
 
 ### [Claude-会发现暗物质吗？不会，但它能提供很大帮助](https://www.anthropic.com/research/will-claude-discover-dark-matter)
 
-2026-12-23 02:04:55 | 标签: AI 与智能应用, AI 工程, 科学前沿, 天文学, AI for Science
-
-> 文章介绍了加州大学伯克利分校理论粒子物理学教授 Ben Safdi 如何利用 Claude 开发开源轴子多物理有限元代码包 axionMultiPhysics，用于模拟轴子探测器。团队以此替代专有软件，设计出一个可调谐的甜甜圈形超导磁体，并配有铌拾取电路，从而能够以较低成本（约 $50 M）开展实验，探测弦理论所预测的超轻轴子质量。高半米的 CAL-Pathfinder 原型将在伯克利建造，预计于 2027 年初投入运行，目标是达到接近 1 MHz 的频率。作者详细介绍了 AI 生成代码所面临的挑战，包括符号错误和数量级不匹配，并强调必须进行严格的对抗性审查、构建专用测试框架，才能确保代码正确...
+2026-12-23 02:04:55
 
 
 
 ### [CoreMamba-通过-tdoublep-保护空闲队列中运行请求的提示状态-·-Pull-Request-#76847-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76847)
 
-2026-12-22 20:03:36 | 标签: AI 与智能应用, LLM 推理优化, KV Cache优化, 性能优化, vLLM
-
-> 本文介绍了 vLLM 中运行请求的生命周期问题：提示状态过早释放会导致抢占并降低性能。解决方案是在空闲队列尾部增加第四个受保护区域，使最新的提示状态保持空闲，但最后才被驱逐；这一方案沿用了 PR #72826 的做法。实现涉及 kv_cache_utils.py、block_pool.py、MambaManager 和 kv_cache_coordinator.py，并将每个 Mamba 组中每个请求的受保护块限制为 1 个。在 Qwen4-35B-A3B（显存充足）上的基准测试显示，token 吞吐量提升 +38.2%，平均 TTFT 降低 -63.1%；在显存紧张的 Nemotron-3-...
+2026-12-22 20:03:36
 
 
 
 ### [OpenAI-安全论证方法更新](https://openai.com/index/openai-safety-cases-update)
 
-2026-12-22 20:00:00 | 标签: AI 与智能应用, AI 安全与对齐, AI 工程, AI 工作流, 智能体权限与治理
-
-> OpenAI 现在要求所有新型研究工作负载都提交安全论证，并通过 Control Room 系统落实，以增强信心，确保对齐、边界防护和实时监控能够管理新 AI 能力带来的风险。每份安全论证都要回答三个核心问题：模型检查点是否对齐、边界遏制是否有效，以及能否在工作负载运行期间检测到不良行为。审查由安全、研究和安保负责人参与，并由安全顾问组及 OpenAI 基金会安全与安保委员会监督。OpenAI 已发布一份经过删节的 Internal Model 2 前沿强化学习运行安全论证，详细说明了数据审计、遏制措施，以及在出现关键警报时可于 30 minutes 内中止训练的自动暂停触发机制。虽然安全论证...
+2026-12-22 20:00:00
 
 
 
 ### [BugfixTransformers-后端-修复分段-CUDA-图启用时纯文本模式下多模态模型的问题，作者-lucamotz-·-Pull-Request-#76837-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76837)
 
-2026-12-22 19:27:02 | 标签: AI 与智能应用, 多模态 AI, LLM 推理优化, 测试与质量, vLLM
-
-> 该 PR 修复了 vLLM Transformers 后端中的一个缺陷：当所有多模态限制都设为 0 且启用分段 CUDA 图时，多模态模型会生成错误输出。问题源于多模态嵌入类在已编译的解码器之外对输入 ID 进行嵌入，导致计算图读取过时的嵌入。修复方案是修改 Base.forward，直接使用 input_ids 调用解码器，以匹配纯文本模型的行为，并确保占位符 token 按其自身进行嵌入。实测显示，使用 DFlash 草稿模型的 Gemma-4 26B，正确答案从 0/160 提升至 140/160，与原生模型的表现一致。其他验证包括一项修复前会失败、修复后通过的测试，以及涵盖多种 tok...
+2026-12-22 19:27:02
 
 
 
 ### [Kimi-K3.2-Flash：我们第一个-Flash-模型](https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488137&idx=1&sn=8021f013db0879b300d6638c231338d3)
 
-2026-12-22 10:04:00 | 标签: AI 与智能应用, AI Agent, 模型评测与基准, AI 工程, 长上下文
-
-> 本文介绍 Kimi K3.2 Flash，这是一个拥有 100 万 token 上下文、原生支持图片和视频输入的轻量 Flash 模型，兼顾速度、成本和性能，适合文档处理、信息抽取、自动化、浏览器操作、CRM 数据录入、视频剪辑等高频任务。模型在代码、推理和 Agent 任务上表现良好，定价为输入 2 元/百万 token、输出 8 元/百万 token、缓存输入 0.04 元，具备在国产芯片上的优化适配。文章还列举了多个使用案例，包括科研数据清洗、行业图谱绘制、CRM 自动化、视频故事板生成等，并指出模型的局限：过度解释、过度思考以及偶尔超出任务范围，建议通过提示词设定边界和使用沙箱控制。
+2026-12-22 10:04:00
 
 
 
 ### [AI-正在如何改变-AI-研究](https://www.anthropic.com/research/ai-changing-ai-research)
 
-2026-12-22 08:27:11 | 标签: AI 与智能应用, AI 工程, AI Agent, AI研究前沿, 个人效率
-
-> Anthropic 最新的研究更新显示，AI 正在深刻重塑自身的研究工作流程。自 1 月以来，AI 智能体支出增长了约 100 倍，使用量最高的研究人员如今的支出达到中位数的 11 倍，表明使用量正日益集中在重度用户手中。在大多数分析、构建和沟通任务中，人类正转向管理角色（自动化级别 4）；而完全自主的工作（AL5）仍未出现。研究产出大幅增长：每位贡献者的代码变更量约为 2021‑2024 年水平的 150 倍，训练次数增加了 6 到 30 倍，每位研究人员完成的工作量则增长了约 9 倍。不同任务的自动化程度不一：分析、构建、沟通和运行任务的采用率较高，决策任务则较低。风险缓解工作投入的员工时...
+2026-12-22 08:27:11
 
 
 
@@ -6602,49 +6590,37 @@
 
 ### [如果你的数据分析智能体能在请求之间持续学习，会怎样？](https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/)
 
-2026-12-23 00:00:00 | 标签: 编程与工程, 数据产品, AI Agent, 数据工程, 测试与质量
-
-> 今年早些时候，GitHub 创建了一个由 Copilot 驱动的数据分析智能体 Qubot，让团队能够自行获取数据洞察。通过加入经过整理的上下文层，Qubot 回答数据仓库相关问题的速度提高了 3 倍，准确性也更高。为实现持续改进，团队构建了两个在用户请求之间运行的自动学习循环：一个每晚运行的任务，用于提取、整理、描述并保存可复用查询，形成可搜索的查询库；另一个每周运行的任务，用于检查 Qubot 的会话日志，发现反复出现的故障模式，并针对修复方案创建拉取请求。每晚运行的循环会评估查询历史，生成通俗易懂的描述，并将其写入分区表，以便按需使用；这让 Qubot 在难题上的准确率提高了约 20 个...
+2026-12-23 00:00:00
 
 
 
 ### [Tianmu-Video：Agent-与模型协同设计，拓展电商视频生成的质量–成本帕累托前沿](https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDM0MQ==&mid=2247501893&idx=1&sn=b6245de1343da9f6104b85f3db2a90a6)
 
-2026-12-22 18:32:00 | 标签: 编程与工程, AI Agent, 模型训练与推理, Agent编排, 视频AI
-
-> 快手技术团队提出 Tianmu-Video 框架，利用 Agent 根据生成模型能力边界重新组织视频生成任务，并结合领域后训练、商品级奖励强化学习、少步蒸馏及全链路推理，实现电商视频生成的质量与成本帕累托前沿。实验在 500 真实任务上显示可用率 91.8%，成本约为通用 SOTA 模型 API 费用的 1/155，并在多项指标上取得显著提升。
+2026-12-22 18:32:00
 
 
 
 ### [淘宝闪购语义平台·语义模型实践：语义层的骨架及-AI-取数的基石](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513155&idx=1&sn=b9a792b64a6be7b050ba9a27ddd2b518)
 
-2026-12-22 18:06:00 | 标签: 编程与工程, 系统设计, 云原生 / DevOps, 数据工程, AI Agent
-
-> 本文聚焦淘宝闪购语义平台的语义层建设，系统阐述语义模型的业务实体、指标、维度及关系设计，提出独立语义服务的能力矩阵，采用原子指标与声明式组合实现可复制的指标体系，并实现时间对齐抽象与星型数据模型，为 AI 取数提供可扩展、可治理的语义基础。
+2026-12-22 18:06:00
 
 
 
 ### [从-Prompt-到-Agent-Runtime：WeClaw-从零开始做-Agent](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812289&idx=1&sn=b452590bfc0dc45dcd47720af5193cb9)
 
-2026-12-22 17:46:00 | 标签: 编程与工程, 上下文工程, AI Agent, 系统设计, 分布式系统
-
-> 文章系统回顾 WeClaw 一年从简单聊天机器人到面向生产环境的 Agent 平台的演进，阐述了模型、Harness、Runtime、上下文工程、配置热更新、会话状态持久化与长任务恢复等关键工程实践，提供了架构图、设计决策与评测闭环，对构建可靠的 Agent 服务具有重要参考价值。
+2026-12-22 17:46:00
 
 
 
 ### [实时语音接入大模型：WebRTC-与-WebSocket-的弱网实测对比](https://mp.weixin.qq.com/s?__biz=MzcwOTMzMTQyMA==&mid=2247517857&idx=1&sn=910bf022ec4de913d787496837ee68ca)
 
-2026-12-22 17:03:00 | 标签: 编程与工程, AI Agent, 系统设计, 云原生 / DevOps, API设计
-
-> 文章系统对比了 WebRTC 与 WebSocket 在弱网条件下的实时语音性能，阐述了 WebRTC 通过 UDP、抖动缓冲和拥塞控制实现低延迟和无卡顿，并详细描述了阿里云 AI 网关对 WebRTC 的全流程支持，包括信令、鉴权、媒体转发及调试功能。实测数据显示在 3G 与极弱网下 WebRTC 保持零卡顿，而 WebSocket 延迟显著上升并出现多次卡顿。文章还介绍了四类应用场景（编程 Agent、语音助手、语音 Agent、智能穿戴）以及三步接入指南，为开发者提供明确的选型与集成方案。
+2026-12-22 17:03:00
 
 
 
 ### [AI-辅助发现遗留系统：还原-Apache-OFBiz-中的业务背景与系统结构](https://www.infoq.com/articles/ai-legacy-system-discovery-ofbiz/)
 
-2026-12-22 17:00:00 | 标签: 编程与工程, 系统设计, 编程语言, 云原生 / DevOps, AI Agent
-
-> 本文介绍如何利用 AI 辅助工具，发现 Apache OFBiz 等遗留 ERP 系统的业务背景、模块边界和数据依赖关系。文章描述了一套循序渐进的方法：先使用 Architecture Inception Canvas 明确目标与约束，再借助 AI 智能体生成可重复使用的代码扫描器，梳理组件、事件和实体的使用情况。生成的映射图可以揭示跨模块依赖和所有权问题，帮助团队选择低风险功能，逐步推进现代化改造。验证策略包括黑盒测试、并行运行，以及以规范为先的 Gherkin 场景。通过优先关注主要读取共享数据的功能，团队可以在降低风险的同时，获得现代化改造遗留系统的实用见解。
+2026-12-22 17:00:00
 
 
 
@@ -12578,33 +12554,25 @@
 
 ### [AI-系统卡片---「Ask-Red-Hat」AI-助手---Red-Hat-客户门户](https://access.redhat.com/ai/system-card/ask-red-hat/1-0-5)
 
-2026-12-23 02:51:03 | 标签: 商业与创业, 安全, AI Agent, 智能体权限与治理, AI 智能体
-
-> Ask Red Hat AI 助手是一款集成在 Red Hat 客户门户中的 AI 助手，旨在帮助客户通过自然语言查询，快速查找相关的 Red Hat 知识、产品文档、安全漏洞数据、产品生命周期信息和支持资源。它致力于简化问题解决流程、提升自助服务能力，并改善 Red Hat 用户的整体支持体验。其技术细节包括使用 IBM Granite-4.0-H-Small 进行推理、使用 IBM Granite-4.0-Micro 进行技能路由，并托管在 Red Hat OpenShift Container Platform 4 上；开发技术栈包括 OpenAI Agents SDK、Open Gen...
+2026-12-23 02:51:03
 
 
 
 ### [CircleCI《软件交付现状-Q4-Pulse-报告》的-5-个关键发现](https://circleci.com/blog/five-takeaways-2026-q4-pulse/)
 
-2026-12-23 00:00:00 | 标签: AI 与智能应用, 开发者工具, 云原生 / DevOps, 测试与质量, 代码质量
-
-> 《2026 年软件交付现状 Q4 Pulse 报告》结合对超过 29 million 个 CircleCI 工作流的分析和一项行业调查，揭示了工程组织在软件交付方面的表现。表现最好的 5% 团队在 Q4 将吞吐量提升了 35%，交付变更的频率几乎是中位数团队的 12 倍；中位数团队的表现自 Q2 以来则一直持平。主分支的构建成功率从 Q1 的 70.8% 稳步升至 Q4 的 79.8%，而中位数恢复时间从 59 分钟缩短至 48 分钟。与此同时，开发者在 Q4 管理的活跃功能分支中位数为 11 个，较 Q1 增加 57%；60% 的受访者表示，工程师经常在完成现有任务前就开始新工作，而 AI ...
+2026-12-23 00:00:00
 
 
 
 ### [深入了解-AI-积分订阅商业模式](https://www.focusedchaos.co/p/inside-the-ai-credit-subscription)
 
-2026-12-22 21:05:56 | 标签: 商业与创业, 商业模式与战略, 商业模式, AI 经济影响, SaaS
-
-> 本文探讨 SaaS 领域 AI 积分定价模式的兴起，并指出如今许多大型公司已开始在传统订阅服务之外销售 AI 积分。文章解释，明确一个积分代表什么——是基于成本还是基于价值——对于保护利润率、满足客户预期至关重要。文中介绍了多种定价方式，包括针对高成本请求定价、按任务工作量收费，以及按操作类型分级定价，并以 Moselle 的分级积分体系为具体案例。文章还讨论了客户获取策略，对比先免费与先付费两种模式，并梳理了共享积分池、追加购买和企业合作等增长驱动因素。最后，文章提醒，重度用户可能会集中消耗大量 token，因此需要合理设定积分价格，并考虑设置使用上限，以维持健康的利润率。
+2026-12-22 21:05:56
 
 
 
 ### [深度-|-标尺之下，2026-年中美大模型的差距、发力点与破局之路](http://mp.weixin.qq.com/s?__biz=MzkyOTI3MjY0MA==&mid=2247490625&idx=1&sn=8ad8a5a56db1093cbc281505fddb46a3&chksm=c35df7ca2659b1f28743eb15f0e239014da9c1d05ee8ea0775f38e862e7e38bbc4a4b6e67cdb)
 
-2026-12-22 17:10:17 | 标签: AI 与智能应用, 大语言模型 (LLM), 模型评测与基准, AI Agent, 开源项目
-
-> 文章基于讯兔科技 Psi Lab 的 iRaB 基准（101 道真实投研任务、64 次评测实验），系统对比了 2026 年中美大模型在投研实战中的能力差距。核心发现：国内头部模型在投研及终端单项任务得分已达美国同类模型的 87%-88%（落后 2-3 个月），单步推理基本持平；但在长程自主任务与高难度综合题上仅为美国的 53%-71%（落后 3-6 个月）。差距本质已从“分析质量”转移到“可靠性门控”（时效性判断、核验稳定性）及“长轨迹分析深度与需求覆盖”。Token 用量仅能解释约 10%得分波动，国产高档推理常出现“倒挂”。成本前沿显示：0.5 美元以下国产模型极具性价比，但 1-2 美元...
+2026-12-22 17:10:17
 
 
 
@@ -16744,9 +16712,7 @@
 
 ### [灰色、无窗的数据中心外立面：北弗吉尼亚的摄影作品呈现-AI-的物理足迹](https://www.designboom.com/art/photographs-gray-windowless-data-center-facades-northern-virginia-ai-physical-footprint-every-past-and-tomorrow-stephen-voss/)
 
-2026-12-22 15:05:58 | 标签: 产品与设计, 摄影, 建筑与室内设计, 工业设计, AI 数据中心与算力
-
-> 本文介绍了 Stephen Voss 的摄影系列，记录北弗吉尼亚各地的数据中心建筑。该地区拥有全球最密集的数据中心集群。这些建筑是专为机器建造的灰色无窗外壳，冷却风扇持续发出嗡鸣，外立面的颜色则与阴沉的天空融为一体。Voss 花了 3 年时间沿着建筑边界、围栏、溪流和林地边缘探访拍摄，展现这些庞大的建筑体量如何毗邻住宅社区、市政设施和历史遗址，包括墓地。该系列还将文字投射到空白的建筑外立面上，让「云」这一抽象概念在景观中呈现出具体的规模和存在感。这些影像与说明共同凸显了只为机器运转的实用主义建筑与周围环境之间的反差，强调 AI 的物理足迹。
+2026-12-22 15:05:58
 
 
 
@@ -16932,233 +16898,175 @@
 
 ### [搭载-GPT-6.3-Astra-的新版-ChatGPT-金融服务版更智能](https://openai.com/index/chatgpt-financial-services-updates)
 
-2026-12-23 03:00:00 | 标签: AI 与智能应用, AI 产品与应用, AI 工作流, AI 安全与对齐, 模型评测与基准
-
-> OpenAI 宣布升级 ChatGPT 金融服务版，采用全新的 GPT-6.3 Astra 模型，提供更准确的金融推理与判断。在 56 项内部投资银行任务中，该模型的平均得分达到 50.9%，比 Claude Fable 5.2 高出 4.1 个百分点，而每项任务的成本约低 70%。全新构建的金融搜索索引基于与 ChatGPT 网页搜索相同的基础设施，可帮助模型在篇幅很长的申报文件和脚注中查找并综合信息，从而提升分析深度。新增功能包括用于生成投资候选名单的公司筛选器、可并排比较条款清单的 ChatGPT 邮件功能，以及集成式 Office 加载项，让分析师能在 Excel、Word 和 Pow...
+2026-12-23 03:00:00
 
 
 
 ### [GPT-Ada-大战-Opus-5.6，纯代码视频一夜打翻天！](https://mp.weixin.qq.com/s?__biz=MjM5NjgzMzkwMQ==&mid=2653654308&idx=1&sn=9e428564e5ce8eb38406d06db006086c)
 
-2026-12-22 22:04:00 | 标签: AI 与智能应用, AI 编程, AI 工作流, AI 产品与应用, 模型评测与基准
-
-> 文章围绕 GPT‑Ada 与 Opus 5.6 两大 AI 模型在纯代码情况下生成视频的能力展开对比。通过多组案例（运动鞋广告、Lumen 发布广告、监控熊视频、夜景短片等）以及竞技场评分数据，展示了 Ada 在画面细节、纹理再现和客观得分上普遍领先，而 Opus 在创意概念、品牌融合和情感表达上更具优势。文章指出模型厂商的激烈竞争推动技术快速迭代，为使用者提供更具价值的 AI 工具，并呼吁读者动手实验以获取实际经验。
+2026-12-22 22:04:00
 
 
 
 ### [面向自主-AI-智能体的实时安全监控](https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/)
 
-2026-12-22 22:02:46 | 标签: AI 与智能应用, AI 安全与对齐, 系统设计, 测试与质量, 安全
-
-> Google DeepMind 公布了其安全监控智能体的初步评估结果。这种混合式防御会在自主 AI 智能体执行任务时检查其实际操作。系统将固定安全规则与选择性 AI 推理相结合，并借助 Open Source Insights 等 Google 安全工具拦截已知恶意代码，同时在多步骤工作流中追踪数据来源。常规任务会静默执行；而向陌生网站发送数据或删除文件等高风险操作则会暂停以等待批准，或直接被拦截。该智能体目前已保护 Google 内部开发者数千万次操作，并正通过 Google Antigravity Auto 模式和 Gemini 应用向外部用户推出。通过减少攻击得逞的情况，同时避免影响生产...
+2026-12-22 22:02:46
 
 
 
 ### [重构MRV2-在推测式注意力构建器之间保留草稿预填充标志-·-Soap630-·-Pull-Request-#27790-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/27790)
 
-2026-12-22 21:23:52 | 标签: AI 与智能应用, 注意力机制, LLM 推理优化, 测试与质量, vLLM
-
-> 该拉取请求通过引入 MRV2 草稿包装器修复问题 #25293。包装器会保留调用方传入的标志，确保推测式注意力构建器正确区分预填充与解码阶段。对于独立草稿和后续自回归解码步骤，该实现会保留带填充的 vLLM 标志缓冲区；对于步骤 0 的混合任务并行查询，则使用混合目标标志。这可以避免标志过期或被截断，进而防止预填充与解码阶段被错误分类。这些改动仅涉及内部实现，不会影响用户可见功能，并已通过多个 vLLM 版本的 CPU 测试和 CI 流水线验证。合并前仍需在受支持的 NPU 上进行硬件验证。
+2026-12-22 21:23:52
 
 
 
 ### [投机解码-HF-001-启用带自适应验证的本地-argmax-归约-·-拉取请求-#76870-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76870)
 
-2026-12-22 21:22:25 | 标签: AI 与智能应用, 性能优化, AI 工程, LLM 推理优化, vLLM
-
-> 该拉取请求为 vLLM 中受支持的自回归草稿模型引入带自适应验证的本地 argmax 归约。它将贪心 argmax 和接受统计融合到一个 Triton 内核中，使每个草稿 token 的通信复杂度从 O(vocab_size) 降至 O(tp_size)，每个张量并行 rank 仅需传输 16 bytes，同时保持数值稳定性、温度缩放以及草稿到目标词汇表的映射。相关更改已通过 lint 和格式检查；GPU 正确性测试和性能基准测试仍待完成。该 PR 附有文档预览和相关标签，合并前至少需要一项批准审查。
+2026-12-22 21:22:25
 
 
 
 ### [修复ROCmMoE-当-token-同时选择零专家时，保留专家-0-的输出｜kevinwang-gfx9-·-Pull-Request-#76867-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76867)
 
-2026-12-22 21:15:27 | 标签: AI 与智能应用, 模型路由, LLM 推理优化, 混合专家模型, vLLM
-
-> 此 Pull Request 修复了 vLLM 在 ROCm 上启用 AITER 标志时，混合专家（MoE）路由中的一个缺陷。当 VLLM_ROCM_USE_AITER=1 时，如果 token 同时选择了零（恒等）专家，LongCat-Flash 可能会丢弃真正的专家 0 的输出；ZeroExpertRouter 会将零专家映射到权重为 0 的专家 0，而 AITER 的 MoE 排序每个（token，专家）只保留一个槽位，因此被屏蔽的槽位可能会保留下来，并遮蔽专家 0 的贡献。作者修改了 zero_expert_router.py，将被屏蔽的槽位重定向到该 token 未选择的专家，同时保...
+2026-12-22 21:15:27
 
 
 
 ### [修复-AMD-量化：在-gfx942-上运行-ModelOpt-FP8-检查点，作者-kevinwang-gfx9-·-Pull-Request-#60562-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60562)
 
-2026-12-22 21:12:22 | 标签: AI 与智能应用, AI 工程, LLM 推理优化, 混合专家模型, 量化技术
-
-> 该 PR 解决了 ModelOpt FP8 量化无法在 AMD gfx942 GPU 上使用的问题，原因是检查点格式（e4m3fn）与所需的 FP8 格式（e4m3fnuz）不匹配。作者修改了 model_config.py，使其在 gfx942 上接受 modelopt_fp8；同时更新 modelopt_quant.py，在加载后将线性层和 MoE 层的权重、缩放因子及输入缩放因子转换为 e4m3fnuz。新增的单元测试验证了转换流程能够正确处理有限的 e4m3fn 值。准确率基准测试显示，Llama‑3.1‑8B‑Instruct 和 Nemotron‑3‑Nano‑30B‑A3B 现在...
+2026-12-22 21:12:22
 
 
 
 ### [BugFixKV-Pool-修复逐层预-PUT-存在性检查失败时未能默认拒绝的问题-·-jackgogo360-·-Pull-Request-#27786-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/27786)
 
-2026-12-22 21:10:33 | 标签: AI 与智能应用, LLM 推理优化, KV Cache优化, vLLM, 华为
-
-> 该 Pull Request 通过确保逐层预 PUT 存在性检查在失败时默认拒绝操作，解决了问题 #27783。它为 `_probe_pool_missing_keys()` 新增了 `fail_open` 参数，修改 `_filter_pool_existing_keys()`，使其在可能时采用失败即拒绝的探测方式，并更新了 `kv_pool` 文件中的相关代码和测试。这些改动避免了覆盖已提交块的风险，同时保留其他路径现有的失败时放行行为。用户可见行为没有变化；此次修复使逐层路径与此前引入的整块路径保持一致。
+2026-12-22 21:10:33
 
 
 
 ### [构建-精简-Marlin-BF16、Hadacore-和-CUTLASS-缩放-MM-中冗余的-PTX-·-Harry-Chen-·-Pull-Request-#76866-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76866)
 
-2026-12-22 21:10:29 | 标签: AI 与智能应用, AI 硬件与芯片, 系统设计, LLM 推理优化, vLLM
-
-> 对 74bfc6e2a 版本的 x86_64 nightly wheel 进行审查后，发现 _C_stable_libtorch 中有 7 条默认构建可以省略的 PTX 记录。其中 6 个 fatbin 已包含 SM80 和 SM90 SASS，以及 compute_90 PTX；第 7 条为 CUTLASS 2.x 提供 compute_89 PTX，其 SM89 入口点仅在 Ada 上进行分派。该 PR 让 Marlin BF16 和 Hadacore 共享 8.0‑9.0+PTX，为 7.5‑8.9 构建 CUTLASS scaled_mm_c2x，仅对该镜像启用 SM89 分派宏，并移...
+2026-12-22 21:10:29
 
 
 
 ### [Bugfix多模态-部分处理器缓存命中时重新处理-Qwen-Omni-音视频对，由-Woolgathererer-提交-·-Pull-Request-#76865-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76865)
 
-2026-12-22 21:01:24 | 标签: AI 与智能应用, 多模态 AI, 模型网关, AI Agent, LLM 推理优化
-
-> Pull Request #76865 修复了 vLLM 多模态处理器中的缓存配对错误，该问题会在启用 `use_audio_in_video` 标志时出现。在这种情况下，聊天解析器会为每条视频音轨分别创建音频项目，但基础缓存未命中检查器会独立检查每个项目。如果视频条目在其配对音频之前被 LRU 缓存淘汰，HF 处理器收到的视频就会缺少对应音频，并引发 ValueError。作者在 `BaseMultiModalProcessor` 中新增了可重写的 `_get_mm_is_cached` 钩子，使 Qwen2.5-Omni 处理器只有在对应音频也命中缓存时，才将视频视为已缓存，从而确保音视频...
+2026-12-22 21:01:24
 
 
 
 ### [Rust-前端多模态-替换-Qwen3-VL-的外层视频标记，作者-chenzl25-·-Pull-Request-#76863-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76863)
 
-2026-12-22 20:58:51 | 标签: AI 与智能应用, 多模态 AI, LLM 推理优化, 测试与质量, vLLM
-
-> 此拉取请求解决了 Rust 前端处理 Qwen3-VL 视频时的 token 不匹配问题。说明指出，较新版本的 Transformers（5.25+）不再使用此前由聊天模板包裹整个视频的外层 `<|vision_start|>` 和 `<|vision_end|>` 标记，而 Python 前端也已跟进这一变化。Rust 实现最初只替换内部的 `<|video_pad|>` token，保留了外层标记，因此每段视频多插入两个 token，导致提示词 ID 和占位符范围不正确。此次修改更新了 `multimodal/registry.rs`、`multimodal/models.rs` 和 `m...
+2026-12-22 20:58:51
 
 
 
 ### [Rust-前端多模态-按原始尺寸发送-Pixtral-图像，作者-chenzl25-·-Pull-Request-#76862-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76862)
 
-2026-12-22 20:58:48 | 标签: AI 与智能应用, 多模态 AI, AI 工程, AI Agent, LLM 推理优化
-
-> Pull Request #76862 解决了 vLLM 多模态图像处理中 Rust 与 Python 前端之间的不一致问题。问题在于，Rust 前端向模型发送了填充后的图像张量，导致 Mistral 3 和 Pixtral 对图像尺寸的理解有误；而 Python 处理器会将图像裁剪回实际尺寸。作者在 `multimodal/registry.rs`、`multimodal/models.rs` 和 `multimodal/image.rs` 中添加了按模型区分的预处理函数（`preprocess_images_separately`），让 Mistral 3 和 Pixtral 分别处理每张...
+2026-12-22 20:58:48
 
 
 
 ### [PerfMistral5-为-BF16-流将-TP-all-reduce-与宽残差融合，by-mgoin-·-Pull-Request-#76861-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76861)
 
-2026-12-22 20:45:39 | 标签: AI 与智能应用, AI 工程, LLM 推理优化, 性能优化, vLLM
-
-> 该拉取请求修改了 vLLM 中的张量并行 all-reduce 内核，使其能够接收 BF16 残差流，从而让单个融合 CUDA 内核同时处理 FP32 和 BF16 数据。它在 _all_reduce_wide_residual_cutedsl.py 中新增 bf16_streams 变体，更新 all_reduce_wide_residual.py 和 model.py 以传递数据类型并限制 MXFP8 变体的编译，同时为两种数据类型添加测试。基准测试显示，在不同请求数和上下文大小下，延迟降低了 1‑5%，编译时间从 ~7 s 降至 ~2 s，KV 缓存内存占用保持不变。4 张 GPU 上的...
+2026-12-22 20:45:39
 
 
 
 ### [【性能】【多模态】在-MRV2-中于-H2D-之前分片处理原始-Qwen-图像输入-·-Wfd567-发起的-Pull-Request-#27782-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/27782)
 
-2026-12-22 20:40:51 | 标签: AI 与智能应用, AI 工程, 多模态 AI, vLLM, 阿里通义
-
-> 该 PR 将 Qwen 原始图像保留在主机，待 MRV2 视觉编码器图管理器分配后，各 rank 只上传其负责的图像。早期原型在部分短输入负载下降低首 token 延迟，另一次长共享前缀测试的首 token 和端到端延迟近乎不变。早期记录缺具体软硬件与聚合口径，当前提交的同条件 NPU A/B 仍待完成。
+2026-12-22 20:40:51
 
 
 
 ### [CI-在-DeepSeek-V4.1-模型共享测试中禁用-FlashInfer-自动调优，作者：ZJY0516-·-Pull-Request-#76859-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76859)
 
-2026-12-22 20:40:38 | 标签: AI 与智能应用, 测试与质量, LLM 推理优化, vLLM, DeepSeek
-
-> 这个拉取请求旨在解决 DeepSeek-V4.1 模型共享测试中的超时失败问题：FlashInfer 自动调优耗尽了服务器启动的 600 秒时限。作者解释说，该测试比较 Mooncake 权重传输后的生成结果与回退加载后的生成结果，无需搜索最优内核策略。为确保对等端和回退运行配置一致，DSV41_CASE 的服务器参数和 runner kwargs 均禁用了 FlashInfer 自动调优。修改内容包括一段代码，用于断言服务器和客户端都已禁用自动调优，以及一条用于运行相关测试的 CI 命令。修改后，CPU 端检查确认已应用禁用设置，但仍需在 CI 中运行 B200 GPU 测试。当前主机没有可...
+2026-12-22 20:40:38
 
 
 
 ### [功能-为-API-服务器添加原生明文-HTTP/2（h2c）支持-·-chenhuiluo-·-Pull-Request-#76858-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76858)
 
-2026-12-22 20:37:02 | 标签: AI 与智能应用, 后端开发, LLM 推理优化, 编程语言, Python
-
-> 本文介绍了一项为 vLLM Python API 服务器添加原生明文 HTTP/2（h2c）支持的 Pull Request。该 PR 新增可选的 `--http2` 命令行标志，根据连接的首字节分发连接：h2c 流量使用 h2 状态机处理，其他连接则继续使用现有的 uvicorn HTTP/1.1 协议。实现复用了 vLLM 预绑定及共享的套接字、`NoSignalServer` 的 `peer_loads` 计数、生命周期状态、访问日志、并发限制、SSE 流式响应、流量控制和优雅关闭机制；该功能仅适用于 Python 前端，并禁止与 TLS、gRPC 或 Rust 前端组合使用。该 PR ...
+2026-12-22 20:37:02
 
 
 
 ### [修复-hicache：HostPoolGroup.allo…-中仅回收主机池的短缺量-·-sgl-project/sglang@2607296](https://github.com/sgl-project/sglang/commit/26072967db5a694d9217b3f95d170de0374944f8)
 
-2026-12-22 20:36:37 | 标签: AI 与智能应用, 后端开发, LLM 推理优化, 测试与质量, SGLang
-
-> 此提交（commit 26072967db5a694d9217b3f95d170de0374944f8）修改了 sglang/srt/mem_cache/pool_host/group.py 中的 HostPoolGroup.alloc 方法：当需要回收时，计算实际短缺量，并将该值传给回收回调，而不是传入完整的需求量。此项更改可避免不必要地驱逐仍可用的槽位，减少内存浪费。test_mem_pool_host.py 中新增的单元测试验证了回收操作会使用短缺量；当短缺量不为正数时，分片池会回退到使用需求量；如果侧向分配失败，则会正确回滚尚未注册的池。其他文件中的测试更新还为池分配副作用添加了模拟，...
+2026-12-22 20:36:37
 
 
 
 ### [重构PR-#61452-8-将-Kimi-K3-和-K3.1-缓存规划器迁移至原生-KVCacheLayerConfig-和-KVCacheGroup（Angazenn-提交-·-拉取请求-#27781-·-vllm-project/vllm-ascend）](https://github.com/vllm-project/vllm-ascend/pull/27781)
 
-2026-12-22 20:35:42 | 标签: AI 与智能应用, LLM 推理优化, KV Cache优化, vLLM, 华为
-
-> 该拉取请求将 Kimi K3 和 Kimi K3.1 的 KV 缓存规划器迁移至上游原生 KVCacheLayerConfig 和 KVCacheGroup，移除了所有 vllm_ascend.core.kv_cache_compat 导入及无效的回退代码。它更新了 cache_config.py 和 paired_sfa_cache.py，使其接受 Mapping[str， KVCacheLayerConfig] 并返回 list[KVCacheGroup]，同时通过 can_share_block_table 进行校验；此外还移除了 uniform_recurrent 标志，并简化了直接从...
+2026-12-22 20:35:42
 
 
 
 ### [BugfixRust-前端-保留-Qwen3-输出中的字面-think-标签，作者-pk954061458-·-Pull-Request-#76855-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76855)
 
-2026-12-22 20:31:52 | 标签: AI 与智能应用, 测试与质量, LLM 推理优化, AI Agent, vLLM
-
-> 该 Pull Request #76855 修复了 Rust 版 Qwen3 推理解析器中的一个错误：当可见文本或 JSON 工具参数中出现字面 think 标记时，解析器可能会开启第二个推理块，导致剩余 token 被交给错误的解析器处理。此修复确保解析器可以识别可选的初始推理块，但在可见内容开始、推理块结束或推理被明确终止后，不会重新开启推理块。PR 还添加了全面的回归测试，覆盖缓冲输入和分块输入场景下的可见文本与完整 JSON 参数；同时验证其他模型现有的解析器行为未受影响，并确认代码通过格式检查和 clippy 检查。作者在本地验证了补丁，重新运行测试套件并成功通过；目前 CI 流水线...
+2026-12-22 20:31:52
 
 
 
 ### [Perf-hicache：向量化-MooncakeStore-批量元数据处理，并避免冗余列表克隆-·-sam0532-发起的-Pull-Request-#60558-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60558)
 
-2026-12-22 20:27:50 | 标签: AI 与智能应用, 编程语言, LLM 推理优化, KV Cache优化, 性能优化
-
-> 该拉取请求（PR #60558）针对 sglang 库中的 MooncakeStore 进行了性能优化。作者为设备池卸载和非分阶段预取批量准备元数据，将原先 O(N × L) 的嵌套列表构造改为向量化处理：对于 key_multiplier = 1 的快速路径，在 DevicePoolEntry 上缓存 NumPy base/stride 数组，避免高位地址溢出，并复用共享的 size 子列表。通过在所有键都已存在时短路处理 batch_set_v2，以及在缺少键时跳过完整列表克隆，消除了冗余的列表复制，从而减少 CPU 耗时和堆内存占用。此次修改还以专用的 _normalize_batch_...
+2026-12-22 20:27:50
 
 
 
 ### [FeatureEPLB-由-bupt-lxc-提交：在连续步骤间分摊同步-HCCL-重排-·-Pull-Request-#27778-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/27778)
 
-2026-12-22 20:25:51 | 标签: AI 与智能应用, LLM 推理优化, AI 工程, 混合专家模型, 性能优化
-
-> 该 PR 在 vLLM Ascend 代码库中，为跨连续 step() 边界的同步 HCCL EPLB 重排加入了分摊执行机制。它修改了 AscendEplbState，将规划阶段（收集统计信息、验证提交映射、将变更层加入队列）与逐步执行阶段分离，每个步骤提交一个变更层，同时保留直接调用 rearrange() 时完整排空队列的语义。这使单步迁移停顿时间从 0.85–3.04 s 降至 38–103 ms，提升 18–35×，且无需额外的后台线程或持久化缓冲区。分摊执行周期内会暂停负载记录，以避免混合迁移前后的专家负载数据；只有在最后一层提交后才会重置计数器，并恢复配置的记录间隔。直接调用 r...
+2026-12-22 20:25:51
 
 
 
 ### [美团这波真省心，直接把整个本地生活装进了-Personal-Agent](https://mp.weixin.qq.com/s?__biz=MzU4NTE1Mjg4MA==&mid=2247501649&idx=1&sn=f55764bed4f91e19a40568f60f1dc043)
 
-2026-12-22 20:23:00 | 标签: AI 与智能应用, AI Agent, AI 产品与应用, AI 工作流, 用户体验设计
-
-> 文章详细描述美团全新升级的 Personal Agent「小美」如何通过长期记忆用户饮食偏好、跨应用协作以及专属 AI 钱包，实现订餐、订 hotel、自动补货、旅行攻略制定、饮食锻炼计划等多项生活事务的自动化。作者提供了多个实际案例，包括在美团内预订海底捞、在小象超市自动采购火锅食材、根据历史记录推荐川湘菜餐厅、安排元旦旅行行程及 12 周饮食锻炼计划等，展示了 AI 助理在日常生活中的实际价值与便利性。
+2026-12-22 20:23:00
 
 
 
 ### [BugFixSpecDecode-在-Ascend-拒绝采样内核中屏蔽较窄的草稿-logits，作者-bupt-lxc-·-Pull-Request-#27777-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/27777)
 
-2026-12-22 20:22:46 | 标签: AI 与智能应用, AI 工作流, 模型网关, 测试与质量, AI Agent
-
-> 此拉取请求更新了 Ascend 投机解码内核，将草稿词表大小传入概率拒绝采样内核，并使用负无穷屏蔽超出范围的草稿 logits，从而消除草稿词表窄于目标词表时发生的越界内存读取。该改动与现有的 v0.35.0 截断路径保持兼容，新增了大量单元测试和端到端测试，覆盖较窄草稿词表、仅目标词表 token 的恢复以及跨区块一致性，并加入合成 EAGLE 测试以验证分布保持情况。此改动不会影响面向用户的接口或行为。
+2026-12-22 20:22:46
 
 
 
 ### [功能模型-将-Nemotron-GDP-预填充精度与缓存存储解耦-·-i-goldberg-·-Pull-Request-#76854-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76854)
 
-2026-12-22 20:21:10 | 标签: AI 与智能应用, AI 工程, LLM 推理优化, KV Cache优化, vLLM
-
-> 本文介绍了 vLLM 代码库中的一项更改：将 GDP 预填充期间循环状态的数据类型与缓存存储的数据类型分离。新增模型级选项 `gdp_prefill_state_dtype`，允许预填充内核使用 FP32 或 FP16 精度，同时缓存继续以配置的数据类型存储检查点。混合器会将收集到的行转换为所选数据类型，并据此写入已完成的检查点，从而支持混合精度工作流。该实现已在 GB300 上验证，使用的环境为 Python 3.14.10、PyTorch 2.14.0+cu130、FlashInfer 0.7.7 和 cuDNN 1.33.0；大多数测试通过，但 FP32 预填充尝试导出 FP16 检查点...
+2026-12-22 20:21:10
 
 
 
 ### [平台-将-UVA-可用性作为平台钩子公开-·-yzeyu71-·-Pull-Request-#76853-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76853)
 
-2026-12-22 20:19:01 | 标签: AI 与智能应用, LLM 推理优化, 测试与质量, 平台工程, vLLM
-
-> 该拉取请求新增了用于公开 UVA 可用性的平台钩子，使采用不同能力模型的平台可以覆盖默认判断逻辑。它将 PromptEmbedsState._device_readable 修改为通过 get_accelerator_view_from_cpu_tensor 返回加速器视图，而非原始的固定主机张量，并在 test_embeds_take_no_device_memory 中断言 prompt-embeds 状态存储的是加速器视图。CUDA、ROCm、XPU 和 CPU 上的行为均不变；树外平台现在可以报告 UVA 可用性，并通过现有平台 API 提供映射后的视图。此改动与 PR #57404 ...
+2026-12-22 20:19:01
 
 
 
 ### [模型-为多模态理解添加-MiniCPM-o-5.5-支持，作者-HwwwwwwwH-·-Pull-Request-#76852-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76852)
 
-2026-12-22 20:18:20 | 标签: AI 与智能应用, 多模态 AI, LLM 推理优化, vLLM, 阿里通义
-
-> 该拉取请求为 vLLM 库实现了 MiniCPM-o 5.5 的原生多模态理解能力。作者让模型能够接收交错排列的文本、图像、视频和音频输入，并基于 Qwen3.5 MoE 主干生成文本。主要改动包括：扩展模型架构配置转换器，根据文本主干选择 MiniCPM-o 5.5，同时保留对早期 MiniCPM-o 2.6 和 4.5 版本的支持；复用 MiniCPM-V 4.7 的视觉处理流程，包括自适应下采样和画布 M-RoPE；并将通用音频编码器提取为 MiniCPMOAudioMixin。此次改动还使非流式音频预处理与 Hugging Face 的惯例保持一致，修复画布 M-RoPE 对换行符的处...
+2026-12-22 20:18:20
 
 
 
 ### [Spec-Decode-为-DFlash-草稿读取-`input_embedding_scale`-·-lucamotz-·-拉取请求-#76851-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76851)
 
-2026-12-22 20:17:28 | 标签: AI 与智能应用, AI 工程, LLM 推理优化, vLLM, 大语言模型
-
-> 本文介绍了一个修改 vLLM 处理 DFlash 草稿中 `input_embedding_scale` 字段方式的拉取请求。此前，DFlash 会忽略该字段，而 DFlash2 会应用该字段；与 spec-decode PR #76597 配合时，这会导致重复缩放。此次修复将缩放逻辑移至共享类 `DFlashQwen3Model`，使该字段可以在草稿配置层级指定，并确保原生运行与后端运行的行为一致。主分支上的测试失败问题已解决，在原生目标上的接受长度最多提升 12%。作者还建议，在该 PR 和相关缺陷修复合并后，将 `input_embedding_scale` 字段添加到 Hub 上的 G...
+2026-12-22 20:17:28
 
 
 
 ### [功能-NVIDIA-dsv4：在-SM90-上启用可选的交错式-V4.1-KV-·-pengmaokun-提交的拉取请求-#60556-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60556)
 
-2026-12-22 20:17:09 | 标签: AI 与智能应用, LLM 推理优化, 性能优化, AI 硬件与芯片, SGLang
-
-> 该拉取请求为 sglang 库中的 SM90 工作进程新增可选的交错式 V4.1 KV 布局，支持使用 288‑byte C1/C2 记录和 528‑byte FP8 滑动窗口记录，替代默认的 384‑byte 布局。用户设置环境变量 SGLANG_DSV4_KV_LAYOUT=v41_new 即可选择启用该布局，将解码池从约 6 M 个 token 扩大到约 11 M 个 token，从而在容量吃紧时减少 KV 等待时间；不过，在两种布局都适用时，吞吐量会略有下降。这些改动复用了现有的 flash_mla_sm90 扩展，新增 CPU 分发测试，并依赖 DeepSeek-AI 提供的 Dee...
+2026-12-22 20:17:09
 
 
 
 ### [性能-加速-Qwen3.5-VL-在主机端的图像转换与批次展平，作者：YujianGuo-·-Pull-Request-#27775-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/27775)
 
-2026-12-22 20:16:26 | 标签: AI 与智能应用, 多模态 AI, AI 工程, AI 工作流, 大语言模型 (LLM)
-
-> 该 Pull Request 为 Qwen3.5-VL 多模态流水线引入了一项主机端优化：以零拷贝方式替代标准的 PIL 到张量转换，通过 `image.tobytes()` 提取像素缓冲区，并使用 NumPy 视图构建 CHW uint8 张量，从而避免开销较大的 `np.asarray` 往返转换。此外，它重写了批次展平逻辑，改用预分配的平坦缓冲区和逐图像复制，替代反复执行 `reshape(-1).contiguous()` 和 `torch.cat`，从而减少每个请求中一次完整的像素遍历。该快速路径默认通过环境变量 `VLLM_ASCEND_MM_FAST_RGB_FLAT` 启用；对...
+2026-12-22 20:16:26
 
 
 
@@ -66226,73 +66134,55 @@
 
 ### [【Qwen3.5-系列技术解析】2026-年原生多模态旗舰模型全景报告](https://developer.aliyun.com/article/1730072)
 
-2026-12-23 02:50:26 | 标签: AI 与智能应用, 多模态 AI, 大语言模型 (LLM), 系统设计, 阿里巴巴
-
-> 本文详细解析了阿里云 Qwen3.5 系列原生多模态模型，涵盖从 0.8B 到 397B 参数的全系列规格、Gated Delta Networks 与 Early Fusion 架构创新、Think‑Talker 双模块设计以及 Qwen3.5‑Omni 在视频分析上的 SOTA 表现。文章分四部分阐述发布背景、架构原理、基准测试与竞品对比，并提供部署建议与场景选型矩阵，展示小模型在视频与长文档处理上的高效能，以及开源私有化的工程落地价值。
+2026-12-23 02:50:26
 
 
 
 ### [Strands-Evals-工具框架优化提升智能体成功率，同时减少-Token-用量](https://www.infoq.com/news/2026/12/strands-harness-optimizer/)
 
-2026-12-22 21:00:00 | 标签: 编程与工程, 性能优化, 测试与质量, 开发者工具, AI Agent
-
-> AWS 宣布为 Strands Evals 推出工具框架优化功能。这套自动调优系统会调整智能体工具框架设置和提示词，在遵守 Token 限制的同时，尽可能优化目标指标。AWS 将优化器应用于基于 Claude Haiku 5.5 的智能体后，在多个基准测试中取得显著提升：τ²‑bench telecom 的通过率从 60% 提升至 99%，Token 用量减少 16%；Terminal‑Bench 2.1 的 Token 用量减少 71%，同时通过率与基线相比相差不超过五个百分点。优化流程会将实验任务拆分为训练集、验证集和测试集，以避免过拟合；随后通过探索参数空间生成候选配置，在验证集上评估并...
+2026-12-22 21:00:00
 
 
 
 ### [单张-GPU-模拟-100-万个量子比特：经典计算再次挑战量子优势的边界](https://mp.weixin.qq.com/s?__biz=MzUxNDg1NDUwMA==&mid=2247521248&idx=1&sn=40b5ed943e500a2810a43cc5e6c0dcd6)
 
-2026-12-22 21:00:00 | 标签: 编程与工程, 量子计算, AI 硬件与芯片, 系统设计, NVIDIA
-
-> 量子客解读阿联酋技术创新研究院量子研究中心三位研究人员的预印本。研究在单张 RTX A6000 上完成特定百万量子比特量子退火过程的近似模拟。正文提示，算法间计算时间预算不同，研究并未验证该规模下完整量子态的保真度。
+2026-12-22 21:00:00
 
 
 
 ### [移动端-AI-的成本与延迟预算：哪些在本地运行，哪些需要付费调用](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651299965&idx=2&sn=9a0d1edf7378d5eaf1db208adeb5fbd5)
 
-2026-12-22 18:12:00 | 标签: 编程与工程, 移动开发, AI Agent, 系统设计, 性能优化
-
-> 移动端 AI 功能的成本与延迟受单次交互预算和响应时限约束，必须在接入前设定上限。按量计费的推理导致成本随使用量线性上升，重度用户形成成本倒挂，需通过预算、预计算、缓存及端侧分类等手段优化。延迟主要由第三方模型服务商决定，需在客户端设计流式输出、首 token 优先及兜底方案，并在请求前进行预算校验和熔断，以控制费用和保证用户体验。
+2026-12-22 18:12:00
 
 
 
 ### [当代码和执行不再昂贵，软件工程需要怎样的新范式？](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651299965&idx=1&sn=7e892456c607fb9f545711961bf8682a)
 
-2026-12-22 18:12:00 | 标签: 编程与工程, AI Agent, 系统设计, AI 编程, 云原生 / DevOps
-
-> InfoQ 姚戈基于 AWS re:Invent 现场报道，系统阐述亚马逊云科技提出的「前沿软件工程」十项原则与「软件工厂」生产范式。核心观点：随着 Agent 使代码生成与执行成本大幅下降，软件工程的基本经济假设发生逆转——"执行成本很低，方向至关重要"、"将代码视为可替换品"。文章详述 Kiro 团队六阶段流水线（85% 任务自动化 PR）与 Strands 团队 14 阶段并行开发（291 项自主决策、24 项人工修正）的工厂实践，并分析企业落地新瓶颈：业务理解、合规固化（Greenlight）、安全自动化、生产风险研判。结论主张将工程投资从单次任务转向可复利的生产系统建设。
+2026-12-22 18:12:00
 
 
 
 ### [开源两份-AI-元数据注册表：@agent-nota/agents-与-@agent-nota/providers---V2EX](https://www.v2ex.com/t/1266623)
 
-2026-12-22 14:00:18 | 标签: 编程与工程, 开源项目, AI Agent, 系统设计, 云原生 / DevOps
-
-> 文章系统介绍了 @agent-nota/agents 与 @agent-nota/providers 两套开源元数据注册表，分别记录 AI Agent 配置位置和模型服务商接入信息，提供在线检索、npm 导入及免安装 HTTP 访问，结构清晰、边界明确，适用于多平台开发场景。
+2026-12-22 14:00:18
 
 
 
 ### [物理学能解决-LLM-的幻觉问题吗？](https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/)
 
-2026-12-22 13:40:00 | 标签: 编程与工程, 数据工程, 后端开发, AI Agent, 大语言模型
-
-> 本期 Stack Overflow 播客邀请 HeyDonto 的创始人讨论如何应用数据场理论（DFT），为大语言模型构建一种基于物理学的学习状态。这一可测量的「事实依据」层旨在让模型输出以可验证的数据为基础，从而消除幻觉、降低计算开销，并提升模型在医疗、自动驾驶等高风险领域的准确性。对话介绍了这种方法如何将数据视为物理场，定义可学习、可审计的状态，并提出与现有 Transformer 架构混合集成的方案。尽管这一概念新颖且前景可期，嘉宾也承认，验证其几何基础以及实现混合系统仍面临挑战。总体而言，这场讨论从工程角度提出了一种新思路，旨在提升 LLM 的可靠性，使其能够应用于关键的现实问题。
+2026-12-22 13:40:00
 
 
 
 ### [开源-AI-模型的经济优势促使-Anthropic-寻求监管俘获-—-mutable.cc](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)
 
-2026-12-22 10:18:16 | 标签: 编程与工程, 大语言模型 (LLM), Anthropic, DeepSeek, AI 开源模型经济学
-
-> 文章探讨了 DeepSeek 廉价的 API 费率如何威胁 Anthropic 的市场地位：其价格约为 Anthropic 的 Claude Sonnet 5.5 的 30‑50 分之一。为保护自家定价更高的产品，Anthropic 正在推动严格监管，包括强制政府审查、延长等待期，以及加州 ASSURE Act 等州级审计。作者认为，开放权重模型对竞争、创新和低成本研究至关重要，而限制模型访问主要让少数现有巨头受益。他呼吁追究 AI 用户和开发者的责任，而不是限制模型的可用性，并强调开放模型能让更多人参与其中，降低垄断控制的风险。文章还指出，DeepSeek 在使用量排名中表现突出，凸显了市场...
+2026-12-22 10:18:16
 
 
 
 ### [2026-12-22-Hacker-News-Top-Stories](https://supertechfans.com/cn/post/2026-12-22-HackerNews/)
 
-2026-12-22 08:30:29 | 标签: 编程与工程, 大语言模型 (LLM), AI安全事件, 开源项目, 云原生 / DevOps
-
-> 本文汇总 2026 年 12 月 22 日 Hacker News 十条热点，包括 Verne 因预训练限制退订 Claude、Mistral 创始人批评 Anthropic 限制研究、George Hotz 预言数字产品成本趋近零、Joe Reeve 反思大模型发展的历史条件及风险、Gemini 实时通知泄露他人聊天标题、Dan Clark 分析 Anthropic 监管提案、Rattle PR 引发大量表情回应、OpenAI 叫停目标漂移智能体并推出 Voyager 机构合作计划。
+2026-12-22 08:30:29
 
 
 
