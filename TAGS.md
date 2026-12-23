@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-23 02:30:32 | [返回首页](/README.md)
+**更新时间**: 2026-12-23 08:04:36 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18739)
+- [AI & 大模型](#ai-llm) (18794)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1064)
-- [DevOps](#devops) (950)
+- [前端与全栈](#frontend-fullstack) (1066)
+- [DevOps](#devops) (951)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7482)
+- [其他](#other) (7495)
 
 
 ---
@@ -22,6 +22,12 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [Claude-会发现暗物质吗？不会，但它能提供很大帮助](https://www.anthropic.com/research/will-claude-discover-dark-matter) - AI 精选
+- [CoreMamba-通过-tdoublep-保护空闲队列中运行请求的提示状态-·-Pull-Request-#76847-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76847) - AI 精选
+- [OpenAI-安全论证方法更新](https://openai.com/index/openai-safety-cases-update) - AI 精选
+- [BugfixTransformers-后端-修复分段-CUDA-图启用时纯文本模式下多模态模型的问题，作者-lucamotz-·-Pull-Request-#76837-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76837) - AI 精选
+- [Kimi-K3.2-Flash：我们第一个-Flash-模型](https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488137&idx=1&sn=8021f013db0879b300d6638c231338d3) - AI 精选
+- [AI-正在如何改变-AI-研究](https://www.anthropic.com/research/ai-changing-ai-research) - AI 精选
 - [为-AI-自我改进试行速度限制](https://www.anthropic.com/news/piloting-a-speed-limit) - AI 精选
 - [Y-Combinator-如何为-AI-时代重塑自我｜Jared-Friedman，Y-Combinator-—-Latent-Space](https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/) - AI 精选
 - [Modal-Bench：衡量编码智能体在生产环境云工作负载上的表现](https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads) - AI 精选
@@ -36,14 +42,8 @@
 - [论文被引超-10-万次！普林斯顿教授刘壮开源-10-年顶会写作心得](https://www.qbitai.com/2026/12/518022.html) - AI 精选
 - [SonoForge：由心脏科医生打造的开源超声心动图平台](https://dev.to/areatu/sonoforge-an-open-source-echocardiography-platform-built-by-a-cardiologist-425d) - AI 精选
 - [U1-PrintSight-Eval：一种用于从腔室摄像头画面中识别-3D-打印故障的确定性基准](https://dev.to/papajams/u1-printsight-eval-a-deterministic-benchmark-for-catching-3d-print-failures-from-chamber-camera-5bkj) - AI 精选
-- [第-38-天：大规模测试灰度发布计算逻辑](https://aieworks.substack.com/p/day-38-testing-rollout-math-at-scale) - AI 精选
-- [别读代码](https://vanja.io/anthropic-rattle/) - AI 精选
-- [我在-27-个公开排行榜上进行了精确配对检验：84%-的相邻排名无法区分](https://dev.to/lokesh_yarlagadda_014ce3d/i-ran-an-exact-paired-test-on-27-public-leaderboards-84-of-adjacent-ranks-cant-be-told-apart-4e6g) - AI 精选
-- [在-Google-Cloud-TPU-上共同设计下一代-Olmo-模型](https://cloud.google.com/blog/products/ai-machine-learning/co-designing-the-next-olmo-model-on-google-cloud-tpus/) - AI 精选
-- [GitHub---moutasemalakkad/context-lift：为-SQL-智能体读取的上下文构建-CI：检查规则、dbt、语义层，在封存的留出集上验证-SQL-提升，并通过-MCP-提供认证上下文。](https://github.com/moutasemalakkad/context-lift) - AI 精选
-- [PyTorch-和-vLLM-携手-Hugging-Face-推出经-Xet-优化的容器镜像](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/) - AI 精选
 
-- [查看全部 18739 篇...](/details/tags/ai-llm.md)
+- [查看全部 18794 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【早阅】Web-性能之旅的-7-个层级](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277901&idx=1&sn=333e2375349d1bdd871553a85abb2541) - 编程 精选
 - [JavaScript-事件驱动架构开发者手册](https://www.freecodecamp.org/news/event-based-architectures-in-javascript-a-handbook-for-devs/) - 编程 精选
 
-- [查看全部 1064 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1066 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -130,7 +130,7 @@
 - [动态-Workers-中的持久对象：为每个-AI-生成的应用提供专属数据库](https://blog.cloudflare.com/durable-object-facets-dynamic-workers/) - 编程 精选
 - [动态、身份感知且安全的沙盒认证](https://blog.cloudflare.com/sandbox-auth/) - 编程 精选
 
-- [查看全部 950 篇...](/details/tags/devops.md)
+- [查看全部 951 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [唐杰、杨植麟、姚顺雨、林俊旸罕见同台分享，这-3-个小时的信息密度实在太高了。](https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647678570&idx=1&sn=f68b4a141b817b8d65d8e3b4f4954be8) - AI 精选
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 
-- [查看全部 7482 篇...](/details/tags/other.md)
+- [查看全部 7495 篇...](/details/tags/other.md)
 
 

@@ -1,0 +1,57 @@
+{
+  "id": "RAW_ca727dd294",
+  "title": "如果你的数据分析智能体能在请求之间持续学习，会怎样？",
+  "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+  "date": "2026-12-23 00:00:00",
+  "author": "Tobias Tschuemperlin",
+  "siteName": "The GitHub Blog",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"readability-page-1\">\n   <div>\n    <p>Earlier this year, we built a Copilot-powered analytics agent to retrieve data and make it easy for teams to self-serve their own data and insights.</p>\n    <p>A curated context layer helped the agent, which we call Qubot, answer questions about GitHub’s data warehouse more accurately and three times faster in our experiments. We cover this in depth in <a href=\"https://github.blog/ai-and-ml/github-copilot/how-we-built-an-internal-data-analytics-agent/\">our first post about Qubot</a>.</p>\n    <p>But some of the most useful context lived outside the catalog. It was in the queries Hubbers wrote every day and in Qubot’s own session logs, where the same errors and retries kept showing up.</p>\n    <p>Searching months of history for every question would add too much time and cost. So we built two automated learning loops that run between requests.</p>\n    <p>This is our first step toward a self-improving agent. Here’s how we built both loops, how we decide which lessons to carry forward, and how much better Qubot got at answering the hard questions.</p>\n    <h2 id=\"why-we-built-two-learning-loops\" tabindex=\"-1\"><span id=\"h-why-we-built-two-learning-loops\"></span></h2>\n    <p>These automations run separately from Qubot's user-driven tasks, allowing them to search through more history than Qubot could while responding to a user request.</p>\n    <p>Both learning loops produce context artifacts, but every artifact must follow three core principles:</p>\n    <p>If an artifact doesn’t follow these principles, it’s most likely noise and should be left out because it wastes tokens, competes with more useful knowledge, and can even misdirect the agent. The goal here is to identify lessons that make Qubot better at solving future tasks rather than accumulate as much context as possible.</p>\n    <p>For Qubot, we put this into practice with two different schedules and outputs. A nightly automation builds a searchable library from queries that Hubbers already write. A weekly automation reviews Qubot's session logs and proposes focused fixes through pull requests. Each learning loop runs as frequently as possible, but only when enough evidence has accumulated to make its output meaningful.</p>\n    <h2 id=\"learning-from-query-history-with-a-nightly-automation\" tabindex=\"-1\"><span id=\"h-learning-from-query-history-with-a-nightly-automation\"></span></h2>\n    <p>Our query logs are full of dashboard refreshes, health checks, and queries that run again and again with a different date. To build a library Qubot can learn from, we need to find the queries that capture a reusable way to answer a real question. Our nightly job does that in four stages.</p>\n    <p><img src=\"https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png\" alt=\"Diagram of the nightly query library pipeline. Runs daily, offline: Query history (every query run against the warehouse) flows to Keep what's proven (rank by real adoption, recency, and analytical depth), then Describe in plain English (an AI agent enriches the query with a description of what it answers), then Query library (proven queries, searchable by meaning). At request time, Qubot finds precedents in the library before writing SQL. A note reads: Only a limited number of queries per engine survive curation each day. Descriptions are reused across runs, so the agent only ever sees genuinely new queries.\"></p>\n    <p><strong>Observe a broad set of work:</strong> Pull raw query history from both query engines over a rolling lookback window.</p>\n    <p><strong>Curate the queries:</strong> Raw query logs can be noisy. Turning that noise into a query library worth learning from requires three filtering stages.</p>\n    <p>An agent views each query and generates a description of what business problem it answers or what insights the query provides. This makes each query searchable by intent rather than SQL or KQL query text. We store descriptions by engine, fingerprint, prompt version, and model, so we don't spend tokens redescribing the same query every night.</p>\n    <p>Each enriched query is then written to a daily partitioned table that is searchable by Qubot at request time.</p>\n    <h3 id=\"does-it-work\" tabindex=\"-1\"><span id=\"h-does-it-work\"></span></h3>\n    <p>We evaluated the query-history automation with our offline evaluation framework, which we use for every Qubot change. We ran a test suite of easy, medium, and hard questions against a baseline with the feature disabled.</p>\n    <p>With the library enabled, accuracy on hard questions rose by about 20 percentage points, with no meaningful increase in response time.</p>\n    <p>When Qubot finds a past query that answers a similar question, the example shows it which tables to use, how to join them, and how to aggregate the results. In some cases, Qubot can adapt the query with only minor changes.</p>\n    <h2 id=\"learning-from-recurring-failures-with-a-weekly-automation\" tabindex=\"-1\"><span id=\"h-learning-from-recurring-failures-with-a-weekly-automation\"></span></h2>\n    <p>The second automation analyzes Qubot's past session logs to find ways to improve.</p>\n    <p>Recall how Qubot works: when someone posts a question via the Qubot chat interface, a Copilot Cloud Agent session gets triggered in the Qubot GitHub repository. Each of those conversations leaves behind a complete session log containing Qubot's reasoning, tool calls, failed queries, retries, and user corrections.</p>\n    <p>We never used those logs, despite suspecting they were our richest signal about Qubot's weaknesses because we didn’t have an easy way to act on them. Reading a week of session logs by hand is a full-time job, and the payoff from any single log is close to zero. The value appears only in aggregate, making this work especially well-suited for automation.</p>\n    <p>For this learning loop, we scheduled repository-specific Copilot automation that analyzes Qubot's past agent sessions and identifies improvements to its skills, agent instructions, and data catalog. It looks for recurring failure patterns like the same error, user correction, missing instruction, or catalog gap. When it finds one, it checks the pattern against the current state of the repository and opens a single pull request. It runs weekly and we’ve been merging a steady stream of improvements since launch.</p>\n    <p>Here are two examples:</p>\n    <ul>\n     <li>\n      <p><strong>A catalog fix:</strong> In one of the weekly automations, Qubot repeatedly tried and failed to use a table path mentioned by our data catalog. Each session eventually succeeded, so the issue was never detected by the user. The agent was able to attribute the issue to stale documentation that went unnoticed, and it opened a pull request to correct the catalog entry.</p>\n     </li>\n     <li>\n      <p><strong>A skill fix:</strong> Another week, the automation found that Qubot’s KQL guidance assumed column types were consistent across databases. When the types differed, Qubot’s first query failed and it had to retry. The automation opened a pull request to update the guidance so Qubot could account for those differences on the first try.</p>\n     </li>\n    </ul>\n    <p>Qubot recovered in both cases, so the underlying problems were easy to miss by busy teams. Reviewing sessions together lets the automation spot recurring failures and propose fixes before Qubot has to work around them again.</p>\n    <h2 id=\"what-comes-next\" tabindex=\"-1\"><span id=\"h-what-comes-next\"></span></h2>\n    <p>Qubot now has two ways to learn between requests. Every night, it gains new examples from queries real Hubbers have run. Every week, a review of its session logs looks for recurring problems and proposes fixes through pull requests.</p>\n    <p>Our mission remains making access to data and insights at GitHub truly self-serve. Giving Qubot a way to learn between runs brings us closer to that goal and marks a meaningful step toward agents that can improve themselves over time.</p>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "GitHub 构建了一个能够自我学习的 Copilot 数据分析智能体 Qubot，通过在请求之间自动整理查询历史并复盘会话日志来提高准确性。",
+  "oneSentenceSummary": "GitHub 构建了一个能够自我学习的 Copilot 数据分析智能体 Qubot，通过在请求之间自动整理查询历史并复盘会话日志来提高准确性。",
+  "summary": "今年早些时候，GitHub 创建了一个由 Copilot 驱动的数据分析智能体 Qubot，让团队能够自行获取数据洞察。通过加入经过整理的上下文层，Qubot 回答数据仓库相关问题的速度提高了 3 倍，准确性也更高。为实现持续改进，团队构建了两个在用户请求之间运行的自动学习循环：一个每晚运行的任务，用于提取、整理、描述并保存可复用查询，形成可搜索的查询库；另一个每周运行的任务，用于检查 Qubot 的会话日志，发现反复出现的故障模式，并针对修复方案创建拉取请求。每晚运行的循环会评估查询历史，生成通俗易懂的描述，并将其写入分区表，以便按需使用；这让 Qubot 在难题上的准确率提高了约 20 个百分点，同时没有造成明显的速度下降。每周运行的循环会分析日志，查找目录条目过时、类型不匹配等重复错误，然后提出具体的代码或文档修改方案。这些机制让 Qubot 能够从真实用户查询和内部使用情况中学习，推动智能体逐步实现完全自我改进，同时继续践行真正实现数据自助访问的目标。",
+  "mainPoints": [
+    {
+      "point": "GitHub 构建了由 Copilot 驱动的数据分析智能体 Qubot；借助经过整理的上下文层，它的运行速度提高了 3 倍，准确性也更高。",
+      "explanation": "在实验中，智能体利用经过整理的上下文层和内部查询日志，能够更快、更准确地回答数据仓库相关问题。"
+    },
+    {
+      "point": "两个自动学习循环会在请求之间运行，以改进智能体。",
+      "explanation": "每晚运行的循环会根据真实用户查询构建可搜索的查询库；每周运行的循环会检查会话日志，查找重复出现的问题，并通过拉取请求提出修复方案。"
+    },
+    {
+      "point": "每晚运行的查询库会提取、整理、描述并保存可复用查询，以便按需使用。",
+      "explanation": "系统会根据查询的采用情况、新近程度和深度进行排序，以通俗易懂的语言加以描述，并存入分区表。这样，Qubot 就能在处理请求时检索相关示例，使难题的准确率提高约 20 个百分点，同时不会增加延迟。"
+    },
+    {
+      "point": "每周进行的会话日志复盘会发现反复出现的问题，并通过拉取请求提出修复方案。",
+      "explanation": "系统会查找目录条目过时、类型不一致等重复错误，检查当前代码库状态，并创建一个拉取请求来修复问题根源，让 Qubot 能在问题影响用户之前解决问题。"
+    }
+  ],
+  "keyQuotes": [
+    "GitHub 构建了一个由 Copilot 驱动的数据分析智能体，用于检索数据，让团队能够轻松自助获取自己的数据和洞察。",
+    "因此，我们构建了两个在请求之间运行的自动学习循环。",
+    "每天经过整理后，每种引擎只会保留有限数量的查询。",
+    "如今，Qubot 有两种在请求之间学习的方式。每天晚上，它都会从 GitHub 员工实际运行过的查询中获取新示例。每周，系统都会复盘它的会话日志，查找重复出现的问题，并通过拉取请求提出修复方案。"
+  ],
+  "tags": [
+    "编程与工程",
+    "数据产品",
+    "AI Agent",
+    "数据工程",
+    "测试与质量"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 5,
+  "score": 92,
+  "wordCount": 1009,
+  "domain": "blog.github.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_9315eb",
+  "sourceName": "The GitHub Blog",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797955200000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-23 00:00:00"
+}

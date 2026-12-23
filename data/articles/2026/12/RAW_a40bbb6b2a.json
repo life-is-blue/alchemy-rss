@@ -1,0 +1,57 @@
+{
+  "id": "RAW_a40bbb6b2a",
+  "title": "面向自主 AI 智能体的实时安全监控",
+  "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+  "date": "2026-12-22 22:02:46",
+  "author": "Pushmeet Kohli, Raluca Ada Popa",
+  "siteName": "Google DeepMind News",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"readability-page-1\">\n   <div data-marker=\"page-start\" data-marker-end=\"page-end\" id=\"page-content\">\n    <section>\n     <div>\n      <div>\n       <div>\n        <p><span> December 21, 2026 </span><span>Responsibility &amp; Safety</span></p>\n        <p>Pushmeet Kohli and Raluca Ada Popa</p>\n        <div>\n         <div>\n          <div>\n           <a data-event-content-name=\"SecurityOversightAgent - Read the technical paper\" rel=\"noopener noreferrer\" data-event-content-type=\"outbound\" data-gtm-event=\"select_content\" href=\"https://deepmind.google/documents/63/SecurityOversightAgent.pdf\" target=\"_blank\"> \n            <p>Read the technical paper</p> \n           </a>\n          </div>\n         </div>\n         <p><label aria-controls=\"share-list-blog\" aria-expanded=\"false\" for=\"share-toggle-blog\" role=\"button\" tabindex=\"0\"> </label></p>\n         <p>Share</p>\n         <p></p>\n        </div>\n       </div>\n      </div>\n     </div>\n    </section>\n    <section>\n     <div>\n      <div>\n       <p data-block-key=\"dgijn\">Securing agent actions by combining AI reasoning, classic security rules, and Google security ecosystem tools</p>\n       <p data-block-key=\"5bep1\">Unlike traditional chatbots, autonomous AI agents take real actions—running commands, reading external content, and accessing files across multi-step workflows. That creates a new attack surface: adversaries can hide malicious instructions inside ordinary content an agent encounters, such as a web page, document, or code repository, tricking it into misusing its own permissions to exfiltrate data or run unauthorized code.</p>\n       <p data-block-key=\"dpa4b\">Because static security rules struggle with open-ended tasks and standalone AI monitors can themselves be fooled, defending agents calls for a hybrid approach—pairing rule-based code and security tools with selective AI reasoning.</p>\n       <p data-block-key=\"e7jbq\">That’s why today we’re sharing an early assessment of Google DeepMind’s built-in security oversight agent, along with a technical white paper that describes how it defends against prompt injection attacks.</p>\n       <p data-block-key=\"1t0pr\">Working alongside Google DeepMind’s existing model-level and system-level safeguards, our security oversight agent is an active defense that governs what an autonomous agent does before it acts—inspecting real actions across multi-step workflows rather than just checking prompts and outputs.</p>\n       <p data-block-key=\"961pu\">Routine work passes silently, detected threats are designed to be blocked automatically, and high-stakes moves—like sending data to an unfamiliar site or deleting unsaved work—are designed to pause for approval or stop outright.</p>\n       <p data-block-key=\"8o868\">It already protects tens of millions of live internal developer actions at Google, and we’ve begun an initial rollout for individuals in Google Antigravity’s <a href=\"https://antigravity.google/docs/cli/modes/#automatically-evaluate-commands-with-auto-mode\" rel=\"noopener\" target=\"_blank\">Auto mode</a>—starting with key actions like running commands and accessing web links—as well as for code execution in the Gemini app.</p>\n       <h2 data-block-key=\"d97re\" id=\"anchor1\">Key results</h2>\n       <p data-block-key=\"22hoh\">Across live deployment, adversarial testing, and third-party evaluations, the security oversight agent cuts successful attacks while keeping workflows moving:</p>\n       <h2 data-block-key=\"ataja\" id=\"anchor2\">Advancing a key component of our defense-in-depth stack</h2>\n       <p data-block-key=\"81eer\">Even before introducing this security oversight agent, Google had already built a range of defense-in-depth protections for AI agents, guided by our AI Control Roadmap. Across our agentic systems, those layers include model-level safeguards, AI-based monitoring across multiple layers, isolation and sandboxing, data loss prevention policies, and identity and access controls—tailored to each product's architecture.</p>\n       <p data-block-key=\"5786a\">This work advances one specific layer of that stack. As the results above show, it strengthens our ability to help detect and block risky agent actions while reducing unnecessary interruptions—bringing us closer to autonomous agents people can rely on safely while keeping humans in control.</p>\n      </div>\n     </div>\n    </section>\n    <section>\n     <div>\n      <div>\n       <h2 data-block-key=\"dgijn\" id=\"anchor3\">How it works: a hybrid, execution-time defense</h2>\n       <p data-block-key=\"d5aib\">Fixed security rules handle well-defined risks clearly but struggle with open-ended actions; standalone AI monitors reason more flexibly, yet can still make mistakes, lose context on long tasks, or get misled by hidden instructions.</p>\n       <p data-block-key=\"9h5d7\">The key advance behind our security oversight agent is to invoke AI selectively. Rather than delegating end-to-end security decisions to a single, monolithic AI monitor, it invokes AI for targeted tasks when needed and makes the majority of decisions in code—making those decisions more reliable and harder to evade.</p>\n       <p data-block-key=\"1ffnf\">As needed, our security oversight agent also calls out to constantly updated Google tools like <a href=\"https://deps.dev/\" rel=\"noopener\" target=\"_blank\">Open Source Insights</a> to help block known malicious code before it runs. It can also track where files and data come from within a session to help catch multi-step attacks—and helps guard against everyday mistakes like accidentally deleting project files or running a hard-to-reverse command.</p>\n       <p data-block-key=\"28f0h\">Together, these checks make up the broader security oversight agent—evaluated end to end in our testing, and rolling out gradually across select internal and external products.</p>\n      </div>\n     </div>\n    </section>\n    <section>\n     <div>\n      <div>\n       <h2 data-block-key=\"i4w9z\" id=\"anchor4\">What’s next</h2>\n       <p data-block-key=\"87a5s\">No single safeguard stops every attack, and strengthening these defenses remains an active area of research. We’ll continue expanding security oversight gradually across Google Antigravity and the Gemini app—stay tuned for more to come. Read the full architecture, benchmark results, and open research questions in our white paper.</p>\n      </div>\n     </div>\n    </section>\n    <section>\n     <div>\n      <div>\n       <h2 data-block-key=\"i4w9z\" id=\"anchor5\">Acknowledgements</h2>\n       <p data-block-key=\"7qvo5\">This work was co-led by Laurent Simon, Krishnamurthy (Dj) Dvijotham, and Kamalika Chaudhuri. We acknowledge the core security oversight agent team—Niklas Lauffer, Shuo Li, Julien Piet, Mayank Rathee, Francesco Pinto, Pramod Kaushik Mudrakarta, and Ruben Brunk—and thank Jen Ozmen, Lesly Miculicich, Long T Le, and Patrick Kon for their key contributions. We are also grateful to our product and engineering partners Michael Li, Rahul Sridhar, Nihal Balani, and Youssef Khalil for their collaboration. This project was sponsored and advised by Pushmeet Kohli, Raluca Ada Popa, and Four Flynn.</p>\n      </div>\n     </div>\n    </section>\n    <section>\n     <div>\n      <div>\n       <div>\n        <p></p>\n        <h2 id=\"anchor6\">Related posts</h2>\n        <p></p>\n       </div>\n      </div>\n      <div>\n       <div>\n        <div>\n         <article>\n          <div>\n           <div>\n            <h3 id=\"anchor7\">Securing the future of AI agents</h3>\n           </div>\n          </div>\n         </article>\n        </div>\n        <div>\n         <article>\n          <div>\n           <div>\n            <h3 id=\"anchor8\">Advancing Gemini's security safeguards</h3>\n           </div>\n          </div>\n         </article>\n        </div>\n       </div>\n      </div>\n     </div>\n    </section>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "Google DeepMind 推出一种混合式安全监控智能体，将基于规则的检查与选择性 AI 推理相结合，保护自主 AI 智能体免受提示词注入和恶意操作的侵害。",
+  "oneSentenceSummary": "Google DeepMind 推出一种混合式安全监控智能体，将基于规则的检查与选择性 AI 推理相结合，保护自主 AI 智能体免受提示词注入和恶意操作的侵害。",
+  "summary": "Google DeepMind 公布了其安全监控智能体的初步评估结果。这种混合式防御会在自主 AI 智能体执行任务时检查其实际操作。系统将固定安全规则与选择性 AI 推理相结合，并借助 Open Source Insights 等 Google 安全工具拦截已知恶意代码，同时在多步骤工作流中追踪数据来源。常规任务会静默执行；而向陌生网站发送数据或删除文件等高风险操作则会暂停以等待批准，或直接被拦截。该智能体目前已保护 Google 内部开发者数千万次操作，并正通过 Google Antigravity Auto 模式和 Gemini 应用向外部用户推出。通过减少攻击得逞的情况，同时避免影响生产效率，这一方案为构建可信赖的自主智能体增添了纵深防御层；不过，对于极端嘈杂环境和更多语言的支持仍需进一步测试。",
+  "mainPoints": [
+    {
+      "point": "混合式安全监控在执行时结合基于规则的检查与选择性 AI 推理",
+      "explanation": "这种方法让智能体能够可靠地评估实际操作，在拦截恶意命令的同时，让常规操作保持快速且尽量不受干扰。"
+    },
+    {
+      "point": "集成 Open Source Insights 等 Google 安全工具，可主动拦截已知恶意代码",
+      "explanation": "通过检查代码来源并使用最新漏洞数据，系统能够防止有害脚本在多步骤工作流中执行。"
+    },
+    {
+      "point": "该智能体已保护数千万次内部开发者操作，并正向外部用户推出",
+      "explanation": "真实环境中的部署减少了攻击得逞的情况，同时维持工作流连续性，展现出实际成效。"
+    },
+    {
+      "point": "后续工作将把防御能力扩展到更多产品，并解决嘈杂环境和多语言支持方面的局限",
+      "explanation": "后续研究旨在提升系统的稳健性、扩大适用范围，同时保留人工监督。"
+    }
+  ],
+  "keyQuotes": [
+    "结合 AI 推理、传统安全规则和 Google 安全生态工具，保障智能体操作安全",
+    "与传统聊天机器人不同，自主 AI 智能体会采取实际行动——运行命令、读取外部内容，并在多步骤工作流中访问文件。",
+    "常规工作会静默通过；检测到的威胁会自动拦截；而向陌生网站发送数据或删除尚未保存的工作等高风险操作，则会暂停以等待批准，或直接停止。",
+    "它目前已保护 Google 内部开发者在真实环境中执行的数千万次操作"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 安全与对齐",
+    "系统设计",
+    "测试与质量",
+    "安全"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 3,
+  "score": 87,
+  "wordCount": 726,
+  "domain": "deepmind.google",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SOURCE_cca1dc",
+  "sourceName": "Google DeepMind News",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1797948166436,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-22 22:02:46"
+}
