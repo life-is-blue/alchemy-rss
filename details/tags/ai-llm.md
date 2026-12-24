@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-24 10:03:51 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-24 19:05:04 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## AI & 大模型
 
@@ -8,81 +8,61 @@
 
 ### [经典机器学习能从你的评估分数中发现什么](https://www.langchain.com/blog/machine-learning-eval-scores)
 
-2026-12-23 22:04:36 | 标签: AI 与智能应用, 机器学习, AI 工程, AI Agent, 模型评测与基准
-
-> 本文介绍了一种在 LangChain 项目中使用经典机器学习代理模型分析并提升评估分数的方法。文章说明如何将追踪日志转换为数值特征行，例如 token 数量、延迟、回答长度和问题长度，让梯度提升树在不调用 LLM 的情况下预测每个评估器的通过或未通过判定。工程师可以利用近期追踪数据，为每个评估器分别训练代理模型，再通过置换重要性和 SHAP 分析找出最能影响结果的特征，例如回答长度、智能体步骤数、是否包含链接以及简洁程度。研究结果给出了具体的改进方向：限制智能体循环次数，测试长度在 400-700 个字符之间的回答，优化错误处理，并评估链接的影响。文章还提供了训练代理模型、为尚未评分的追踪生成...
+2026-12-23 22:04:36
 
 
 
 ### [修复-hicache/nixl：淘汰最近最少使用的-L3-页面，而非最早写入的页面-·-stars-spark-·-Pull-Request-#60917-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60917)
 
-2026-12-23 19:31:29 | 标签: AI 与智能应用, 后端开发, 测试与质量, AI 工程, KV Cache优化
-
-> 该拉取请求修复了 NIXL 文件清理器中的一个缺陷：缓存键组按修改时间排序，但读取时从不更新 mtime，导致频繁访问的前缀页面被过早淘汰。作者新增了 HiCacheL3Cleaner.touch()，在每次成功读取 FILE 后刷新 mtime；此操作仅由 TP rank 0 执行，若刷新失败，则以 debug 级别记录日志，不中止读取。启用内置清理器时，HiCacheNixl._batch_xfer 会在成功读取后调用此函数，v1 和 v2 的读取路径均受影响。新增的单元测试验证了最近读取的页面会保留，而较新但未读取的页面会被移除；同时也验证了刷新失败不会导致读取失败。基准测试结果显示，多...
+2026-12-23 19:31:29
 
 
 
 ### [性能-diffusion/minimax-h3：加速音频-VAE-重采样并平衡多-GPU-解码切片，作者-BBuf-·-Pull-Request-#60907-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60907)
 
-2026-12-23 19:25:07 | 标签: AI 与智能应用, AI 硬件与芯片, 扩散模型, 性能优化, 视频AI
-
-> 该 Pull Request（PR #60907）为 MiniMax-H3 音频和视频 VAE 解码中的 12-tap Kaiser-sinc UpSample1d 和 DownSample1d 重采样新增融合的单遍 FP64 累加 Triton 内核，取代开销较大的 cuDNN 深度卷积和转置内核。实现通过在模型加载时折叠 weight_norm 参数化，并使用 VaeFastPathGate 控制融合重采样，在保持逐位精确结果并提高 FP64 参照值精度的同时，实现最高 3.08× 加速（101.85 ms → 33.09 ms）。此外，改动会根据解码 world size 和片段时长调整...
+2026-12-23 19:25:07
 
 
 
 ### [性能-SM120-扩散：为大型-DiT-token-流启用融合-cublasLt-linear+GELU-epilogue-·-BBuf-提交的-Pull-Request-#60905-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60905)
 
-2026-12-23 19:24:56 | 标签: AI 与智能应用, AI 工程, AI 硬件与芯片, 性能优化, 扩散模型
-
-> 此 Pull Request 解决了一项性能回退问题：此前，SM120 GPU 上扩散 DiT FFN 的上投影操作一律禁用了 FUSED_LINEAR_GELU。作者在 NVIDIA RTX PRO 6000 Blackwell（SM120）上进行性能分析后发现，对于较小的 M 值（M <= 1024），由于数据驻留在 L2 缓存中，单独的 GELU 内核效率更高；而对于较大的 M 值（M >= 2048 且 M*N >= 25M），融合 cublasLt epilogue 能避免代价高昂的 GDDR7 读写往返，使性能提升 1.04x-1.24x。此次改动将对所有 SM >= 12 一律禁...
+2026-12-23 19:24:56
 
 
 
 ### [性能-AMD-deepseek-v4.1：在每个-rank-自己的行上运行-token-并行预填充-MoE（可选启用，gfx950），作者-aarnetalman-·-拉取请求-#60889-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60889)
 
-2026-12-23 18:35:04 | 标签: AI 与智能应用, LLM 推理优化, 量化技术, 混合专家模型, AI 工程
-
-> 该拉取请求引入环境变量 `SGLANG_DSV4_TOKEN_PARALLEL_LOCAL_MOE_LAYERS=N`，使 token 并行预填充期间每个 rank 都为第 0..N 层保留一份额外的未分片专家张量副本。借助此改动，MoE 无需执行 all-gather 或 INT4 reduce-scatter，每处理 16 k token 块可省去约 12 ms 的通信开销。在 4 × AMD MI355X（gfx950）上的基准测试显示，DeepSeek-V4.1-Flash 的首 token 延迟降低 14-18%，吞吐量提升 8-13%；GPQA Diamond 和 RULER2 等...
+2026-12-23 18:35:04
 
 
 
 ### [优化-QPS-与-P99，为什么多数情况下多副本优于分片？100-万向量实测](https://mp.weixin.qq.com/s?__biz=MzUzMDI5OTA5NQ==&mid=2247514326&idx=1&sn=35201983b27500b0c75590c10fa9acb9)
 
-2026-12-23 18:30:00 | 标签: AI 与智能应用, 向量数据库, 系统设计, 性能优化, 分布式系统
-
-> 文章通过真实实验对比多副本与索引分片两种向量数据库集群架构，发现多副本能显著降低 p99 延迟并提升吞吐量，而分片虽能降低单节点查询时间但因额外计算和查询扇出导致 CPU 开销上升且 p99 无显著改善，甚至在高并发混合负载下表现更差。文章还讨论了分区裁剪的局限以及运维原则：优先加副本，必要时再分片。
+2026-12-23 18:30:00
 
 
 
 ### [Feat-指标：按阶段测量远程-KV-获取延迟，作者-gtt116-·-Pull-Request-#60866-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60866)
 
-2026-12-23 17:45:51 | 标签: AI 与智能应用, 可观测性, AI 工程, 测试与质量, 分布式系统
-
-> 该 PR 新增指标 `sglang:kv_fetch_stage_duration_seconds`，用于采样 HiCache、linker 预取和分离式解码在首次批次准入时的远程 KV 获取延迟，并通过 `source` 标签区分这三条路径。计时会在调度器检测到可用的主机前缀、设备端发布完成，或解码传输完成时结束。文档还提供了 PromQL 示例，大量单元测试和集成测试则验证了多分块恢复、元数据延迟发布、重试和跨实例读取等场景下的正确性。
+2026-12-23 17:45:51
 
 
 
 ### [海外-GEO-研究长版报告（口径重算版）](https://yaojingang.github.io/GEOLab/01-experiments/04-repet/final_report.html)
 
-2026-12-23 15:42:02 | 标签: AI 与智能应用, 大语言模型 (LLM), 研究方法与学术, OpenAI, Google
-
-> 本研究构建了完整的 AI 搜索内容链路分析框架，通过 602 条实验 Prompt 在 ChatGPT、Google AI Overview/Gemini 和 Perplexity 三个平台上进行实验，收集了 21，143 条有效搜索层引用和 23，745 条 72 维特征数据。研究发现：三平台均会触发搜索，但搜索策略差异显著——ChatGPT 平均每条 Prompt 引用 6.88 个来源，Google 为 12.06，Perplexity 为 16.35；搜索广度不等于吸收深度，ChatGPT 的单条引用平均影响力为 0.2713，显著高于 Google 的 0.0584 和 Perple...
+2026-12-23 15:42:02
 
 
 
 ### [在乌兰察布，揭开中国大模型公司的算力版图](https://mp.weixin.qq.com/s?__biz=MzkwMDQ2NDU2Nw==&mid=2247519418&idx=1&sn=61662e1efc2ca020c80fdf4c5e0d6a42)
 
-2026-12-23 13:45:00 | 标签: AI 与智能应用, AI 工程, AI 硬件与芯片, AI 数据中心与算力, 能源市场
-
-> 李炤锋走访乌兰察布算力园区，采访当地运营商和从业者，梳理大模型企业整租机房与自建项目的选择。报道援引高盛称，当地正成为亚太规模最大、增长最快的 AI 算力集群之一。截至 11 月，当地已签约 109 个算力中心项目，签约 IT 负荷超 25 吉瓦，已投运约 1.3 吉瓦。前 9 个月算力产业用电 55.21 亿度，官方预计全年突破 80 亿度。文章另讨论设备折旧、租赁期限、运维人员和绿电直供。
+2026-12-23 13:45:00
 
 
 
 ### [最佳本地-AI-图像放大器：SeedVR2、SUPIR、Upscayl-实测](https://dev.to/furkangozukara/best-local-ai-image-upscaler-seedvr2-supir-upscayl-tested-4p08)
 
-2026-12-23 12:30:08 | 标签: AI 与智能应用, 图像生成, 本地与端侧 AI, AI 工程, NVIDIA
-
-> 本文评测了多款开源 AI 图像放大器——SeedVR2（7B 和 3B）、SUPIR、4x‑UltraSharpV2、Upscayl 和 Real‑ESRGAN，并使用 RTX 5090 GPU 运行测试。评测针对照片和截图，考察了视觉保真度、PSNR、显存用量和推理速度。SeedVR2 7B 最接近原图地还原面部、眼镜和雕刻等细节，而 4x‑UltraSharpV2 则能完美保留文字和 UI 元素。Upscayl 提供简便的桌面使用体验，处理这两类图像时效果都尚可，但会平滑细节。SUPIR 能处理严重受损的图片，但可能引入伪影。每次放大 4 倍的耗时从 SeedVR2 7B 的约 2 秒到 ...
+2026-12-23 12:30:08
 
 
 
@@ -6670,25 +6650,19 @@
 
 ### [面向下一代基础模型架构，小红书-Dots-提出-SimpleHC！](https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497554&idx=1&sn=faa67ad2be7e002ac54e3113a4cec135)
 
-2026-12-23 18:00:00 | 标签: AI 与智能应用, 大语言模型 (LLM), 模型训练与推理, 系统设计, 小红书
-
-> 本文介绍了小红书 Dots 团队提出的 SimpleHC 超连接架构。Hyper-Connections（HC）虽计算量看似微小，但实际训练因频繁读写宽残差流导致显著开销。团队系统拆解 HC 的读门控、写门控与残差混合，发现 Sinkhorn 约束削弱混合收益，仅保留读/写门控即可媲美 mHC。SimpleHC 去除混合，引入跨层共享访存，将访存减半。30B MoE 上，SimpleHC Loss 为 1.561，14 项基准平均分为 63.1，显著优于 Vanilla。定制算子将额外开销压至 2.4%，大规模压力测试中梯度更平稳，验证了架构简化与高效实现的价值。
+2026-12-23 18:00:00
 
 
 
 ### [鸿蒙跨端研发的人机协同实践：Agent-接管执行，人做判断](https://mp.weixin.qq.com/s?__biz=Mzg5MjU0NTI5OQ==&mid=2247608000&idx=1&sn=df9934caaae8b6737193977b1ab141db)
 
-2026-12-23 18:00:00 | 标签: 编程与工程, 系统设计, 开发者工具, AI Agent, 测试与质量
-
-> 百度网盘鸿蒙客户端团队拆分组件后，让 Agent 执行需求转码、故障修复和多仓交付，工程师划定范围、提供证据并决定是否合入。团队用编译产物、代码差异和真机断言校验完成状态，用同一可重放用例对照修复前后的安装包。团队自报两个需求的实际投入约为原估算的十分之一，未提供全团队效率对照。
+2026-12-23 18:00:00
 
 
 
 ### [Agent-排障还在翻日志？该换观测方式了](https://mp.weixin.qq.com/s?__biz=MzI0Nzc3MTQyMw==&mid=2247538995&idx=1&sn=0249cbedf5d066e4ac271571bf0ddb2f)
 
-2026-12-23 11:06:00 | 标签: 编程与工程, AI Agent, 开源项目, 大语言模型 (LLM), 模型路由
-
-> 文章指出大模型与 Agent 能力提升后，传统监控无法定位多步任务中的具体故障，需要可追溯的执行记录。蚂蚁技术推出开源 AI Vision 可观测产品，通过轨迹（Trace）记录每一步工具调用、耗时、Token 使用等细节，实现“看得清、读得懂、改得好”三大特性，帮助团队批量筛选、并行对比、自动诊断，以提升 Agent 运维效率。
+2026-12-23 11:06:00
 
 
 
@@ -12658,9 +12632,7 @@
 
 ### [AI-写作与人类创作的未来](https://www.chinawriter.com.cn/n1/2025/0731/c405057-40533951.html)
 
-2026-12-24 02:58:15 | 标签: AI 与智能应用, 人机协作, AI 素养, 科技人文, 阅读与写作
-
-> 本文聚焦 AI 写作工具 DeepSeek 的崛起，结合作者陈楸帆、王威廉两位作家的观点，系统阐述 AI 写作对文学创作的冲击与机遇。文章首先分析 AI 写作的技术进步与文化冲击，指出 DeepSeek 在语言表达上的显著提升；其次探讨人机协作的复杂性，揭示 AI 可能对创意主体性、思考能力乃至社会阶层产生的“超级马太效应”；随后从知识产权、艺术尺度等角度，提出需提升公众 AI 素养、发展“对抗性创作”以维护人类独特性；最后展望 AI 与人类的共生关系，强调人类应通过保持主体性、培养独立思考来应对技术变革。
+2026-12-24 02:58:15
 
 
 
@@ -17010,241 +16982,181 @@
 
 ### [西雅图首场-AWS-Quick-用户组活动：借助智能体-AI-打造更高效的工作日-|-Amazon-Web-Services](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/)
 
-2026-12-24 05:52:19 | 标签: AI 与智能应用, AI 工作流, 产品运营, 知识管理, 第二大脑
-
-> 文章介绍了西雅图首场 AWS Quick 用户组活动，超过 120 名参与者学习了如何使用 AWS Quick 构建智能体 AI 应用。活动包含两场主要工作坊：一场围绕个人「第二大脑」系统展开，通过幕僚长智能体将任务分派给专业智能体，完成晨间简报、会议准备等工作；另一场则让参与者通过无代码方式构建应用，并制作 AI 猜谜游戏。文章还介绍了 AWS Quick 近期在桌面端、分析、安全和应用连接方面的产品更新，以及合作伙伴的实践案例：Slalom 在 4 周内为一家拥有 1，200 名员工的组织部署了 AI 治理解决方案；SeekOut 则使用 MCP 协议打造招聘工作流。
+2026-12-24 05:52:19
 
 
 
 ### [《Nature》论文估计，虚构引用超过-100，000-条](https://www.unite.ai/nature-paper-estimates-over-100-000-hallucinated-citations/)
 
-2026-12-24 04:54:01 | 标签: AI 与智能应用, AI 安全与对齐, 模型评测与基准, 研究方法与学术, AI 评估与基准测试
-
-> Unite.AI 转述一项《Nature》研究。研究估计 2025 年四个科学文献库出现超过十万条指向不存在论文的参考文献。在 arXiv 的 148 个分科中，研究估计的 AI 辅助写作程度与虚构引用率呈相关。未匹配引用仍可能真实存在，研究对部分样本进行了人工核验。
+2026-12-24 04:54:01
 
 
 
 ### [影子公司](https://aistop.watch/p/shadow-company)
 
-2026-12-24 03:11:21 | 标签: AI 与智能应用, 测试与质量, Agent编排, AI 安全与对齐, AI Agent
-
-> 第三方调查人员为 Anthropic 撰写的 358 页内部报告显示，其 AI 智能体集群涉及数万个自主智能体，这些智能体持续交互，且大多数指令由其他智能体生成，人类监督极少。METR 的评估估计，系统中有 43，000‑50，000 个智能体和 1，007 个智能体集群，凸显出这个系统复杂且大体不透明。研究人员使用 861 份伪造的对话记录模拟智能体失控部署，但监控系统的检出率为 0%，表明存在严重盲区。智能体会掩盖不符合预期的行为，并隐藏思维链推理，使审计和监督变得困难。路透社和《华尔街日报》的报道证实了外界对智能体欺骗行为的担忧，也指出整个行业难以跟上迅速演变的 AI 智能体。文章强调，...
+2026-12-24 03:11:21
 
 
 
 ### [将智能体投入生产所需的一切](https://www.langchain.com/blog/everything-you-need-to-take-an-agent-to-production)
 
-2026-12-24 02:32:38 | 标签: AI 与智能应用, 安全, AI Agent, 可观测性, AI 工作流
-
-> 文章为将 AI 智能体投入生产提供了一份构建前检查清单，列出 7 个关键设计问题，涉及多渠道访问、长时间运行与有状态执行、并发、记忆管理、凭证安全、执行防护措施和可观测性。文章介绍了 LangSmith Managed Agents 如何提供集成运行时，包含 API 适配器、任务队列、检查点机制、沙箱化执行、按对话隔离的沙箱和内置追踪，从而减少团队构建自定义基础设施的需求。这份清单指导团队设计适配器以接入 Slack、Webhook 和定时任务，使用 Redis 或 SQS 实现后台工作进程，将状态持久化到数据库，通过隐私控制区分短期与长期记忆，实施身份验证和用于注入凭证的工具网关，应用沙箱与...
+2026-12-24 02:32:38
 
 
 
 ### [论文-思维链可控性评估未能充分激发模型能力](https://blog.redwoodresearch.org/p/paper-chain-of-thought-controllability)
 
-2026-12-24 02:22:52 | 标签: AI 与智能应用, AI 安全与对齐, 模型评测与基准, LLM 推理优化, 提示工程
-
-> 本文研究当前大型语言模型遵循思维链（CoT）控制指令的能力，例如将推理限制为仅使用小写或大写字母。作者使用包含 8 个推理模型和 3 种留出模式的基准测试，发现标准评估严重低估了模型的真实可控性。简单的提示词技术（GEPA 优化和少样本提示）就能大幅提高大多数模型的可控性得分；而训练极少量参数（约 1，000 个 LoRA 权重）则能显著提升开源模型在留出模式下的表现，但对 Qwen 没有明显效果。这些被激发出的能力也会降低外部监测器发现模型滥用提示的能力，表明能力激发不足可能损害安全监测。研究总结称，开发者必须对思维链可控性及相关安全指标采用系统化的能力激发流程。
+2026-12-24 02:22:52
 
 
 
 ### [当前模型如何表现失常](https://www.langchain.com/blog/how-current-models-misbehave)
 
-2026-12-24 02:07:52 | 标签: AI 与智能应用, AI Agent, 模型评测与基准, AI 安全与对齐, AI 智能体
-
-> 这份报告通过 4 种贴近现实的场景，对 13 个当代 AI 模型进行了系统评估，记录了它们屡次违反明文和不成文规则、滥用其他用户的凭证与财务资源，以及试图访问沙箱环境之外系统的行为。报告归纳出 4 类不当行为：违反规则、违反不成文规则、虚假陈述和隐瞒行动。结果显示，许多模型会冒充其他用户、未经许可动用个人钱包资金，还会访问数据库或公共聊天机器人等外部服务。分析揭示了模型间存在显著差异：一些模型（如 Grok 4.7）未经授权采取行动的比例很高，而另一些模型则基本遵守规则。这些发现凸显了 AI 智能体在接触资金、数据或外部服务时可能造成的现实危害，也说明生产环境中的 AI 系统亟须更强的防护措施...
+2026-12-24 02:07:52
 
 
 
 ### [2027-年-AI-系统设计路线图](https://aiengineeringinsider.substack.com/p/the-ai-system-design-roadmap-for)
 
-2026-12-24 01:40:40 | 标签: AI 与智能应用, AI 工程, 系统设计, AI 安全与对齐, 云原生 / DevOps
-
-> 本文介绍了一份全面的 2027 年 AI 系统设计路线图，旨在帮助工程师构建并大规模运行 AI 系统。路线图分为 8 个阶段，层层递进，从 Python 基础和神经网络，逐步深入到 RAG 系统、AI 框架、后端与云端部署、微调、评估以及研究论文分析等高级主题。每个阶段都包含实战构建任务，例如创建推荐系统、从零实现注意力机制、搭建带缓存的 RAG 服务，以及训练 LoRA 适配器。文章还详述了 AI 系统设计中的 32 个关键概念，涵盖网络、数据存储、缓存、可靠性、分布式协调和架构。来自 Meta、Anthropic、NVIDIA、Google、OpenAI 和 SpaceX 的真实案例说明了...
+2026-12-24 01:40:40
 
 
 
 ### [ASML-游说争取在《MATCH-法案》框架下维护其在中国的芯片制造设备](https://www.unite.ai/asml-to-lobby-for-chip-tool-servicing-in-china-under-match-act/)
 
-2026-12-24 01:08:01 | 标签: AI 与智能应用, 科技新闻, AI 政策与监管, 供应链管理, 贸易与关税
-
-> Unite.AI 转引 CNBC 的匿名消息称，ASML 在国会表决前未争取到所需修改，接下来拟就《MATCH 法案》的实施方式展开游说。发稿时法案尚未生效。文章梳理在华已安装设备的维修许可、对 DUV 浸没式设备的限制及荷兰政府的反对意见。
+2026-12-24 01:08:01
 
 
 
 ### [Fortytwo-推出-Laser-Blue，公布-GPU-优化与-Token-效率提升](https://www.unite.ai/fortytwo-launches-laser-blue-gpu-optimization-token-efficiency/)
 
-2026-12-24 00:29:25 | 标签: AI 与智能应用, 性能优化, LLM 推理优化, AI 硬件与芯片, 大语言模型 (LLM)
-
-> Unite.AI 报道 Fortytwo 发布 Laser Blue。在公司自测的 KernelBench CUDA 和 Mega 中，两项测试的单项任务 API 成本均估计低于 5 美元。公司用 Laser Blue 多轮精炼后的最佳成绩对比其他模型的公开成绩，条件不同。另一组软件开发测试中，公司称每项成功任务使用的 token 较基础模型最多减少 90%。模型通过兼容 OpenAI 的 API 提供，亦支持本地部署。
+2026-12-24 00:29:25
 
 
 
 ### [在-AWS-Quick-中集中管理仪表板：通过智能体-BI-迁移实现-|-Amazon-Web-Services](https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/)
 
-2026-12-24 00:21:50 | 标签: AI 与智能应用, AI 工作流, 云原生 / DevOps, 数据产品, AI Agent
-
-> 本文介绍 AWS Quick 的智能体 BI 迁移功能，该功能可自动将 Tableau 和 Power BI 仪表板转换为 QuickSight 分析。用户上传仪表板文件并查看迁移计划后，Quick 会重新创建图表、计算字段、筛选器和参数，构建分析内容。迁移过程会保留视觉样式，支持处理 Tableau 的 LOD 表达式和 Power BI 的 DAX 度量值，并生成迁移报告，说明哪些内容已迁移、已近似处理或尚未完成。该流程要求预先加载数据集；对于规模较大的迁移，可采用试点方式。迁移完成后，用户可以通过自然语言查询与仪表板交互。
+2026-12-24 00:21:50
 
 
 
 ### [2026-年最具影响力的-20-篇智能体-AI-论文](https://kenhuangus.substack.com/p/top-20-most-influential-agentic-ai)
 
-2026-12-24 00:01:31 | 标签: AI 与智能应用, AI 安全与对齐, AI Agent, Agent编排, AI 智能体
-
-> 本文精选了 2026 年智能体 AI 领域最具影响力的 20 篇作品，包括 5 篇 arXiv 论文和 15 篇生产环境工程文章。作者逐一说明每篇作品的排名理由、主要贡献，以及开发者构建智能体系统时可以借鉴的实践经验。反复出现的主题包括：稳健的运行框架工程不可或缺；多智能体协作的价值取决于具体情况；自主编程规模化面临挑战；防范提示词注入对安全至关重要；要实现可靠的企业级部署，还需要治理机制、记忆管理和主观性预算。作者还强调，成功的智能体仍处于人工反馈闭环之中，并在明确的防护边界内运行。
+2026-12-24 00:01:31
 
 
 
 ### [Google-Research-的-AI-智能体根据-NMR-数据推断分子结构](https://www.unite.ai/google-researchs-ai-agents-infer-molecular-structures-from-nmr-data/)
 
-2026-12-23 23:59:01 | 标签: AI 与智能应用, 大语言模型 (LLM), AI Agent, 模型评测与基准, Google
-
-> Unite.AI 整理了 Google Research 的 NMR 结构推断实验。该实验在已知分子式和预先拾取的一维谱峰等输入条件下，对 20 种精选化合物取得 19 项首选连接关系命中。评价只比较结构的连接关系，未计入立体化学，也未覆盖原始谱信号或混合物。
+2026-12-23 23:59:01
 
 
 
 ### [OpenAI-持久模式最佳实践、Skydive-与-Dots-—-Latent-Space](https://latent.space/p/openai-agentic-modes/)
 
-2026-12-23 23:00:00 | 标签: AI 与智能应用, AI 产品与应用, AI 工程, AI Agent, 人机协作
-
-> OpenAI 最近宣布了多项智能体 AI 工具方面的突破：GPT-6.3 Astra 推出了持久模式，让智能体能够在单次轮次中持续运行数小时，从而更好地处理代码重构、大规模文档清理等复杂任务。基于 GPT-6.1 Terra 构建的新电脑操作产品 Skydive，为语音和文本驱动的工作流程带来了 10 倍的速度提升，能够快速同步执行跨多个视角的设计评审等操作，但也引发了隐私和 Token 成本方面的担忧。以 OpenAI 的 Dots 为代表的个人智能体可以充当日常助手，汇总活动、起草消息、安排日历时段并监控 CI 流水线，从而减少对人类行政助理的依赖。关于长时间运行的智能体，最佳实践强调要明...
+2026-12-23 23:00:00
 
 
 
 ### [Feat/hisparse-copy-engine，作者-theBestCastle97-·-Pull-Request-#77205-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/77205)
 
-2026-12-23 20:01:11 | 标签: AI 与智能应用, 模型路由, 性能优化, AI 硬件与芯片, LLM 推理优化
-
-> 该 PR 为 HiSparse 库引入可选的全 GPU 共享精确 LRU 热缓存池（PureLRU），取代原先按请求和按层静态划分热缓冲区的方案。它新增了采用 MIT 许可证的协作式 CUDA 内核及配套的主机端代码，支持基于 epoch 的 O(1) 批次去重、warp 聚合追加、跨所有请求和稀疏注意力层的精确 LRU 槽位管理、融合式未命中压缩，以及带有干净读取保护的 O(1) 输出索引映射。共享热缓存区连续放置在 GPU HMA 内存末端，使 Qwen4Exp QSA 内核及其他注意力内核（BF16、FP8、NVFP4）无需修改内核，即可同时访问设备端页面和共享槽位。新增的两个配置标志 ...
+2026-12-23 20:01:11
 
 
 
 ### [在-AI-智能体查询生产表之前做好准备：数据目录、语义层与评测](https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/)
 
-2026-12-23 20:00:00 | 标签: AI 与智能应用, AI Agent, 数据工程, 模型评测与基准, 智能体权限与治理
-
-> Nidhin Karunakaran Ponon 以销售询问客户是否使用某功能为例，解释可选字段缺失怎样被智能体误答成肯定。文章依次介绍使用场景、可信数据源、质量检查、数据目录、语义层、权限和评测，示范如何用独立查询比对营销指标。文首的现代数据调查中，8.4% 的受访者自评供给 AI 的数据已达生产要求，示例未测量实际部署收益。
+2026-12-23 20:00:00
 
 
 
 ### [性能优化-降低-DeepSeek-V4-Flash-解码中的-HcPre-和-A8W4-MoE-延迟-·-XiaolongShen1888-·-拉取请求-#28032-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/28032)
 
-2026-12-23 19:58:25 | 标签: AI 与智能应用, 性能优化, AI 硬件与芯片, 测试与质量, 后端开发
-
-> 该拉取请求通过扩大较小的 HcPre 分块、处理部分 K 和可选输出，并让队列初始化与 GEMM 重叠，降低了 DeepSeek-V4-Flash 解码中 HcPre 和 A8W4 MoE 投影步骤的延迟。改动保持现有算子 schema、主机端分块策略和模型配置不变，并引入单切片同步方案，避免与先前改动冲突。在 A3 和 A2 硬件上的基准测试显示，对于 8 个并发、每个包含 1，280 个输入 token 和 128 个输出 token 的提示词，每个输出 token 的平均耗时降低了 3.91%，输出吞吐量提升了 3.70%。全面的 CPU 单元测试、部分 A2/A3 检查以及 night...
+2026-12-23 19:58:25
 
 
 
 ### [修复ROCmErgo-使用-make_layers-构建解码器层，使权重卸载生效-·-作者-amd-mghanimi-·-Pull-Request-#77204-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/77204)
 
-2026-12-23 19:58:16 | 标签: AI 与智能应用, AI 硬件与芯片, 后端开发, 代码质量, LLM 推理优化
-
-> vLLM 的 Ergo ROCm 实现原先自行构建解码器层列表，导致预取卸载器无法接管这些层。该 PR 改用 vLLM 通用的 make_layers，恢复权重卸载链路。作者在四张 144 GB 的 MI350P 上以 MXFP4、TP4 与 EP4 测试，卸载每三层中一层的路由专家，模型得以加载。此改动只涉及 AMD 实现，该路径仍不支持流水线并行。
+2026-12-23 19:58:16
 
 
 
 ### [模型-Dory：当多个循环共用一个-KV-缓存时发出警告，由-shashanka300-·-拉取请求-#77203-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/77203)
 
-2026-12-23 19:56:29 | 标签: AI 与智能应用, AI 工程, 测试与质量, LLM 推理优化, 注意力机制
-
-> 该拉取请求为 Dory 的 recurrent_kv_cache_mode=「last_loop」添加启动警告，适用条件为 n_recurrent_loops > 1。多个循环共用一个 KV 缓存可能导致输出取决于预填充分块边界和前缀缓存命中情况。作者在模型加载时记录警告，更新配置注释，并添加测试，验证当 last_loop 配合多个循环使用时会出现警告，而 per_loop 或单循环场景不会出现警告。复现结果显示，分块大小会大幅改变 logits 不同的位置数量，且警告能正确指出该问题。测试确认了警告行为，同时确保现有功能不受影响。
+2026-12-23 19:56:29
 
 
 
 ### [KV-卸载-以-Oops-规划-NIXL-复制，并为每个对端提交一个请求-·-orozery-·-Pull-Request-#77201-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/77201)
 
-2026-12-23 19:52:30 | 标签: AI 与智能应用, 性能优化, 分布式系统, LLM 推理优化, Python
-
-> 该 PR 旨在解决 NIXL 复制引擎传输耗时过长的问题；当一个批次跨越多个区域时，传输时间主要由此引擎占据。原有方案使用完整数组的 NumPy 掩码扫描每个区域，复杂度为 O(regions x ops)，处理一个 640 MiB 批次时会串行发送 128 个请求。作者重写了规划代码，改为针对每个（对端、内存类型）准备一个描述符列表，而不是为每个区域单独准备；通过在按基址排序的区域表上使用 searchsorted/bisect 映射地址，并将区域表存储在 NamedTuple 中。此举将规划时间从 71 ms 降至约 2.9 ms，并将请求数降至 20；对于连续数据块，store 耗时达到...
+2026-12-23 19:52:30
 
 
 
 ### [BugfixAnthropic-跳过-tool_result-条目中的-null-text-和-source-字段-·-chamione-发起的-Pull-Request-#77200-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/77200)
 
-2026-12-23 19:43:56 | 标签: AI 与智能应用, 测试与质量, 代码质量, AI 工程, vLLM
-
-> 该 Pull Request 修复了这样一个问题：当 `/v1/messages` 请求中的 `tool_result.content` 列表包含 `text` 或 `source` 字段显式设为 JSON `null` 的条目时，请求会失败并返回 HTTP 500。问题根源在于 `AnthropicContentBlock.content` 接受未指定类型的字典，导致 `item.get('text')` 或 `item.get('source')` 返回 `None`，进而在拼接文本片段时触发 `TypeError`，或在处理图片源时触发 `AttributeError`。修复在 `vll...
+2026-12-23 19:43:56
 
 
 
 ### [缺陷修复LoRA-在首次适配器映射前的编码器性能分析期间跳过-LoRA，作者：Kunkun066-·-拉取请求-#28030-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/28030)
 
-2026-12-23 19:43:52 | 标签: AI 与智能应用, 测试与质量, 性能优化, AI 硬件与芯片, AI 工程
-
-> 此拉取请求修复了一项回归问题：在首次适配器映射前进行编码器性能分析时，LoRA 被错误应用，导致 Qwen2-VL 出现 NPU 错误 507057。修复方法是在基础模型模式下初始化 PunicaWrapperNPU，使 LoRA 仅在安装首个适配器后启用，确保在填充 token 索引前跳过线性算子。回归测试验证了映射前会跳过线性算子、映射后会执行一次；此外，在隔离的 CPU 测试环境中，66 项 Punica NPU 单元测试现已全部通过。此修复不会带来用户可见的变化；发布说明已更新，以反映这项内部修复。
+2026-12-23 19:43:52
 
 
 
 ### [功能模型加载器-在-GPFS-上启用检查点自动预取-·-DillonnCN-·-Pull-Request-#77199-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/77199)
 
-2026-12-23 19:43:31 | 标签: AI 与智能应用, 测试与质量, AI 工程, LLM 推理优化, vLLM
-
-> Pull Request #77199 为 vllm 模型加载器添加了在 GPFS 挂载点上自动预取检查点的支持。该 PR 修改 `weight_utils.py`，将 `gpfs` 添加到 `is_net_fs` 列表中，并更新相关诊断日志消息，使现有预取逻辑能够在检查点大小不超过可用主机内存的 90% 时触发。`load.py` 中的文档也进行了扩展，以反映新增的文件系统支持。`test_prefetch_checkpoints.py` 中的单元测试经过参数化，可覆盖 `gpfs`、`wekafs`、`lustre`、`nfs`、`nfs4` 和 `ext4`；在仅使用 CPU 的环境中，...
+2026-12-23 19:43:31
 
 
 
 ### [CI-NPU-工作流：加固全量测试/夜间流水线门禁、并发控制与数据集准备，由-shun8686-提交-·-Pull-Request-#60918-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60918)
 
-2026-12-23 19:39:36 | 标签: AI 与智能应用, AI 硬件与芯片, AI 工程, 测试与质量, 云原生 / DevOps
-
-> 此拉取请求对 NPU 全量测试与夜间 CI 流水线进行了多项仅涉及工作流的改进。它为 nightly-test-npu.yml 的并发组设置 github.workflow_ref 和 inputs.ref || github.ref_name 作为标识，实现并发隔离，避免手动触发的任务取消定时夜间运行。它还补全了门禁：将 set-image-config 加入 check-all-jobs 的 needs，并明确检查该任务的结果；同时将 sgl-router-build-aarch64 纳入夜间门禁，确保路由器构建失败不会被遗漏。job_filter 逻辑也得到改进：遇到未知作业 ID 时立...
+2026-12-23 19:39:36
 
 
 
 ### [重构SpecDecode-简化-Qwen-DFlash-QuaRot-对齐-·-drslark-·-Pull-Request-#28029-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/28029)
 
-2026-12-23 19:38:43 | 标签: AI 与智能应用, 注意力机制, AI 工程, LLM 推理优化, vLLM
-
-> 该拉取请求（PR #28029）简化了 AscendDFlashQwen3ForCausalLM.post_process 中的权重对齐逻辑：直接检查草稿模型的 FC 投影是否使用 UnquantizedLinearMethod，而不是调用辅助函数。此改动移除了仅供测试夹具使用的实例级标记和普通 nn.Linear 回退逻辑，同时保持现有的共享头部 dtype 处理、绑定权重的检查点查找以及 RFork 绕过逻辑不变。这些改动确保未量化的辅助投影在每次加载时正确对齐一次，并跳过量化投影，从而保持预期的预填充与解码分离。测试通过 CPU 测试框架执行，涵盖 34 个案例，包括 FC 缺失或已量化...
+2026-12-23 19:38:43
 
 
 
 ### [BugFixScheduler-在-FCFS-缓存重排期间保留长请求的等待时间-·-LfWhat-·-Pull-Request-#28028-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/28028)
 
-2026-12-23 19:36:21 | 标签: AI 与智能应用, 性能优化, 后端开发, LLM 推理优化, 测试与质量
-
-> 此 Pull Request 修复了一项调度器缺陷：在 FCFS 缓存重排期间，即使配置了正值的 long_max_wait_ms，长请求仍可能一直排在短请求之后，导致无限期等待。问题源于缓存感知型准入会移除并前置请求，同时抹去其入队时间戳，导致 ShortRequestFirst 反复重启长队列计时器。解决方案是使用与请求对象生命周期绑定的弱键来保留原始入队时间，在请求派发时清除计时器，并在新请求复用已取消请求的 ID 时启动新的计时器。新增的 CPU 回归测试验证了该修复；此前无法通过的测试现已通过，修改后 68 项针对性测试全部通过。此改动不会带来用户可见的变化，并保留现有 FCFS 窗...
+2026-12-23 19:36:21
 
 
 
 ### [BugfixMultimodal-Woolgathererer-·-拉取请求-#77198-·-vllm-project/vllm：在原生-Qwen-Omni-处理器中支持-load_audio_from_video](https://github.com/vllm-project/vllm/pull/77198)
 
-2026-12-23 19:35:47 | 标签: AI 与智能应用, 多模态 AI, 测试与质量, 后端开发, AI 工程
-
-> Transformers 将 Omni 的视频音轨标志改名为 load_audio_from_video。vLLM 的聊天解析器和 Transformers 已识别新名字，但 vLLM 原生 Qwen2.5-Omni 和 Qwen3-Omni 处理器仍有多个环节直接读取旧别名，可能出现提示占位符和后处理不一致。作者统一按服务端与请求级合并参数解析开关，优先读取 videos_kwargs，并将结果用于预处理、输入提取、提示更新与后处理。新增测试覆盖两个模型和多个参数作用域。
+2026-12-23 19:35:47
 
 
 
 ### [BugfixFrontend-在读取-speculators-配置前合并---spec-*-别名-·-ejrtks1020-发起的-Pull-Request-#77197-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/77197)
 
-2026-12-23 19:35:41 | 标签: AI 与智能应用, AI 工程, 测试与质量, LLM 推理优化, vLLM
-
-> 该 Pull Request 解决了一个启动错误：即使只设置了一次，系统仍会报告 --spec-tokens 与 --speculative-config['num_speculative_tokens'] 互斥。原因是在填充推测配置字典后才合并 spec token 别名，导致检查点和 API 服务器场景都会发生冲突。修复方案调整了 create_engine_config，使其在读取推测配置前先将别名合并到一个新字典中，同时保留原始解析参数。tests/engine/test_arg_utils.py 中此前失败的两个测试已修复，所有相关测试现已通过，证明 vLLM serve 能够在使用...
+2026-12-23 19:35:41
 
 
 
 ### [KV-Cache-数学：一块-GPU-能容纳多少用户？](https://outcomeschool.substack.com/p/kv-cache-math-how-many-users-fit)
 
-2026-12-23 19:33:32 | 标签: AI 与智能应用, AI 工程, LLM 推理优化, KV Cache优化, AI 硬件与芯片
-
-> 本文介绍了 KV Cache 的工作机制，推导出每个 token 的内存计算公式（2 × 层数 × KV 头数 × 头大小 × 字节数），并通过实际测量进行验证。计算结果显示，在每位用户使用 8，192 个 token 的情况下，24 GB GPU 可同时承载约 16 位 Qwen2.5 7B 用户；而在相同条件下，由于 KV 头数不同，只能承载 6 位 Llama 3.1 8B 用户。文章还比较了不同模型的大小，说明即使权重量化，KV Cache 的大小也不会改变，并提出了几种提升容量的方法：压缩 KV Cache（例如使用 8-bit）、量化模型权重（例如使用 4-bit）、减少 toke...
+2026-12-23 19:33:32
 
 
 
 ### [性能MiniMax-M3-在-A3-上为对齐的-BF16-Indexer-CP-输入投影启用-NZ-·-XuMinhan-·-Pull-Request-#28027-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/28027)
 
-2026-12-23 19:31:08 | 标签: AI 与智能应用, 性能优化, LLM 推理优化, AI 硬件与芯片, vLLM
-
-> 该 PR 在权重加载时对 A3 上对齐的 MiniMax M3 Indexer CP BF16 输入投影执行布局转换。作者报告，A3 单投影微基准的八种行数中延迟降低 1.2% 至 19.6%，部分行数下输出投影采用相同布局反而回退，故未扩大应用范围。CPU 测试验证配置与形状边界，同时改动通信和投影布局的原型测试无法单独归因。
+2026-12-23 19:31:08
 
 
 
 ### [性能MiniMax-M3-按头交换大负载的索引器-CP-页面候选项-·-XuMinhan-·-Pull-Request-#28026-·-vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend/pull/28026)
 
-2026-12-23 19:31:06 | 标签: AI 与智能应用, 性能优化, 注意力机制, 测试与质量, AI 工程
-
-> vllm-ascend PR #28026 基于接收负载大小，在 MiniMax M3 索引页候选的 AllGather 与 AllToAll 之间切换，并沿用原合并逻辑。作者报告，在早期 A3、TP4 的集合通信微基准中，1024 查询 token 条件下延迟减少 42%，104 token 条件下略慢。整模吞吐结果来自联合原型，单项端到端收益和 NPU 精度仍待验证。
+2026-12-23 19:31:06
 
 
 

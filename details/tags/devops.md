@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-24 10:03:51 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-24 19:05:04 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## DevOps
 
@@ -26,9 +26,7 @@
 
 ### [我们如何打造-Vercel-Racing-Club](https://vercel.com/blog/how-we-built-vercel-racing-club)
 
-2026-12-23 22:47:31 | 标签: 编程与工程, 游戏开发, 云原生 / DevOps, 开发者工具, 分布式系统
-
-> Vercel Racing Club（VRC）是一款浏览器赛车游戏，玩家可以与 AI 驱动的驾驶程序竞赛。8 种不同的 AI 模型（Claude、GPT、Grok、Kimi、Muse、Gemini、Qwen、GLM）通过迭代优化循环训练驾驶程序：编写 Rust 代码、编译为 WebAssembly、进行测试赛以收集遥测数据，再完善程序以缩短完赛时间。系统使用 Vercel Workflows 实现持久化编排，使用 Vercel Sandboxes 隔离训练环境，通过 AI Gateway 路由模型，并借助 Vercel Blob/Functions 实时串流。模型依次训练，各自在具有持久化存储...
+2026-12-23 22:47:31
 
 
 
