@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-24 05:00:07 | [返回首页](/README.md)
+**更新时间**: 2026-12-24 10:03:51 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18794)
+- [AI & 大模型](#ai-llm) (18838)
 - [软件架构](#architecture) (27)
 - [前端与全栈](#frontend-fullstack) (1066)
-- [DevOps](#devops) (951)
+- [DevOps](#devops) (952)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7495)
+- [其他](#other) (7503)
 
 
 ---
@@ -22,6 +22,16 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [经典机器学习能从你的评估分数中发现什么](https://www.langchain.com/blog/machine-learning-eval-scores) - AI 精选
+- [修复-hicache/nixl：淘汰最近最少使用的-L3-页面，而非最早写入的页面-·-stars-spark-·-Pull-Request-#60917-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60917) - AI 精选
+- [性能-diffusion/minimax-h3：加速音频-VAE-重采样并平衡多-GPU-解码切片，作者-BBuf-·-Pull-Request-#60907-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60907) - AI 精选
+- [性能-SM120-扩散：为大型-DiT-token-流启用融合-cublasLt-linear+GELU-epilogue-·-BBuf-提交的-Pull-Request-#60905-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60905) - AI 精选
+- [性能-AMD-deepseek-v4.1：在每个-rank-自己的行上运行-token-并行预填充-MoE（可选启用，gfx950），作者-aarnetalman-·-拉取请求-#60889-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60889) - AI 精选
+- [优化-QPS-与-P99，为什么多数情况下多副本优于分片？100-万向量实测](https://mp.weixin.qq.com/s?__biz=MzUzMDI5OTA5NQ==&mid=2247514326&idx=1&sn=35201983b27500b0c75590c10fa9acb9) - AI 精选
+- [Feat-指标：按阶段测量远程-KV-获取延迟，作者-gtt116-·-Pull-Request-#60866-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60866) - AI 精选
+- [海外-GEO-研究长版报告（口径重算版）](https://yaojingang.github.io/GEOLab/01-experiments/04-repet/final_report.html) - AI 精选
+- [在乌兰察布，揭开中国大模型公司的算力版图](https://mp.weixin.qq.com/s?__biz=MzkwMDQ2NDU2Nw==&mid=2247519418&idx=1&sn=61662e1efc2ca020c80fdf4c5e0d6a42) - AI 精选
+- [最佳本地-AI-图像放大器：SeedVR2、SUPIR、Upscayl-实测](https://dev.to/furkangozukara/best-local-ai-image-upscaler-seedvr2-supir-upscayl-tested-4p08) - AI 精选
 - [Claude-会发现暗物质吗？不会，但它能提供很大帮助](https://www.anthropic.com/research/will-claude-discover-dark-matter) - AI 精选
 - [CoreMamba-通过-tdoublep-保护空闲队列中运行请求的提示状态-·-Pull-Request-#76847-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76847) - AI 精选
 - [OpenAI-安全论证方法更新](https://openai.com/index/openai-safety-cases-update) - AI 精选
@@ -32,18 +42,8 @@
 - [Y-Combinator-如何为-AI-时代重塑自我｜Jared-Friedman，Y-Combinator-—-Latent-Space](https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/) - AI 精选
 - [Modal-Bench：衡量编码智能体在生产环境云工作负载上的表现](https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads) - AI 精选
 - [借助-DFlash2-草稿模型，让笔记本电脑和手机上的-LFM3-最快提速-4.5-倍](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) - AI 精选
-- [更新-Claude-的宪章](https://www.anthropic.com/news/updating-claudes-constitution) - AI 精选
-- [OpenAI-Voyager-项目正式发布](https://openai.com/index/voyager) - AI 精选
-- [react-native-learnkit-v1-今日发布：在-React-Native-中运行-scikit-learn-模型，输出与-Python-一致](https://dev.to/benjamin_rose/react-native-learnkit-v1-dropped-today-scikit-learn-models-in-react-native-with-the-same-outputs-293g) - AI 精选
-- [2026-年-AI-使用状况](https://dev.to/smakosh/the-state-of-ai-usage-in-2026-2mh6) - AI 精选
-- [我们审计了-3-个公开的智能体模板。以下是全部结论。](https://prune-agents.vercel.app/case-studies) - AI 精选
-- [镜头一切，白发父亲又年轻了？华科团队提出-Film-World-Model，让-AI-先排一遍戏，再拍电影](https://mp.weixin.qq.com/s?__biz=MzIwMTE1NjQxMQ==&mid=2247668570&idx=1&sn=b00a80e1c8758dc08671f2a2a9098306) - AI 精选
-- [华为盘古重写三大核心算子！昇腾上最高加速-3.5-倍，全开源了！](https://www.qbitai.com/2026/12/518186.html) - AI 精选
-- [论文被引超-10-万次！普林斯顿教授刘壮开源-10-年顶会写作心得](https://www.qbitai.com/2026/12/518022.html) - AI 精选
-- [SonoForge：由心脏科医生打造的开源超声心动图平台](https://dev.to/areatu/sonoforge-an-open-source-echocardiography-platform-built-by-a-cardiologist-425d) - AI 精选
-- [U1-PrintSight-Eval：一种用于从腔室摄像头画面中识别-3D-打印故障的确定性基准](https://dev.to/papajams/u1-printsight-eval-a-deterministic-benchmark-for-catching-3d-print-failures-from-chamber-camera-5bkj) - AI 精选
 
-- [查看全部 18794 篇...](/details/tags/ai-llm.md)
+- [查看全部 18838 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -112,6 +112,7 @@
 - [Amazon-Bedrock-+-Whisper：构建高效无服务器音频摘要方案-|-亚马逊云科技](https://aws.amazon.com/blogs/machine-learning/build-a-serverless-audio-summarization-solution-with-amazon-bedrock-and-whisper/) - AI 精选
 - [Docker-万字教程：从入门到掌握](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247705250&idx=1&sn=80139792160e38252609a4a46cc8bf95&subscene=0) - AI 精选
 - [在-Hugging-Face-上部署语音转语音模型](https://mp.weixin.qq.com/s/7LjioA4FlUR3GPR-FjL0AA) - AI 精选
+- [我们如何打造-Vercel-Racing-Club](https://vercel.com/blog/how-we-built-vercel-racing-club) - 编程 精选
 - [通过客户端与中继协作实现-MASQUE-流优先级调度](https://blog.apnic.net/2026/12/17/prioritizing-masque-flows-with-client-relay-cooperation/) - 编程 精选
 - [赶在截止日期前：Cloudflare-如何升级你的域名加密](https://blog.cloudflare.com/pq-your-domain/) - 编程 精选
 - [基于概率组件实现可靠决策：分布保证与封存决策清单](https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/) - 编程 精选
@@ -128,9 +129,8 @@
 - [共享字典：跟上智能体网络步伐的压缩技术](https://blog.cloudflare.com/shared-dictionaries/) - 编程 精选
 - [保护非人类身份：自动化吊销、OAuth-与范围化权限](https://blog.cloudflare.com/improved-developer-security/) - 编程 精选
 - [动态-Workers-中的持久对象：为每个-AI-生成的应用提供专属数据库](https://blog.cloudflare.com/durable-object-facets-dynamic-workers/) - 编程 精选
-- [动态、身份感知且安全的沙盒认证](https://blog.cloudflare.com/sandbox-auth/) - 编程 精选
 
-- [查看全部 951 篇...](/details/tags/devops.md)
+- [查看全部 952 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [唐杰、杨植麟、姚顺雨、林俊旸罕见同台分享，这-3-个小时的信息密度实在太高了。](https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647678570&idx=1&sn=f68b4a141b817b8d65d8e3b4f4954be8) - AI 精选
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 
-- [查看全部 7495 篇...](/details/tags/other.md)
+- [查看全部 7503 篇...](/details/tags/other.md)
 
 
