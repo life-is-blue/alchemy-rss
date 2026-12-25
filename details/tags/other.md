@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-25 11:49:33 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-25 19:16:09 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## 其他
 
@@ -1039,9 +1039,7 @@
 
 ### [搭载-AMD-RDNA3-GPU-Metal-驱动的-Arm-Hackintosh](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
 
-2026-12-24 23:00:00 | 标签: 编程与工程, Apple 芯片, 性能优化, 树莓派, Apple
-
-> Jeff Geerling 介绍了一个详细的 Hackintosh 项目：在两种截然不同的 Arm 平台上原生运行 macOS 27，分别是配备 Ampere Altra Max 128 核 CPU 的 System76 Thelio Astra 工作站和 Raspberry Pi 5。他使用 Project Malum 和名为 Windfall 的自定义 Metal 驱动，让 XNU 内核能够在非 Apple 芯片上运行，并为 AMD RDNA3 GPU 增加支持。基准测试显示，Thelio Astra 中的 AMD RX 6700 XT 在 Metal 计算方面胜过 M4 Pro，生成 L...
+2026-12-24 23:00:00
 
 
 
@@ -2967,25 +2965,19 @@
 
 ### [吴滨的《东方永恒的设计语言》展现其独特的设计语言](https://design-anthology.com/read/matter/timeless-east-bin-wu-shanghai)
 
-2026-12-25 00:00:00 | 标签: 产品与设计, 建筑与室内设计, 创意文化, 视觉艺术
-
-> 吴滨的专著《东方永恒的设计语言》重新诠释中国绘画原则，将旷奥与留白等理念转化为三维空间体验。全书围绕「气息」「谜境」「有意的留白」「时间」「旷奥」等主题展开，而非按时间顺序罗列项目；详尽的图注则展示了棱角分明的体块、再利用的材料和空间序列如何唤起传统山水画的韵律。吴滨最初接受中国水墨画训练，他将西方现代主义与中国美学思想融为一体，创造出如同绘画般运作、而不只是看起来像绘画的空间。书中呈现了从私人会所到高端住宅的多类项目，同时也引发疑问：他对文人园林传统的转译，究竟是在服务于当代居住哲学，还是仅仅优先满足精英客户的需求？总体而言，这部专著以全新的观念驱动视角，展现了文化遗产与现代空间实践之间的连...
+2026-12-25 00:00:00
 
 
 
 ### [即时家政服务能否在-2027-年理顺经营？](https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/?itm_source=recommendation&itm_medium=article-sidebar&itm_campaign=trending)
 
-2026-12-24 22:48:07 | 标签: 商业与创业, 商业模式, 增长营销, 产品管理, 劳动与就业
-
-> Inc42 报道印度即时家政服务平台的盈利难题。Equirus Securities 分析师 Samarth Patel 估计，Urban Company 旗下 InstaHelp 在 2027 财年第二季度每单顾客支付均价为 114 卢比，每单调整后 EBITDA 亏损 279 卢比。他判断每单约 300 卢比时经济账才可能可行。文中还以 Snabbit 的社区扩张及业内人士访谈说明，复购、服务人员利用率与稳定收入决定履约成本，订单增长摊薄总部固定开支与社区贡献利润改善应分别观察。
+2026-12-24 22:48:07
 
 
 
 ### [NASA-哈勃望远镜发现恒星正在剥离行星大气层---NASA-Science](https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/)
 
-2026-12-24 18:00:00 | 标签: 商业与创业, 太空探索, 天文学, 科学前沿, 行星科学
-
-> 哈勃用高分辨率紫外光谱观测了系外行星 DS Tucanae A b。研究团队发现，行星前后都有氢气信号，部分气体以约每秒 100 至 400 公里的速度流向宿主恒星。观测与模型比较后，团队提出恒星磁场牵引逸散大气的解释。每十亿年超过四个地球质量是研究估算，逸散速率可能随恒星老化而下降。
+2026-12-24 18:00:00
 
 
 
@@ -17019,49 +17011,37 @@
 
 ### [不同类型的数据库及其存在的原因](https://blog.bytebytego.com/p/the-different-database-shapes-and)
 
-2026-12-25 00:30:54 | 标签: 编程与工程, 数据库, 后端开发, 系统设计, 数据工程
-
-> 本文概述了不同的数据库架构，以及各自适用的场景。文章首先说明，当需要频繁读取特定字段时，索引为何不可或缺：索引能加快查询，但会增加写入开销和存储成本。接着，文章探讨了数据建模的选择，指出关系型表会分别保存不同事实（例如账单地址和当前地址），而文档存储会将相关字段嵌入在一起，以便原子更新。对于代码到 URL 的直接映射，简单的键值查询就足够了；但若要进一步搜索嵌入值，就需要二级索引或专用搜索引擎。宽列数据库和时序数据库能够处理海量键范围与高吞吐量的时间戳数据，并通过分区键、聚簇列以及副本和法定人数策略实现可扩展性与高可用性。文章还讨论了多语言持久化，建议只有在搜索等特定工作负载成为瓶颈时才引入第...
+2026-12-25 00:30:54
 
 
 
 ### [Rust-1.101.0-发布-|-Rust-博客](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
 
-2026-12-24 22:10:34 | 标签: 编程与工程, 性能优化, 系统设计, 开发者工具, 开源项目
-
-> Rust 1.101.0 发布，为开发者带来了一系列新功能。此次发布通过 `build.profile` 和 `install.profile` 设置，支持配置默认编译配置文件，让用户可以为大多数构建命令以及 `cargo install` 选择默认配置文件。按函数设置的优化属性（`#[optimize(size)]`、`#[optimize(speed)]`、`#[optimize(none)]`）现已稳定；这些属性仅影响优化构建，并为编译器提供提示。Cargo 现在支持 `trim-paths` 设置，可清理构建产物中的绝对路径，以提升隐私保护和可复现性；用户还可以选择在 release ...
+2026-12-24 22:10:34
 
 
 
 ### [攻击者利用-HTML-验证器高危漏洞入侵-W3C，窃取密码哈希等敏感数据](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651353702&idx=4&sn=c48e714e8012fa30cb45dbf573c6b73c)
 
-2026-12-24 20:37:00 | 标签: 编程与工程, 安全, 渗透测试与安全工具, 系统设计, 自托管
-
-> 文章报道 W3C 在 2026 年 12 月 19 日至 20 日因 HTML 验证器高危漏洞被黑客入侵，攻击者利用漏洞在内部服务器上执行命令，窃取密码哈希并访问敏感记录，随后 W3C 重置所有密码、暂停服务并实施凭证更换与网络隔离。
+2026-12-24 20:37:00
 
 
 
 ### [Offlimits-与-The-Firewall-获胜：法官即刻禁止-Meta-眼镜](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct)
 
-2026-12-24 19:35:41 | 标签: 编程与工程, 数字隐私, 法律与司法, 科技新闻, Meta
-
-> 据参与诉讼的 The Firewall 基金会，阿姆斯特丹地方法院在临时救济程序中要求 Meta 停止在荷兰销售带摄像功能的眼镜。原告称，法院关注旁观者个人数据经由眼镜上传后，Meta 未能说明其处理目的及如何把处理限于必要范围。法院另支持限制处理存于 Meta 服务器上的眼镜录音录像，AI 训练是文中举例的用途。基金会称销售命令在送达后立即可执行。
+2026-12-24 19:35:41
 
 
 
 ### [Microsoft-发布-WinApp-CLI-0.9，为-Microsoft.UI.Reactor-带来-DevTools-和热重载](https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/)
 
-2026-12-24 17:46:00 | 标签: 编程与工程, 开发者工具, 命令行与终端, Windows 与微软生态, 性能优化
-
-> Microsoft 宣布推出 WinApp CLI 0.9.0。这是一款面向 Windows 应用开发的公开预览版命令行工具。本次发布为 Microsoft.UI.Reactor 带来了 DevTools 和热重载功能，可实时检查组件树、查看状态并追踪无效渲染；通过 `winapp run --watch` 应用实时 C# 修改。新版本还添加了 `winapp ask` 命令，可搜索 WinUI 示例和 Microsoft Learn；该功能使用纯文本搜索，并返回示例 ID 和最多 3 段摘录。UI 录制现在支持 AAC 音频采集，并会自动添加留白，避免弹出菜单被截断。打包命令支持覆盖版本号和...
+2026-12-24 17:46:00
 
 
 
 ### [我做了一个-1w+用户的-AI-图像/视频在线生成平台](https://www.v2ex.com/t/1267233)
 
-2026-12-24 12:09:05 | 标签: 编程与工程, 开源项目, 产品运营, 个人效率, 市场进入策略
-
-> 作者基于 Build In Public 精神，分享了自己打造月收入 2k+、月活 1 万+的 AI 图像视频生成平台的完整经验，包括产品定位、技术选型（GPT Image 2.6、seedance2.6、kling 4.5 等）、MCP/API 接口、图片放大、视频超分、Agent 自动化与画布功能，以及通过 QQ 群、SEO、社交媒体等多渠道实现增长的实践方法。
+2026-12-24 12:09:05
 
 
 
@@ -45097,11 +45077,11 @@
 
 
 
-### [AI-时代到底该怎么管一个工程团队](https://baoyu.io/blog/2026-05-12/running-an-ai-native-engineering-org)
+### [Codex-的野心，MCP-和-Skill-的下一步](https://baoyu.io/blog/2026-05-11/skill-next-codex)
 
-2026-05-12T00:00:00.000Z
+2026-05-11T00:00:00.000Z
 
-> Fiona Fung 以 Claude Code 团队实践说明，AI 时代的软件工程不再卡在写代码，而是卡在验证、评审、跨职能协作和安全边界。真正需要重构的是流程、组织结构、知识共享方式和衡量指标。
+> Codex 右侧工作区的演进不只是 UI 变化，而是在为插件生态铺路。
 
 
 
