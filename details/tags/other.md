@@ -1,4 +1,4 @@
-> **更新时间**: 2026-12-25 07:52:32 | [首页](/README.md) | [分类](/TAGS.md)
+> **更新时间**: 2026-12-25 11:49:33 | [首页](/README.md) | [分类](/TAGS.md)
 
 ## 其他
 
@@ -725,13 +725,13 @@
 
 
 
-### [Introducing-HELMET:-综合评估长文本语言模型](https://huggingface.co/blog/helmet)
+### [Gradio：超越传统-UI-库的-17-个理由](https://huggingface.co/blog/why-gradio-stands-out)
 
 2025-04-16 00:00:00
 
 
 
-### [Gradio：超越传统-UI-库的-17-个理由](https://huggingface.co/blog/why-gradio-stands-out)
+### [Introducing-HELMET:-综合评估长文本语言模型](https://huggingface.co/blog/helmet)
 
 2025-04-16 00:00:00
 
@@ -1034,6 +1034,14 @@
 ### [16-张-H100-训-26-分钟，超越-o1-preview！李飞飞等用-1K-样本，揭秘测试时-Scaling](https://mp.weixin.qq.com/s/iGi20QGI8KFn-WPtBL5JCw)
 
 2025-02-06 04:55:42
+
+
+
+### [搭载-AMD-RDNA3-GPU-Metal-驱动的-Arm-Hackintosh](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/)
+
+2026-12-24 23:00:00 | 标签: 编程与工程, Apple 芯片, 性能优化, 树莓派, Apple
+
+> Jeff Geerling 介绍了一个详细的 Hackintosh 项目：在两种截然不同的 Arm 平台上原生运行 macOS 27，分别是配备 Ampere Altra Max 128 核 CPU 的 System76 Thelio Astra 工作站和 Raspberry Pi 5。他使用 Project Malum 和名为 Windfall 的自定义 Metal 驱动，让 XNU 内核能够在非 Apple 芯片上运行，并为 AMD RDNA3 GPU 增加支持。基准测试显示，Thelio Astra 中的 AMD RX 6700 XT 在 Metal 计算方面胜过 M4 Pro，生成 L...
 
 
 
@@ -2957,6 +2965,30 @@
 
 
 
+### [吴滨的《东方永恒的设计语言》展现其独特的设计语言](https://design-anthology.com/read/matter/timeless-east-bin-wu-shanghai)
+
+2026-12-25 00:00:00 | 标签: 产品与设计, 建筑与室内设计, 创意文化, 视觉艺术
+
+> 吴滨的专著《东方永恒的设计语言》重新诠释中国绘画原则，将旷奥与留白等理念转化为三维空间体验。全书围绕「气息」「谜境」「有意的留白」「时间」「旷奥」等主题展开，而非按时间顺序罗列项目；详尽的图注则展示了棱角分明的体块、再利用的材料和空间序列如何唤起传统山水画的韵律。吴滨最初接受中国水墨画训练，他将西方现代主义与中国美学思想融为一体，创造出如同绘画般运作、而不只是看起来像绘画的空间。书中呈现了从私人会所到高端住宅的多类项目，同时也引发疑问：他对文人园林传统的转译，究竟是在服务于当代居住哲学，还是仅仅优先满足精英客户的需求？总体而言，这部专著以全新的观念驱动视角，展现了文化遗产与现代空间实践之间的连...
+
+
+
+### [即时家政服务能否在-2027-年理顺经营？](https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/?itm_source=recommendation&itm_medium=article-sidebar&itm_campaign=trending)
+
+2026-12-24 22:48:07 | 标签: 商业与创业, 商业模式, 增长营销, 产品管理, 劳动与就业
+
+> Inc42 报道印度即时家政服务平台的盈利难题。Equirus Securities 分析师 Samarth Patel 估计，Urban Company 旗下 InstaHelp 在 2027 财年第二季度每单顾客支付均价为 114 卢比，每单调整后 EBITDA 亏损 279 卢比。他判断每单约 300 卢比时经济账才可能可行。文中还以 Snabbit 的社区扩张及业内人士访谈说明，复购、服务人员利用率与稳定收入决定履约成本，订单增长摊薄总部固定开支与社区贡献利润改善应分别观察。
+
+
+
+### [NASA-哈勃望远镜发现恒星正在剥离行星大气层---NASA-Science](https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/)
+
+2026-12-24 18:00:00 | 标签: 商业与创业, 太空探索, 天文学, 科学前沿, 行星科学
+
+> 哈勃用高分辨率紫外光谱观测了系外行星 DS Tucanae A b。研究团队发现，行星前后都有氢气信号，部分气体以约每秒 100 至 400 公里的速度流向宿主恒星。观测与模型比较后，团队提出恒星磁场牵引逸散大气的解释。每十亿年超过四个地球质量是研究估算，逸散速率可能随恒星老化而下降。
+
+
+
 ### [当舞台奇观“触手可及”-剧场还能提供什么？](https://finance.sina.cn/2026-12-24/detail-inkfeeiz6505645.d.html?vt=4&wm=8002%E9%97%82?amp;page)
 
 2026-12-24 09:24:21
@@ -3065,13 +3097,13 @@
 
 
 
-### [讲座纪要丨东亚汉籍研究史料与方法举例](http://mp.weixin.qq.com/s?__biz=MzI2NDc1NTAxMg==&mid=2247521565&idx=1&sn=2dcc1a1874e9dab2a270026c9df38dc8&chksm=eb5a1064b614bc190915d846e7c7b5ac72779284035ca8f9fda06d7d57ac71d7a5d003bf28d8)
+### [美股上涨，A-股一定跟涨吗？](http://mp.weixin.qq.com/s?__biz=Mzg3MjkzOTUwOQ==&mid=2247486099&idx=1&sn=b33ee2466eed06aba7cb5a58014f79be&chksm=cff34c47e2f476b6044e8dfebbeef776f136f4b42cab74985dffcfd5af4edeba073522329a2c)
 
 2026-12-19 09:00:00
 
 
 
-### [美股上涨，A-股一定跟涨吗？](http://mp.weixin.qq.com/s?__biz=Mzg3MjkzOTUwOQ==&mid=2247486099&idx=1&sn=b33ee2466eed06aba7cb5a58014f79be&chksm=cff34c47e2f476b6044e8dfebbeef776f136f4b42cab74985dffcfd5af4edeba073522329a2c)
+### [讲座纪要丨东亚汉籍研究史料与方法举例](http://mp.weixin.qq.com/s?__biz=MzI2NDc1NTAxMg==&mid=2247521565&idx=1&sn=2dcc1a1874e9dab2a270026c9df38dc8&chksm=eb5a1064b614bc190915d846e7c7b5ac72779284035ca8f9fda06d7d57ac71d7a5d003bf28d8)
 
 2026-12-19 09:00:00
 
@@ -3119,13 +3151,13 @@
 
 
 
-### [设计不可度量之物：走进-AD—WO-关于土地、种族与记忆的创作](https://www.archdaily.com/1190143/designing-the-immeasurable-inside-ad-wos-work-on-land-race-and-memory)
+### [“艺术名品”美育公开课-No.107｜八大山人《鱼鸟图卷》导览](http://mp.weixin.qq.com/s?__biz=MzcwMDE4MzU3MQ==&mid=2247551612&idx=1&sn=634d7d7a409ee4cff7fd238192766b8d&chksm=f5fcc37d60d72c37590d93127ed50046fd967a056c6a0117c821994363d25b047a1b91acf7f4)
 
 2026-12-17 12:00:00
 
 
 
-### [“艺术名品”美育公开课-No.107｜八大山人《鱼鸟图卷》导览](http://mp.weixin.qq.com/s?__biz=MzcwMDE4MzU3MQ==&mid=2247551612&idx=1&sn=634d7d7a409ee4cff7fd238192766b8d&chksm=f5fcc37d60d72c37590d93127ed50046fd967a056c6a0117c821994363d25b047a1b91acf7f4)
+### [设计不可度量之物：走进-AD—WO-关于土地、种族与记忆的创作](https://www.archdaily.com/1190143/designing-the-immeasurable-inside-ad-wos-work-on-land-race-and-memory)
 
 2026-12-17 12:00:00
 
@@ -16985,6 +17017,54 @@
 
 
 
+### [不同类型的数据库及其存在的原因](https://blog.bytebytego.com/p/the-different-database-shapes-and)
+
+2026-12-25 00:30:54 | 标签: 编程与工程, 数据库, 后端开发, 系统设计, 数据工程
+
+> 本文概述了不同的数据库架构，以及各自适用的场景。文章首先说明，当需要频繁读取特定字段时，索引为何不可或缺：索引能加快查询，但会增加写入开销和存储成本。接着，文章探讨了数据建模的选择，指出关系型表会分别保存不同事实（例如账单地址和当前地址），而文档存储会将相关字段嵌入在一起，以便原子更新。对于代码到 URL 的直接映射，简单的键值查询就足够了；但若要进一步搜索嵌入值，就需要二级索引或专用搜索引擎。宽列数据库和时序数据库能够处理海量键范围与高吞吐量的时间戳数据，并通过分区键、聚簇列以及副本和法定人数策略实现可扩展性与高可用性。文章还讨论了多语言持久化，建议只有在搜索等特定工作负载成为瓶颈时才引入第...
+
+
+
+### [Rust-1.101.0-发布-|-Rust-博客](https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/)
+
+2026-12-24 22:10:34 | 标签: 编程与工程, 性能优化, 系统设计, 开发者工具, 开源项目
+
+> Rust 1.101.0 发布，为开发者带来了一系列新功能。此次发布通过 `build.profile` 和 `install.profile` 设置，支持配置默认编译配置文件，让用户可以为大多数构建命令以及 `cargo install` 选择默认配置文件。按函数设置的优化属性（`#[optimize(size)]`、`#[optimize(speed)]`、`#[optimize(none)]`）现已稳定；这些属性仅影响优化构建，并为编译器提供提示。Cargo 现在支持 `trim-paths` 设置，可清理构建产物中的绝对路径，以提升隐私保护和可复现性；用户还可以选择在 release ...
+
+
+
+### [攻击者利用-HTML-验证器高危漏洞入侵-W3C，窃取密码哈希等敏感数据](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651353702&idx=4&sn=c48e714e8012fa30cb45dbf573c6b73c)
+
+2026-12-24 20:37:00 | 标签: 编程与工程, 安全, 渗透测试与安全工具, 系统设计, 自托管
+
+> 文章报道 W3C 在 2026 年 12 月 19 日至 20 日因 HTML 验证器高危漏洞被黑客入侵，攻击者利用漏洞在内部服务器上执行命令，窃取密码哈希并访问敏感记录，随后 W3C 重置所有密码、暂停服务并实施凭证更换与网络隔离。
+
+
+
+### [Offlimits-与-The-Firewall-获胜：法官即刻禁止-Meta-眼镜](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct)
+
+2026-12-24 19:35:41 | 标签: 编程与工程, 数字隐私, 法律与司法, 科技新闻, Meta
+
+> 据参与诉讼的 The Firewall 基金会，阿姆斯特丹地方法院在临时救济程序中要求 Meta 停止在荷兰销售带摄像功能的眼镜。原告称，法院关注旁观者个人数据经由眼镜上传后，Meta 未能说明其处理目的及如何把处理限于必要范围。法院另支持限制处理存于 Meta 服务器上的眼镜录音录像，AI 训练是文中举例的用途。基金会称销售命令在送达后立即可执行。
+
+
+
+### [Microsoft-发布-WinApp-CLI-0.9，为-Microsoft.UI.Reactor-带来-DevTools-和热重载](https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/)
+
+2026-12-24 17:46:00 | 标签: 编程与工程, 开发者工具, 命令行与终端, Windows 与微软生态, 性能优化
+
+> Microsoft 宣布推出 WinApp CLI 0.9.0。这是一款面向 Windows 应用开发的公开预览版命令行工具。本次发布为 Microsoft.UI.Reactor 带来了 DevTools 和热重载功能，可实时检查组件树、查看状态并追踪无效渲染；通过 `winapp run --watch` 应用实时 C# 修改。新版本还添加了 `winapp ask` 命令，可搜索 WinUI 示例和 Microsoft Learn；该功能使用纯文本搜索，并返回示例 ID 和最多 3 段摘录。UI 录制现在支持 AAC 音频采集，并会自动添加留白，避免弹出菜单被截断。打包命令支持覆盖版本号和...
+
+
+
+### [我做了一个-1w+用户的-AI-图像/视频在线生成平台](https://www.v2ex.com/t/1267233)
+
+2026-12-24 12:09:05 | 标签: 编程与工程, 开源项目, 产品运营, 个人效率, 市场进入策略
+
+> 作者基于 Build In Public 精神，分享了自己打造月收入 2k+、月活 1 万+的 AI 图像视频生成平台的完整经验，包括产品定位、技术选型（GPT Image 2.6、seedance2.6、kling 4.5 等）、MCP/API 接口、图片放大、视频超分、Agent 自动化与画布功能，以及通过 QQ 群、SEO、社交媒体等多渠道实现增长的实践方法。
+
+
+
 ### [Beyond-Semaphores:-Designing-Scalable-Connection-Admission-Control-in-Rust](https://www.ahdark.blog/designing-scalable-connection-admission-control-in-rust/)
 
 2026-12-23 05:00:38
@@ -17237,13 +17317,13 @@
 
 
 
-### [Exchange-0Day-漏洞遭在野利用，针对-Outlook-网页邮箱用户](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651352616&idx=2&sn=2c42148140950b132e5bbffcf393c297)
+### [iPhone-商业间谍软件-UltraMob-潜入-App-Store，六个月未被发现](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651352616&idx=3&sn=f5215734046eacb9186822622efca68e)
 
 2026-12-07 18:00:00
 
 
 
-### [iPhone-商业间谍软件-UltraMob-潜入-App-Store，六个月未被发现](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651352616&idx=3&sn=f5215734046eacb9186822622efca68e)
+### [Exchange-0Day-漏洞遭在野利用，针对-Outlook-网页邮箱用户](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651352616&idx=2&sn=2c42148140950b132e5bbffcf393c297)
 
 2026-12-07 18:00:00
 
@@ -17351,13 +17431,13 @@
 
 
 
-### [暗网兜售-One-Click-谷歌账号劫持工具，多款-Windows-0Day-在售](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651352110&idx=1&sn=f142e25e7cbc4e422ac81bf566c4928a)
+### [RabbitMQ-曝出严重权限绕过漏洞，攻击者可获取管理员权限读写消息](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651352110&idx=3&sn=aa14b4a1a3fc66b0cb8eeb558a4ba2ec)
 
 2026-12-01 18:00:00
 
 
 
-### [RabbitMQ-曝出严重权限绕过漏洞，攻击者可获取管理员权限读写消息](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651352110&idx=3&sn=aa14b4a1a3fc66b0cb8eeb558a4ba2ec)
+### [暗网兜售-One-Click-谷歌账号劫持工具，多款-Windows-0Day-在售](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651352110&idx=1&sn=f142e25e7cbc4e422ac81bf566c4928a)
 
 2026-12-01 18:00:00
 
@@ -17381,13 +17461,13 @@
 
 
 
-### [2026-年-6G-发展大会｜小米-6G-创新成果筑基人车家智联](https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&mid=2247520924&idx=2&sn=f0315cfa03046bcc3d656f2fa20025f2)
+### [我们至今仍在犯的-Postgres-错误---Neon](https://neon.com/blog/postgres-mistakes-we-all-still-make)
 
 2026-11-30 17:00:00
 
 
 
-### [我们至今仍在犯的-Postgres-错误---Neon](https://neon.com/blog/postgres-mistakes-we-all-still-make)
+### [2026-年-6G-发展大会｜小米-6G-创新成果筑基人车家智联](https://mp.weixin.qq.com/s?__biz=MzUxMDQxMDMyNg==&mid=2247520924&idx=2&sn=f0315cfa03046bcc3d656f2fa20025f2)
 
 2026-11-30 17:00:00
 
@@ -17429,7 +17509,7 @@
 
 
 
-### [黑客入侵东南亚政军及立法机构网络，窃取敏感文件泄露访问凭证](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351857&idx=1&sn=7c1e8559d915cf71c18e1170445526d2)
+### [微软商店恶意应用关联-Vinci-RAT，黑客可远程控制-Windows-PC](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351857&idx=4&sn=d1ff0214d28cde530ec22300eb70dcd1)
 
 2026-11-27 18:00:00
 
@@ -17441,7 +17521,7 @@
 
 
 
-### [微软商店恶意应用关联-Vinci-RAT，黑客可远程控制-Windows-PC](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351857&idx=4&sn=d1ff0214d28cde530ec22300eb70dcd1)
+### [黑客入侵东南亚政军及立法机构网络，窃取敏感文件泄露访问凭证](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351857&idx=1&sn=7c1e8559d915cf71c18e1170445526d2)
 
 2026-11-27 18:00:00
 
@@ -17483,13 +17563,13 @@
 
 
 
-### [黑客利用-CVSS-10.0-级-Hex.pm-RCE-漏洞，入侵-6-台包注册服务器](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351809&idx=3&sn=ce97937b659da1187e71f7b72a0c7163)
+### [1Password-客户记录遭窃，员工-GitHub-账号成黑客突破口](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351809&idx=2&sn=7d19257f744ef9c21e888c266ac5b9dd)
 
 2026-11-26 18:01:00
 
 
 
-### [1Password-客户记录遭窃，员工-GitHub-账号成黑客突破口](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351809&idx=2&sn=7d19257f744ef9c21e888c266ac5b9dd)
+### [黑客利用-CVSS-10.0-级-Hex.pm-RCE-漏洞，入侵-6-台包注册服务器](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651351809&idx=3&sn=ce97937b659da1187e71f7b72a0c7163)
 
 2026-11-26 18:01:00
 
@@ -18119,13 +18199,13 @@
 
 
 
-### [追踪线索：用于调查账户滥用的新仪表板](https://blog.cloudflare.com/account-abuse-protection-dashboard/)
+### [Cloudflare-可观测性的-8-大重大更新](https://blog.cloudflare.com/one-observability-platform/)
 
 2026-10-02 21:00:24
 
 
 
-### [Cloudflare-可观测性的-8-大重大更新](https://blog.cloudflare.com/one-observability-platform/)
+### [追踪线索：用于调查账户滥用的新仪表板](https://blog.cloudflare.com/account-abuse-protection-dashboard/)
 
 2026-10-02 21:00:24
 
@@ -18311,13 +18391,13 @@
 
 
 
-### [WordPress-CVE-2026-87902-披露数小时即遭在野利用](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347709&idx=2&sn=0c10d28348a55c99e5343356219151fe)
+### [研究人员发现-RSA-新型破解方法，无需分解公钥模数](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347709&idx=3&sn=55ccb6058c97b907e59a84320d0e0129)
 
 2026-09-25 18:00:00
 
 
 
-### [研究人员发现-RSA-新型破解方法，无需分解公钥模数](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347709&idx=3&sn=55ccb6058c97b907e59a84320d0e0129)
+### [WordPress-CVE-2026-87902-披露数小时即遭在野利用](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347709&idx=2&sn=0c10d28348a55c99e5343356219151fe)
 
 2026-09-25 18:00:00
 
@@ -18353,7 +18433,7 @@
 
 
 
-### [红帽披露-OpenShift-重要漏洞，可绕过-PGP-校验推送恶意镜像](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347618&idx=3&sn=bedc8a90795255eef569ba67d334cc99)
+### [ShinyHunters-宣称攻破-FBI-系统，窃取-2-3TB-员工敏感数据](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347618&idx=1&sn=bb1c89f1d1528eeffc6dcfea09753b50)
 
 2026-09-24 18:00:00
 
@@ -18365,7 +18445,7 @@
 
 
 
-### [ShinyHunters-宣称攻破-FBI-系统，窃取-2-3TB-员工敏感数据](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347618&idx=1&sn=bb1c89f1d1528eeffc6dcfea09753b50)
+### [红帽披露-OpenShift-重要漏洞，可绕过-PGP-校验推送恶意镜像](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347618&idx=3&sn=bedc8a90795255eef569ba67d334cc99)
 
 2026-09-24 18:00:00
 
@@ -18413,13 +18493,13 @@
 
 
 
-### [微软-SharePoint-曝出高危-RCE-漏洞，低权限账号即可远程拿下服务器](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347561&idx=3&sn=6a7d32a79b7e3f8167331f425be6ac91)
+### [Linux-内核曝-KVM-高危漏洞，ARM64-客户机可直接读写主机内存](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347561&idx=4&sn=d280d704ec7ffedc43f08f44206a4e40)
 
 2026-09-23 18:00:00
 
 
 
-### [Linux-内核曝-KVM-高危漏洞，ARM64-客户机可直接读写主机内存](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347561&idx=4&sn=d280d704ec7ffedc43f08f44206a4e40)
+### [微软-SharePoint-曝出高危-RCE-漏洞，低权限账号即可远程拿下服务器](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651347561&idx=3&sn=6a7d32a79b7e3f8167331f425be6ac91)
 
 2026-09-23 18:00:00
 
@@ -18647,13 +18727,13 @@
 
 
 
-### [LinkedIn-如何通过多教师蒸馏使-AI-职位搜索训练速度提升-8-倍](https://www.infoq.com/news/2026/09/linkedin-ai-multi-teacher/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [蜂窝设备挂失机制曝严重漏洞，几美元即可远程封禁陌生设备](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651346659&idx=1&sn=55fdd24c7d30255e5ae34c25f4da180b)
 
 2026-09-11 18:00:00
 
 
 
-### [蜂窝设备挂失机制曝严重漏洞，几美元即可远程封禁陌生设备](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651346659&idx=1&sn=55fdd24c7d30255e5ae34c25f4da180b)
+### [LinkedIn-如何通过多教师蒸馏使-AI-职位搜索训练速度提升-8-倍](https://www.infoq.com/news/2026/09/linkedin-ai-multi-teacher/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-09-11 18:00:00
 
@@ -18815,13 +18895,13 @@
 
 
 
-### [柏林遭勒索软件重创，近-6TB-数据泄露牵出国家机密](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651346371&idx=1&sn=d5d1b2d6160c63f4878a42f46f447678)
+### [Magento-与-Adobe-Commerce-曝-0Day-RCE，无需登录即可远程执行代码](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651346371&idx=4&sn=0ff66d208ee150fa61f562a72f580695)
 
 2026-09-07 18:54:00
 
 
 
-### [Magento-与-Adobe-Commerce-曝-0Day-RCE，无需登录即可远程执行代码](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651346371&idx=4&sn=0ff66d208ee150fa61f562a72f580695)
+### [柏林遭勒索软件重创，近-6TB-数据泄露牵出国家机密](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651346371&idx=1&sn=d5d1b2d6160c63f4878a42f46f447678)
 
 2026-09-07 18:54:00
 
@@ -19211,13 +19291,13 @@
 
 
 
-### [Indra-如何在-Databricks-上统一电动汽车充电数据](https://www.databricks.com/blog/how-indra-unified-ev-charging-data-databricks)
+### [Trackunit-如何利用-AI-将建筑数据转化为决策](https://www.databricks.com/blog/how-trackunit-turns-construction-data-decisions-ai)
 
 2026-08-29 01:30:00
 
 
 
-### [Trackunit-如何利用-AI-将建筑数据转化为决策](https://www.databricks.com/blog/how-trackunit-turns-construction-data-decisions-ai)
+### [Indra-如何在-Databricks-上统一电动汽车充电数据](https://www.databricks.com/blog/how-indra-unified-ev-charging-data-databricks)
 
 2026-08-29 01:30:00
 
@@ -19805,13 +19885,13 @@
 
 
 
-### [macOS-遭新型窃密攻击，AmnesiaStealer-可远程控制浏览器](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651344707&idx=3&sn=684d320490d34012ac190ca3f04bf0e5)
+### [GitHub-Gists-沦为黑客-C2-信道，HACKERAI-恶意软件曝光](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651344707&idx=2&sn=e676720e477a8f039fb6bb18e4858705)
 
 2026-08-16 18:00:00
 
 
 
-### [GitHub-Gists-沦为黑客-C2-信道，HACKERAI-恶意软件曝光](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651344707&idx=2&sn=e676720e477a8f039fb6bb18e4858705)
+### [macOS-遭新型窃密攻击，AmnesiaStealer-可远程控制浏览器](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651344707&idx=3&sn=684d320490d34012ac190ca3f04bf0e5)
 
 2026-08-16 18:00:00
 
@@ -20243,7 +20323,7 @@
 
 
 
-### [每周-PDF-资源：微软威胁防护；契约锁-RCE-分析；TCP-四次挥手](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651343827&idx=3&sn=ccc32b84f1b08f9d76765830536abe9d)
+### [41-分钟卷走-7000-万美元比特币，Coldcard-漏洞被指牵涉其中](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651343827&idx=1&sn=7ae5200683fcbb26437066a5e258a897)
 
 2026-08-02 18:00:00
 
@@ -20255,7 +20335,7 @@
 
 
 
-### [41-分钟卷走-7000-万美元比特币，Coldcard-漏洞被指牵涉其中](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651343827&idx=1&sn=7ae5200683fcbb26437066a5e258a897)
+### [每周-PDF-资源：微软威胁防护；契约锁-RCE-分析；TCP-四次挥手](https://mp.weixin.qq.com/s?__biz=MjM5NjA0NjgyMA==&mid=2651343827&idx=3&sn=ccc32b84f1b08f9d76765830536abe9d)
 
 2026-08-02 18:00:00
 
@@ -20513,13 +20593,13 @@
 
 
 
-### [重新思考数据：从传统的-Web-三层架构转向客户端事件溯源](https://www.infoq.com/podcasts/rethinking-data-client-event-sourcing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Java-新闻汇总：Simple-JSON-API、JDK-28-的-JEP、Oracle-CPU、Embabel-1.0、Azul-Payara、Helidon](https://www.infoq.com/news/2026/07/java-news-roundup-jul20-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-07-27 21:00:00
 
 
 
-### [Java-新闻汇总：Simple-JSON-API、JDK-28-的-JEP、Oracle-CPU、Embabel-1.0、Azul-Payara、Helidon](https://www.infoq.com/news/2026/07/java-news-roundup-jul20-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [重新思考数据：从传统的-Web-三层架构转向客户端事件溯源](https://www.infoq.com/podcasts/rethinking-data-client-event-sourcing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-07-27 21:00:00
 
@@ -20561,13 +20641,13 @@
 
 
 
-### [梅西投了李飞飞，她转身买下了一家机器人“训练场”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651289475&idx=1&sn=e5d0db4027e2da606d114f6e6aef1a89)
+### [腾讯开源三大具身基座模型，首席科学家张正友详解“三层脑”如何破解机器人反应慢](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651289475&idx=2&sn=d82f5dfa31bcbf1d9ad578643fe701f9)
 
 2026-07-26 10:28:00
 
 
 
-### [腾讯开源三大具身基座模型，首席科学家张正友详解“三层脑”如何破解机器人反应慢](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651289475&idx=2&sn=d82f5dfa31bcbf1d9ad578643fe701f9)
+### [梅西投了李飞飞，她转身买下了一家机器人“训练场”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651289475&idx=1&sn=e5d0db4027e2da606d114f6e6aef1a89)
 
 2026-07-26 10:28:00
 
@@ -21557,13 +21637,13 @@
 
 
 
-### [「腾讯云-NoSQL」技术之-Redis-篇：针对集群选举投票冲突的优化方案](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247696073&idx=2&sn=f8de16a6bf962ded8f3f87d4c17ffe82)
+### [业务架构、应用架构、数据架构、技术架构……架构到底是什么？](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247696073&idx=1&sn=8a58b4f5c3d9dabe8c097a7cedb93138)
 
 2026-07-01 08:45:00
 
 
 
-### [业务架构、应用架构、数据架构、技术架构……架构到底是什么？](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247696073&idx=1&sn=8a58b4f5c3d9dabe8c097a7cedb93138)
+### [「腾讯云-NoSQL」技术之-Redis-篇：针对集群选举投票冲突的优化方案](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247696073&idx=2&sn=f8de16a6bf962ded8f3f87d4c17ffe82)
 
 2026-07-01 08:45:00
 
@@ -22205,13 +22285,13 @@
 
 
 
-### [架构师的需求分析：与-Sonya-Natanzon-的对话](https://www.infoq.com/podcasts/requirements-analysis-architects/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [AI-生产力悖论在测试自动化中的体现：从结构验证迈向感知与意图](https://www.infoq.com/articles/solving-ai-productivity-paradox-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-06-01 19:00:00
 
 
 
-### [AI-生产力悖论在测试自动化中的体现：从结构验证迈向感知与意图](https://www.infoq.com/articles/solving-ai-productivity-paradox-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [架构师的需求分析：与-Sonya-Natanzon-的对话](https://www.infoq.com/podcasts/requirements-analysis-architects/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-06-01 19:00:00
 
@@ -22229,13 +22309,13 @@
 
 
 
-### [Java-近期资讯：OpenJDK-JEP、Azul-Payara、WildFly、LangChain4j、OpenXava-和-Google-ADK](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651285965&idx=4&sn=6b0135d696d12db04ff0938a1e74f226)
+### [对话罗剑岚：把机器人“部署”本身变成训练的一部分](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651285965&idx=2&sn=b29da24f7803ae93ce8cdf9a3f90d40e)
 
 2026-05-30 10:00:00
 
 
 
-### [对话罗剑岚：把机器人“部署”本身变成训练的一部分](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651285965&idx=2&sn=b29da24f7803ae93ce8cdf9a3f90d40e)
+### [Java-近期资讯：OpenJDK-JEP、Azul-Payara、WildFly、LangChain4j、OpenXava-和-Google-ADK](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651285965&idx=4&sn=6b0135d696d12db04ff0938a1e74f226)
 
 2026-05-30 10:00:00
 
@@ -22283,13 +22363,13 @@
 
 
 
-### [Gemma-4-多词元预测：生成速度最高提升约-3-倍](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651285828&idx=4&sn=c51729a1c16d013925ec40ddca8b25fc)
+### [空间智能初探：重建与生成的双路径实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651285828&idx=2&sn=3068aefd33a4873f4b26a8bbef3d0137)
 
 2026-05-28 16:35:00
 
 
 
-### [空间智能初探：重建与生成的双路径实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651285828&idx=2&sn=3068aefd33a4873f4b26a8bbef3d0137)
+### [Gemma-4-多词元预测：生成速度最高提升约-3-倍](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651285828&idx=4&sn=c51729a1c16d013925ec40ddca8b25fc)
 
 2026-05-28 16:35:00
 
@@ -22349,13 +22429,13 @@
 
 
 
-### [TamboUI-承诺为-Java-构建-TUI-带来更强大的能力](https://www.infoq.com/news/2026/05/tamboui-java-tui/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [架构云原生-Kafka：从分层存储迈向无盘未来](https://www.infoq.com/articles/architecting-cloud-native-kafka/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-05-26 17:00:00
 
 
 
-### [架构云原生-Kafka：从分层存储迈向无盘未来](https://www.infoq.com/articles/architecting-cloud-native-kafka/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [TamboUI-承诺为-Java-构建-TUI-带来更强大的能力](https://www.infoq.com/news/2026/05/tamboui-java-tui/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-05-26 17:00:00
 
@@ -22523,7 +22603,7 @@
 
 
 
-### [ChatGPT-那一套要过时了？翁荔实测创业首个模型，回合制-AI-被“原生实时交互”秒了](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651284432&idx=2&sn=ee5ecdff65e8f2c23302ea3b07ba1a73)
+### [Netflix-推出“模型生命周期图”，扩展企业级机器学习](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651284432&idx=4&sn=bbcba848e095ac647a3099e2a7c56af5)
 
 2026-05-16 05:01:00
 
@@ -22535,7 +22615,7 @@
 
 
 
-### [Netflix-推出“模型生命周期图”，扩展企业级机器学习](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651284432&idx=4&sn=bbcba848e095ac647a3099e2a7c56af5)
+### [ChatGPT-那一套要过时了？翁荔实测创业首个模型，回合制-AI-被“原生实时交互”秒了](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651284432&idx=2&sn=ee5ecdff65e8f2c23302ea3b07ba1a73)
 
 2026-05-16 05:01:00
 
@@ -22685,13 +22765,13 @@
 
 
 
-### [直播出问题，AI-不一定救得了：Netflix-的新解法](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651283806&idx=4&sn=cd082e077b82ec1d80a08b0227c1cd55)
+### [布隆过滤器：理论、工程权衡与-Go-语言实现](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651283806&idx=3&sn=dd115aa34f4b508d46273b5e032578ad)
 
 2026-05-10 02:15:00
 
 
 
-### [布隆过滤器：理论、工程权衡与-Go-语言实现](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651283806&idx=3&sn=dd115aa34f4b508d46273b5e032578ad)
+### [直播出问题，AI-不一定救得了：Netflix-的新解法](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651283806&idx=4&sn=cd082e077b82ec1d80a08b0227c1cd55)
 
 2026-05-10 02:15:00
 
@@ -22721,25 +22801,25 @@
 
 
 
-### [京东-2026-年-TGT-顶尖青年技术天才计划全球启动！](https://mp.weixin.qq.com/s?__biz=MzU1MzE2NzIzMg==&mid=2247502218&idx=2&sn=7cf00f745fde20f84b2ebd4b257ea318)
-
-2026-05-08 11:08:00
-
-
-
 ### [高可用架构的工程智慧](https://mp.weixin.qq.com/s?__biz=MzU1MzE2NzIzMg==&mid=2247502218&idx=1&sn=6ef20bbbf384df213b90bc10e94847df)
 
 2026-05-08 11:08:00
 
 
 
-### [写代码的人都懂：GitHub-开始解决“大-PR-地狱”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651283627&idx=4&sn=d3b94117213763c51cf5e9731f460ff6)
+### [京东-2026-年-TGT-顶尖青年技术天才计划全球启动！](https://mp.weixin.qq.com/s?__biz=MzU1MzE2NzIzMg==&mid=2247502218&idx=2&sn=7cf00f745fde20f84b2ebd4b257ea318)
+
+2026-05-08 11:08:00
+
+
+
+### [大公司也这样？改完系统：先上线，再看哪儿炸](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651283627&idx=3&sn=beb43bf93d686bf198fd96e5f3d5b7aa)
 
 2026-05-08 07:33:00
 
 
 
-### [大公司也这样？改完系统：先上线，再看哪儿炸](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651283627&idx=3&sn=beb43bf93d686bf198fd96e5f3d5b7aa)
+### [写代码的人都懂：GitHub-开始解决“大-PR-地狱”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651283627&idx=4&sn=d3b94117213763c51cf5e9731f460ff6)
 
 2026-05-08 07:33:00
 
@@ -22865,13 +22945,13 @@
 
 
 
-### [Roq：借助-Quarkus-以-Go-语言般的速度构建静态网站](https://www.infoq.com/podcasts/leveraging-quarkus-build-static-sites/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [从批处理到微批流式处理：Delta-索引管道的实战教训](https://www.infoq.com/articles/micro-batch-streaming-lessons-learned/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-05-04 11:00:00
 
 
 
-### [从批处理到微批流式处理：Delta-索引管道的实战教训](https://www.infoq.com/articles/micro-batch-streaming-lessons-learned/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Roq：借助-Quarkus-以-Go-语言般的速度构建静态网站](https://www.infoq.com/podcasts/leveraging-quarkus-build-static-sites/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-05-04 11:00:00
 
@@ -23219,13 +23299,13 @@
 
 
 
-### [SBOM-与工程纪律如何助您避免-Trivy-被攻陷](https://www.infoq.com/podcasts/help-avoid-trivy-compromise/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Spring-团队谈-Spring-Framework-7-和-Spring-Boot-4](https://www.infoq.com/articles/spring-team-spring-7-boot-4/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-04-13 11:00:00
 
 
 
-### [Spring-团队谈-Spring-Framework-7-和-Spring-Boot-4](https://www.infoq.com/articles/spring-team-spring-7-boot-4/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [SBOM-与工程纪律如何助您避免-Trivy-被攻陷](https://www.infoq.com/podcasts/help-avoid-trivy-compromise/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-04-13 11:00:00
 
@@ -23267,13 +23347,13 @@
 
 
 
-### [DeepMind-创始人哈萨比斯深度访谈：AGI-路径、记忆系统突破与-AI-的未来](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651281304&idx=1&sn=773e8504910d737f6f7e3d4d5e08eb9d)
+### [银行业云原生事件驱动架构实践：经验与教训](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651281304&idx=3&sn=bf6e60b2849e9a416ec96b9b12f22fba)
 
 2026-04-10 06:11:00
 
 
 
-### [银行业云原生事件驱动架构实践：经验与教训](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651281304&idx=3&sn=bf6e60b2849e9a416ec96b9b12f22fba)
+### [DeepMind-创始人哈萨比斯深度访谈：AGI-路径、记忆系统突破与-AI-的未来](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651281304&idx=1&sn=773e8504910d737f6f7e3d4d5e08eb9d)
 
 2026-04-10 06:11:00
 
@@ -23291,13 +23371,7 @@
 
 
 
-### [DoorDash-如何利用-Elasticsearch-实现大规模商品可用性优化](https://hackernoon.com/how-doordash-optimized-item-availability-at-scale-using-elasticsearch?source=rss)
-
-2026-04-10 00:00:00
-
-
-
-### [如何在家庭服务器上自托管-Vaultwarden](https://hackernoon.com/how-to-self-host-vaultwarden-on-a-home-server?source=rss)
+### [在-Streamlit-中构建实时市场脉搏仪表盘](https://hackernoon.com/build-a-real-time-market-pulse-dashboard-in-streamlit?source=rss)
 
 2026-04-10 00:00:00
 
@@ -23309,7 +23383,13 @@
 
 
 
-### [在-Streamlit-中构建实时市场脉搏仪表盘](https://hackernoon.com/build-a-real-time-market-pulse-dashboard-in-streamlit?source=rss)
+### [如何在家庭服务器上自托管-Vaultwarden](https://hackernoon.com/how-to-self-host-vaultwarden-on-a-home-server?source=rss)
+
+2026-04-10 00:00:00
+
+
+
+### [DoorDash-如何利用-Elasticsearch-实现大规模商品可用性优化](https://hackernoon.com/how-doordash-optimized-item-availability-at-scale-using-elasticsearch?source=rss)
 
 2026-04-10 00:00:00
 
@@ -23525,13 +23605,13 @@
 
 
 
-### [Java-近期资讯：GraalVM-Build-Tools、EclipseLink、Spring-里程碑版本、Open-Liberty-和-Quarkus](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651280903&idx=4&sn=069f3b8ad6b88e8b63e8545a12593002)
+### [写入快-2-倍，查询快-6-倍，存储成本反降-50%：丰巢日志平台从-ELK-升级为-Apache-Doris](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651280903&idx=2&sn=7fd4b12b128e4610334cd5010d7b1681)
 
 2026-04-05 02:15:00
 
 
 
-### [写入快-2-倍，查询快-6-倍，存储成本反降-50%：丰巢日志平台从-ELK-升级为-Apache-Doris](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651280903&idx=2&sn=7fd4b12b128e4610334cd5010d7b1681)
+### [Java-近期资讯：GraalVM-Build-Tools、EclipseLink、Spring-里程碑版本、Open-Liberty-和-Quarkus](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651280903&idx=4&sn=069f3b8ad6b88e8b63e8545a12593002)
 
 2026-04-05 02:15:00
 
@@ -23615,13 +23695,13 @@
 
 
 
-### [将故障作为构建弹性软件系统的手段：与-Lorin-Hochstein-的对话](https://www.infoq.com/podcasts/failure-means-build-resilient-software-system/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [云原生银行业的事件驱动模式：经验与教训](https://www.infoq.com/articles/event-driven-banking-architecture/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-03-31 09:00:00
 
 
 
-### [云原生银行业的事件驱动模式：经验与教训](https://www.infoq.com/articles/event-driven-banking-architecture/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [将故障作为构建弹性软件系统的手段：与-Lorin-Hochstein-的对话](https://www.infoq.com/podcasts/failure-means-build-resilient-software-system/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-03-31 09:00:00
 
@@ -23915,13 +23995,13 @@
 
 
 
-### [360-如何用-AutoMQ-解决千亿级-Kafka-冷读难题](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651279079&idx=3&sn=2610b3295f8b649a95597d835a3ed90e)
+### [Grab-工程实践：将-LRU-升级为-TLRU，Android-图片缓存节省-50MB+](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651279079&idx=4&sn=791744ee5c208deb7678d6aff8622997)
 
 2026-03-20 08:07:00
 
 
 
-### [Grab-工程实践：将-LRU-升级为-TLRU，Android-图片缓存节省-50MB+](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651279079&idx=4&sn=791744ee5c208deb7678d6aff8622997)
+### [360-如何用-AutoMQ-解决千亿级-Kafka-冷读难题](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651279079&idx=3&sn=2610b3295f8b649a95597d835a3ed90e)
 
 2026-03-20 08:07:00
 
@@ -24077,13 +24157,13 @@
 
 
 
-### [Datadog-如何将其-Agent-的-Go-二进制文件缩减-77%](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651278815&idx=4&sn=3177c2d1bc7b77d4e0109aa13b93657d)
+### [TDSQL-Boundless：AI-时代的多模态数据库](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651278815&idx=3&sn=8173817acc43998128d5a589379a3655)
 
 2026-03-18 07:08:00
 
 
 
-### [TDSQL-Boundless：AI-时代的多模态数据库](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651278815&idx=3&sn=8173817acc43998128d5a589379a3655)
+### [Datadog-如何将其-Agent-的-Go-二进制文件缩减-77%](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651278815&idx=4&sn=3177c2d1bc7b77d4e0109aa13b93657d)
 
 2026-03-18 07:08:00
 
@@ -24365,13 +24445,13 @@
 
 
 
-### [作业帮-StarRocks-替换-Presto-落地实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651277916&idx=3&sn=55979a39ba0d02a755be8a384e3992f4)
+### [豆包-19-亿次互动背后的技术真相：春晚级体验是如何炼成的？](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651277916&idx=1&sn=b9244734066493db926cc0a1193b162c)
 
 2026-03-11 07:06:00
 
 
 
-### [豆包-19-亿次互动背后的技术真相：春晚级体验是如何炼成的？](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651277916&idx=1&sn=b9244734066493db926cc0a1193b162c)
+### [作业帮-StarRocks-替换-Presto-落地实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651277916&idx=3&sn=55979a39ba0d02a755be8a384e3992f4)
 
 2026-03-11 07:06:00
 
@@ -24563,13 +24643,13 @@
 
 
 
-### [吴恩达复盘百度岁月：我带过的自动驾驶、智能音箱都成了！Altman-我也带过，但-Gemini-3-比-ChatGPT-强](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651276826&idx=1&sn=ab4fdb26221877a86da62e36971bcdf4)
+### [DeepMind-新论文炸锅：AI-全自动进化算法，写出专家都想不到的解，网友：这可能就是“王牌”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651276826&idx=2&sn=8c332905db7bd08e40f45099a37bb3ea)
 
 2026-03-02 07:11:00
 
 
 
-### [DeepMind-新论文炸锅：AI-全自动进化算法，写出专家都想不到的解，网友：这可能就是“王牌”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651276826&idx=2&sn=8c332905db7bd08e40f45099a37bb3ea)
+### [吴恩达复盘百度岁月：我带过的自动驾驶、智能音箱都成了！Altman-我也带过，但-Gemini-3-比-ChatGPT-强](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651276826&idx=1&sn=ab4fdb26221877a86da62e36971bcdf4)
 
 2026-03-02 07:11:00
 
@@ -24905,13 +24985,13 @@
 
 
 
-### [揭秘-Uber-跨区域数据湖与灾难恢复机制：350PB-数据、数百万事件、单一系统](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651272913&idx=3&sn=a5c87eed4fec3eba8020bc73ab6c6bcf)
+### [黄仁勋曝英伟达养了-61-个-CEO、从不炒犯错员工：CEO-是最脆弱群体](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651272913&idx=1&sn=f6365f9be3ba78ec2bfb5f75cac98643)
 
 2026-01-25 02:15:00
 
 
 
-### [黄仁勋曝英伟达养了-61-个-CEO、从不炒犯错员工：CEO-是最脆弱群体](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651272913&idx=1&sn=f6365f9be3ba78ec2bfb5f75cac98643)
+### [揭秘-Uber-跨区域数据湖与灾难恢复机制：350PB-数据、数百万事件、单一系统](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651272913&idx=3&sn=a5c87eed4fec3eba8020bc73ab6c6bcf)
 
 2026-01-25 02:15:00
 
@@ -25079,13 +25159,13 @@
 
 
 
-### [美团-LongCat-Flash-Thinking-2601-发布，工具调用能力登顶开源-SOTA！](https://tech.meituan.com/2026/01/20/longcat-flash-thinking-2601.html)
+### [我对比‘有用’成瘾](https://seangoedecke.com/addicted-to-being-useful/)
 
 2026-01-20 00:00:00
 
 
 
-### [我对比‘有用’成瘾](https://seangoedecke.com/addicted-to-being-useful/)
+### [美团-LongCat-Flash-Thinking-2601-发布，工具调用能力登顶开源-SOTA！](https://tech.meituan.com/2026/01/20/longcat-flash-thinking-2601.html)
 
 2026-01-20 00:00:00
 
@@ -25109,13 +25189,13 @@
 
 
 
-### [视频播客-与-Olivia-McVicker-探讨-AI-驱动开发](https://www.infoq.com/podcasts/ai-driven-development/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [防止数据泄露：在-Google-Cloud-Platform-中实现企业级-VPC-服务控制的实际应用](https://www.infoq.com/articles/preventing-data-exfiltration-google-cloud/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-01-19 11:00:00
 
 
 
-### [防止数据泄露：在-Google-Cloud-Platform-中实现企业级-VPC-服务控制的实际应用](https://www.infoq.com/articles/preventing-data-exfiltration-google-cloud/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [视频播客-与-Olivia-McVicker-探讨-AI-驱动开发](https://www.infoq.com/podcasts/ai-driven-development/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-01-19 11:00:00
 
@@ -25331,7 +25411,7 @@
 
 
 
-### [Agent-Factory-回顾：TPU-上的强化学习与微调](https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-reinforcement-learning-and-fine-tuning-on-tpus/)
+### [BigQuery-推出针对开放模型的托管式-SQL-原生推理功能](https://cloud.google.com/blog/products/data-analytics/introducing-bigquery-managed-and-sql-native-inference-for-open-models/)
 
 2026-01-16 00:00:00
 
@@ -25343,7 +25423,7 @@
 
 
 
-### [BigQuery-推出针对开放模型的托管式-SQL-原生推理功能](https://cloud.google.com/blog/products/data-analytics/introducing-bigquery-managed-and-sql-native-inference-for-open-models/)
+### [Agent-Factory-回顾：TPU-上的强化学习与微调](https://cloud.google.com/blog/topics/developers-practitioners/agent-factory-recap-reinforcement-learning-and-fine-tuning-on-tpus/)
 
 2026-01-16 00:00:00
 
@@ -25469,7 +25549,7 @@
 
 
 
-### [发布彩虹表以加速协议弃用](https://cloud.google.com/blog/topics/threat-intelligence/net-ntlmv1-deprecation-rainbow-tables/)
+### [Palo-Alto-Networks-客户情报智能体设计](https://cloud.google.com/blog/topics/partners/palo-alto-networks-customer-intelligence-agentic-design/)
 
 2026-01-15 00:00:00
 
@@ -25481,7 +25561,7 @@
 
 
 
-### [Palo-Alto-Networks-客户情报智能体设计](https://cloud.google.com/blog/topics/partners/palo-alto-networks-customer-intelligence-agentic-design/)
+### [发布彩虹表以加速协议弃用](https://cloud.google.com/blog/topics/threat-intelligence/net-ntlmv1-deprecation-rainbow-tables/)
 
 2026-01-15 00:00:00
 
@@ -25493,13 +25573,13 @@
 
 
 
-### [技术领导力关于团队扩展与-AI-的-8-个经验教训](https://stackoverflow.blog/2026/01/14/8-lessons-from-tech-leadership-on-scaling-teams-and-ai/)
+### [如果你是-Z-世代，这篇就是为你准备的：关于-2025-年科技格局，Z-世代需要知道的一切](https://stackoverflow.blog/2026/01/14/gen-z-wrapped-2025/)
 
 2026-01-14 17:00:00
 
 
 
-### [如果你是-Z-世代，这篇就是为你准备的：关于-2025-年科技格局，Z-世代需要知道的一切](https://stackoverflow.blog/2026/01/14/gen-z-wrapped-2025/)
+### [技术领导力关于团队扩展与-AI-的-8-个经验教训](https://stackoverflow.blog/2026/01/14/8-lessons-from-tech-leadership-on-scaling-teams-and-ai/)
 
 2026-01-14 17:00:00
 
@@ -25691,13 +25771,13 @@
 
 
 
-### [全球开发者三年暴增-50%！增速最快的不是-Python，而是-C++和-Rust](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247827124&idx=3&sn=f3a96d2ba6b2a7c304fe6c357a81ab66)
+### [电脑开机要先闯关？程序员-10-个月用-C-语言爆肝-5-款神作，赢不了直接关机，网友：越折腾越上头](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247827124&idx=1&sn=6378e5a169f5f5c35ea8b1d0bf8f0161)
 
 2026-01-13 10:11:00
 
 
 
-### [电脑开机要先闯关？程序员-10-个月用-C-语言爆肝-5-款神作，赢不了直接关机，网友：越折腾越上头](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247827124&idx=1&sn=6378e5a169f5f5c35ea8b1d0bf8f0161)
+### [全球开发者三年暴增-50%！增速最快的不是-Python，而是-C++和-Rust](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247827124&idx=3&sn=f3a96d2ba6b2a7c304fe6c357a81ab66)
 
 2026-01-13 10:11:00
 
@@ -25727,13 +25807,13 @@
 
 
 
-### [英伟达发布了跨-AI、机器人和自动驾驶的开放模型、数据集和工具](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271670&idx=4&sn=4be0052c6198c797b7682e98e470324b)
+### [发生在-CES-的六场对话：来自深圳的-AI-硬件“外卷”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271670&idx=2&sn=b36b86b665ed7905a4f12b7b01e9adc8)
 
 2026-01-13 00:46:00
 
 
 
-### [发生在-CES-的六场对话：来自深圳的-AI-硬件“外卷”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271670&idx=2&sn=b36b86b665ed7905a4f12b7b01e9adc8)
+### [英伟达发布了跨-AI、机器人和自动驾驶的开放模型、数据集和工具](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271670&idx=4&sn=4be0052c6198c797b7682e98e470324b)
 
 2026-01-13 00:46:00
 
@@ -25751,13 +25831,13 @@
 
 
 
-### [KuiTest：基于大模型通识的-UI-交互遍历测试](https://tech.meituan.com/2026/01/13/kuitest-ui.html)
+### [Spring-AI-智能体模式（第一部分）：智能体技能---模块化、可复用的能力](https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills)
 
 2026-01-13 00:00:00
 
 
 
-### [Spring-AI-智能体模式（第一部分）：智能体技能---模块化、可复用的能力](https://spring.io/blog/2026/01/13/spring-ai-generic-agent-skills)
+### [KuiTest：基于大模型通识的-UI-交互遍历测试](https://tech.meituan.com/2026/01/13/kuitest-ui.html)
 
 2026-01-13 00:00:00
 
@@ -25781,7 +25861,7 @@
 
 
 
-### [面向-JavaScript-开发者的-Aspire](https://devblogs.microsoft.com/aspire/aspire-for-javascript-developers)
+### [微软发布-TypeScript-7-更新进展](https://www.infoq.com/news/2026/01/typescript-7-progress/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-01-12 17:00:00
 
@@ -25793,7 +25873,7 @@
 
 
 
-### [微软发布-TypeScript-7-更新进展](https://www.infoq.com/news/2026/01/typescript-7-progress/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [面向-JavaScript-开发者的-Aspire](https://devblogs.microsoft.com/aspire/aspire-for-javascript-developers)
 
 2026-01-12 17:00:00
 
@@ -25823,13 +25903,13 @@
 
 
 
-### [Somtochi-Onyekwere-谈分布式数据系统、最终一致性与无冲突复制数据类型](https://www.infoq.com/podcasts/distributed-data-systems-consistency/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Spec-Driven-Development:-当架构变得可执行](https://www.infoq.com/articles/spec-driven-development/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-01-12 11:00:00
 
 
 
-### [Spec-Driven-Development:-当架构变得可执行](https://www.infoq.com/articles/spec-driven-development/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Somtochi-Onyekwere-谈分布式数据系统、最终一致性与无冲突复制数据类型](https://www.infoq.com/podcasts/distributed-data-systems-consistency/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2026-01-12 11:00:00
 
@@ -25841,13 +25921,13 @@
 
 
 
-### [Facebook-调查显示：越来越多的人开始采用带类型的-Python，以提升代码质量和灵活性](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271576&idx=4&sn=c4369306bea0d5463c8a940388bc5d93)
+### [Zed-为什么不用自己造-Agent？OpenAI-架构师给出答案：Codex-重划-IDE-×-Coding-Agent-的分工边界](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271576&idx=2&sn=5989c75c54ee27c336eec411c42e68d4)
 
 2026-01-12 10:31:00
 
 
 
-### [Zed-为什么不用自己造-Agent？OpenAI-架构师给出答案：Codex-重划-IDE-×-Coding-Agent-的分工边界](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271576&idx=2&sn=5989c75c54ee27c336eec411c42e68d4)
+### [Facebook-调查显示：越来越多的人开始采用带类型的-Python，以提升代码质量和灵活性](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271576&idx=4&sn=c4369306bea0d5463c8a940388bc5d93)
 
 2026-01-12 10:31:00
 
@@ -25913,7 +25993,7 @@
 
 
 
-### [JEP-525-为-Java-的结构化并发引入超时处理与连接器优化](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271147&idx=4&sn=b16043a1e0b6753d91b2370ef5b894c5)
+### [“Gemini-3-不错，但我们也快发了”：Mark-Chen-评价谷歌大模型，讲清-OpenAI-如何给-300-个项目排-GPU-优先级](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271147&idx=1&sn=87a6e2be4e423ae2aa8f6726ff67b759)
 
 2026-01-11 02:15:00
 
@@ -25925,7 +26005,7 @@
 
 
 
-### [“Gemini-3-不错，但我们也快发了”：Mark-Chen-评价谷歌大模型，讲清-OpenAI-如何给-300-个项目排-GPU-优先级](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271147&idx=1&sn=87a6e2be4e423ae2aa8f6726ff67b759)
+### [JEP-525-为-Java-的结构化并发引入超时处理与连接器优化](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651271147&idx=4&sn=b16043a1e0b6753d91b2370ef5b894c5)
 
 2026-01-11 02:15:00
 
@@ -25997,7 +26077,7 @@
 
 
 
-### [不到-200-行-Python-代码，就能复刻一个「Claude-Code」？](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247827026&idx=3&sn=23293392172a4217b0e79cd5d775832c)
+### [淘宝内核组-001-号员工，20-年经验“小菜鸟”：我用-AI-写代码，但不担心“手艺”退化](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247827026&idx=1&sn=9b9b954df5d684d65f15f21d365fa171)
 
 2026-01-09 08:38:00
 
@@ -26009,7 +26089,7 @@
 
 
 
-### [淘宝内核组-001-号员工，20-年经验“小菜鸟”：我用-AI-写代码，但不担心“手艺”退化](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247827026&idx=1&sn=9b9b954df5d684d65f15f21d365fa171)
+### [不到-200-行-Python-代码，就能复刻一个「Claude-Code」？](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247827026&idx=3&sn=23293392172a4217b0e79cd5d775832c)
 
 2026-01-09 08:38:00
 
@@ -26147,13 +26227,13 @@
 
 
 
-### [我们如何让-v0-成为高效的编码智能体---Vercel](https://vercel.com/blog/how-we-made-v0-an-effective-coding-agent)
+### [Introducing-bash-tool-for-filesystem-based-context-retrieval---Vercel](https://vercel.com/changelog/introducing-bash-tool-for-filesystem-based-context-retrieval)
 
 2026-01-07 13:00:00
 
 
 
-### [Introducing-bash-tool-for-filesystem-based-context-retrieval---Vercel](https://vercel.com/changelog/introducing-bash-tool-for-filesystem-based-context-retrieval)
+### [我们如何让-v0-成为高效的编码智能体---Vercel](https://vercel.com/blog/how-we-made-v0-an-effective-coding-agent)
 
 2026-01-07 13:00:00
 
@@ -26297,13 +26377,13 @@
 
 
 
-### [不是写代码最牛的人才是顶级工程师？Google-老工程师的-14-年-21-条经验总结](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247826798&idx=3&sn=b34df46381696cda926d9dc1851900d7)
+### [全网-380-万人围观！连代码都不看，4-个月“烧掉”30-亿-Token，不懂编程的他却做出了-50+个产品……](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247826798&idx=1&sn=a35af22c3527501fb7a399841d072b29)
 
 2026-01-05 09:47:00
 
 
 
-### [全网-380-万人围观！连代码都不看，4-个月“烧掉”30-亿-Token，不懂编程的他却做出了-50+个产品……](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247826798&idx=1&sn=a35af22c3527501fb7a399841d072b29)
+### [不是写代码最牛的人才是顶级工程师？Google-老工程师的-14-年-21-条经验总结](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247826798&idx=3&sn=b34df46381696cda926d9dc1851900d7)
 
 2026-01-05 09:47:00
 
@@ -26351,7 +26431,7 @@
 
 
 
-### [米其林以务实路线迈向-AIOps，并无宏大愿景](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651270044&idx=4&sn=cbf1010d1c61ab64014c537454647cdb)
+### [谷歌-Gemini-API-负责人自曝：用竞品-Claude-Code-1-小时复现自己团队一年成果，工程师圈炸了！](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651270044&idx=1&sn=bbd6ec4b4dcad0b7bef39c8965b069ac)
 
 2026-01-04 04:47:00
 
@@ -26363,7 +26443,7 @@
 
 
 
-### [谷歌-Gemini-API-负责人自曝：用竞品-Claude-Code-1-小时复现自己团队一年成果，工程师圈炸了！](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651270044&idx=1&sn=bbd6ec4b4dcad0b7bef39c8965b069ac)
+### [米其林以务实路线迈向-AIOps，并无宏大愿景](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651270044&idx=4&sn=cbf1010d1c61ab64014c537454647cdb)
 
 2026-01-04 04:47:00
 
@@ -26459,13 +26539,13 @@
 
 
 
-### [超越应用层的基准测试：Uber-如何评估基础设施变更与云服务单元](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269848&idx=4&sn=2175fb0b6cf23e8831a3b506f144882d)
+### [超越胜率：Spotify-如何在产品实验中量化学习成果](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269848&idx=3&sn=0b676ef622afb23182f6b14a72eda81f)
 
 2025-12-31 03:38:00
 
 
 
-### [超越胜率：Spotify-如何在产品实验中量化学习成果](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269848&idx=3&sn=0b676ef622afb23182f6b14a72eda81f)
+### [超越应用层的基准测试：Uber-如何评估基础设施变更与云服务单元](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269848&idx=4&sn=2175fb0b6cf23e8831a3b506f144882d)
 
 2025-12-31 03:38:00
 
@@ -26537,7 +26617,7 @@
 
 
 
-### [算力稀缺时代，如何把-GPU-用“满”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269803&idx=3&sn=4f4de2da32df3a6b322383aa172ddfce)
+### [AI-Coding-生死局：Spec-正在蚕食人类编码，Agent-造轮子拖垮效率，Token-成本失控后上下文工程成胜负手](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269803&idx=1&sn=716ff8ba575181d491f24ddd24654c40)
 
 2025-12-30 06:31:00
 
@@ -26549,7 +26629,7 @@
 
 
 
-### [AI-Coding-生死局：Spec-正在蚕食人类编码，Agent-造轮子拖垮效率，Token-成本失控后上下文工程成胜负手](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269803&idx=1&sn=716ff8ba575181d491f24ddd24654c40)
+### [算力稀缺时代，如何把-GPU-用“满”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269803&idx=3&sn=4f4de2da32df3a6b322383aa172ddfce)
 
 2025-12-30 06:31:00
 
@@ -26627,13 +26707,13 @@
 
 
 
-### [Orion：面向注重隐私用户的新型浏览器——零遥测、零广告、防范-AI-追踪](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269654&idx=4&sn=c19a78bb54d027a5217e541ef884dfff)
+### [大模型狂叠-buff、Agent-乱战，2025-大洗牌预警：96%中国机器人公司恐活不过明年，哪个行业真正被-AI-改造了？](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269654&idx=1&sn=6ba1f5188c6d247a1ad0cf3de1d15e71)
 
 2025-12-29 07:03:00
 
 
 
-### [大模型狂叠-buff、Agent-乱战，2025-大洗牌预警：96%中国机器人公司恐活不过明年，哪个行业真正被-AI-改造了？](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269654&idx=1&sn=6ba1f5188c6d247a1ad0cf3de1d15e71)
+### [Orion：面向注重隐私用户的新型浏览器——零遥测、零广告、防范-AI-追踪](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269654&idx=4&sn=c19a78bb54d027a5217e541ef884dfff)
 
 2025-12-29 07:03:00
 
@@ -26669,13 +26749,13 @@
 
 
 
-### [Pinterest-工程通过运行时感知分片将-Android-CI-构建时间缩短了-36%](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269522&idx=4&sn=2f604544088f9b95b22b75f2252a813f)
+### [Target-公司借助生成式-AI-推荐将“加入购物车”互动率提升-11%](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269522&idx=3&sn=bf6de646b1077f777d600b35cfb77eb9)
 
 2025-12-28 02:16:00
 
 
 
-### [Target-公司借助生成式-AI-推荐将“加入购物车”互动率提升-11%](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269522&idx=3&sn=bf6de646b1077f777d600b35cfb77eb9)
+### [Pinterest-工程通过运行时感知分片将-Android-CI-构建时间缩短了-36%](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651269522&idx=4&sn=2f604544088f9b95b22b75f2252a813f)
 
 2025-12-28 02:16:00
 
@@ -26705,13 +26785,13 @@
 
 
 
-### [权力动态解密：高级工程师可从初级工程师身上学到什么](https://www.infoq.com/presentations/hierarchical-team/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [超越应用层的基准测试：Uber-如何评估基础设施变更和云-SKU](https://www.infoq.com/news/2025/12/uber-infrastructure-benchmarking/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-12-26 15:00:00
 
 
 
-### [超越应用层的基准测试：Uber-如何评估基础设施变更和云-SKU](https://www.infoq.com/news/2025/12/uber-infrastructure-benchmarking/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [权力动态解密：高级工程师可从初级工程师身上学到什么](https://www.infoq.com/presentations/hierarchical-team/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-12-26 15:00:00
 
@@ -26873,13 +26953,13 @@
 
 
 
-### [大型软件产品为何难以理解](https://seangoedecke.com/nobody-knows-how-software-products-work/)
+### [谁在设计你的职业生涯？](https://ginonotes.com/posts/if-you-dont-design-your-career-someone-else-will)
 
 2025-12-24 00:00:00
 
 
 
-### [谁在设计你的职业生涯？](https://ginonotes.com/posts/if-you-dont-design-your-career-someone-else-will)
+### [大型软件产品为何难以理解](https://seangoedecke.com/nobody-knows-how-software-products-work/)
 
 2025-12-24 00:00:00
 
@@ -27005,13 +27085,13 @@
 
 
 
-### [Looker-自助探索、选项卡式仪表板和自定义主题](https://cloud.google.com/blog/products/business-intelligence/looker-self-service-explores-tabbed-dashboards-custom-themes/)
+### [云-CISO-视角-：2025-年回顾：云安全基础与不断发展的人工智能](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-2025-in-review-cloud-security-basics-and-evolving-ai/)
 
 2025-12-20 00:00:00
 
 
 
-### [云-CISO-视角-：2025-年回顾：云安全基础与不断发展的人工智能](https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-2025-in-review-cloud-security-basics-and-evolving-ai/)
+### [Looker-自助探索、选项卡式仪表板和自定义主题](https://cloud.google.com/blog/products/business-intelligence/looker-self-service-explores-tabbed-dashboards-custom-themes/)
 
 2025-12-20 00:00:00
 
@@ -27245,13 +27325,13 @@
 
 
 
-### [BellSoft-发布-Java-加固镜像](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651266634&idx=4&sn=865bc1d095325bea8ffe69f2898fb758)
+### [Stripe-的零停机数据转移平台以毫秒级流量切换迁移-PB-级数据](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651266634&idx=3&sn=fba86b83d6231da8111c318ac8dafe45)
 
 2025-12-14 02:16:00
 
 
 
-### [Stripe-的零停机数据转移平台以毫秒级流量切换迁移-PB-级数据](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651266634&idx=3&sn=fba86b83d6231da8111c318ac8dafe45)
+### [BellSoft-发布-Java-加固镜像](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651266634&idx=4&sn=865bc1d095325bea8ffe69f2898fb758)
 
 2025-12-14 02:16:00
 
@@ -27359,13 +27439,13 @@
 
 
 
-### [如何用隐形字符给公司内部文档加盲水印?抓内鬼神器](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247547382&idx=1&sn=ac4199cea53d6a3386dd998304b7c61d)
+### [极致体验无小事：Weex-购物车基础优化实践](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247556275&idx=1&sn=1fb660d55027c3efc763ac81e48fbee9)
 
 2025-12-11 00:31:00
 
 
 
-### [极致体验无小事：Weex-购物车基础优化实践](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247556275&idx=1&sn=1fb660d55027c3efc763ac81e48fbee9)
+### [如何用隐形字符给公司内部文档加盲水印?抓内鬼神器](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247547382&idx=1&sn=ac4199cea53d6a3386dd998304b7c61d)
 
 2025-12-11 00:31:00
 
@@ -27479,7 +27559,7 @@
 
 
 
-### [不信任，但验证：在-Google-云上构建端到端机密应用](https://developers.googleblog.com/dont-trust-verify-building-end-to-end-confidential-applications-on-google-cloud/)
+### [使用混沌工程测试灾难恢复计划](https://cloud.google.com/blog/products/devops-sre/using-chaos-engineering-to-test-dr-plans/)
 
 2025-12-09 00:00:00
 
@@ -27491,7 +27571,7 @@
 
 
 
-### [使用混沌工程测试灾难恢复计划](https://cloud.google.com/blog/products/devops-sre/using-chaos-engineering-to-test-dr-plans/)
+### [不信任，但验证：在-Google-云上构建端到端机密应用](https://developers.googleblog.com/dont-trust-verify-building-end-to-end-confidential-applications-on-google-cloud/)
 
 2025-12-09 00:00:00
 
@@ -27545,13 +27625,13 @@
 
 
 
-### [运维大规模反向代理的教训](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651266000&idx=3&sn=7710a075af7638c502886f77e3f47cae)
+### [谁在幕后操控特朗普-2.0？PayPal-黑帮与“科技共和国”野心-|-赠书福利](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651266000&idx=2&sn=e03b1df2c2e6c3be8171f42e68808213)
 
 2025-12-08 05:30:00
 
 
 
-### [谁在幕后操控特朗普-2.0？PayPal-黑帮与“科技共和国”野心-|-赠书福利](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651266000&idx=2&sn=e03b1df2c2e6c3be8171f42e68808213)
+### [运维大规模反向代理的教训](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651266000&idx=3&sn=7710a075af7638c502886f77e3f47cae)
 
 2025-12-08 05:30:00
 
@@ -27587,13 +27667,13 @@
 
 
 
-### [Valkey-9.0-引入多数据库集群、原子级槽位迁移，并带来大幅性能提升](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651265783&idx=4&sn=b27b3ddd9c9d97e917fb90685b2782ba)
+### [突破显存瓶颈：基于-DeepSeek-V3.2-Exp-的-Latent-Cache-卸载预取方案设计与模拟验证](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651265783&idx=2&sn=e1f7031c3bdc4c9fb64f7e49002cf831)
 
 2025-12-07 02:15:00
 
 
 
-### [突破显存瓶颈：基于-DeepSeek-V3.2-Exp-的-Latent-Cache-卸载预取方案设计与模拟验证](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651265783&idx=2&sn=e1f7031c3bdc4c9fb64f7e49002cf831)
+### [Valkey-9.0-引入多数据库集群、原子级槽位迁移，并带来大幅性能提升](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651265783&idx=4&sn=b27b3ddd9c9d97e917fb90685b2782ba)
 
 2025-12-07 02:15:00
 
@@ -27677,13 +27757,13 @@
 
 
 
-### [构建生产就绪的人工智能安全基石](https://cloud.google.com/blog/topics/developers-practitioners/building-a-production-ready-ai-security-foundation/)
+### [Spring-工具-5：为-AI-做好准备](https://spring.io/blog/2025/12/04/towards-spring-tools-5-part3)
 
 2025-12-04 00:00:00
 
 
 
-### [Spring-工具-5：为-AI-做好准备](https://spring.io/blog/2025/12/04/towards-spring-tools-5-part3)
+### [构建生产就绪的人工智能安全基石](https://cloud.google.com/blog/topics/developers-practitioners/building-a-production-ready-ai-security-foundation/)
 
 2025-12-04 00:00:00
 
@@ -27833,13 +27913,13 @@
 
 
 
-### [工商银行软件开发中心研发管理系统权限体系的探索与实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651264588&idx=3&sn=b4e2b3c7ff6d8da455ab2013f5f66742)
+### [卷不过-AI-就去当-CEO？架构师职业迎来“反向突围”｜独家对话哥大教授-Arthur，M.，Langer](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651264588&idx=2&sn=03b552d96fc104bad7ca90047fd0f7b9)
 
 2025-11-29 02:16:00
 
 
 
-### [卷不过-AI-就去当-CEO？架构师职业迎来“反向突围”｜独家对话哥大教授-Arthur，M.，Langer](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651264588&idx=2&sn=03b552d96fc104bad7ca90047fd0f7b9)
+### [工商银行软件开发中心研发管理系统权限体系的探索与实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651264588&idx=3&sn=b4e2b3c7ff6d8da455ab2013f5f66742)
 
 2025-11-29 02:16:00
 
@@ -28067,13 +28147,13 @@
 
 
 
-### [NeurIPS-2025-|-从数据微调到反馈优化！可灵团队提出基于人类反馈的视频生成训练范式](https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDM0MQ==&mid=2247498403&idx=1&sn=f859cf4c685268f025e08abc2bb49213)
+### [从数字到版面：得物数据产品里数字格式化的那些事](https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247541677&idx=1&sn=1482bc011f7652bbe0aabd10b0632e3f)
 
 2025-11-24 10:30:00
 
 
 
-### [从数字到版面：得物数据产品里数字格式化的那些事](https://mp.weixin.qq.com/s?__biz=MzkxNTE3ODU0NA==&mid=2247541677&idx=1&sn=1482bc011f7652bbe0aabd10b0632e3f)
+### [NeurIPS-2025-|-从数据微调到反馈优化！可灵团队提出基于人类反馈的视频生成训练范式](https://mp.weixin.qq.com/s?__biz=Mzg2NzU4MDM0MQ==&mid=2247498403&idx=1&sn=f859cf4c685268f025e08abc2bb49213)
 
 2025-11-24 10:30:00
 
@@ -28103,13 +28183,13 @@
 
 
 
-### [Spring-Tools-5：为-Spring-Boot-4-和-Spring-Framework-7-做好准备](https://spring.io/blog/2025/11/24/towards-spring-tools-5-part1)
+### [远程开发环境的-VS-Code-解决方案：享受轻松、高效跨设备编程体验-|-开源日报-No.799](https://mp.weixin.qq.com/s?__biz=Mzg2NTk2OTM2OA==&mid=2247493633&idx=1&sn=77154e73d44d21670878bff56cc20212)
 
 2025-11-24 00:00:00
 
 
 
-### [远程开发环境的-VS-Code-解决方案：享受轻松、高效跨设备编程体验-|-开源日报-No.799](https://mp.weixin.qq.com/s?__biz=Mzg2NTk2OTM2OA==&mid=2247493633&idx=1&sn=77154e73d44d21670878bff56cc20212)
+### [Spring-Tools-5：为-Spring-Boot-4-和-Spring-Framework-7-做好准备](https://spring.io/blog/2025/11/24/towards-spring-tools-5-part1)
 
 2025-11-24 00:00:00
 
@@ -28121,13 +28201,13 @@
 
 
 
-### [超大规模语言模型：解决训练不稳定与智能推理挑战-|-开源日报-No.798](https://mp.weixin.qq.com/s?__biz=Mzg2NTk2OTM2OA==&mid=2247493628&idx=1&sn=a962d49b9f46f4fe059f3ffee23918e4)
+### [如何画出“通用”架构图：架构思维的三大底层逻辑](https://mp.weixin.qq.com/s?__biz=MzkzMjYzNjkzNw==&mid=2247633295&idx=1&sn=d2589ee9094af8a163a602310cd4903c)
 
 2025-11-23 00:02:00
 
 
 
-### [如何画出“通用”架构图：架构思维的三大底层逻辑](https://mp.weixin.qq.com/s?__biz=MzkzMjYzNjkzNw==&mid=2247633295&idx=1&sn=d2589ee9094af8a163a602310cd4903c)
+### [超大规模语言模型：解决训练不稳定与智能推理挑战-|-开源日报-No.798](https://mp.weixin.qq.com/s?__biz=Mzg2NTk2OTM2OA==&mid=2247493628&idx=1&sn=a962d49b9f46f4fe059f3ffee23918e4)
 
 2025-11-23 00:02:00
 
@@ -28589,13 +28669,13 @@
 
 
 
-### [通过-Unity-Catalog-中的-Databricks-助手，即时探索数据](https://www.databricks.com/blog/explore-data-instantly-databricks-assistant-unity-catalog)
+### [盐堆寻沙：Salt-配置故障的根本原因分析](https://blog.cloudflare.com/finding-the-grain-of-sand-in-a-heap-of-salt/)
 
 2025-11-13 14:00:00
 
 
 
-### [盐堆寻沙：Salt-配置故障的根本原因分析](https://blog.cloudflare.com/finding-the-grain-of-sand-in-a-heap-of-salt/)
+### [通过-Unity-Catalog-中的-Databricks-助手，即时探索数据](https://www.databricks.com/blog/explore-data-instantly-databricks-assistant-unity-catalog)
 
 2025-11-13 14:00:00
 
@@ -28643,7 +28723,7 @@
 
 
 
-### [Metrax-介绍：JAX-高性能模型评估指标库](https://developers.googleblog.com/en/introducing-metrax-performant-efficient-and-robust-model-evaluation-metrics-in-jax/)
+### [BigQuery：MATCH_RECOGNIZE-功能介绍](https://cloud.google.com/blog/products/data-analytics/introducing-match_recognize-in-bigquery/)
 
 2025-11-13 00:00:00
 
@@ -28655,7 +28735,7 @@
 
 
 
-### [BigQuery：MATCH_RECOGNIZE-功能介绍](https://cloud.google.com/blog/products/data-analytics/introducing-match_recognize-in-bigquery/)
+### [Metrax-介绍：JAX-高性能模型评估指标库](https://developers.googleblog.com/en/introducing-metrax-performant-efficient-and-robust-model-evaluation-metrics-in-jax/)
 
 2025-11-13 00:00:00
 
@@ -28727,13 +28807,13 @@
 
 
 
-### [Spring-Boot-4-空安全应用实践](https://spring.io/blog/2025/11/12/null-safe-applications-with-spring-boot-4)
+### [BigQuery-向量搜索技术解析](https://cloud.google.com/blog/products/data-analytics/the-story-of-bigquery-vector-search/)
 
 2025-11-12 00:00:00
 
 
 
-### [BigQuery-向量搜索技术解析](https://cloud.google.com/blog/products/data-analytics/the-story-of-bigquery-vector-search/)
+### [Spring-Boot-4-空安全应用实践](https://spring.io/blog/2025/11/12/null-safe-applications-with-spring-boot-4)
 
 2025-11-12 00:00:00
 
@@ -28853,13 +28933,13 @@
 
 
 
-### [新加坡出行巨头-Grab-如何用-AutoMQ-重塑-Kafka-流平台](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651262532&idx=3&sn=ac1b9dd2f1695f0abe6dd4d7d2756ceb)
+### [基于多智能体与-MCP，中国工商银行软件开发中心普惠金融智能中枢建设探索与实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651262532&idx=2&sn=39b3af5ec2abc18d51d57c00e909f90b)
 
 2025-11-08 04:50:00
 
 
 
-### [基于多智能体与-MCP，中国工商银行软件开发中心普惠金融智能中枢建设探索与实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651262532&idx=2&sn=39b3af5ec2abc18d51d57c00e909f90b)
+### [新加坡出行巨头-Grab-如何用-AutoMQ-重塑-Kafka-流平台](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651262532&idx=3&sn=ac1b9dd2f1695f0abe6dd4d7d2756ceb)
 
 2025-11-08 04:50:00
 
@@ -28889,13 +28969,13 @@
 
 
 
-### [AI-时代，我们为何重写规则引擎？——-QLExpress4-重构之路](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247508938&idx=1&sn=24d69157768ecdc6512cbad48fcf7b39)
+### [重构一个类，JVM-竟省下-2.9G-内存？](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247555256&idx=1&sn=70304b2b14ae559993735d47434d7a5e)
 
 2025-11-07 00:31:00
 
 
 
-### [重构一个类，JVM-竟省下-2.9G-内存？](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247555256&idx=1&sn=70304b2b14ae559993735d47434d7a5e)
+### [AI-时代，我们为何重写规则引擎？——-QLExpress4-重构之路](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247508938&idx=1&sn=24d69157768ecdc6512cbad48fcf7b39)
 
 2025-11-07 00:31:00
 
@@ -29039,13 +29119,13 @@
 
 
 
-### [星巴克中国一体化可观测性重构：从日志检索到指标驱动，构建低成本、高可用的可观测体系](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651261719&idx=2&sn=71c5cf9aa679e64aac1c68266d74d66b)
+### [亲历两场编程语言迁移“惨案”，谷歌大佬揭露技术选型真相：90%决策与技术无关](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651261719&idx=1&sn=79ea2d73dc081c61e1ca92909102aeb3)
 
 2025-11-05 04:48:00
 
 
 
-### [亲历两场编程语言迁移“惨案”，谷歌大佬揭露技术选型真相：90%决策与技术无关](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651261719&idx=1&sn=79ea2d73dc081c61e1ca92909102aeb3)
+### [星巴克中国一体化可观测性重构：从日志检索到指标驱动，构建低成本、高可用的可观测体系](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651261719&idx=2&sn=71c5cf9aa679e64aac1c68266d74d66b)
 
 2025-11-05 04:48:00
 
@@ -29147,13 +29227,13 @@
 
 
 
-### [Canva-如何从-0-到-420-亿美元：未来倒推思维与从混沌到清晰的实践](https://ginonotes.com/posts/canva-melanie-perkins-column-b-thinking-and-chaos-to-clarity)
+### [人工智能企业项目-95%-的失败率，真的令人担忧吗？](https://seangoedecke.com/why-do-ai-enterprise-projects-fail/)
 
 2025-11-03 00:00:00
 
 
 
-### [人工智能企业项目-95%-的失败率，真的令人担忧吗？](https://seangoedecke.com/why-do-ai-enterprise-projects-fail/)
+### [Canva-如何从-0-到-420-亿美元：未来倒推思维与从混沌到清晰的实践](https://ginonotes.com/posts/canva-melanie-perkins-column-b-thinking-and-chaos-to-clarity)
 
 2025-11-03 00:00:00
 
@@ -29213,7 +29293,7 @@
 
 
 
-### [五年零宕机记录遭终结！开发者怒吼：“疯狂的爬虫毁了我的周末”](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247824620&idx=3&sn=9b6ae74e84af9efeb966565b9ce29b00)
+### [每年省-30-万美元！实习生用-Rust-给-TikTok-火速降本，开发者吐槽：放在小公司顶多省-300-块](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247824620&idx=1&sn=7582344b491712b8152dd5f913d23395)
 
 2025-10-31 10:17:00
 
@@ -29225,7 +29305,7 @@
 
 
 
-### [每年省-30-万美元！实习生用-Rust-给-TikTok-火速降本，开发者吐槽：放在小公司顶多省-300-块](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247824620&idx=1&sn=7582344b491712b8152dd5f913d23395)
+### [五年零宕机记录遭终结！开发者怒吼：“疯狂的爬虫毁了我的周末”](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247824620&idx=3&sn=9b6ae74e84af9efeb966565b9ce29b00)
 
 2025-10-31 10:17:00
 
@@ -29309,7 +29389,7 @@
 
 
 
-### [QUIC-防御基于确认的-DDoS-攻击](https://blog.cloudflare.com/defending-quic-from-acknowledgement-based-ddos-attacks/)
+### [在互联网规模上测量-TCP-连接的特性](https://blog.cloudflare.com/measuring-network-connections-at-scale/)
 
 2025-10-29 13:00:00
 
@@ -29321,7 +29401,7 @@
 
 
 
-### [在互联网规模上测量-TCP-连接的特性](https://blog.cloudflare.com/measuring-network-connections-at-scale/)
+### [QUIC-防御基于确认的-DDoS-攻击](https://blog.cloudflare.com/defending-quic-from-acknowledgement-based-ddos-attacks/)
 
 2025-10-29 13:00:00
 
@@ -29381,13 +29461,13 @@
 
 
 
-### [互联网弹性评估框架](https://blog.cloudflare.com/a-framework-for-measuring-internet-resilience/)
+### [2025：后量子互联网现状](https://blog.cloudflare.com/pq-2025/)
 
 2025-10-28 13:00:00
 
 
 
-### [2025：后量子互联网现状](https://blog.cloudflare.com/pq-2025/)
+### [互联网弹性评估框架](https://blog.cloudflare.com/a-framework-for-measuring-internet-resilience/)
 
 2025-10-28 13:00:00
 
@@ -29591,25 +29671,25 @@
 
 
 
-### [Java-速度能追上-Rust-吗？有人用-2000-万粒子实验实测一把](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247824127&idx=2&sn=050860fa55c0daefab63ae49797dc1a4)
-
-2025-10-24 09:59:00
-
-
-
 ### [花-5200-万造了个“烂摊子”？28-年老系统被弃，结果新系统上线即「翻车」，员工怒喊：“赶紧换回旧的！”](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247824127&idx=1&sn=4665403059603959d506c03128d46913)
 
 2025-10-24 09:59:00
 
 
 
-### [理想的微前端平台](https://www.infoq.com/presentations/micro-frontends-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Java-速度能追上-Rust-吗？有人用-2000-万粒子实验实测一把](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247824127&idx=2&sn=050860fa55c0daefab63ae49797dc1a4)
+
+2025-10-24 09:59:00
+
+
+
+### [从卓越技术到卓越领导：首先了解你自己](https://www.infoq.com/podcasts/technical-excellence-leadership/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-10-24 09:00:00
 
 
 
-### [从卓越技术到卓越领导：首先了解你自己](https://www.infoq.com/podcasts/technical-excellence-leadership/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [理想的微前端平台](https://www.infoq.com/presentations/micro-frontends-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-10-24 09:00:00
 
@@ -29741,13 +29821,13 @@
 
 
 
-### [数据库巡检进入智能时代：异常检测算法的落地实践](https://mp.weixin.qq.com/s?__biz=MzA3NDcyMTQyNQ==&mid=2649281308&idx=1&sn=be998f98cf2a71fbbe409ac068bbe5f6)
+### [NPM-生态系统遭遇两次-AI-驱动的凭据盗窃供应链攻击](https://www.infoq.com/news/2025/10/npm-s1ngularity-shai-hulud/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-10-20 10:00:00
 
 
 
-### [NPM-生态系统遭遇两次-AI-驱动的凭据盗窃供应链攻击](https://www.infoq.com/news/2025/10/npm-s1ngularity-shai-hulud/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [数据库巡检进入智能时代：异常检测算法的落地实践](https://mp.weixin.qq.com/s?__biz=MzA3NDcyMTQyNQ==&mid=2649281308&idx=1&sn=be998f98cf2a71fbbe409ac068bbe5f6)
 
 2025-10-20 10:00:00
 
@@ -29765,13 +29845,13 @@
 
 
 
-### [是机器人还是人？：俄罗斯-COLDRIVER-组织的新恶意软件](https://cloud.google.com/blog/topics/threat-intelligence/new-malware-russia-coldriver/)
+### [Dataproc-2.3-在谷歌计算引擎上](https://cloud.google.com/blog/products/data-analytics/dataproc-23-on-google-compute-engine/)
 
 2025-10-20 00:00:00
 
 
 
-### [Dataproc-2.3-在谷歌计算引擎上](https://cloud.google.com/blog/products/data-analytics/dataproc-23-on-google-compute-engine/)
+### [是机器人还是人？：俄罗斯-COLDRIVER-组织的新恶意软件](https://cloud.google.com/blog/topics/threat-intelligence/new-malware-russia-coldriver/)
 
 2025-10-20 00:00:00
 
@@ -29789,13 +29869,13 @@
 
 
 
-### [完整案例:Kotlin+Compose+Multiplatform-跨平台之桌面端实现（二）](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247546423&idx=1&sn=b98d86d03c5d3995ceeb8b60ea6e9b7c)
+### [高效沟通：使用-alfred-操作微信-|-开源日报-No.763](https://mp.weixin.qq.com/s?__biz=Mzg2NTk2OTM2OA==&mid=2247493425&idx=1&sn=2c0f1636dd388f9ed765336cbfeea123)
 
 2025-10-19 01:01:00
 
 
 
-### [高效沟通：使用-alfred-操作微信-|-开源日报-No.763](https://mp.weixin.qq.com/s?__biz=Mzg2NTk2OTM2OA==&mid=2247493425&idx=1&sn=2c0f1636dd388f9ed765336cbfeea123)
+### [完整案例:Kotlin+Compose+Multiplatform-跨平台之桌面端实现（二）](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247546423&idx=1&sn=b98d86d03c5d3995ceeb8b60ea6e9b7c)
 
 2025-10-19 01:01:00
 
@@ -29957,13 +30037,13 @@
 
 
 
-### [用户被通知烦到关掉-Instagram？Meta：我们反思了，用-AI-给自己“限流”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651258789&idx=4&sn=dce21f11ef7ac4ce87e43fd191cea3d4)
+### [24-个月，从写第一行代码到破产：一位架构师在-47-个“死亡”项目里，看到的共同陷阱](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651258789&idx=1&sn=fe580c12179d4d7e48946057b9221cb8)
 
 2025-10-15 07:05:00
 
 
 
-### [24-个月，从写第一行代码到破产：一位架构师在-47-个“死亡”项目里，看到的共同陷阱](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651258789&idx=1&sn=fe580c12179d4d7e48946057b9221cb8)
+### [用户被通知烦到关掉-Instagram？Meta：我们反思了，用-AI-给自己“限流”](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651258789&idx=4&sn=dce21f11ef7ac4ce87e43fd191cea3d4)
 
 2025-10-15 07:05:00
 
@@ -30131,13 +30211,13 @@
 
 
 
-### [脑科学赋能：打造卓越技术领导力与沟通](https://www.infoq.com/podcasts/brain-science-lead-technical-teams/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [软件自动化：意想不到的后果与应对之策](https://www.infoq.com/articles/unintended-consequences-automation-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-10-10 09:00:00
 
 
 
-### [软件自动化：意想不到的后果与应对之策](https://www.infoq.com/articles/unintended-consequences-automation-software/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [脑科学赋能：打造卓越技术领导力与沟通](https://www.infoq.com/podcasts/brain-science-lead-technical-teams/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-10-10 09:00:00
 
@@ -30269,13 +30349,13 @@
 
 
 
-### [Spring-引入-Jackson-3-支持](https://spring.io/blog/2025/10/07/introducing-jackson-3-support-in-spring)
+### [作为一名资深工程师，我是如何影响公司政治的译](https://ginonotes.com/posts/how-to-influence-politics)
 
 2025-10-07 00:00:00
 
 
 
-### [作为一名资深工程师，我是如何影响公司政治的译](https://ginonotes.com/posts/how-to-influence-politics)
+### [Spring-引入-Jackson-3-支持](https://spring.io/blog/2025/10/07/introducing-jackson-3-support-in-spring)
 
 2025-10-07 00:00:00
 
@@ -30527,13 +30607,13 @@
 
 
 
-### [CodeQL-调试查询指南（五）：从入门到精通](https://github.blog/security/vulnerability-research/codeql-zero-to-hero-part-5-debugging-queries/)
+### [DORA-报告发现人工智能在软件开发中起放大作用，但信任度仍然很低](https://www.infoq.com/news/2025/09/dora-state-of-ai-in-dev-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-09-29 08:00:00
 
 
 
-### [DORA-报告发现人工智能在软件开发中起放大作用，但信任度仍然很低](https://www.infoq.com/news/2025/09/dora-state-of-ai-in-dev-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [CodeQL-调试查询指南（五）：从入门到精通](https://github.blog/security/vulnerability-research/codeql-zero-to-hero-part-5-debugging-queries/)
 
 2025-09-29 08:00:00
 
@@ -30983,13 +31063,13 @@
 
 
 
-### [A2A-扩展：增强自定义代理功能](https://developers.googleblog.com/en/a2a-extensions-empowering-custom-agent-functionality/)
+### [核心-Spring-弹性特性：@ConcurrencyLimit，@Retryable-和-RetryTemplate](https://spring.io/blog/2025/09/09/core-spring-resilience-features)
 
 2025-09-09 00:00:00
 
 
 
-### [核心-Spring-弹性特性：@ConcurrencyLimit，@Retryable-和-RetryTemplate](https://spring.io/blog/2025/09/09/core-spring-resilience-features)
+### [A2A-扩展：增强自定义代理功能](https://developers.googleblog.com/en/a2a-extensions-empowering-custom-agent-functionality/)
 
 2025-09-09 00:00:00
 
@@ -31115,13 +31195,13 @@
 
 
 
-### [实现大文件上传全流程详解补偿版本](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247545204&idx=1&sn=32561f91bad2daf66417aafaf4cd89b7)
+### [三重-Reward-驱动的运维智能体进化：多智能体、上下文工程与强化学习的融合实践](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247552759&idx=1&sn=efcad79c01f9fff21b7a740a06e2c028)
 
 2025-09-03 00:30:00
 
 
 
-### [三重-Reward-驱动的运维智能体进化：多智能体、上下文工程与强化学习的融合实践](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247552759&idx=1&sn=efcad79c01f9fff21b7a740a06e2c028)
+### [实现大文件上传全流程详解补偿版本](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247545204&idx=1&sn=32561f91bad2daf66417aafaf4cd89b7)
 
 2025-09-03 00:30:00
 
@@ -31169,13 +31249,13 @@
 
 
 
-### [Micrometer-与-Java-可观测性：Marcin-Grzejszczak-的洞见](https://www.infoq.com/podcasts/observability-java-micrometer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [评估-Kotlin-多平台：跨平台开发中的优势与取舍](https://www.infoq.com/articles/kotlin-multiplatform-evaluation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-09-01 11:00:00
 
 
 
-### [评估-Kotlin-多平台：跨平台开发中的优势与取舍](https://www.infoq.com/articles/kotlin-multiplatform-evaluation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Micrometer-与-Java-可观测性：Marcin-Grzejszczak-的洞见](https://www.infoq.com/podcasts/observability-java-micrometer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-09-01 11:00:00
 
@@ -31769,13 +31849,13 @@
 
 
 
-### [机器人专家使用-JAX-的旅程：优化控制与仿真效率](https://developers.googleblog.com/en/a-roboticists-journey-with-jax/)
+### [Jakarta-EE-11-深度解析：虚拟线程、记录与持久化的未来展望](https://www.infoq.com/articles/jakarta-ee-11-overview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-29 00:00:00
 
 
 
-### [Jakarta-EE-11-深度解析：虚拟线程、记录与持久化的未来展望](https://www.infoq.com/articles/jakarta-ee-11-overview/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [机器人专家使用-JAX-的旅程：优化控制与仿真效率](https://developers.googleblog.com/en/a-roboticists-journey-with-jax/)
 
 2025-07-29 00:00:00
 
@@ -31829,13 +31909,13 @@
 
 
 
-### [Grab-订阅平台从-SQS-和-Redis-切换到-Temporal](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651251601&idx=4&sn=09153a44a0189d9e087129851f455df4)
+### [多模态“卷王”阶跃星辰：如何利用-JuiceFS-打造高效经济的大模型存储平台](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651251601&idx=3&sn=d427a30aa1e848566ca1747e05b66d1e)
 
 2025-07-26 02:16:00
 
 
 
-### [多模态“卷王”阶跃星辰：如何利用-JuiceFS-打造高效经济的大模型存储平台](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651251601&idx=3&sn=d427a30aa1e848566ca1747e05b66d1e)
+### [Grab-订阅平台从-SQS-和-Redis-切换到-Temporal](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651251601&idx=4&sn=09153a44a0189d9e087129851f455df4)
 
 2025-07-26 02:16:00
 
@@ -31979,7 +32059,7 @@
 
 
 
-### [增强现实普及化：以-Google-地图中的-Lens-为例](https://www.infoq.com/presentations/augmented-reality-maps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [中东欧数字银行转型之路：从遗留系统到价值创造](https://www.infoq.com/articles/digital-banking-products/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-17 00:00:00
 
@@ -31991,7 +32071,7 @@
 
 
 
-### [中东欧数字银行转型之路：从遗留系统到价值创造](https://www.infoq.com/articles/digital-banking-products/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [增强现实普及化：以-Google-地图中的-Lens-为例](https://www.infoq.com/presentations/augmented-reality-maps/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-17 00:00:00
 
@@ -32021,13 +32101,13 @@
 
 
 
-### [OVERSTEP-后门：UNC6148-攻击-SonicWall-SMA-设备](https://cloud.google.com/blog/topics/threat-intelligence/sonicwall-secure-mobile-access-exploitation-overstep-backdoor/)
+### [搜索系统优化：平衡速度、相关性和伸缩性](https://www.infoq.com/articles/optimizing-search-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-16 00:00:00
 
 
 
-### [搜索系统优化：平衡速度、相关性和伸缩性](https://www.infoq.com/articles/optimizing-search-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [OVERSTEP-后门：UNC6148-攻击-SonicWall-SMA-设备](https://cloud.google.com/blog/topics/threat-intelligence/sonicwall-secure-mobile-access-exploitation-overstep-backdoor/)
 
 2025-07-16 00:00:00
 
@@ -32063,13 +32143,13 @@
 
 
 
-### [安全消息：卫报利用数百万读者提供强大的可信匿名性](https://www.infoq.com/news/2025/07/secure-messaging-coverdrop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Netflix-标题发布可观测性系统：全球验证内容可用性](https://www.infoq.com/news/2025/07/netflix-title-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-12 00:00:00
 
 
 
-### [Netflix-标题发布可观测性系统：全球验证内容可用性](https://www.infoq.com/news/2025/07/netflix-title-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [安全消息：卫报利用数百万读者提供强大的可信匿名性](https://www.infoq.com/news/2025/07/secure-messaging-coverdrop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-12 00:00:00
 
@@ -32117,13 +32197,13 @@
 
 
 
-### [One-Network：与云平台无关的服务和策略驱动的网络架构](https://www.infoq.com/presentations/policy-network-architecture/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [结对编程提升开发速度、专注度与流畅度研究](https://www.infoq.com/news/2025/07/pair-programming-speed-flow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-10 00:00:00
 
 
 
-### [结对编程提升开发速度、专注度与流畅度研究](https://www.infoq.com/news/2025/07/pair-programming-speed-flow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [One-Network：与云平台无关的服务和策略驱动的网络架构](https://www.infoq.com/presentations/policy-network-architecture/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-07-10 00:00:00
 
@@ -32267,13 +32347,13 @@
 
 
 
-### [华为盘古大模型开源，推理方案、基础代码全公开！](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651249683&idx=4&sn=27aee6ce1b1328d5ec79cf0a82468680)
+### [携程火车票非用户端-AB-实验的分流算法](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651249683&idx=3&sn=dc2cc4ad5887c8668fcfcf47dbabe64f)
 
 2025-07-01 05:29:23
 
 
 
-### [携程火车票非用户端-AB-实验的分流算法](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651249683&idx=3&sn=dc2cc4ad5887c8668fcfcf47dbabe64f)
+### [华为盘古大模型开源，推理方案、基础代码全公开！](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651249683&idx=4&sn=27aee6ce1b1328d5ec79cf0a82468680)
 
 2025-07-01 05:29:23
 
@@ -32357,7 +32437,7 @@
 
 
 
-### [C++26-标准草案定稿：新增静态反射编译时类型内省、契约式设计合约编程与发送者/接收者类型](https://www.infoq.com/news/2025/06/cpp-26-feature-complete/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [构建技术管理者的战略影响力：高级工程师与工程经理指南](https://www.infoq.com/articles/strategic-influence-staff-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-06-27 00:00:00
 
@@ -32369,7 +32449,7 @@
 
 
 
-### [构建技术管理者的战略影响力：高级工程师与工程经理指南](https://www.infoq.com/articles/strategic-influence-staff-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [C++26-标准草案定稿：新增静态反射编译时类型内省、契约式设计合约编程与发送者/接收者类型](https://www.infoq.com/news/2025/06/cpp-26-feature-complete/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-06-27 00:00:00
 
@@ -32489,25 +32569,25 @@
 
 
 
-### [Staff+-工程师如何发展战略思维](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651248415&idx=3&sn=374e10378202a91976077184bb472fcb)
-
-2025-06-20 14:33:00
-
-
-
 ### [企业级-JDK-升级实战：660-个项目从-JDK8-到-JDK21-的零故障升级之路](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651248415&idx=2&sn=eae181ae0056da81dab1bee70f24a963)
 
 2025-06-20 14:33:00
 
 
 
-### [分析-Apache-Kafka-延伸集群：WAN-中断、故障场景和-DR-策略](https://www.infoq.com/articles/apache-kafka-stretch-cluster-failures/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Staff+-工程师如何发展战略思维](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651248415&idx=3&sn=374e10378202a91976077184bb472fcb)
+
+2025-06-20 14:33:00
+
+
+
+### [可信实验白皮书系列-06：观察性研究](https://tech.meituan.com/2025/06/20/meituan-ab-online-controlled-experiment-06.html)
 
 2025-06-20 00:00:00
 
 
 
-### [可信实验白皮书系列-06：观察性研究](https://tech.meituan.com/2025/06/20/meituan-ab-online-controlled-experiment-06.html)
+### [分析-Apache-Kafka-延伸集群：WAN-中断、故障场景和-DR-策略](https://www.infoq.com/articles/apache-kafka-stretch-cluster-failures/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-06-20 00:00:00
 
@@ -32687,13 +32767,13 @@
 
 
 
-### [将-GPU-级性能引入企业级-Java：CUDA-集成的实践指南](https://www.infoq.com/articles/cuda-integration-for-java/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [如何发展技能成为首席工程师](https://www.infoq.com/news/2025/06/skill-principal-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-06-05 00:00:00
 
 
 
-### [如何发展技能成为首席工程师](https://www.infoq.com/news/2025/06/skill-principal-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [将-GPU-级性能引入企业级-Java：CUDA-集成的实践指南](https://www.infoq.com/articles/cuda-integration-for-java/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-06-05 00:00:00
 
@@ -32711,13 +32791,13 @@
 
 
 
-### [电话的代价：从语音钓鱼到数据勒索](https://cloud.google.com/blog/topics/threat-intelligence/voice-phishing-data-extortion/)
+### [开发者愉悦：提升开发者生产力的更好方式](https://www.infoq.com/articles/developer-joy-productivity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-06-04 00:00:00
 
 
 
-### [开发者愉悦：提升开发者生产力的更好方式](https://www.infoq.com/articles/developer-joy-productivity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [电话的代价：从语音钓鱼到数据勒索](https://cloud.google.com/blog/topics/threat-intelligence/voice-phishing-data-extortion/)
 
 2025-06-04 00:00:00
 
@@ -32765,13 +32845,13 @@
 
 
 
-### [JDK-25-将实例主方法从预览特性转为最终特性](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246269&idx=4&sn=6b0ad8bbb690fbc9227616f7190bad31)
+### [作业帮基础观测能力之一监控体系实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246269&idx=3&sn=8354c99069779c63ac0b82ef5c3dda60)
 
 2025-05-31 02:42:00
 
 
 
-### [作业帮基础观测能力之一监控体系实践](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246269&idx=3&sn=8354c99069779c63ac0b82ef5c3dda60)
+### [JDK-25-将实例主方法从预览特性转为最终特性](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651246269&idx=4&sn=6b0ad8bbb690fbc9227616f7190bad31)
 
 2025-05-31 02:42:00
 
@@ -32813,13 +32893,13 @@
 
 
 
-### [BigLake-增强：构建-Iceberg-湖仓一体更轻松](https://cloud.google.com/blog/products/data-analytics/enhancing-biglake-for-iceberg-lakehouses/)
+### [亚马逊云科技推出集中式产品生命周期页面：提高透明度并整合弃用信息](https://www.infoq.com/news/2025/05/aws-service-lifecycle-page/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-05-29 00:00:00
 
 
 
-### [亚马逊云科技推出集中式产品生命周期页面：提高透明度并整合弃用信息](https://www.infoq.com/news/2025/05/aws-service-lifecycle-page/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [BigLake-增强：构建-Iceberg-湖仓一体更轻松](https://cloud.google.com/blog/products/data-analytics/enhancing-biglake-for-iceberg-lakehouses/)
 
 2025-05-29 00:00:00
 
@@ -32897,13 +32977,13 @@
 
 
 
-### [-亚马逊在-30-倍增长中的工程生产力关键节点-](https://www.infoq.com/articles/inflection-points-engineering-productivity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [旅游巨头-Skyscanner-优化可观测性，削减-90%-的工程成本](https://www.infoq.com/news/2025/05/skyscanner-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-05-26 00:00:00
 
 
 
-### [旅游巨头-Skyscanner-优化可观测性，削减-90%-的工程成本](https://www.infoq.com/news/2025/05/skyscanner-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [-亚马逊在-30-倍增长中的工程生产力关键节点-](https://www.infoq.com/articles/inflection-points-engineering-productivity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-05-26 00:00:00
 
@@ -32939,13 +33019,13 @@
 
 
 
-### [在-Spring-Boot-微服务集成测试中使用-WireMock-模拟-gRPC](https://www.infoq.com/articles/mocking-grpc-microservices/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [可信实验白皮书系列-02：AB-实验基础](https://tech.meituan.com/2025/05/23/meituan-ab-online-controlled-experiment-02.html)
 
 2025-05-23 00:00:00
 
 
 
-### [可信实验白皮书系列-02：AB-实验基础](https://tech.meituan.com/2025/05/23/meituan-ab-online-controlled-experiment-02.html)
+### [在-Spring-Boot-微服务集成测试中使用-WireMock-模拟-gRPC](https://www.infoq.com/articles/mocking-grpc-microservices/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-05-23 00:00:00
 
@@ -32975,7 +33055,7 @@
 
 
 
-### [可信实验白皮书系列-01：从-0-到-1-的方法论与实践指南](https://tech.meituan.com/2025/05/22/meituan-ab-online-controlled-experiment-01.html)
+### [BigQuery-现已支持-Apache-DataSketches-近似分析](https://cloud.google.com/blog/products/data-analytics/bigquery-supports-apache-datasketches-for-approximate-analytics/)
 
 2025-05-22 00:00:00
 
@@ -32987,7 +33067,7 @@
 
 
 
-### [BigQuery-现已支持-Apache-DataSketches-近似分析](https://cloud.google.com/blog/products/data-analytics/bigquery-supports-apache-datasketches-for-approximate-analytics/)
+### [可信实验白皮书系列-01：从-0-到-1-的方法论与实践指南](https://tech.meituan.com/2025/05/22/meituan-ab-online-controlled-experiment-01.html)
 
 2025-05-22 00:00:00
 
@@ -33095,13 +33175,7 @@
 
 
 
-### [Spring-AI-+-OAuth2：MCP-授权实战指南](https://spring.io/blog/2025/05/19/spring-ai-mcp-client-oauth2)
-
-2025-05-19 00:00:00
-
-
-
-### [Java-新闻综述：LangChain4j-1.0、Vert.x-5.0、Spring-Data-2025.0.0、Payara-Platform、Hibernate](https://www.infoq.com/news/2025/05/java-news-roundup-may12-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [MTGR：美团外卖生成式推荐-Scaling-Law-落地实践](https://tech.meituan.com/2025/05/19/meituan-generative-recommendation.html)
 
 2025-05-19 00:00:00
 
@@ -33113,7 +33187,13 @@
 
 
 
-### [MTGR：美团外卖生成式推荐-Scaling-Law-落地实践](https://tech.meituan.com/2025/05/19/meituan-generative-recommendation.html)
+### [Java-新闻综述：LangChain4j-1.0、Vert.x-5.0、Spring-Data-2025.0.0、Payara-Platform、Hibernate](https://www.infoq.com/news/2025/05/java-news-roundup-may12-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+
+2025-05-19 00:00:00
+
+
+
+### [Spring-AI-+-OAuth2：MCP-授权实战指南](https://spring.io/blog/2025/05/19/spring-ai-mcp-client-oauth2)
 
 2025-05-19 00:00:00
 
@@ -33209,7 +33289,7 @@
 
 
 
-### [10-分钟使用-Keras-和-JAX-构建推荐系统](https://developers.googleblog.com/en/build-train-recommender-system-keras-jax/)
+### [从代码到魅力：技术领导者的情绪管理](https://www.infoq.com/articles/emotional-mastery-tech-leaders/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-05-13 00:00:00
 
@@ -33221,7 +33301,7 @@
 
 
 
-### [从代码到魅力：技术领导者的情绪管理](https://www.infoq.com/articles/emotional-mastery-tech-leaders/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [10-分钟使用-Keras-和-JAX-构建推荐系统](https://developers.googleblog.com/en/build-train-recommender-system-keras-jax/)
 
 2025-05-13 00:00:00
 
@@ -33293,13 +33373,13 @@
 
 
 
-### [InfoQ-2025-文化与方法趋势报告](https://www.infoq.com/articles/culture-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [BigQuery-中-Earth-Engine-深度解析](https://cloud.google.com/blog/products/data-analytics/a-closer-look-at-earth-engine-in-bigquery/)
 
 2025-05-09 00:00:00
 
 
 
-### [BigQuery-中-Earth-Engine-深度解析](https://cloud.google.com/blog/products/data-analytics/a-closer-look-at-earth-engine-in-bigquery/)
+### [InfoQ-2025-文化与方法趋势报告](https://www.infoq.com/articles/culture-trends-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-05-09 00:00:00
 
@@ -33377,7 +33457,7 @@
 
 
 
-### [JDK-25：实例-Main-方法正式发布](https://www.infoq.com/news/2025/05/jdk25-instance-main-methods/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [在-.NET-应用中规模化管理共享库的最佳实践](https://www.infoq.com/articles/shared-libraries-dotnet-enterprise/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-05-05 00:00:00
 
@@ -33389,7 +33469,7 @@
 
 
 
-### [在-.NET-应用中规模化管理共享库的最佳实践](https://www.infoq.com/articles/shared-libraries-dotnet-enterprise/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [JDK-25：实例-Main-方法正式发布](https://www.infoq.com/news/2025/05/jdk25-instance-main-methods/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-05-05 00:00:00
 
@@ -33449,7 +33529,7 @@
 
 
 
-### [Mezzalira-在-QCon-伦敦的演讲：微前端的设计、组织优势与部署](https://www.infoq.com/news/2025/04/microfrontend-best-practices/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Netflix-如何利用-eBPF-解决流量-IP-地址归因错误的挑战](https://www.infoq.com/news/2025/04/netflix-ebpf-flow-ip-addresses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-04-30 00:00:00
 
@@ -33461,7 +33541,7 @@
 
 
 
-### [Netflix-如何利用-eBPF-解决流量-IP-地址归因错误的挑战](https://www.infoq.com/news/2025/04/netflix-ebpf-flow-ip-addresses/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Mezzalira-在-QCon-伦敦的演讲：微前端的设计、组织优势与部署](https://www.infoq.com/news/2025/04/microfrontend-best-practices/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-04-30 00:00:00
 
@@ -33503,25 +33583,7 @@
 
 
 
-### [谷歌发布-Android-16-正式版发布前的最后一个-Beta-版本](https://www.infoq.com/news/2025/04/android16-beta-4/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
-
-2025-04-28 00:00:00
-
-
-
-### [开发者如何消除软件浪费并减少对环境的影响](https://www.infoq.com/news/2025/04/software-waste-climate/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
-
-2025-04-28 00:00:00
-
-
-
-### [放弃-SQL-改用-NoSQL！疯狂的决定让性能提升了-5-倍……](https://mp.weixin.qq.com/s/rRq8E9Yo2vGEgLL70J8yxQ)
-
-2025-04-28 00:00:00
-
-
-
-### [【第-3499-期】代码评审的理念](https://mp.weixin.qq.com/s/rhOl896DGHGi0UohW46eTQ)
+### [微信专家：性能优化看这篇就够了！](https://mp.weixin.qq.com/s/tc39zX0jPZjw_LzyFWE2mA)
 
 2025-04-28 00:00:00
 
@@ -33533,19 +33595,37 @@
 
 
 
-### [微信专家：性能优化看这篇就够了！](https://mp.weixin.qq.com/s/tc39zX0jPZjw_LzyFWE2mA)
+### [【第-3499-期】代码评审的理念](https://mp.weixin.qq.com/s/rhOl896DGHGi0UohW46eTQ)
 
 2025-04-28 00:00:00
 
 
 
-### [揭秘技术内幕｜数据库单机性能是如何优化的？](https://mp.weixin.qq.com/s/oLB7t_0R7o0VtrJEwdDpQw)
+### [放弃-SQL-改用-NoSQL！疯狂的决定让性能提升了-5-倍……](https://mp.weixin.qq.com/s/rRq8E9Yo2vGEgLL70J8yxQ)
+
+2025-04-28 00:00:00
+
+
+
+### [开发者如何消除软件浪费并减少对环境的影响](https://www.infoq.com/news/2025/04/software-waste-climate/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+
+2025-04-28 00:00:00
+
+
+
+### [谷歌发布-Android-16-正式版发布前的最后一个-Beta-版本](https://www.infoq.com/news/2025/04/android16-beta-4/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+
+2025-04-28 00:00:00
+
+
+
+### [千万级数据的订单表，给订单状态加索引有用吗？在线等！](https://mp.weixin.qq.com/s/EHTzkGhNHRq6BqrrEW-7cA)
 
 2025-04-27 00:00:00
 
 
 
-### [千万级数据的订单表，给订单状态加索引有用吗？在线等！](https://mp.weixin.qq.com/s/EHTzkGhNHRq6BqrrEW-7cA)
+### [揭秘技术内幕｜数据库单机性能是如何优化的？](https://mp.weixin.qq.com/s/oLB7t_0R7o0VtrJEwdDpQw)
 
 2025-04-27 00:00:00
 
@@ -33779,13 +33859,13 @@
 
 
 
-### [影子表策略：实现平滑的服务提取与数据迁移](https://www.infoq.com/articles/shadow-table-strategy-data-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [QCon-London-2025：多云环境下的分布式事件驱动架构](https://www.infoq.com/news/2025/04/multicloud-architecture-eda-qcon/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-04-09 00:00:00
 
 
 
-### [QCon-London-2025：多云环境下的分布式事件驱动架构](https://www.infoq.com/news/2025/04/multicloud-architecture-eda-qcon/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [影子表策略：实现平滑的服务提取与数据迁移](https://www.infoq.com/articles/shadow-table-strategy-data-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-04-09 00:00:00
 
@@ -33887,13 +33967,13 @@
 
 
 
-### [平替-Navicat-？开源-12-年，这个最初仅-2-人的项目斩获-42.5k-star，如今年收入过亿](https://mp.weixin.qq.com/s/u9EZRxKxS2Grs8pw-aK6jA)
+### [蚂蚁-&amp;-清华联手开源，人人都能复刻-QwQ-32B](https://mp.weixin.qq.com/s/pXWOskqfwfeCAGjvID1gBg)
 
 2025-04-01 09:14:52
 
 
 
-### [蚂蚁-&amp;-清华联手开源，人人都能复刻-QwQ-32B](https://mp.weixin.qq.com/s/pXWOskqfwfeCAGjvID1gBg)
+### [平替-Navicat-？开源-12-年，这个最初仅-2-人的项目斩获-42.5k-star，如今年收入过亿](https://mp.weixin.qq.com/s/u9EZRxKxS2Grs8pw-aK6jA)
 
 2025-04-01 09:14:52
 
@@ -33905,13 +33985,13 @@
 
 
 
-### [OpenSearch-集群拓扑：成本优化自动伸缩方案](https://www.infoq.com/presentations/opensearch-scaling/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [技术债并不存在，只有权衡取舍译](https://ginonotes.com/posts/technical-debt-is-not-real)
 
 2025-03-31 00:00:00
 
 
 
-### [技术债并不存在，只有权衡取舍译](https://ginonotes.com/posts/technical-debt-is-not-real)
+### [OpenSearch-集群拓扑：成本优化自动伸缩方案](https://www.infoq.com/presentations/opensearch-scaling/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-31 00:00:00
 
@@ -33977,13 +34057,13 @@
 
 
 
-### [JavaOne-2025-Day-2：FFM-API、虚拟线程、平台工程与-Jakarta-EE-的演进](https://www.infoq.com/news/2025/03/day-two-java-one-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [使用流量指标来设计韧性微服务](https://www.infoq.com/articles/flow-metrics-microservices/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-26 00:00:00
 
 
 
-### [使用流量指标来设计韧性微服务](https://www.infoq.com/articles/flow-metrics-microservices/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [JavaOne-2025-Day-2：FFM-API、虚拟线程、平台工程与-Jakarta-EE-的演进](https://www.infoq.com/news/2025/03/day-two-java-one-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-26 00:00:00
 
@@ -34049,13 +34129,13 @@
 
 
 
-### [GitHub-如何利用-CodeQL-增强安全性](https://www.infoq.com/news/2025/03/how-github-uses-codeql-security/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [谷歌云-Spanner-数据库引入-HDD-分层，冷存储成本锐降-80%](https://www.infoq.com/news/2025/03/google-spanner-tiered-storage/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-22 00:00:00
 
 
 
-### [谷歌云-Spanner-数据库引入-HDD-分层，冷存储成本锐降-80%](https://www.infoq.com/news/2025/03/google-spanner-tiered-storage/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [GitHub-如何利用-CodeQL-增强安全性](https://www.infoq.com/news/2025/03/how-github-uses-codeql-security/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-22 00:00:00
 
@@ -34109,7 +34189,7 @@
 
 
 
-### [Java-24-与-IntelliJ-IDEA译](https://ginonotes.com/posts/java-24-and-intellij-idea)
+### [超越趋势：选择合适的消息代理的实用指南](https://www.infoq.com/articles/choosing-message-broker/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-19 00:00:00
 
@@ -34121,7 +34201,7 @@
 
 
 
-### [超越趋势：选择合适的消息代理的实用指南](https://www.infoq.com/articles/choosing-message-broker/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Java-24-与-IntelliJ-IDEA译](https://ginonotes.com/posts/java-24-and-intellij-idea)
 
 2025-03-19 00:00:00
 
@@ -34175,13 +34255,13 @@
 
 
 
-### [Felix-GV-解读-LinkedIn-弹性数据存储构建：派生数据存储深度解析](https://www.infoq.com/podcasts/building-linkedin-resilient-data-storage/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Meta-统一-Facebook-视频分发系统，覆盖移动和-Web-应用](https://www.infoq.com/news/2025/03/facebook-video-delivery-unifed/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-17 00:00:00
 
 
 
-### [Meta-统一-Facebook-视频分发系统，覆盖移动和-Web-应用](https://www.infoq.com/news/2025/03/facebook-video-delivery-unifed/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Felix-GV-解读-LinkedIn-弹性数据存储构建：派生数据存储深度解析](https://www.infoq.com/podcasts/building-linkedin-resilient-data-storage/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-17 00:00:00
 
@@ -34241,7 +34321,7 @@
 
 
 
-### [BigQuery-JSON-助力-MongoDB-Dataflow-管道优化](https://developers.googleblog.com/en/leveraging-bigquery-json-for-optimized-mongodb-dataflow-pipelines/)
+### [ScaNN-for-AlloyDB：向量搜索性能对比-pgvector-HNSW](https://cloud.google.com/blog/products/databases/how-scann-for-alloydb-vector-search-compares-to-pgvector-hnsw/)
 
 2025-03-11 00:00:00
 
@@ -34253,7 +34333,7 @@
 
 
 
-### [ScaNN-for-AlloyDB：向量搜索性能对比-pgvector-HNSW](https://cloud.google.com/blog/products/databases/how-scann-for-alloydb-vector-search-compares-to-pgvector-hnsw/)
+### [BigQuery-JSON-助力-MongoDB-Dataflow-管道优化](https://developers.googleblog.com/en/leveraging-bigquery-json-for-optimized-mongodb-dataflow-pipelines/)
 
 2025-03-11 00:00:00
 
@@ -34265,13 +34345,13 @@
 
 
 
-### [Hugging-Face-发布了高效的跨-GPU-大语言模型训练指南](https://mp.weixin.qq.com/s/ChaJOMVoNSPZZgrtrfV37Q)
+### [2025-Lakehouse-趋势全景展望：从技术演进到商业重构](https://mp.weixin.qq.com/s/dfntj92n0pU6kDZu869I2g)
 
 2025-03-10 05:47:53
 
 
 
-### [2025-Lakehouse-趋势全景展望：从技术演进到商业重构](https://mp.weixin.qq.com/s/dfntj92n0pU6kDZu869I2g)
+### [Hugging-Face-发布了高效的跨-GPU-大语言模型训练指南](https://mp.weixin.qq.com/s/ChaJOMVoNSPZZgrtrfV37Q)
 
 2025-03-10 05:47:53
 
@@ -34367,13 +34447,13 @@
 
 
 
-### [Meta-通过数据日志增强“下载你的信息”功能](https://www.infoq.com/news/2025/03/meta-suports-data-logs/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Java-新闻综述：稳定变量，Spring-Modulith，Open-Liberty，Quarkus，JReleaser，Gradle](https://www.infoq.com/news/2025/03/java-news-roundup-feb24-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-03 00:00:00
 
 
 
-### [Java-新闻综述：稳定变量，Spring-Modulith，Open-Liberty，Quarkus，JReleaser，Gradle](https://www.infoq.com/news/2025/03/java-news-roundup-feb24-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [Meta-通过数据日志增强“下载你的信息”功能](https://www.infoq.com/news/2025/03/meta-suports-data-logs/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-03-03 00:00:00
 
@@ -34397,13 +34477,13 @@
 
 
 
-### [超越-Sora！阿里万相大模型正式开源，消费级显卡也能跑](https://mp.weixin.qq.com/s/ko13KpcSky7UwtJaDzsJDg)
+### [FUSE，从内核到用户态文件系统的设计之路](https://mp.weixin.qq.com/s/5e1qePlAL0kdaIJo5FR4hw)
 
 2025-02-28 10:49:51
 
 
 
-### [FUSE，从内核到用户态文件系统的设计之路](https://mp.weixin.qq.com/s/5e1qePlAL0kdaIJo5FR4hw)
+### [超越-Sora！阿里万相大模型正式开源，消费级显卡也能跑](https://mp.weixin.qq.com/s/ko13KpcSky7UwtJaDzsJDg)
 
 2025-02-28 10:49:51
 
@@ -34505,13 +34585,13 @@
 
 
 
-### [卓越工程之路：平台工程、文化与技术领导力](https://www.infoq.com/podcasts/platform-engineering-culture-technical-leadership/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [行为正则化与顺序策略优化结合的离线多智能体学习算法](https://tech.meituan.com/2025/02/21/marl-in-meituan.html)
 
 2025-02-21 00:00:00
 
 
 
-### [行为正则化与顺序策略优化结合的离线多智能体学习算法](https://tech.meituan.com/2025/02/21/marl-in-meituan.html)
+### [卓越工程之路：平台工程、文化与技术领导力](https://www.infoq.com/podcasts/platform-engineering-culture-technical-leadership/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-02-21 00:00:00
 
@@ -34721,13 +34801,13 @@
 
 
 
-### [听起来不错但几乎行不通的系统理念](https://mp.weixin.qq.com/s/VJd-c9OOzx8fjltrszsFZQ)
+### [如果-GPU-这么厉害，我们为什么还要用-CPU-呢？](https://mp.weixin.qq.com/s/5tOW-Qh5lriSX_lf4GDrlA)
 
 2025-02-05 06:50:42
 
 
 
-### [如果-GPU-这么厉害，我们为什么还要用-CPU-呢？](https://mp.weixin.qq.com/s/5tOW-Qh5lriSX_lf4GDrlA)
+### [听起来不错但几乎行不通的系统理念](https://mp.weixin.qq.com/s/VJd-c9OOzx8fjltrszsFZQ)
 
 2025-02-05 06:50:42
 
@@ -34757,7 +34837,7 @@
 
 
 
-### [CVE-2023-6080：第三方安装程序滥用的案例研究](https://cloud.google.com/blog/topics/threat-intelligence/cve-2023-6080-third-party-installer-abuse/)
+### [Java-新闻综述：Java-Operator-SDK-5.0、Open-Liberty、Quarkus-MCP、Vert.x、JBang、TornadoVM](https://www.infoq.com/news/2025/02/java-news-roundup-jan27-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
 2025-02-03 00:00:00
 
@@ -34769,7 +34849,7 @@
 
 
 
-### [Java-新闻综述：Java-Operator-SDK-5.0、Open-Liberty、Quarkus-MCP、Vert.x、JBang、TornadoVM](https://www.infoq.com/news/2025/02/java-news-roundup-jan27-2025/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+### [CVE-2023-6080：第三方安装程序滥用的案例研究](https://cloud.google.com/blog/topics/threat-intelligence/cve-2023-6080-third-party-installer-abuse/)
 
 2025-02-03 00:00:00
 
@@ -45017,11 +45097,11 @@
 
 
 
-### [Codex-的野心，MCP-和-Skill-的下一步](https://baoyu.io/blog/2026-05-11/skill-next-codex)
+### [AI-时代到底该怎么管一个工程团队](https://baoyu.io/blog/2026-05-12/running-an-ai-native-engineering-org)
 
-2026-05-11T00:00:00.000Z
+2026-05-12T00:00:00.000Z
 
-> Codex 右侧工作区的演进不只是 UI 变化，而是在为插件生态铺路。
+> Fiona Fung 以 Claude Code 团队实践说明，AI 时代的软件工程不再卡在写代码，而是卡在验证、评审、跨职能协作和安全边界。真正需要重构的是流程、组织结构、知识共享方式和衡量指标。
 
 
 

@@ -1,17 +1,17 @@
 > 基于文章标签自动分类
 
-**更新时间**: 2026-12-25 07:52:32 | [返回首页](/README.md)
+**更新时间**: 2026-12-25 11:49:33 | [返回首页](/README.md)
 
 ---
 
 ## 分类导航
 
-- [AI & 大模型](#ai-llm) (18838)
+- [AI & 大模型](#ai-llm) (18855)
 - [软件架构](#architecture) (27)
-- [前端与全栈](#frontend-fullstack) (1066)
-- [DevOps](#devops) (952)
+- [前端与全栈](#frontend-fullstack) (1067)
+- [DevOps](#devops) (955)
 - [产品与商业](#product-business) (52)
-- [其他](#other) (7503)
+- [其他](#other) (7513)
 
 
 ---
@@ -22,6 +22,12 @@
 > 关键词: AI, GPT, LLM, Agent, RAG, Transformer, Diffusion, DeepSeek
 
 
+- [从全新网站到-AI-电话智能体：完整搭建过程与数据](https://itallstartedwithaidea.substack.com/p/from-new-website-to-ai-phone-agent) - AI 精选
+- [教小型模型像公司一样标注-SEC-文件](https://dev.to/akshitpareek/teaching-a-small-model-to-tag-sec-filings-the-way-companies-do-ei5) - AI 精选
+- [是垃圾内容，还是不是？](https://theslowai.substack.com/p/how-to-tell-if-ai-wrote-something-slop) - AI 精选
+- [功能-hy4-flash：通过---engram-config-支持将-Engram-放置在主机内存中（Hy4-flash-/-Hy4.1-flash），作者-zjc17-·-拉取请求-#61207-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/61207) - AI 精选
+- [修复性能Kimi-K3-修复-FP8-索引器的缩放因子竞态并加速-KDA-扫描-·-gau-nernst-发起的-Pull-Request-#77413-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/77413) - AI 精选
+- [Roboflow-的-UI-为何如此精致：用心与设计](https://roboflow.com/blog/roboflow-ui-design) - AI 精选
 - [经典机器学习能从你的评估分数中发现什么](https://www.langchain.com/blog/machine-learning-eval-scores) - AI 精选
 - [修复-hicache/nixl：淘汰最近最少使用的-L3-页面，而非最早写入的页面-·-stars-spark-·-Pull-Request-#60917-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60917) - AI 精选
 - [性能-diffusion/minimax-h3：加速音频-VAE-重采样并平衡多-GPU-解码切片，作者-BBuf-·-Pull-Request-#60907-·-sgl-project/sglang](https://github.com/sgl-project/sglang/pull/60907) - AI 精选
@@ -36,14 +42,8 @@
 - [CoreMamba-通过-tdoublep-保护空闲队列中运行请求的提示状态-·-Pull-Request-#76847-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76847) - AI 精选
 - [OpenAI-安全论证方法更新](https://openai.com/index/openai-safety-cases-update) - AI 精选
 - [BugfixTransformers-后端-修复分段-CUDA-图启用时纯文本模式下多模态模型的问题，作者-lucamotz-·-Pull-Request-#76837-·-vllm-project/vllm](https://github.com/vllm-project/vllm/pull/76837) - AI 精选
-- [Kimi-K3.2-Flash：我们第一个-Flash-模型](https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488137&idx=1&sn=8021f013db0879b300d6638c231338d3) - AI 精选
-- [AI-正在如何改变-AI-研究](https://www.anthropic.com/research/ai-changing-ai-research) - AI 精选
-- [为-AI-自我改进试行速度限制](https://www.anthropic.com/news/piloting-a-speed-limit) - AI 精选
-- [Y-Combinator-如何为-AI-时代重塑自我｜Jared-Friedman，Y-Combinator-—-Latent-Space](https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/) - AI 精选
-- [Modal-Bench：衡量编码智能体在生产环境云工作负载上的表现](https://modal.com/blog/modal-bench-measuring-coding-agent-performance-on-production-cloud-workloads) - AI 精选
-- [借助-DFlash2-草稿模型，让笔记本电脑和手机上的-LFM3-最快提速-4.5-倍](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) - AI 精选
 
-- [查看全部 18838 篇...](/details/tags/ai-llm.md)
+- [查看全部 18855 篇...](/details/tags/ai-llm.md)
 
 
 ## <a id="architecture"></a>软件架构
@@ -101,7 +101,7 @@
 - [【早阅】Web-性能之旅的-7-个层级](https://mp.weixin.qq.com/s?__biz=MjM5MTA1MjAxMQ==&mid=2651277901&idx=1&sn=333e2375349d1bdd871553a85abb2541) - 编程 精选
 - [JavaScript-事件驱动架构开发者手册](https://www.freecodecamp.org/news/event-based-architectures-in-javascript-a-handbook-for-devs/) - 编程 精选
 
-- [查看全部 1066 篇...](/details/tags/frontend-fullstack.md)
+- [查看全部 1067 篇...](/details/tags/frontend-fullstack.md)
 
 
 ## <a id="devops"></a>DevOps
@@ -130,7 +130,7 @@
 - [保护非人类身份：自动化吊销、OAuth-与范围化权限](https://blog.cloudflare.com/improved-developer-security/) - 编程 精选
 - [动态-Workers-中的持久对象：为每个-AI-生成的应用提供专属数据库](https://blog.cloudflare.com/durable-object-facets-dynamic-workers/) - 编程 精选
 
-- [查看全部 952 篇...](/details/tags/devops.md)
+- [查看全部 955 篇...](/details/tags/devops.md)
 
 
 ## <a id="product-business"></a>产品与商业
@@ -187,6 +187,6 @@
 - [唐杰、杨植麟、姚顺雨、林俊旸罕见同台分享，这-3-个小时的信息密度实在太高了。](https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA==&mid=2647678570&idx=1&sn=f68b4a141b817b8d65d8e3b4f4954be8) - AI 精选
 - [重磅！Claude-Code-官方开源：AI-屎山代码，终于有解了~（附提示词）](https://mp.weixin.qq.com/s?__biz=MzkwMzE4NjU5NA==&mid=2247513292&idx=1&sn=a6e6fd015ccedd2d78ae6c3ce1911459) - AI 精选
 
-- [查看全部 7503 篇...](/details/tags/other.md)
+- [查看全部 7513 篇...](/details/tags/other.md)
 
 

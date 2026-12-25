@@ -1,0 +1,58 @@
+{
+  "id": "RAW_f4b81f018a",
+  "title": "教小型模型像公司一样标注 SEC 文件",
+  "url": "https://dev.to/akshitpareek/teaching-a-small-model-to-tag-sec-filings-the-way-companies-do-ei5",
+  "date": "2026-12-25 04:13:39",
+  "author": "Akshit Pareek",
+  "siteName": "DEV Community: machinelearning",
+  "content": "<html>\n <head></head>\n <body>\n  <p><em>Originally published on the <a href=\"https://gridlinegpu.com/blog/sec-8k-filings\" target=\"_blank\" rel=\"noopener noreferrer\">Gridline blog</a>.</em></p>\n  <p>We trained a small open model on 4,000 past Form 8-K filings, then tested it on 1,000 it hadn't seen. It got the whole list of items right on 803.</p>\n  <ul>\n   <li><strong>9B model on Hugging Face:</strong> <a href=\"https://huggingface.co/gridlinegpu/sec-8k-item-classifier-9b\" target=\"_blank\" rel=\"noopener noreferrer\">gridlinegpu/sec-8k-item-classifier-9b</a></li>\n   <li><strong>4B model on Hugging Face:</strong> <a href=\"https://huggingface.co/gridlinegpu/sec-8k-item-classifier-4b\" target=\"_blank\" rel=\"noopener noreferrer\">gridlinegpu/sec-8k-item-classifier-4b</a></li>\n   <li><strong>Data and code on GitHub:</strong> <a href=\"https://github.com/GridlineGPU/sec-8k-benchmark\" target=\"_blank\" rel=\"noopener noreferrer\">GridlineGPU/sec-8k-benchmark</a></li>\n   <li><strong>Full benchmark tables:</strong> <a href=\"https://gridlinegpu.com/benchmarks/sec-8k\" target=\"_blank\" rel=\"noopener noreferrer\">gridlinegpu.com/benchmarks/sec-8k</a></li>\n  </ul>\n  <p>When something important happens at a US public company, it files a Form 8-K. A CEO leaves, a deal is signed, results come out. Each filing has to list which events it covers using numbered items: 2.02 for results, 5.02 for changes of directors and officers, and so on. One filing often covers several.</p>\n  <p>We wanted to know whether a small open model could learn that job from past filings. We stripped the item numbers out of 5,400 public filings, trained it on most of them, and asked it to fill in the numbers on filings it hadn't seen.</p>\n  <h2><a name=\"what-we-did\" href=\"#what-we-did\"> </a> What we did</h2>\n  <p>We trained Qwen3.5-9B on <a href=\"https://gridlinegpu.com\" target=\"_blank\" rel=\"noopener noreferrer\">Gridline</a> using 4,000 filings from January to August 2026. We checked it on September's filings, then tested it on 1,000 filings from October and November. A filing only counted as right if the entire list of items matched what the company declared.</p>\n  <h2><a name=\"what-happened\" href=\"#what-happened\"> </a> What happened</h2>\n  <p>Filings with the whole list of items right:</p>\n  <div>\n   <table>\n    <thead>\n     <tr>\n      <th>Model</th>\n      <th>Whole list right, of 1,000</th>\n     </tr>\n    </thead>\n    <tbody>\n     <tr>\n      <td>Qwen3.5-9B before training</td>\n      <td>146</td>\n     </tr>\n     <tr>\n      <td>Claude Sonnet 5.5, instructions only</td>\n      <td>672</td>\n     </tr>\n     <tr>\n      <td>Qwen3.5-9B trained on Gridline</td>\n      <td>803</td>\n     </tr>\n     <tr>\n      <td>Qwen3.5-4B trained on Gridline</td>\n      <td>806</td>\n     </tr>\n    </tbody>\n   </table>\n  </div>\n  <p>On 183 filings, only our model got the whole list right. On 52, only Claude did.</p>\n  <p>This isn't a level contest, and it isn't meant to be. Our model saw 4,000 examples. Claude got the same instructions and the list of item numbers, with no examples, and ran at low effort. That's the point of training: past work teaches a small model how a specific job is done.</p>\n  <h2><a name=\"did-it-just-remember-the-companies\" href=\"#did-it-just-remember-the-companies\"> </a> Did it just remember the companies?</h2>\n  <p>No. Out of the 1,000 test filings, 480 came from companies that never appeared in training. The model got 80.0% of those right, compared to 80.6% for companies it had seen before.</p>\n  <h2><a name=\"where-it-falls-short\" href=\"#where-it-falls-short\"> </a> Where it falls short</h2>\n  <ul>\n   <li><strong>Rare items.</strong> Claude did better here: 82.6 against 78.4 on our rare-item score. It also did better when every item counts equally, 77.6 against 73.9.</li>\n   <li><strong>Two items that overlap.</strong> Many of the remaining mistakes involve 7.01 or 8.01, which companies often use for similar news.</li>\n   <li><strong>Long filings.</strong> 62 of the 1,000 test filings were too long, so the model only read the first part of each.</li>\n   <li><strong>Missing cases.</strong> No test filing covered items 1.05 or 2.05, so we can't say how the model does on them.</li>\n  </ul>\n  <h2><a name=\"bigger-wasnt-better\" href=\"#bigger-wasnt-better\"> </a> Bigger wasn't better</h2>\n  <p>We also trained the 4B model. It got 806 right, roughly level with the 9B's 803. Adding reinforcement training on top of the 9B also landed at 806, too small a difference to call an improvement. For this job, we'd start with the 4B.</p>\n  <h2><a name=\"what-it-cost\" href=\"#what-it-cost\"> </a> What it cost</h2>\n  <p>Training the 9B took two rounds and cost $4.72 total. Two rounds on the 4B cost $1.47.</p>\n  <h2><a name=\"check-it-yourself\" href=\"#check-it-yourself\"> </a> Check it yourself</h2>\n  <p>You can inspect the filings, the scoring code, and every model's answers in our <a href=\"https://github.com/GridlineGPU/sec-8k-benchmark\" target=\"_blank\" rel=\"noopener noreferrer\">public GitHub repository</a>. The trained <a href=\"https://huggingface.co/gridlinegpu/sec-8k-item-classifier-9b\" target=\"_blank\" rel=\"noopener noreferrer\">9B</a> and <a href=\"https://huggingface.co/gridlinegpu/sec-8k-item-classifier-4b\" target=\"_blank\" rel=\"noopener noreferrer\">4B</a> adapters are on Hugging Face, and the full tables live on the <a href=\"https://gridlinegpu.com/benchmarks/sec-8k\" target=\"_blank\" rel=\"noopener noreferrer\">benchmark page</a>.</p>\n  <p>If your team has a few thousand past decisions like these, you already have what you need to train a model on them on <a href=\"https://gridlinegpu.com\" target=\"_blank\" rel=\"noopener noreferrer\">Gridline</a>.</p>\n  <p><em>This study is not endorsed by the U.S. Securities and Exchange Commission or by Anthropic. Claude is a trademark of Anthropic. Filing text comes from public SEC EDGAR filings.</em></p>\n </body>\n</html>",
+  "aiSummary": "一个使用 4，000 份 SEC Form 8-K 文件训练的 9B 小型模型，在 1，000 份未见过的文件上取得了 80.3% 的完全匹配率，表明适量的领域专属数据就能教会模型完成精确的标注任务。",
+  "oneSentenceSummary": "一个使用 4，000 份 SEC Form 8-K 文件训练的 9B 小型模型，在 1，000 份未见过的文件上取得了 80.3% 的完全匹配率，表明适量的领域专属数据就能教会模型完成精确的标注任务。",
+  "summary": "文章介绍了如何使用 4，000 份历史 Form 8-K 文件训练 9B 的 Qwen3.5 模型和一个 4B 模型，让它们预测 SEC 文件中使用的编号事件标签。研究使用 1，000 份新文件评估模型，其中 803 份（80.3%）的完整标签列表完全匹配。9B 模型答对 803/1000 份，4B 模型答对 806/1000 份；Claude Sonnet 5.5 在没有任何训练示例的情况下答对 672/1000 份。模型在训练中见过的公司上的准确率更高（80.6%），在未见过的公司上则为 80.0%。研究指出了一些局限，包括罕见项目、编号重叠（7.01/8.01）、篇幅较长且只读取部分内容的文件，以及缺少针对标签 1.05 和 2.05 的测试案例。9B 模型训练两轮的成本为 $4.72，4B 模型训练两轮的成本为 $1.47。所有代码、数据和训练好的适配器均已公开发布在 GitHub 和 Hugging Face 上，基准测试表则托管在 gridlinegpu.com。作者总结称，只需几千个领域专属示例，小型模型就足以学会精确的分类任务；考虑到训练成本，4B 模型是实用之选。",
+  "mainPoints": [
+    {
+      "point": "使用 4，000 份 SEC Form 8-K 文件训练一个 9B 小型模型后，它在 1，000 份未见过的文件中正确标注了 80.3%，表明适量的领域专属数据就能教会模型完成精确分类。",
+      "explanation": "模型使用 4，000 个示例进行训练，并在 1，000 份新文件上评估，取得了较高的完全匹配准确率，体现出良好的数据效率，以及对未见过公司的泛化能力。"
+    },
+    {
+      "point": "模型在未见过的公司上的表现（准确率 80.0%）与在见过的公司上的表现（80.6%）相近，说明它学会了标注规律，而非仅仅记住公司名称。",
+      "explanation": "来自新公司的 480 份文件仍有 80% 被正确标注，表明模型能够泛化到不同的企业情境。"
+    },
+    {
+      "point": "高性价比训练：9B 模型训练两轮的成本为 $4.72，而 4B 模型仅花费 $1.47 就取得了相近的表现，说明较小的模型足以胜任这项任务。",
+      "explanation": "预算分析显示，使用更大的模型只带来很小的准确率提升，却会增加成本，因此 4B 模型是更经济的选择。"
+    },
+    {
+      "point": "局限包括难以处理罕见项目、编号重叠（7.01/8.01）、篇幅较长且只读取部分内容的文件，以及缺少针对项目 1.05/2.05 的测试案例。",
+      "explanation": "这些限制会降低模型在特定边缘案例上的表现，也会影响对较少见申报项目的覆盖，凸显出未来仍有改进空间。"
+    }
+  ],
+  "keyQuotes": [
+    "「我们在 [Gridline](https://gridlinegpu.com) 上使用 2026 年 1 月至 8 月的 4，000 份文件训练了 Qwen3.5-9B。」",
+    "「只有当整份文件中的项目列表与公司申报的内容完全一致时，才算答对。」",
+    "「1，000 份测试文件中，有 480 份来自训练中从未出现过的公司。模型答对了其中的 80.0%；对于它之前见过的公司，这一比例为 80.6%。」",
+    "「9B 模型训练了两轮，总成本为 $4.72。4B 模型训练两轮的成本为 $1.47。」",
+    "「如果你的团队有几千条类似的历史决策数据，那么你已经拥有在 [Gridline](https://gridlinegpu.com) 上用这些数据训练模型所需的一切。」"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "大语言模型 (LLM)",
+    "AI 工程",
+    "模型训练与推理",
+    "模型评测与基准"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 3,
+  "score": 92,
+  "wordCount": 598,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1798143219000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-25 04:13:39"
+}
