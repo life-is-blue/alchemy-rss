@@ -1,0 +1,62 @@
+{
+  "id": "RAW_ec9a3f7068",
+  "title": "AI 工具改变在线教育与技能发展的实用方式",
+  "url": "https://www.sitepoint.com/practical-ways-ai-tools-are-changing-online-education-and-skill-development/",
+  "date": "2026-12-25 16:00:14",
+  "author": "Dinesh kumar Goswami",
+  "siteName": "SitePoint",
+  "content": "<html>\n <head></head>\n <body>\n  <p>The hardest part of studying online can be the stretch between getting stuck and getting an answer. A learner hits a confusing line of code after the lesson ends. An instructor has a useful video for the next module but still needs to turn it into something students can work through on their own.</p>\n  <p>Now instructors and learners can open the same chat window from opposite sides of a lesson. One might ask it to draft a worksheet; the other might ask it to explain a question on that worksheet. Both requests arise between classes, when the instructor is preparing the next lesson and the learner is still working through the last one.</p>\n  <p><img src=\"https://uploads.sitepoint.com/wp-content/uploads/inline_image_08c84ad092.png\" alt=\"BlockNote image\"></p>\n  <h2 id=\"h-where-ai-actually-helps-teachers-and-learners-today\"><strong>Where AI Actually Helps Teachers and Learners Today</strong></h2>\n  <ul>\n   <li><strong>Less prep time for teachers.</strong> <a href=\"https://www.sitepoint.com/ai-tools-for-efficiency-productivity/\">AI tools</a> for teachers can turn an existing video, article, or passage into questions, worksheets, and activities in minutes instead of hours. The instructor starts with a draft to review rather than a blank page.</li>\n   <li><strong>More practice between lessons.</strong> Learners use AI as an always-available tutor to explain concepts, quiz themselves, and practice skills such as languages or coding. They can ask about the point where they got stuck without waiting for the next class.</li>\n   <li><strong>Faster feedback.</strong> Comments on drafts, rubric-based feedback, and corrections on practice tasks can arrive immediately rather than days later, while the work is still fresh.</li>\n   <li><strong>Human judgment still matters.</strong> Instructors and learners need to check AI output. AI detectors are too unreliable to settle questions of academic integrity, so assignments that show how students reached an answer matter more than attempts to catch AI use after submission.</li>\n  </ul>\n  <p>Busy <a href=\"https://www.boisestate.edu/online/2024/09/03/what-is-e-learning-design-and-development/\">online instructors</a> and self-paced learners stand to gain the most, while beginners working with little guidance stand to gain the least.</p>\n  <h2 id=\"h-how-learners-use-ai-to-study-and-build-skills\"><strong>How Learners Use AI to Study and Build Skills</strong></h2>\n  <p>Learners began using AI before many institutions adopted it. Much of the appeal is speed and repetition rather than a shortcut to a finished answer: another explanation of a difficult concept or one more chance to practice before an assessment.</p>\n  <h3 id=\"h-how-gen-z-learners-actually-study-with-ai\"><strong>How Gen Z Learners Actually Study With AI</strong></h3>\n  <p>For Gen Z learners, lengthy lecture transcripts can be transformed into concise study outlines highlighting topics that need further review. Some students turn their notes into self-quizzes, others request step-by-step explanations of maths problems, while language learners can <a href=\"https://blog.languatalk.com/blog/sprachen-lernen-mit-chatgpt/\">use ChatGPT for language learning</a> through daily conversation exercises, vocabulary practice, and grammar corrections. The German-language guide from Langua Talk also explores how Chat GPT can support language acquisition, offering ideas that learners can apply when practicing a new language.&nbsp;</p>\n  <p>Languages, writing, and coding lend themselves to repeated, low-stakes practice. A learner can try a reply with a different verb tense, revise a paragraph after a specific comment, or ask for a hint about why a coding test failed.</p>\n  <p>The order matters. Reading a finished solution can make it feel familiar without helping the student retain the reasoning. A better pattern is to attempt the work first, ask for feedback on one sticking point, and then try a similar task unaided.</p>\n  <h3 id=\"h-building-ai-skills-right-after-finishing-school\"><strong>Building AI Skills Right After Finishing School</strong></h3>\n  <p>School leavers can start with online courses in Python and data basics before moving on to machine learning fundamentals. A small project might involve cleaning a table, building a simple model, and checking which examples it gets wrong. Explaining an error is a more useful milestone than getting the code to run once.</p>\n  <p>A B.Tech in AI or data science is a separate route after 12th for students with maths, subject to the institution’s entrance requirements. A free or low-cost online course serves a different purpose: it lets school leavers find out whether they enjoy debugging code and working with data before committing to a degree.</p>\n  <h2 id=\"h-what-ai-changes-for-teachers-who-build-online-courses\"><strong>What AI Changes for Teachers Who Build Online Courses</strong></h2>\n  <p><img src=\"https://uploads.sitepoint.com/wp-content/uploads/inline_image_9b61db827c.png\" alt=\"BlockNote image\"></p>\n  <p><a href=\"https://unsplash.com/photos/person-in-red-and-black-plaid-long-sleeve-shirt-using-black-laptop-computer-HJmxky8Fvmo\">Source</a></p>\n  <p>For instructors, the clearest gain is getting from source material to an editable first draft. However, students have access to the same tools, so saving prep time goes hand in hand with deciding how assignments will show what students understand.</p>\n  <h3 id=\"h-twee-and-other-tools-that-build-lessons-fast\"><strong>Twee and Other Tools That Build Lessons Fast</strong></h3>\n  <p>Twee turns a YouTube video or text into comprehension questions, vocabulary lists, and discussion prompts for language and humanities lessons. The teacher still checks whether those questions fit the lesson. A question about a speaker’s argument, for instance, is only useful if students can find evidence in the clip.</p>\n  <p>MagicSchool groups lesson planning, rubric creation, and reading-level adaptations in one place. Khanmigo serves a different purpose: it guides students with questions rather than giving them answers. ChatGPT can draft worksheet variants or turn an instructor’s notes into feedback comments. The instructor still checks that those comments reflect the work the student submitted.</p>\n  <h3 id=\"h-choosing-an-ai-tool-without-wasting-a-term\"><strong>Choosing an AI Tool Without Wasting a Term</strong></h3>\n  <p>A trial starts with the task that takes the most time each week. If that’s writing questions for recorded lessons, one unit is enough to compare the usual workflow with the AI-assisted version before adopting several tools. Time spent correcting questions and exporting them to the learning management system (LMS) counts against time saved on the draft.</p>\n  <p>Before using student work, check the tool’s terms for storing submissions and using them for training. An instructor-created sample can test editing and export without exposing student data.</p>\n  <h3 id=\"h-can-teachers-tell-when-students-use-chatgpt\"><strong>Can Teachers Tell When Students Use ChatGPT</strong></h3>\n  <p>Not reliably from an AI detection score alone. A detector can flag a student’s own writing or miss AI-generated text that someone has edited. A sudden change from a student’s usual style, a generic answer, or a fabricated source is a reason to ask about the work, not proof on its own.</p>\n  <p>Assignment design gives academic integrity a firmer basis. A draft shows what changed, an in-class task provides a sample of independent work, and an oral follow-up lets a student explain a choice. A reflection can ask why the student kept or rejected a revision rather than simply asking whether they used AI.</p>\n  <h2 id=\"h-what-this-means-for-your-next-course-or-skill\"><strong>What This Means for Your Next Course or Skill</strong></h2>\n  <p>AI tools earn their place when they shorten a recurring teaching task without creating more review work than they save. Instructors still need to judge the material they publish and design assignments that show how a student reached an answer, not just how polished it looks.</p>\n  <p>For <a href=\"https://www.sitepoint.com/how-to-learn-quickly/\">learners</a>, feedback between lessons helps most when it gives them something specific to try again instead of doing the work for them. Beginners working without guidance have less basis for spotting a plausible but wrong correction. In both cases, the advantage goes to people who give AI a specific job rather than making it the default.</p>\n </body>\n</html>",
+  "aiSummary": "AI 工具能够简化课程准备、即时提供学习者反馈并支持个性化练习，但仍需由人工核验 AI 的输出。",
+  "oneSentenceSummary": "AI 工具能够简化课程准备、即时提供学习者反馈并支持个性化练习，但仍需由人工核验 AI 的输出。",
+  "summary": "文章探讨了 AI 工具如何重塑在线教育与技能发展：缩短教师备课时间、即时为学习者提供支持，并加快反馈周期。文章介绍了如何利用 AI 根据现有视频或文本生成练习单、测验和活动，让教师几分钟内就能完成初稿。学习者可以随时获得辅导，借助 AI 理解概念、完成练习题，并获得语言或编程方面的帮助，从而在正式课程之间按照自己的节奏学习。对草稿和练习任务的反馈更及时，有助于趁学习内容还记忆犹新时进行改进；不过，文章强调，AI 检测工具并不可靠，因此学术诚信问题仍离不开人工判断。对于在线课程开发者而言，AI 可以生成课程材料的初稿，但作业仍应要求学生展示得出答案的过程。选择 AI 工具时，应重点考虑每周最耗时的任务，同时留意数据隐私和许可条款。总的来说，文章认为，AI 的最大价值在于简化重复性工作、增加练习机会，前提是教育者持续监督，并设计能够展现学生推理过程的评估方式。",
+  "mainPoints": [
+    {
+      "point": "AI 能缩短教师备课时间",
+      "explanation": "教师可以在几分钟内将现有视频、文章或段落转化为练习单、测验和活动，迅速完成初稿，不必从空白页面开始。"
+    },
+    {
+      "point": "学习者可以即时获得辅导和练习",
+      "explanation": "AI 可以充当随时可用的辅导者，解释概念、生成自测题，并提供语言或编程练习，帮助学习者在课程之间按照自己的节奏学习。"
+    },
+    {
+      "point": "反馈更及时，但仍需人工核验",
+      "explanation": "教师可以即时提供评论、基于评分标准的反馈和纠正意见，但必须检查 AI 的输出，因为用于核查学术诚信的检测工具并不可靠。"
+    },
+    {
+      "point": "课程设计者应确保作业能展现学生的推理过程",
+      "explanation": "AI 可以生成课程材料的初稿，但作业应要求学习者展示得出答案的过程，而不只是提交润色完善的结果。"
+    },
+    {
+      "point": "选择工具时应优先考虑耗时较多的任务，并关注隐私",
+      "explanation": "选择 AI 工具时，应着眼于每周最耗时的任务，同时遵守数据存储政策并留意许可条款。"
+    }
+  ],
+  "keyQuotes": [
+    "教师使用的 AI 工具可以在几分钟内把现有视频、文章或段落转化为问题、练习单和活动，而不必花上几个小时。",
+    "学习者会把 AI 当作随时可用的辅导者，用它解释概念、自我测验，并练习语言或编程等技能。",
+    "教师可以即时收到草稿评论、基于评分标准的反馈和练习任务的纠正意见，不必等上几天，趁学习内容还记忆犹新时就能进行改进。",
+    "教师和学习者都需要核查 AI 的输出。AI 检测工具不够可靠，无法据此判定学术诚信问题；因此，相比提交后再试图查出是否使用了 AI，更重要的是设计能够展示学生如何得出答案的作业。",
+    "当 AI 工具能缩短一项反复出现的教学任务所需时间，且不会带来多于节省时间的审核工作时，它才真正值得采用。"
+  ],
+  "tags": [
+    "编程与工程",
+    "教育改革",
+    "学习方法",
+    "提示工程",
+    "AI Agent"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 5,
+  "score": 75,
+  "wordCount": 1095,
+  "domain": "sitepoint.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_6b38bda7",
+  "sourceName": "SitePoint",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1798185614050,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-25 16:00:14"
+}

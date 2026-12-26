@@ -1,0 +1,62 @@
+{
+  "id": "RAW_e8f7948758",
+  "title": "FLUX 3 Klein 在 ComfyUI 和 SwarmUI 中的配置：文件、显存与速度",
+  "url": "https://dev.to/furkangozukara/flux-3-klein-comfyui-and-swarmui-setup-files-vram-speed-4m4a",
+  "date": "2026-12-26 03:30:13",
+  "author": "Furkan Gözükara",
+  "siteName": "DEV Community: machinelearning",
+  "content": null,
+  "aiSummary": "本文逐步介绍如何在 ComfyUI 和 SwarmUI 中安装并配置 FLUX 3 Klein，说明所需的模型文件、显存建议，以及文生图的基本设置。",
+  "oneSentenceSummary": "本文逐步介绍如何在 ComfyUI 和 SwarmUI 中安装并配置 FLUX 3 Klein，说明所需的模型文件、显存建议，以及文生图的基本设置。",
+  "summary": "文章首先概述运行 FLUX 3 Klein 的硬件要求，并通过表格将显存容量（8 GB 至 32 GB）与合适的模型变体（INT8、NVFP4、BF16）及相应的 GPU 示例对应起来。随后，文章详细说明如何从 Black Forest Labs 的 Hugging Face 仓库获取所需的 safetensors 文件，包括主扩散模型、文本编码器、VAE 和可选的上采样器，并解释每个文件应放在 ComfyUI 或 SwarmUI 的哪个目录中。安装步骤分别适用于这两个环境：将 ComfyUI 更新至 0.49.3 版或更高版本、安装依赖项并重启界面，然后将模型文件复制到正确的文件夹。指南还列出了节点设置，例如 16 步、euler 采样器、CFG 1，以及关闭提示词上采样器，并提供了一个用于测试的灯塔提示词示例。文章还介绍了图像编辑工作流：载入参考图像，为物体创建边界框，并使用布局提示词进行多次编辑，同时保持上采样器关闭。最后，文章解释了文生图中的布局框，强调需要关闭上采样器、按顺序绘制框，并在说明文字中以 <obj_1>、<obj_2> 等标注。总的来说，这是一篇实用且结构清晰的教程，适合希望在本地部署 FLUX 3 Klein 的工程师。",
+  "mainPoints": [
+    {
+      "point": "根据可用显存选择模型文件。",
+      "explanation": "文章通过表格将显存容量（8 GB–32 GB）与特定的 safetensors 文件（INT8、NVFP4、BF16）对应起来，并列出能够运行各文件的 GPU 型号，帮助用户根据硬件选择合适的文件。"
+    },
+    {
+      "point": "安装 ComfyUI（或 SwarmUI），并将选定的文件放入正确的目录。",
+      "explanation": "从 Black Forest Labs 仓库下载文件后，指南要求将扩散模型、文本编码器、VAE 和可选的上采样器放入指定目录（例如 models/diffusion_models、models/text_encoders），然后重启界面以载入文件。"
+    },
+    {
+      "point": "将文生图节点设为 16 步、euler 采样器、CFG 1，并关闭提示词上采样器。",
+      "explanation": "这些设置与示例提示词（描述灯塔的内容）相匹配，有助于稳定生成；文章还指出，使用的是默认的 CLIP、UNet 和 VAE 模型。"
+    },
+    {
+      "point": "使用图像编辑工作流修改照片：为每个物体创建边界框，并在布局提示词中描述编辑内容。",
+      "explanation": "指南演示了如何载入参考图像、为多肉植物或钢笔等物体绘制边界框，并在说明文字中用 <obj_1> 等标注它们。保持上采样器关闭，就能精准移除或移动物体。"
+    },
+    {
+      "point": "在文生图中使用布局框：关闭上采样器，按顺序绘制编号框，并在提示词中以 <obj_1>、<obj_2> 等标注。",
+      "explanation": "这种方法可以引导模型准确放置多个元素，文章以四种地形为例进行演示，并确保生成图像符合预期构图。"
+    }
+  ],
+  "keyQuotes": [
+    "FLUX 3 Klein 可通过官方的 FLUX 3 Image Klein Distilled 模板在 ComfyUI 中运行，也可在 SwarmUI 中原生运行。",
+    "请使用 ComfyUI 0.44.0 或更高版本，当前模板要求使用该版本或更新版本（本指南使用 0.49.3），并选择 INT8 Distilled 文件（5.83 GB）；设置为 16 步、CFG 1、euler 和 simple。",
+    "所有文件都位于 Black Forest Labs 的 flux-3-image-klein-comfy 仓库中；请先登录 Hugging Face 并接受访问请求。",
+    "在 Text to Image (FLUX 3 Image Klein SD) 节点中设置下方的第一个测试，然后点击 Run。",
+    "场景仍呈现为自然照片，构图和曝光保持不变。"
+  ],
+  "tags": [
+    "AI 与智能应用",
+    "AI 工程",
+    "模型训练与推理",
+    "扩散模型",
+    "提示工程"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 12,
+  "score": 84,
+  "wordCount": 2978,
+  "domain": "dev.to",
+  "category": "Artificial_Intelligence",
+  "mainDomain": "Artificial_Intelligence",
+  "sourceId": "SRC_d36d62279e",
+  "sourceName": "DEV Community: machinelearning",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1798227013000,
+  "publishDateStr": "今天",
+  "publishDateTimeStr": "2026-12-26 03:30:13"
+}

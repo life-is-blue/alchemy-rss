@@ -1,0 +1,56 @@
+{
+  "id": "RAW_c6c60d42b4",
+  "title": "CollectWise 机器学习与基础设施高级软件工程师 | Y Combinator",
+  "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+  "date": "2026-12-25 15:01:20",
+  "author": "Hacker News",
+  "siteName": "Hacker News",
+  "content": null,
+  "aiSummary": "CollectWise 正在招聘一名高级软件工程师，开发 AI 驱动的债务催收智能系统和可扩展的后端系统，在降低成本的同时最大限度提高回收率。",
+  "oneSentenceSummary": "CollectWise 正在招聘一名高级软件工程师，开发 AI 驱动的债务催收智能系统和可扩展的后端系统，在降低成本的同时最大限度提高回收率。",
+  "summary": "由 Y Combinator 支持的初创公司 CollectWise 正在寻找一名高级软件工程师，为其债务催收平台打造新一代 AI 智能系统和大规模后端基础设施。该职位涉及构建预测模型，估算每位消费者的还款可能性；设计优化系统，确定沟通渠道的最佳频率、时机和组合；以及开发自适应决策流程，持续改进回收策略。工程师将负责机器学习系统，以及支撑数百万消费者账户服务的分布式基础设施，目标是提高回收率，并推动年收入迈向 $10 million。该职位要求在数据科学、应用机器学习和软件工程方面拥有深厚经验，重点是解决复杂的优化问题，并大规模交付可靠、高性能的服务。",
+  "mainPoints": [
+    {
+      "point": "该职位重点是构建预测模型，估算消费者的还款可能性。",
+      "explanation": "职位描述指出，工程师将开发模型来预测每位消费者的付款概率，并以此作为优化工作的基础。"
+    },
+    {
+      "point": "工程师将设计优化系统，确定沟通频率、时机和渠道选择。",
+      "explanation": "职责包括创建系统，以确定联系渠道的最佳组合和时间安排，从而在降低成本的同时最大限度提高回收率。"
+    },
+    {
+      "point": "该职位要求同时负责机器学习系统和大规模后端基础设施。",
+      "explanation": "该职位强调，工程师需要全面负责机器学习决策流程，以及能够大规模执行这些流程的分布式系统。"
+    },
+    {
+      "point": "目标是提高回收率，并实现 $10 million 的年收入。",
+      "explanation": "招聘信息将最大限度提高回收率、推动业务增长至 $10 million 年化收入列为关键目标。"
+    }
+  ],
+  "keyQuotes": [
+    "我们现在正在招聘一名机器学习与基础设施高级软件工程师，为平台打造新一代智能系统和基础设施，并帮助我们实现 $10 million 及更高的年化收入。",
+    "这一职位的核心是一个复杂的优化问题：「如何在降低成本的同时，最大限度提高数百万个体消费者的回收率？」",
+    "CollectWise 正通过自主 AI 智能体和一体化法律网络，革新债务回收。"
+  ],
+  "tags": [
+    "编程与工程",
+    "机器学习",
+    "后端开发",
+    "系统设计",
+    "性能优化"
+  ],
+  "topicTag": "other",
+  "readTime": 2,
+  "score": 69,
+  "wordCount": 342,
+  "domain": "ycombinator.com",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_318e45",
+  "sourceName": "Hacker News",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1798182080000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-25 15:01:20"
+}

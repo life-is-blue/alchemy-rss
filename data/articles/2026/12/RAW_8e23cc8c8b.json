@@ -1,0 +1,58 @@
+{
+  "id": "RAW_8e23cc8c8b",
+  "title": "pixelart.studio · 像素艺术工具框架",
+  "url": "https://pixelart.studio/",
+  "date": "2026-12-25 19:34:31",
+  "author": "Hacker News",
+  "siteName": "Hacker News",
+  "content": "<html>\n <head></head>\n <body>\n  <div id=\"readability-page-1\">\n   <div>\n    <section id=\"how\" aria-labelledby=\"how-title\">\n     <div>\n      <h2 id=\"how-title\">A reference book for your AI.</h2>\n      <p>Your AI looks up how good pixel art is built: drawing code from our own games, recipes for whole things, and short guides. How it builds your game is up to it.</p>\n     </div>\n     <ol>\n      <li>It looks things up.</li>\n      <li>It builds.</li>\n      <li>You play, it mends.</li>\n     </ol>\n    </section>\n    <section id=\"connect\" aria-labelledby=\"connect-title\">\n     <h2 id=\"connect-title\">At home in a terminal?</h2>\n     <ul data-ways>\n      <li data-way=\"claude\">\n       <p>Claude</p>\n       <code translate=\"no\" dir=\"ltr\">claude mcp add --scope user --transport http pixelart https://pixelart.studio/mcp &amp;&amp; claude mcp login pixelart</code>\n       <p>Paste the line into a terminal. Your browser opens and you sign in.</p>\n      </li>\n      <li data-way=\"openai\">\n       <p>OpenAI</p>\n       <code translate=\"no\" dir=\"ltr\">codex mcp add pixelart --url https://pixelart.studio/mcp &amp;&amp; codex mcp login pixelart</code>\n       <p>Paste the line into a terminal. Your browser opens and you sign in.</p>\n      </li>\n      <li data-way=\"other\">\n       <p>Other</p>\n       <code translate=\"no\" dir=\"ltr\">https://pixelart.studio/mcp</code>\n       <p>Add this address as a remote MCP server in your client. It signs in in your browser.</p>\n      </li>\n     </ul>\n     <p><a href=\"https://pixelart.studio/app/key\">No sign-in in your client? Use a key.</a></p>\n    </section>\n    <section id=\"faq\" aria-labelledby=\"faq-title\">\n     <p></p>\n     <h2 id=\"faq-title\">Questions</h2>\n     <p></p>\n     <dl>\n      <p></p>\n      <dt>What does it cost?</dt>\n      <dd>Nothing. It is free forever.</dd>\n      <p></p>\n      <p></p>\n      <dt>Whose AI writes?</dt>\n      <dd>Yours: the one you already use.</dd>\n      <p></p>\n      <p></p>\n      <dt>Can I read the source?</dt>\n      <dd>Yes. It is open source, on GitHub.</dd>\n      <p></p>\n      <p></p>\n      <dt>May I sell my game?</dt>\n      <dd>Yes.</dd>\n      <p></p>\n      <p></p>\n      <dt>What is allowed?</dt>\n      <dd>Everything. Use it, change it, pass it on, sell it.</dd>\n      <p></p>\n     </dl>\n    </section>\n   </div>\n  </div>\n </body>\n</html>",
+  "aiSummary": "本文介绍了一款免费开源的 MCP 工具框架，可让 AI 工具从 pixelart.studio 获取像素艺术资源。",
+  "oneSentenceSummary": "本文介绍了一款免费开源的 MCP 工具框架，可让 AI 工具从 pixelart.studio 获取像素艺术资源。",
+  "summary": "这篇文章介绍了一款名为 pixelart 的参考工具，它可作为 MCP 服务器供 Claude 和 OpenAI Codex 等 AI 模型使用。文中说明了如何通过一条简单的终端命令添加服务器、通过网页浏览器登录，以及如何使用该服务查询像素艺术构建代码、制作方案和指南。该工具完全免费且开源，源代码托管在 GitHub 上，任何人都可以查看、修改或分发。用户可以将这一工具框架集成到 AI 工作流中，为游戏或其他项目生成像素艺术素材，并保留出售或修改生成游戏的完整权利。文章强调，该服务没有费用或许可限制，是开发者获取高质量像素艺术素材、摆脱专有约束的灵活资源。",
+  "mainPoints": [
+    {
+      "point": "文章介绍了一款参考工具，可让 AI 查询像素艺术构建代码和制作方案。",
+      "explanation": "文章展示了 AI 如何查询 pixelart.studio 的 MCP 端点以获取制作说明，让开发者能够直接在 AI 工作流中生成像素艺术素材。"
+    },
+    {
+      "point": "添加 pixelart MCP 服务器只需运行一条终端命令并通过浏览器登录。",
+      "explanation": "相关说明展示了集成过程十分简单，任何兼容 MCP 的 AI 客户端都可以连接该服务，无需复杂配置。"
+    },
+    {
+      "point": "该服务免费开源，源代码也已公开发布在 GitHub 上。",
+      "explanation": "开放性鼓励社区参与贡献，也让用户能够自行查看、修改和部署这一工具框架。"
+    },
+    {
+      "point": "用户可以自由阅读、修改、出售或分发使用像素艺术资源制作的游戏。",
+      "explanation": "文章指出，AI 的输出可以不受限制地用于商业用途，为创作和创业提供支持。"
+    }
+  ],
+  "keyQuotes": [
+    "它会查找内容。",
+    "你来玩，它来修补。",
+    "完全免费，永久免费。",
+    "它是开源的，代码托管在 GitHub 上。",
+    "一切都可以：使用它、修改它、传给别人、出售它。"
+  ],
+  "tags": [
+    "编程与工程",
+    "开发者工具",
+    "系统设计",
+    "开源项目",
+    "OpenAI Codex"
+  ],
+  "topicTag": "ai-llm",
+  "readTime": 1,
+  "score": 80,
+  "wordCount": 183,
+  "domain": "pixelart.studio",
+  "category": "Programming_Technology",
+  "mainDomain": "Programming_Technology",
+  "sourceId": "SOURCE_318e45",
+  "sourceName": "Hacker News",
+  "resourceType": "ARTICLE",
+  "language": "en_US",
+  "publishTimeStamp": 1798198471000,
+  "publishDateStr": "昨天",
+  "publishDateTimeStr": "2026-12-25 19:34:31"
+}
